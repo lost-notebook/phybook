@@ -1,0 +1,31 @@
+id: constant_angular_acceleration
+title: Spin with constant angular acceleration
+kind: derived
+sector: classical_mechanics
+topic: rotational_motion
+also_in: []
+fields: [rotational_dynamics, kinematics]
+
+formula: "omega = omega_0 + alpha * t; theta = theta_0 + omega_0 * t + alpha * t**2 / 2"
+unit_check: automatic
+symbols:
+  omega: {meaning: angular velocity at time t, unit: rad/s}
+  omega_0: {meaning: angular velocity at time zero, unit: rad/s}
+  alpha: {meaning: constant angular acceleration, unit: rad/s^2}
+  t: {meaning: time since the start, unit: s}
+  theta: {meaning: angle at time t, unit: rad}
+  theta_0: {meaning: angle at time zero, unit: rad}
+constraints: []
+assumes: [turning about a fixed axis, constant angular acceleration]
+does_not_apply_to: [changing angular acceleration]
+
+derived_from: [angular_velocity, angular_acceleration, constant_acceleration_velocity, constant_acceleration_position]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Formulas for constant angular acceleration, url: 'https://openstax.org/books/university-physics-volume-1/pages/10-2-rotation-with-constant-angular-acceleration'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -44,6 +44,7 @@ Use it for an object turning smoothly about a fixed axis. If the spin and the an
 
 - **Topic:** [Rotational motion](../rotational_motion.md)
 - **Fields:** [Rotational Dynamics](../../../../fields/field_rotational_dynamics.md), [Kinematics](../../../../fields/field_kinematics.md)
+- **Used to derive:** [Spin with constant angular acceleration](../constant_angular_acceleration/constant_angular_acceleration.md)
 - **Related:** [Angular velocity](../angular_velocity/angular_velocity.md), [Instantaneous acceleration](../../motion/instantaneous_acceleration/instantaneous_acceleration.md)
 
 ## Sources

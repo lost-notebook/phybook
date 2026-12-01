@@ -19,6 +19,7 @@ tags: [field]
 | [Centripetal acceleration](../physics/classical_mechanics/motion/centripetal_acceleration/centripetal_acceleration.md) | `a_c = v**2 / r` | Derived formula | Proved from its stated assumptions |
 | [Centripetal force](../physics/classical_mechanics/dynamics/centripetal_force/centripetal_force.md) | `F_c = m * v**2 / r` | Derived formula | Proved from its stated assumptions |
 | [Newton's second law for rotation](../physics/classical_mechanics/rotational_motion/rotational_second_law/rotational_second_law.md) | `tau_net = I * alpha` | Law | Stated, not proved |
+| [Spin with constant angular acceleration](../physics/classical_mechanics/rotational_motion/constant_angular_acceleration/constant_angular_acceleration.md) | `omega = omega_0 + alpha * t; theta = theta_0 + omega_0 * t + alpha * t**2 / 2` | Derived formula | Proved from its stated assumptions |
 
 ### [Fluid dynamics](../physics/fluid_dynamics/fluid_dynamics.md)
 

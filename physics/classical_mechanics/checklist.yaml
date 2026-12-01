@@ -48,7 +48,7 @@ rules:
   - {id: angular_velocity, kind: definition, topic: rotational_motion, status: done}
   - {id: angular_acceleration, kind: definition, topic: rotational_motion, status: done}
   - {id: spin_rate, kind: definition, topic: rotational_motion, status: done}
-  - {id: constant_angular_acceleration, kind: derived, topic: rotational_motion, status: planned}
+  - {id: constant_angular_acceleration, kind: derived, topic: rotational_motion, status: done}
   - {id: tangential_speed, kind: derived, topic: rotational_motion, status: planned}
   - {id: torque, kind: definition, topic: rotational_motion, status: planned}
   - {id: moment_of_inertia, kind: definition, topic: rotational_motion, status: planned}

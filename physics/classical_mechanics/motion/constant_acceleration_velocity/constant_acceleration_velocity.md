@@ -48,7 +48,7 @@ Use it only while acceleration stays constant. If it changes, split the motion i
 - **Topic:** [Motion](../motion.md)
 - **Fields:** [Kinematics](../../../../fields/field_kinematics.md)
 - **Builds on:** [Instantaneous acceleration](../instantaneous_acceleration/instantaneous_acceleration.md)
-- **Used to derive:** [Position with constant acceleration](../constant_acceleration_position/constant_acceleration_position.md), [Velocity and position with constant acceleration](../constant_acceleration_speed/constant_acceleration_speed.md)
+- **Used to derive:** [Position with constant acceleration](../constant_acceleration_position/constant_acceleration_position.md), [Velocity and position with constant acceleration](../constant_acceleration_speed/constant_acceleration_speed.md), [Spin with constant angular acceleration](../../rotational_motion/constant_angular_acceleration/constant_angular_acceleration.md)
 - **Situations:** [Ball: Thrown, with air drag ignored](../../../../objects/ball/situations/ball_thrown.md)
 - **Objects:** [Ball](../../../../objects/ball/ball.md)
 

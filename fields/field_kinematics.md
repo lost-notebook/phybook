@@ -25,6 +25,7 @@ tags: [field]
 | [Projectile motion without air drag](../physics/classical_mechanics/motion/projectile_motion/projectile_motion.md) | `x = x_0 + v_x * t; y = y_0 + v_y * t - g * t**2 / 2` | Derived formula | Proved from its stated assumptions |
 | [Projectile range on level ground](../physics/classical_mechanics/motion/projectile_range/projectile_range.md) | `R = v_0**2 * sin(2 * theta) / g` | Derived formula | Proved from its stated assumptions |
 | [Relative velocity](../physics/classical_mechanics/motion/relative_velocity/relative_velocity.md) | `v_AC = v_AB + v_BC` | Law | Stated, not proved |
+| [Spin with constant angular acceleration](../physics/classical_mechanics/rotational_motion/constant_angular_acceleration/constant_angular_acceleration.md) | `omega = omega_0 + alpha * t; theta = theta_0 + omega_0 * t + alpha * t**2 / 2` | Derived formula | Proved from its stated assumptions |
 | [Velocity and position with constant acceleration](../physics/classical_mechanics/motion/constant_acceleration_speed/constant_acceleration_speed.md) | `v**2 = v_0**2 + 2 * a * (x - x_0)` | Derived formula | Proved from its stated assumptions |
 | [Velocity with constant acceleration](../physics/classical_mechanics/motion/constant_acceleration_velocity/constant_acceleration_velocity.md) | `v = v_0 + a * t` | Derived formula | Proved from its stated assumptions |
 
