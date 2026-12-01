@@ -9,6 +9,12 @@ tags: [field]
 
 ## Rules
 
+### [Classical mechanics](../physics/classical_mechanics/classical_mechanics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Angular speed from turns per second](../physics/classical_mechanics/rotational_motion/spin_rate/spin_rate.md) | `omega = 2 * pi * n` | Definition | Stated, not proved |
+
 ### [Fluid dynamics](../physics/fluid_dynamics/fluid_dynamics.md)
 
 | Rule | Formula | Kind | Lean |

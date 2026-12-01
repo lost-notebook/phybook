@@ -1,0 +1,27 @@
+id: spin_rate
+title: Angular speed from turns per second
+kind: definition
+sector: classical_mechanics
+topic: rotational_motion
+also_in: []
+fields: [rotational_dynamics, propulsion_physics]
+
+formula: "omega = 2 * pi * n"
+unit_check: automatic
+symbols:
+  omega: {meaning: angular speed, unit: rad/s}
+  n: {meaning: 'spin speed, in turns per second', unit: rev/s}
+constraints: []
+assumes: [one full turn is 2π radians]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [angular_velocity, propeller_thrust]
+
+lean_status: stated
+sources:
+  - {supports: Converting turns to radians, url: 'https://openstax.org/books/university-physics-volume-1/pages/10-1-rotational-variables'}
+review:
+  physics: pending
+  lean_meaning: pending
