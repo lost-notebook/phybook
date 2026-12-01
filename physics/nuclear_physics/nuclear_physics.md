@@ -5,11 +5,11 @@ tags: [sector]
 # Nuclear physics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 9 of 12 rules done. **Reviewed by a person:** 0 of 9.
+**Core checklist:** 10 of 12 rules done. **Reviewed by a person:** 0 of 10.
 
 ## Topics
 
-- Nuclear structure: no rules yet
+- [Nuclear structure](nuclear_structure/nuclear_structure.md): 1 rule
 - Binding energy: no rules yet
 - [Radioactivity](radioactivity/radioactivity.md): 3 rules
 - Nuclear reactions: no rules yet
@@ -20,7 +20,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `nuclear_radius` (planned)
 - `nuclear_binding_energy` (planned)
 - `nuclear_reaction_energy` (planned)
 <!-- END GENERATED: links -->
