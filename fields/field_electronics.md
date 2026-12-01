@@ -9,6 +9,12 @@ tags: [field]
 
 ## Rules
 
+### [Thermodynamics and heat transfer](../physics/thermodynamics_and_heat_transfer/thermodynamics_and_heat_transfer.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Thermal resistance](../physics/thermodynamics_and_heat_transfer/conduction/thermal_resistance/thermal_resistance.md) | `R_t = dT / q` | Definition | Stated, not proved |
+
 ### [Electromagnetism](../physics/electromagnetism/electromagnetism.md)
 
 | Rule | Formula | Kind | Lean |

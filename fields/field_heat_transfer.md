@@ -17,6 +17,7 @@ tags: [field]
 | [Fourier's law for a flat wall](../physics/thermodynamics_and_heat_transfer/conduction/fourier_conduction/fourier_conduction.md) | `q = k * A * (T_1 - T_2) / L` | Experimental formula | Stated, not proved |
 | [Heat needed to change temperature](../physics/thermodynamics_and_heat_transfer/temperature/specific_heat/specific_heat.md) | `Q = m * c * dT` | Experimental formula | Stated, not proved |
 | [Latent heat](../physics/thermodynamics_and_heat_transfer/phase_changes/latent_heat/latent_heat.md) | `Q = m * L` | Experimental formula | Stated, not proved |
+| [Thermal resistance](../physics/thermodynamics_and_heat_transfer/conduction/thermal_resistance/thermal_resistance.md) | `R_t = dT / q` | Definition | Stated, not proved |
 
 ### [Electromagnetism](../physics/electromagnetism/electromagnetism.md)
 

@@ -1,0 +1,28 @@
+id: thermal_resistance
+title: Thermal resistance
+kind: definition
+sector: thermodynamics_and_heat_transfer
+topic: conduction
+also_in: []
+fields: [heat_transfer, electronics]
+
+formula: "R_t = dT / q"
+unit_check: automatic
+symbols:
+  R_t: {meaning: thermal resistance, unit: K/W}
+  dT: {meaning: temperature difference, unit: K}
+  q: {meaning: heat flow, unit: W}
+constraints: [dT > 0, q > 0]
+assumes: [steady heat flow, the same heat flows all the way along the path]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [ohms_law]
+
+lean_status: stated
+sources:
+  - {supports: Thermal resistance and its similarity to electrical resistance, url: 'https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node118.html'}
+review:
+  physics: pending
+  lean_meaning: pending

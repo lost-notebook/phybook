@@ -19,7 +19,7 @@ rules:
   - {id: refrigerator_performance, kind: definition, topic: heat_engines, status: done}
   - {id: refrigerator_limit, kind: derived, topic: heat_engines, status: done}
   - {id: fourier_conduction, kind: experimental, topic: conduction, status: done}
-  - {id: thermal_resistance, kind: definition, topic: conduction, status: planned}
+  - {id: thermal_resistance, kind: definition, topic: conduction, status: done}
   - {id: wall_thermal_resistance, kind: derived, topic: conduction, status: planned}
   - {id: series_thermal_resistance, kind: derived, topic: conduction, status: planned}
   - {id: newton_convection, kind: experimental, topic: convection, status: planned}
