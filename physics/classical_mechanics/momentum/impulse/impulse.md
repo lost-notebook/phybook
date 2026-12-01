@@ -46,7 +46,7 @@ Use the average force **over time**, not over distance. If the force changes, th
 
 - **Topic:** [Momentum](../momentum.md)
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
-- **Used to derive:** [Impulse–momentum theorem](../impulse_momentum_theorem/impulse_momentum_theorem.md)
+- **Used to derive:** [Impulse–momentum theorem](../impulse_momentum_theorem/impulse_momentum_theorem.md), [Conservation of momentum for two objects](../momentum_conservation/momentum_conservation.md)
 
 ## Sources
 

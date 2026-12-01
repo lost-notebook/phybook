@@ -49,6 +49,7 @@ Include the impulse from every outside force. In a short collision, forces such 
 - **Topic:** [Momentum](../momentum.md)
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
 - **Builds on:** [Newton's second law](../../dynamics/newton_second_law/newton_second_law.md), [Average acceleration](../../motion/average_acceleration/average_acceleration.md), [Impulse](../impulse/impulse.md), [Momentum](../linear_momentum/linear_momentum.md)
+- **Used to derive:** [Conservation of momentum for two objects](../momentum_conservation/momentum_conservation.md)
 
 ## Sources
 

@@ -1,0 +1,29 @@
+id: momentum_conservation
+title: Conservation of momentum for two objects
+kind: derived
+sector: classical_mechanics
+topic: momentum
+also_in: []
+fields: [classical_mechanics]
+
+formula: "p_1i + p_2i = p_1f + p_2f"
+unit_check: automatic
+symbols:
+  p_1i: {meaning: starting momentum of object 1, unit: kg*m/s}
+  p_2i: {meaning: starting momentum of object 2, unit: kg*m/s}
+  p_1f: {meaning: final momentum of object 1, unit: kg*m/s}
+  p_2f: {meaning: final momentum of object 2, unit: kg*m/s}
+constraints: []
+assumes: [no net outside impulse on either object, the objects push on each other for the same time, constant mass]
+does_not_apply_to: [a significant net outside impulse]
+
+derived_from: [newton_third_law, impulse, impulse_momentum_theorem]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Momentum conservation when there is no net outside force, url: 'https://openstax.org/books/university-physics-volume-1/pages/9-3-conservation-of-linear-momentum'}
+review:
+  physics: pending
+  lean_meaning: pending
