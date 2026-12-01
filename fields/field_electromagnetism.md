@@ -57,6 +57,12 @@ tags: [field]
 | [Voltage divider](../physics/electromagnetism/circuits/voltage_divider/voltage_divider.md) | `V_out = V_in * R_2 / (R_1 + R_2)` | Derived formula | Proved from its stated assumptions |
 | [Voltage in a uniform electric field](../physics/electromagnetism/electrostatics/uniform_field_voltage/uniform_field_voltage.md) | `V_ab = E * d` | Derived formula | Proved from its stated assumptions |
 
+### [Atomic and molecular physics](../physics/atomic_and_molecular_physics/atomic_and_molecular_physics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Attraction energy of two ions](../physics/atomic_and_molecular_physics/molecular_bonds/ionic_attraction/ionic_attraction.md) | `U = -k * e**2 / r` | Law | Stated, not proved |
+
 ### [Condensed matter](../physics/condensed_matter/condensed_matter.md)
 
 | Rule | Formula | Kind | Lean |

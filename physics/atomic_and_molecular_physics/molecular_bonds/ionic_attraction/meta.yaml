@@ -1,0 +1,29 @@
+id: ionic_attraction
+title: Attraction energy of two ions
+kind: law
+sector: atomic_and_molecular_physics
+topic: molecular_bonds
+also_in: []
+fields: [atomic_and_molecular_physics, electromagnetism]
+
+formula: "U = -k * e**2 / r"
+unit_check: automatic
+symbols:
+  U: {meaning: attraction energy, unit: J}
+  k: {meaning: Coulomb constant, unit: N*m^2/C^2}
+  e: {meaning: size of an electron's charge, unit: C}
+  r: {meaning: distance between the ions' centres, unit: m}
+constraints: [k > 0, e > 0, r > 0]
+assumes: [one ion has charge +e and the other −e, ions act like points, zero energy at infinite distance]
+does_not_apply_to: [a full bond energy, ions that overlap]
+
+derived_from: []
+same_effect_as: []
+related: [coulombs_law]
+
+lean_status: stated
+sources:
+  - {supports: Ionic bonds and their energy, url: 'https://openstax.org/books/university-physics-volume-3/pages/9-1-types-of-molecular-bonds'}
+review:
+  physics: pending
+  lean_meaning: pending

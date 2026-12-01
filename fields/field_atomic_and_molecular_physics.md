@@ -19,6 +19,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Attraction energy of two ions](../physics/atomic_and_molecular_physics/molecular_bonds/ionic_attraction/ionic_attraction.md) | `U = -k * e**2 / r` | Law | Stated, not proved |
 | [Electrons in a subshell](../physics/atomic_and_molecular_physics/many_electron_atoms/subshell_capacity/subshell_capacity.md) | `N_s = 2 * (2 * l + 1)` | Derived formula | Proved from its stated assumptions |
 | [Hydrogen energy levels (Bohr model)](../physics/atomic_and_molecular_physics/hydrogen_atom/bohr_hydrogen_energy/bohr_hydrogen_energy.md) | `E_n = -m_e * k**2 * e**4 / (2 * n**2 * hbar**2)` | Derived formula | Proved from its stated assumptions |
 | [Hydrogen spectral lines](../physics/atomic_and_molecular_physics/spectra/hydrogen_spectrum/hydrogen_spectrum.md) | `1 / lam = Ry * (1 / n_1**2 - 1 / n_2**2)` | Derived formula | Proved from its stated assumptions |
