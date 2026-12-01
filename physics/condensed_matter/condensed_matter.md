@@ -31,4 +31,5 @@ tags: [sector]
 ## Related rules stored elsewhere
 
 - [Ideal diode equation](../electromagnetism/electronics/diode_equation/diode_equation.md)
+- [Photon energy](../quantum_mechanics/quantum_states/photon_energy/photon_energy.md)
 <!-- END GENERATED: links -->

@@ -15,6 +15,12 @@ tags: [field]
 |---|---|---|---|
 | [Sound spreading with distance](../physics/waves_and_acoustics/sound/spherical_spreading/spherical_spreading.md) | `I = P / (4 * pi * r**2)` | Derived formula | Proved from its stated assumptions |
 
+### [Quantum mechanics](../physics/quantum_mechanics/quantum_mechanics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Photon energy](../physics/quantum_mechanics/quantum_states/photon_energy/photon_energy.md) | `E = h * f` | Law | Stated, not proved |
+
 ## Objects
 
 No objects yet.

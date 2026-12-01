@@ -18,4 +18,8 @@ tags: [sector]
 - Lasers: no rules yet
 - Optical fibres: no rules yet
 - Light sources and detectors: no rules yet
+
+## Related rules stored elsewhere
+
+- [Photon energy](../quantum_mechanics/quantum_states/photon_energy/photon_energy.md)
 <!-- END GENERATED: links -->

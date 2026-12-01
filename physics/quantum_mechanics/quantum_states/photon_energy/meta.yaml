@@ -1,0 +1,28 @@
+id: photon_energy
+title: Photon energy
+kind: law
+sector: quantum_mechanics
+topic: quantum_states
+also_in: [optics, condensed_matter]
+fields: [solid_state_physics, photonics, radiation_physics]
+
+formula: "E = h * f"
+unit_check: automatic
+symbols:
+  E: {meaning: energy of one photon, unit: J}
+  h: {meaning: Planck constant, unit: J*s}
+  f: {meaning: frequency, unit: Hz}
+constraints: [h > 0, f > 0]
+assumes: [light with one frequency]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Photon energy from frequency, url: 'https://openstax.org/books/university-physics-volume-3/pages/6-2-photoelectric-effect'}
+review:
+  physics: pending
+  lean_meaning: pending

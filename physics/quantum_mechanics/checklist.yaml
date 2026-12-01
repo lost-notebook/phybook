@@ -1,4 +1,4 @@
 # Core rules for this sector. Status: planned, in_progress or done.
 status: agreed
 rules:
-  - {id: photon_energy, kind: law, topic: quantum_states, status: planned}
+  - {id: photon_energy, kind: law, topic: quantum_states, status: done}
