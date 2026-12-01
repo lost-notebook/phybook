@@ -25,6 +25,12 @@ tags: [field]
 | [Simple harmonic motion](../physics/classical_mechanics/oscillations/simple_harmonic_motion/simple_harmonic_motion.md) | `a(t) = -omega**2 * x(t)` | Derived formula | Proved from its stated assumptions |
 | [Two equal masses joined by springs](../physics/classical_mechanics/oscillations/coupled_oscillators/coupled_oscillators.md) | `omega_1 = sqrt(k / m); omega_2 = sqrt((k + 2 * k_c) / m)` | Derived formula | Proved from its stated assumptions |
 
+### [Waves and acoustics](../physics/waves_and_acoustics/waves_and_acoustics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Energy of a mass vibrating on a spring](../physics/waves_and_acoustics/vibration/vibration_energy/vibration_energy.md) | `E = k * A**2 / 2` | Derived formula | Proved from its stated assumptions |
+
 ### [Electromagnetism](../physics/electromagnetism/electromagnetism.md)
 
 | Rule | Formula | Kind | Lean |

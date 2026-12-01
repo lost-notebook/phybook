@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add energy of a mass vibrating on a spring rule
+
+- **Changed:** `vibration_energy`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for the remaining topics.
+
 ## 2026-12-01: Add the remaining topics rules to the checklists
 
 - **Changed:** `physics/*/checklist.yaml`
