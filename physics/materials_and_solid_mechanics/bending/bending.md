@@ -9,5 +9,6 @@ tags: [topic]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Bending strain](bending_strain/bending_strain.md) | `eps = y / R_b` | Derived formula | Proved from its stated assumptions |
 | [Second moment of area of a rectangle](rectangle_second_moment/rectangle_second_moment.md) | `I = b * h**3 / 12` | Derived formula | Proved from its stated assumptions |
 <!-- END GENERATED: links -->

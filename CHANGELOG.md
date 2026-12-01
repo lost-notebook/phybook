@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add bending strain rule
+
+- **Changed:** `bending_strain`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Mechanics of Materials, Materials Physics and Solid-State Physics.
+
 ## 2026-12-01: Add second moment of area of a rectangle rule
 
 - **Changed:** `rectangle_second_moment`

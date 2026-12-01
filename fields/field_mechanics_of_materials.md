@@ -19,6 +19,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Bending strain](../physics/materials_and_solid_mechanics/bending/bending_strain/bending_strain.md) | `eps = y / R_b` | Derived formula | Proved from its stated assumptions |
 | [Hooke's law for materials](../physics/materials_and_solid_mechanics/elasticity/youngs_modulus/youngs_modulus.md) | `sigma = E * eps` | Experimental formula | Stated, not proved |
 | [Hooke's law for shear](../physics/materials_and_solid_mechanics/elasticity/shear_modulus/shear_modulus.md) | `tau = G * gam` | Experimental formula | Stated, not proved |
 | [Normal strain](../physics/materials_and_solid_mechanics/strain/normal_strain/normal_strain.md) | `eps = dL / L_0` | Definition | Stated, not proved |
