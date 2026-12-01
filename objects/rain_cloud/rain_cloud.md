@@ -36,7 +36,6 @@ Moist air rising and cooling until water starts to condense. This page covers ai
 
 ### Missing rules
 
-- moist-air lapse rate
 - how raindrops grow
 - full forecast of cloud height
 - pressure with height when temperature changes

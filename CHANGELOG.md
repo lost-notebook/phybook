@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Update missing rules for the rain cloud
+
+- **Changed:** `rain_cloud`
+- **What:** Removes the moist lapse rate from the missing rules.
+- **Why:** The rule now exists. It isn't linked to this situation because the air isn't saturated yet.
+
 ## 2026-12-01: Add radius of a strong blast wave (Sedov–Taylor) rule
 
 - **Changed:** `strong_blast_radius`

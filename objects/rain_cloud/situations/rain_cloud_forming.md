@@ -18,7 +18,7 @@ tags: [situation]
 
 **Results:** [Rain cloud: height of the cloud base](../results/rain_cloud_base_height/rain_cloud_base_height.md)
 
-**Missing rules:** moist-air lapse rate; how raindrops grow; pressure with height when temperature changes
+**Missing rules:** how raindrops grow; pressure with height when temperature changes
 <!-- END GENERATED: links -->
 
 Rising air expands and cools. When it becomes saturated, water can start to condense on tiny particles, and a cloud forms. **Above the cloud base, condensation releases heat**, so the dry lapse rate no longer applies.
