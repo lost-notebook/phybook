@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add library checks
+
+- **Changed:** `scripts/check.py`, `scripts/tests/`
+- **What:** Added checks for files, ids, units, sources, Lean files, duplicate effects, loops, checklists and links. Tests break a small sample library in many ways to make sure the mistakes are caught.
+- **Why:** To find mistakes before they're committed.
+
 ## 2026-12-01: Add the library loader
 
 - **Changed:** `scripts/library.py`
