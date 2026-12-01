@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add unit checks for formulas
+
+- **Changed:** `scripts/units.py`, `scripts/tests/`
+- **What:** Added a checker that makes sure both sides of a simple formula have the same SI units, with tests for correct, wrong and unsupported formulas.
+- **Why:** To catch unit mistakes automatically.
+
 ## 2026-12-01: Set up Lean and both books
 
 - **Changed:** `lean-toolchain`, `lakefile.toml`, `lake-manifest.json`, `physics/physics.md`, `objects/objects.md`
