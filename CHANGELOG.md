@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Remove elastic rules from paper clip bending
+
+- **Changed:** `paper_clip_bending`
+- **What:** Removes the Young's modulus and Paris crack growth rules. Lists crack growth with large permanent strains as missing.
+- **Why:** These rules need mostly elastic behaviour, but this bend changes shape permanently.
+
 ## 2026-12-01: Show the assumptions for diffraction grating maxima
 
 - **Changed:** `diffraction_grating_maxima`

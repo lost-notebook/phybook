@@ -22,11 +22,11 @@ A thin, round metal wire being bent. This page covers strain during an even bend
 
 ### Situations
 
-- [Being bent back and forth](situations/paper_clip_bending.md): [Bending strain](../../physics/materials_and_solid_mechanics/bending/bending_strain/bending_strain.md), [Normal strain](../../physics/materials_and_solid_mechanics/strain/normal_strain/normal_strain.md), [Hooke's law for materials](../../physics/materials_and_solid_mechanics/elasticity/youngs_modulus/youngs_modulus.md), [Hall–Petch relation](../../physics/materials_and_solid_mechanics/material_structure/hall_petch/hall_petch.md), [Paris's law for crack growth](../../physics/materials_and_solid_mechanics/fatigue/paris_crack_growth/paris_crack_growth.md)
+- [Being bent back and forth](situations/paper_clip_bending.md): [Bending strain](../../physics/materials_and_solid_mechanics/bending/bending_strain/bending_strain.md), [Normal strain](../../physics/materials_and_solid_mechanics/strain/normal_strain/normal_strain.md), [Hall–Petch relation](../../physics/materials_and_solid_mechanics/material_structure/hall_petch/hall_petch.md)
 
 ### Physics by sector
 
-- **[Materials and solid mechanics](../../physics/materials_and_solid_mechanics/materials_and_solid_mechanics.md):** [Bending strain](../../physics/materials_and_solid_mechanics/bending/bending_strain/bending_strain.md), [Normal strain](../../physics/materials_and_solid_mechanics/strain/normal_strain/normal_strain.md), [Hooke's law for materials](../../physics/materials_and_solid_mechanics/elasticity/youngs_modulus/youngs_modulus.md), [Hall–Petch relation](../../physics/materials_and_solid_mechanics/material_structure/hall_petch/hall_petch.md), [Paris's law for crack growth](../../physics/materials_and_solid_mechanics/fatigue/paris_crack_growth/paris_crack_growth.md)
+- **[Materials and solid mechanics](../../physics/materials_and_solid_mechanics/materials_and_solid_mechanics.md):** [Bending strain](../../physics/materials_and_solid_mechanics/bending/bending_strain/bending_strain.md), [Normal strain](../../physics/materials_and_solid_mechanics/strain/normal_strain/normal_strain.md), [Hall–Petch relation](../../physics/materials_and_solid_mechanics/material_structure/hall_petch/hall_petch.md)
 
 ### Results
 
@@ -36,4 +36,5 @@ A thin, round metal wire being bent. This page covers strain during an even bend
 
 - fatigue life with large permanent strains
 - how metal gets harder as it bends
+- crack growth with large permanent strains
 <!-- END GENERATED: links -->

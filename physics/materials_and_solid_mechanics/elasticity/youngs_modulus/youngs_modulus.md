@@ -49,8 +49,8 @@ Use it before the material yields, when stress acts in only one direction. Rubbe
 - **Fields:** [Mechanics of Materials](../../../../fields/field_mechanics_of_materials.md)
 - **Used to derive:** [Bending stress](../../bending/bending_stress/bending_stress.md), [Stretch of a rod](../rod_extension/rod_extension.md), [Thermal stress in a fixed bar](../../thermal_expansion/thermal_stress/thermal_stress.md)
 - **Related:** [Hooke's law for a spring](../../../classical_mechanics/forces/spring_force/spring_force.md), [Hooke's law for shear](../shear_modulus/shear_modulus.md)
-- **Situations:** [Loaded shelf: Carrying an even load](../../../../objects/loaded_shelf/situations/loaded_shelf_even_load.md), [Paper clip: Being bent back and forth](../../../../objects/paper_clip/situations/paper_clip_bending.md)
-- **Objects:** [Loaded shelf](../../../../objects/loaded_shelf/loaded_shelf.md), [Paper clip](../../../../objects/paper_clip/paper_clip.md)
+- **Situations:** [Loaded shelf: Carrying an even load](../../../../objects/loaded_shelf/situations/loaded_shelf_even_load.md)
+- **Objects:** [Loaded shelf](../../../../objects/loaded_shelf/loaded_shelf.md)
 
 ## Sources
 

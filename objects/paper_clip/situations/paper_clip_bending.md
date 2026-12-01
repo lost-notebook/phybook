@@ -13,11 +13,11 @@ tags: [situation]
 |---|---|---|---|
 | hands bending the wire | one way, then the other | [Bending strain](../../../physics/materials_and_solid_mechanics/bending/bending_strain/bending_strain.md) | – |
 
-**Other rules:** [Normal strain](../../../physics/materials_and_solid_mechanics/strain/normal_strain/normal_strain.md), [Hooke's law for materials](../../../physics/materials_and_solid_mechanics/elasticity/youngs_modulus/youngs_modulus.md), [Hall–Petch relation](../../../physics/materials_and_solid_mechanics/material_structure/hall_petch/hall_petch.md), [Paris's law for crack growth](../../../physics/materials_and_solid_mechanics/fatigue/paris_crack_growth/paris_crack_growth.md)
+**Other rules:** [Normal strain](../../../physics/materials_and_solid_mechanics/strain/normal_strain/normal_strain.md), [Hall–Petch relation](../../../physics/materials_and_solid_mechanics/material_structure/hall_petch/hall_petch.md)
 
 **Results:** [Paper clip: strain at the outside of the bend](../results/paper_clip_surface_strain/paper_clip_surface_strain.md)
 
-**Missing rules:** fatigue life with large permanent strains; how metal gets harder as it bends
+**Missing rules:** fatigue life with large permanent strains; how metal gets harder as it bends; crack growth with large permanent strains
 <!-- END GENERATED: links -->
 
 A sharp bend strains the wire so much that its shape **changes permanently**. Elastic formulas no longer give its stress.
