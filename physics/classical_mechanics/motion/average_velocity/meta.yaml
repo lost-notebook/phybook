@@ -1,0 +1,28 @@
+id: average_velocity
+title: Average velocity
+kind: definition
+sector: classical_mechanics
+topic: motion
+also_in: []
+fields: [kinematics]
+
+formula: "v_avg = dx / dt"
+unit_check: automatic
+symbols:
+  v_avg: {meaning: average velocity, unit: m/s}
+  dx: {meaning: displacement, unit: m}
+  dt: {meaning: time taken, unit: s}
+constraints: [dt > 0]
+assumes: [motion along one direction]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [displacement]
+
+lean_status: stated
+sources:
+  - {supports: Average velocity as displacement divided by time, url: 'https://openstax.org/books/university-physics-volume-1/pages/3-1-position-displacement-and-average-velocity'}
+review:
+  physics: pending
+  lean_meaning: pending

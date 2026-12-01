@@ -13,6 +13,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Average velocity](../physics/classical_mechanics/motion/average_velocity/average_velocity.md) | `v_avg = dx / dt` | Definition | Stated, not proved |
 | [Displacement](../physics/classical_mechanics/motion/displacement/displacement.md) | `dx = x_f - x_i` | Definition | Stated, not proved |
 
 ## Objects

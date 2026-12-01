@@ -45,6 +45,7 @@ Use it for motion along one direction. For motion in two or three dimensions, us
 
 - **Topic:** [Motion](../motion.md)
 - **Fields:** [Kinematics](../../../../fields/field_kinematics.md)
+- **Related:** [Average velocity](../average_velocity/average_velocity.md)
 
 ## Sources
 
