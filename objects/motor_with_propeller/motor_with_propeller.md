@@ -52,6 +52,7 @@ Here, `m` is the mass of everything being lifted, including any extra load.
 - [Motor with propeller: climb acceleration](results/motor_with_propeller_climb_acceleration/motor_with_propeller_climb_acceleration.md) (Proved from its stated assumptions)
 - [Motor with propeller: descent acceleration](results/motor_with_propeller_descent_acceleration/motor_with_propeller_descent_acceleration.md) (Proved from its stated assumptions)
 - [Motor with propeller: maximum extra mass](results/motor_with_propeller_maximum_extra_mass/motor_with_propeller_maximum_extra_mass.md) (Proved from its stated assumptions)
+- [Motor with propeller: ideal hover power](results/motor_with_propeller_hover_power/motor_with_propeller_hover_power.md) (Proved from its stated assumptions)
 
 ### Missing rules
 

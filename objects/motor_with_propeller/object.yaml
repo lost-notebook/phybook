@@ -103,6 +103,7 @@ situations:
   results:
   - motor_with_propeller_hover_condition
   - motor_with_propeller_maximum_extra_mass
+  - motor_with_propeller_hover_power
   missing_rules: []
 - id: motor_with_propeller_hovering_near_ground
   title: Hovering near the ground
@@ -215,5 +216,6 @@ results:
 - motor_with_propeller_climb_acceleration
 - motor_with_propeller_descent_acceleration
 - motor_with_propeller_maximum_extra_mass
+- motor_with_propeller_hover_power
 missing_rules:
 - maximum thrust from the battery and motor

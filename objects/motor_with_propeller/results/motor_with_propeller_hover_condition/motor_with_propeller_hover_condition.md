@@ -48,7 +48,7 @@ Use it for a steady hover when nothing else pushes the unit up or down. If airfl
 - **Object:** [Motor with propeller](../../motor_with_propeller.md)
 - **Fields:** [Dynamics](../../../../fields/field_dynamics.md), [Propulsion Physics](../../../../fields/field_propulsion_physics.md)
 - **Builds on:** [Newton's second law](../../../../physics/classical_mechanics/dynamics/newton_second_law/newton_second_law.md)
-- **Used in results:** [Motor with propeller: maximum extra mass](../motor_with_propeller_maximum_extra_mass/motor_with_propeller_maximum_extra_mass.md)
+- **Used in results:** [Motor with propeller: ideal hover power](../motor_with_propeller_hover_power/motor_with_propeller_hover_power.md), [Motor with propeller: maximum extra mass](../motor_with_propeller_maximum_extra_mass/motor_with_propeller_maximum_extra_mass.md)
 - **Related:** [Weight](../../../../physics/classical_mechanics/forces/weight/weight.md)
 - **Situations:** [Motor with propeller: Hovering away from the ground](../../situations/motor_with_propeller_hovering.md), [Motor with propeller: Hovering near the ground](../../situations/motor_with_propeller_hovering_near_ground.md)
 
