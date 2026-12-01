@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add battery voltage under load rule
+
+- **Changed:** `battery_terminal_voltage`
+- **What:** Added this experimental formula, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for Electromagnetism and Electronics.
+
 ## 2026-12-01: Add RLC resonance rule
 
 - **Changed:** `rlc_resonance`

@@ -1,0 +1,29 @@
+id: battery_terminal_voltage
+title: Battery voltage under load
+kind: experimental
+sector: electromagnetism
+topic: batteries
+also_in: []
+fields: [electronics, electromagnetism]
+
+formula: "V = emf - i * r"
+unit_check: automatic
+symbols:
+  V: {meaning: voltage across the battery's terminals, unit: V}
+  emf: {meaning: battery voltage with no current flowing, unit: V}
+  i: {meaning: current supplied by the battery, unit: A}
+  r: {meaning: measured internal resistance, unit: ohm}
+constraints: [emf > 0, i >= 0, r >= 0]
+assumes: [battery is supplying current, 'emf and r match its charge level, temperature and age', the battery has settled after any change in current]
+does_not_apply_to: ['charging, unless the sign of i is changed', sudden changes in current, unsafe currents]
+
+derived_from: []
+same_effect_as: []
+related: [ohms_law]
+
+lean_status: stated
+sources:
+  - {supports: Battery voltage and internal resistance, url: 'https://openstax.org/books/university-physics-volume-2/pages/10-1-electromotive-force'}
+review:
+  physics: pending
+  lean_meaning: pending

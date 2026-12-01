@@ -35,7 +35,7 @@ rules:
   - {id: rl_current, kind: derived, topic: circuits, status: done}
   - {id: rlc_impedance, kind: derived, topic: circuits, status: done}
   - {id: rlc_resonance, kind: derived, topic: circuits, status: done}
-  - {id: battery_terminal_voltage, kind: experimental, topic: batteries, status: planned}
+  - {id: battery_terminal_voltage, kind: experimental, topic: batteries, status: done}
   - {id: diode_equation, kind: experimental, topic: electronics, status: planned}
   - {id: mosfet_saturation, kind: experimental, topic: electronics, status: planned}
   - {id: op_amp_gain, kind: derived, topic: electronics, status: planned}

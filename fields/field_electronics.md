@@ -21,6 +21,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [AC impedance of a series RLC circuit](../physics/electromagnetism/circuits/rlc_impedance/rlc_impedance.md) | `Z = sqrt(R**2 + (omega * L - 1 / (omega * C))**2)` | Derived formula | Proved from its stated assumptions |
+| [Battery voltage under load](../physics/electromagnetism/batteries/battery_terminal_voltage/battery_terminal_voltage.md) | `V = emf - i * r` | Experimental formula | Stated, not proved |
 | [Capacitance](../physics/electromagnetism/electrostatics/capacitance/capacitance.md) | `C = Q / V` | Definition | Stated, not proved |
 | [DC motor torque](../physics/electromagnetism/electric_motors/dc_motor_torque/dc_motor_torque.md) | `tau = K_t * i` | Experimental formula | Stated, not proved |
 | [Electric current](../physics/electromagnetism/circuits/electric_current/electric_current.md) | `i = dQ / dt` | Definition | Stated, not proved |
