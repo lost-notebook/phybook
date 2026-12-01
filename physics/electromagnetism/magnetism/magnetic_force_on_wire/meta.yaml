@@ -1,0 +1,30 @@
+id: magnetic_force_on_wire
+title: Magnetic force on a wire
+kind: derived
+sector: electromagnetism
+topic: magnetism
+also_in: []
+fields: [electromagnetism]
+
+formula: "F = i * L * B * sin(theta)"
+unit_check: automatic
+symbols:
+  F: {meaning: size of the magnetic force, unit: N}
+  i: {meaning: current, unit: A}
+  L: {meaning: length of wire in the field, unit: m}
+  B: {meaning: size of the magnetic field, unit: T}
+  theta: {meaning: angle between the current and the magnetic field, unit: rad}
+constraints: [i >= 0, L > 0, B >= 0, theta >= 0, theta <= pi]
+assumes: [straight wire, uniform magnetic field, steady current]
+does_not_apply_to: ['curved wires or uneven fields, unless split into short pieces']
+
+derived_from: [electric_current, magnetic_force_on_charge]
+same_effect_as: []
+related: [dc_motor_torque]
+
+lean_status: proved
+sources:
+  - {supports: Magnetic force on a straight wire, url: 'https://openstax.org/books/university-physics-volume-2/pages/11-4-magnetic-force-on-a-current-carrying-conductor'}
+review:
+  physics: pending
+  lean_meaning: pending

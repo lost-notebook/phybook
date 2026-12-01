@@ -48,7 +48,7 @@ Use it for a simple DC motor within its normal current range. At high currents, 
 
 - **Topic:** [Electric motors](../electric_motors.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md), [Electronics](../../../../fields/field_electronics.md)
-- **Related:** [Propeller torque](../../../fluid_dynamics/propellers/propeller_torque/propeller_torque.md), [Resistive heating](../../circuits/resistive_heating/resistive_heating.md)
+- **Related:** [Propeller torque](../../../fluid_dynamics/propellers/propeller_torque/propeller_torque.md), [Resistive heating](../../circuits/resistive_heating/resistive_heating.md), [Magnetic force on a wire](../../magnetism/magnetic_force_on_wire/magnetic_force_on_wire.md)
 - **Situations:** [Motor with propeller: On the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_on_ground.md), [Motor with propeller: Hovering away from the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_hovering.md), [Motor with propeller: Hovering near the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_hovering_near_ground.md), [Motor with propeller: Climbing](../../../../objects/motor_with_propeller/situations/motor_with_propeller_climbing.md), [Motor with propeller: Descending](../../../../objects/motor_with_propeller/situations/motor_with_propeller_descending.md)
 - **Objects:** [Motor](../../../../objects/motor/motor.md), [Motor with propeller](../../../../objects/motor_with_propeller/motor_with_propeller.md)
 
