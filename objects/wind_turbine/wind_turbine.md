@@ -29,6 +29,10 @@ An ideal open wind turbine facing steady wind. This page covers **mechanical pow
 - **[Fluid dynamics](../../physics/fluid_dynamics/fluid_dynamics.md):** [Mass flow rate](../../physics/fluid_dynamics/fluid_flow/mass_flow_rate/mass_flow_rate.md), [Lift](../../physics/fluid_dynamics/lift/lift_force/lift_force.md), [Air drag](../../physics/fluid_dynamics/drag/air_drag/air_drag.md)
 - **[Earth and environmental physics](../../physics/earth_and_environmental_physics/earth_and_environmental_physics.md):** [Power carried by wind](../../physics/earth_and_environmental_physics/renewable_energy/wind_power/wind_power.md), [Betz limit](../../physics/earth_and_environmental_physics/renewable_energy/betz_limit/betz_limit.md)
 
+### Results
+
+- [Wind turbine: ideal power limit](results/wind_turbine_power_limit/wind_turbine_power_limit.md) (Proved from its stated assumptions)
+
 ### Missing rules
 
 - full electrical output

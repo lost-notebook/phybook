@@ -48,6 +48,7 @@ Real turbines take less because of blade drag and other losses. Rotors inside du
 - **Topic:** [Renewable energy](../renewable_energy.md)
 - **Fields:** [Environmental Physics](../../../../fields/field_environmental_physics.md), [Aerodynamics](../../../../fields/field_aerodynamics.md)
 - **Builds on:** [Power from a moving force](../../../classical_mechanics/energy/mechanical_power/mechanical_power.md), [Power carried by wind](../wind_power/wind_power.md)
+- **Used in results:** [Wind turbine: ideal power limit](../../../../objects/wind_turbine/results/wind_turbine_power_limit/wind_turbine_power_limit.md)
 - **Related:** [Propulsive efficiency](../../../fluid_dynamics/jet_and_rocket_propulsion/propulsive_efficiency/propulsive_efficiency.md)
 - **Situations:** [Wind turbine: Running in steady wind](../../../../objects/wind_turbine/situations/wind_turbine_running.md)
 - **Objects:** [Wind turbine](../../../../objects/wind_turbine/wind_turbine.md)

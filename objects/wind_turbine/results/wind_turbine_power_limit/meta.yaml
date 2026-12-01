@@ -1,0 +1,27 @@
+id: wind_turbine_power_limit
+title: 'Wind turbine: ideal power limit'
+kind: derived
+object: wind_turbine
+fields: [environmental_physics]
+
+formula: "P <= 8 * rho * A * v**3 / 27"
+unit_check: manual
+symbols:
+  P: {meaning: power taken from the wind, unit: W}
+  rho: {meaning: air density, unit: kg/m^3}
+  A: {meaning: area swept by the blades, unit: m^2}
+  v: {meaning: wind speed, unit: m/s}
+constraints: [rho > 0, A > 0, v >= 0]
+assumes: ['ideal open turbine facing steady, uniform wind', all the Betz limit assumptions apply]
+does_not_apply_to: [expected electrical output]
+
+derived_from: [wind_power, betz_limit]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: The rotor model used for the Betz limit, url: 'https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node86.html'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -10,9 +10,9 @@ Nothing here is a simulator. Each formula says when it works and when it doesn't
 
 <!-- BEGIN GENERATED: links -->
 - [Book 1: Physics](physics/physics.md): 310 rules
-- [Book 2: Objects](objects/objects.md): 29 objects and 35 results
+- [Book 2: Objects](objects/objects.md): 29 objects and 36 results
 
-**Lean:** 192 of 192 derived formulas and results proved. **Reviewed by a person:** 0 of 345 entries.
+**Lean:** 193 of 193 derived formulas and results proved. **Reviewed by a person:** 0 of 346 entries.
 
 ## Fields
 

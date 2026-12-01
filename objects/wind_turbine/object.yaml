@@ -39,11 +39,13 @@ situations:
   - rotational_power
   - lift_force
   - air_drag
-  results: []
+  results:
+  - wind_turbine_power_limit
   missing_rules:
   - full electrical output
   - blade strength and fatigue
-results: []
+results:
+- wind_turbine_power_limit
 missing_rules:
 - full electrical output
 - blade strength and fatigue

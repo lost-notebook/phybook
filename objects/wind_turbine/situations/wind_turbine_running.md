@@ -18,6 +18,8 @@ tags: [situation]
 
 **Other rules:** [Power carried by wind](../../../physics/earth_and_environmental_physics/renewable_energy/wind_power/wind_power.md), [Betz limit](../../../physics/earth_and_environmental_physics/renewable_energy/betz_limit/betz_limit.md), [Mass flow rate](../../../physics/fluid_dynamics/fluid_flow/mass_flow_rate/mass_flow_rate.md), [Power from a moving force](../../../physics/classical_mechanics/energy/mechanical_power/mechanical_power.md), [Rotational power](../../../physics/classical_mechanics/rotational_motion/rotational_power/rotational_power.md), [Lift](../../../physics/fluid_dynamics/lift/lift_force/lift_force.md), [Air drag](../../../physics/fluid_dynamics/drag/air_drag/air_drag.md)
 
+**Results:** [Wind turbine: ideal power limit](../results/wind_turbine_power_limit/wind_turbine_power_limit.md)
+
 **Missing rules:** full electrical output; blade strength and fatigue
 <!-- END GENERATED: links -->
 
