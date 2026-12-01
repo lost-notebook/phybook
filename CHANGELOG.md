@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add proof checks
+
+- **Changed:** `scripts/check_proofs.py`, `scripts/tests/test_check_proofs.py`
+- **What:** Added a script that uses Lean to check that each proof proves the right statement, includes `assumptions_possible` and uses only standard axioms.
+- **Why:** So an entry can't be called proved unless Lean agrees.
+
 ## 2026-12-01: Add the note generator
 
 - **Changed:** `scripts/generate.py`, `scripts/tests/test_generate.py`
