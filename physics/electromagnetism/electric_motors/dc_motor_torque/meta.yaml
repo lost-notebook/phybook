@@ -1,0 +1,28 @@
+id: dc_motor_torque
+title: DC motor torque
+kind: experimental
+sector: electromagnetism
+topic: electric_motors
+also_in: []
+fields: [electromagnetism, electronics]
+
+formula: "tau = K_t * i"
+unit_check: automatic
+symbols:
+  tau: {meaning: 'torque produced inside the motor, before friction', unit: N*m}
+  K_t: {meaning: measured torque constant, unit: N*m/A}
+  i: {meaning: current through the motor windings, unit: A}
+constraints: [K_t > 0]
+assumes: [simple DC motor with a steady magnetic field, K_t stays constant over this range of current]
+does_not_apply_to: [magnetic saturation, motors without a constant K_t]
+
+derived_from: []
+same_effect_as: []
+related: [propeller_torque, resistive_heating]
+
+lean_status: stated
+sources:
+  - {supports: 'Equation 2.1.1: motor torque is proportional to current, and what affects the torque constant', url: 'https://ocw.mit.edu/courses/2-12-introduction-to-robotics-fall-2005/9158f91fc935aae58345446fc110f6e7_chapter2.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
