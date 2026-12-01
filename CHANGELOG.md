@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add net heat radiation to the surroundings rule
+
+- **Changed:** `net_radiation`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Thermodynamics and Heat Transfer.
+
 ## 2026-12-01: Add Stefan–Boltzmann law rule
 
 - **Changed:** `stefan_boltzmann_law`

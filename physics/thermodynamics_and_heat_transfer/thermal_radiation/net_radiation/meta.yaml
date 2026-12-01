@@ -1,0 +1,32 @@
+id: net_radiation
+title: Net heat radiation to the surroundings
+kind: derived
+sector: thermodynamics_and_heat_transfer
+topic: thermal_radiation
+also_in: []
+fields: [heat_transfer]
+
+formula: "P_net = e * sigma * A * (T**4 - T_s**4)"
+unit_check: automatic
+symbols:
+  P_net: {meaning: overall heat radiated away, unit: W}
+  e: {meaning: emissivity of the object, unit: '1'}
+  sigma: {meaning: Stefan–Boltzmann constant, unit: W/(m^2*K^4)}
+  A: {meaning: surface area of the object, unit: m^2}
+  T: {meaning: absolute temperature of the object, unit: K}
+  T_s: {meaning: absolute temperature of the surroundings, unit: K}
+constraints: [e >= 0, e <= 1, sigma > 0, A > 0, T > 0, T_s > 0]
+assumes: [surroundings are large and at one temperature, the surface doesn't face itself, emissivity and absorptivity are the same]
+does_not_apply_to: [nearby surfaces that partly face each other, 'direct sunlight, unless it''s added']
+
+derived_from: [stefan_boltzmann_law]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Net radiation between an object and its surroundings, url: 'https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer'}
+  - {supports: 'Kirchhoff''s law, which links emitting and absorbing heat, and its limits', url: 'https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node135.html'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -49,6 +49,7 @@ This is only the heat radiated **by** the surface. It also absorbs radiation fro
 
 - **Topic:** [Thermal radiation](../thermal_radiation.md)
 - **Fields:** [Heat Transfer](../../../../fields/field_heat_transfer.md)
+- **Used to derive:** [Net heat radiation to the surroundings](../net_radiation/net_radiation.md)
 - **Related:** [Celsius to kelvin](../../temperature/celsius_to_kelvin/celsius_to_kelvin.md)
 
 ## Sources
