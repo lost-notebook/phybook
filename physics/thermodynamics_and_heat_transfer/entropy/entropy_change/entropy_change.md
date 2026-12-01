@@ -47,7 +47,7 @@ Use it for a large heat source or a reversible change at constant temperature. I
 
 - **Topic:** [Entropy](../entropy.md)
 - **Fields:** [Thermodynamics](../../../../fields/field_thermodynamics.md)
-- **Related:** [Celsius to kelvin](../../temperature/celsius_to_kelvin/celsius_to_kelvin.md)
+- **Related:** [Celsius to kelvin](../../temperature/celsius_to_kelvin/celsius_to_kelvin.md), [Second law of thermodynamics](../../laws_of_thermodynamics/second_law_thermodynamics/second_law_thermodynamics.md)
 
 ## Sources
 

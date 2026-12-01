@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add second law of thermodynamics rule
+
+- **Changed:** `second_law_thermodynamics`
+- **What:** Added this law, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for Thermodynamics and Heat Transfer.
+
 ## 2026-12-01: Add entropy change at constant temperature rule
 
 - **Changed:** `entropy_change`

@@ -1,0 +1,26 @@
+id: second_law_thermodynamics
+title: Second law of thermodynamics
+kind: law
+sector: thermodynamics_and_heat_transfer
+topic: laws_of_thermodynamics
+also_in: []
+fields: [thermodynamics]
+
+formula: "dS_total >= 0"
+unit_check: manual
+symbols:
+  dS_total: {meaning: total entropy change of an isolated system, unit: J/K}
+constraints: []
+assumes: ['an isolated system, or an object together with everything it affects']
+does_not_apply_to: ['only part of a system, without its surroundings']
+
+derived_from: []
+same_effect_as: []
+related: [entropy_change]
+
+lean_status: stated
+sources:
+  - {supports: The second law in terms of entropy, url: 'https://openstax.org/books/university-physics-volume-2/pages/4-6-entropy'}
+review:
+  physics: pending
+  lean_meaning: pending
