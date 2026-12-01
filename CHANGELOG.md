@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Replace the source for the wind turbine limit
+
+- **Changed:** `wind_turbine_power_limit`
+- **What:** Uses an MIT OpenCourseWare source that covers turbines. Both reviews stay pending.
+- **Why:** The old source covered propellers, not turbines. The result is unchanged.
+
 ## 2026-12-01: Replace the source for the Betz limit
 
 - **Changed:** `betz_limit`

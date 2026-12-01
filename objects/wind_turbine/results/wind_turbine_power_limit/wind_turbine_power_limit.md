@@ -53,5 +53,5 @@ Real electrical output is lower and depends on the turbine and its speed. Changi
 
 ## Sources
 
-- <https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node86.html>: The rotor model used for the Betz limit
+- <https://ocw.mit.edu/courses/2-60j-fundamentals-of-advanced-energy-conversion-spring-2020/68aba3c8ecd226970e77565ae4ba3a03_MIT2_60s20_lec22.pdf>: The power coefficient and Betz limit used in this result (slide 15)
 <!-- END GENERATED: links -->
