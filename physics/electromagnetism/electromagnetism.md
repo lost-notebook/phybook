@@ -5,12 +5,12 @@ tags: [sector]
 # Electromagnetism
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 25 of 39 rules done. **Reviewed by a person:** 0 of 25.
+**Core checklist:** 26 of 39 rules done. **Reviewed by a person:** 0 of 26.
 
 ## Topics
 
 - [Electrostatics](electrostatics/electrostatics.md): 8 rules
-- [Circuits](circuits/circuits.md): 4 rules
+- [Circuits](circuits/circuits.md): 5 rules
 - [Magnetism](magnetism/magnetism.md): 4 rules
 - [Induction](induction/induction.md): 5 rules
 - [Electric motors](electric_motors/electric_motors.md): 3 rules
@@ -21,7 +21,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `kirchhoff_current_law` (planned)
 - `kirchhoff_voltage_law` (planned)
 - `series_resistors` (planned)
 - `parallel_resistors` (planned)

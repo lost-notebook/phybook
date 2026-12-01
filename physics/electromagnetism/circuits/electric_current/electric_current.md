@@ -46,6 +46,7 @@ This gives the average current over time. For the current at one moment, use the
 - **Topic:** [Circuits](../circuits.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md), [Electronics](../../../../fields/field_electronics.md)
 - **Used to derive:** [Magnetic force on a wire](../../magnetism/magnetic_force_on_wire/magnetic_force_on_wire.md)
+- **Related:** [Kirchhoff's current law](../kirchhoff_current_law/kirchhoff_current_law.md)
 
 ## Sources
 
