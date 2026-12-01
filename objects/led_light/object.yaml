@@ -17,7 +17,32 @@ properties:
     meaning: series resistance
     unit: ohm
 rules: []
-situations: []
+situations:
+- id: led_light_on
+  title: 'On'
+  conditions:
+  - steady current
+  - battery, resistor and LED in series
+  - battery voltage is higher than the LED voltage
+  - every part is within its limits
+  effects:
+  - name: resistor limiting the current
+    direction: voltage drop in the direction of the current
+    calculate_with: ohms_law
+  - name: LED
+    direction: voltage drop in the direction of the current
+    calculate_with: diode_equation
+  - name: battery
+    direction: voltage rise in the direction of the current
+    calculate_with: battery_terminal_voltage
+  other_rules:
+  - kirchhoff_voltage_law
+  - series_resistors
+  - electric_current
+  - electrical_power
+  - resistive_heating
+  results: []
+  missing_rules: []
 results: []
 missing_rules:
 - LED brightness

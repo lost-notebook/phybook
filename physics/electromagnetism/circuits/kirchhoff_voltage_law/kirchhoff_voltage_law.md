@@ -46,6 +46,8 @@ Use one direction around the whole loop. A changing magnetic field through the l
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md), [Electronics](../../../../fields/field_electronics.md)
 - **Used to derive:** [RC circuit charging](../rc_charging/rc_charging.md), [RL circuit switching on](../rl_current/rl_current.md), [Resistors in series](../series_resistors/series_resistors.md), [DC motor voltage at steady current](../../electric_motors/motor_voltage_balance/motor_voltage_balance.md)
 - **Related:** [Voltage](../../electrostatics/voltage/voltage.md)
+- **Situations:** [Battery-powered LED light: On](../../../../objects/led_light/situations/led_light_on.md)
+- **Objects:** [Battery-powered LED light](../../../../objects/led_light/led_light.md)
 
 ## Sources
 

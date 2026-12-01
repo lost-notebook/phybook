@@ -48,6 +48,8 @@ Use it only when there's no branch between the resistors. Keep adding if there a
 - **Builds on:** [Kirchhoff's voltage law](../kirchhoff_voltage_law/kirchhoff_voltage_law.md), [Ohm's law](../ohms_law/ohms_law.md)
 - **Used to derive:** [Voltage divider](../voltage_divider/voltage_divider.md)
 - **Related:** [Thermal resistances in series](../../../thermodynamics_and_heat_transfer/conduction/series_thermal_resistance/series_thermal_resistance.md), [Resistors in parallel](../parallel_resistors/parallel_resistors.md)
+- **Situations:** [Battery-powered LED light: On](../../../../objects/led_light/situations/led_light_on.md)
+- **Objects:** [Battery-powered LED light](../../../../objects/led_light/led_light.md)
 
 ## Sources
 

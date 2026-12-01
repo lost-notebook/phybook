@@ -21,6 +21,14 @@ A battery, a resistor and one LED in series. **The resistor limits the current.*
 
 - **Fields:** [Electronics](../../fields/field_electronics.md), [Electromagnetism](../../fields/field_electromagnetism.md)
 
+### Situations
+
+- [On](situations/led_light_on.md): [Ohm's law](../../physics/electromagnetism/circuits/ohms_law/ohms_law.md), [Ideal diode equation](../../physics/electromagnetism/electronics/diode_equation/diode_equation.md), [Battery voltage under load](../../physics/electromagnetism/batteries/battery_terminal_voltage/battery_terminal_voltage.md), [Kirchhoff's voltage law](../../physics/electromagnetism/circuits/kirchhoff_voltage_law/kirchhoff_voltage_law.md), [Resistors in series](../../physics/electromagnetism/circuits/series_resistors/series_resistors.md), [Electric current](../../physics/electromagnetism/circuits/electric_current/electric_current.md), [Electrical power](../../physics/electromagnetism/circuits/electrical_power/electrical_power.md), [Resistive heating](../../physics/electromagnetism/circuits/resistive_heating/resistive_heating.md)
+
+### Physics by sector
+
+- **[Electromagnetism](../../physics/electromagnetism/electromagnetism.md):** [Ohm's law](../../physics/electromagnetism/circuits/ohms_law/ohms_law.md), [Ideal diode equation](../../physics/electromagnetism/electronics/diode_equation/diode_equation.md), [Battery voltage under load](../../physics/electromagnetism/batteries/battery_terminal_voltage/battery_terminal_voltage.md), [Kirchhoff's voltage law](../../physics/electromagnetism/circuits/kirchhoff_voltage_law/kirchhoff_voltage_law.md), [Resistors in series](../../physics/electromagnetism/circuits/series_resistors/series_resistors.md), [Electric current](../../physics/electromagnetism/circuits/electric_current/electric_current.md), [Electrical power](../../physics/electromagnetism/circuits/electrical_power/electrical_power.md), [Resistive heating](../../physics/electromagnetism/circuits/resistive_heating/resistive_heating.md)
+
 ### Missing rules
 
 - LED brightness
