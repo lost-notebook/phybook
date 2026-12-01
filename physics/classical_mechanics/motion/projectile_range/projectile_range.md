@@ -49,6 +49,8 @@ Use it only when the object lands at its launch height and air drag is very smal
 - **Topic:** [Motion](../motion.md)
 - **Fields:** [Kinematics](../../../../fields/field_kinematics.md), [Ballistics](../../../../fields/field_ballistics.md)
 - **Builds on:** [Projectile motion without air drag](../projectile_motion/projectile_motion.md)
+- **Situations:** [Ball: Thrown, with air drag ignored](../../../../objects/ball/situations/ball_thrown.md)
+- **Objects:** [Ball](../../../../objects/ball/ball.md)
 
 ## Sources
 

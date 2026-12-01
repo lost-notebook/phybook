@@ -17,6 +17,27 @@ properties:
     unit: m/s
 rules:
 - weight
-situations: []
+situations:
+- id: ball_thrown
+  title: Thrown, with air drag ignored
+  conditions:
+  - between the throw and landing
+  - air drag small enough to ignore
+  - constant gravity
+  effects:
+  - name: weight
+    direction: down
+    calculate_with: weight
+  other_rules:
+  - newton_first_law
+  - newton_second_law
+  - projectile_motion
+  - projectile_range
+  - load_factor
+  - constant_acceleration_velocity
+  - constant_acceleration_position
+  - constant_acceleration_speed
+  results: []
+  missing_rules: []
 results: []
 missing_rules: []

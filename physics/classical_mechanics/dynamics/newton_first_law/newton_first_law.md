@@ -47,6 +47,8 @@ It works in reference frames that aren't accelerating. The ground is usually clo
 - **Topic:** [Dynamics](../dynamics.md)
 - **Fields:** [Dynamics](../../../../fields/field_dynamics.md)
 - **Related:** [Newton's second law](../newton_second_law/newton_second_law.md)
+- **Situations:** [Ball: Thrown, with air drag ignored](../../../../objects/ball/situations/ball_thrown.md)
+- **Objects:** [Ball](../../../../objects/ball/ball.md)
 
 ## Sources
 

@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add situation: Ball, thrown, with air drag ignored
+
+- **Changed:** `ball_thrown`
+- **What:** Added what acts on the object in this situation, and the rules that apply.
+- **Why:** Needed for Kinematics and Dynamics.
+
 ## 2026-12-01: Add ball object
 
 - **Changed:** `ball`
