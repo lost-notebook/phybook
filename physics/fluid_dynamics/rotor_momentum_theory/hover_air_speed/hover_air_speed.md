@@ -51,6 +51,7 @@ Use it for an ideal rotor hovering steadily in still air, away from the ground. 
 - **Fields:** [Propulsion Physics](../../../../fields/field_propulsion_physics.md)
 - **Builds on:** [Ideal hover thrust](../hover_thrust/hover_thrust.md)
 - **Used to derive:** [Ideal hover power](../ideal_hover_power/ideal_hover_power.md)
+- **Related:** [Rotor airflow on the body](../../drag/airflow_on_body/airflow_on_body.md)
 
 ## Sources
 

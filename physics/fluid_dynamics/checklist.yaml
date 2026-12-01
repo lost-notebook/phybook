@@ -14,4 +14,4 @@ rules:
   - {id: propeller_torque, kind: experimental, topic: propellers, status: done}
   - {id: ground_effect, kind: experimental, topic: propellers, status: done}
   - {id: air_drag, kind: experimental, topic: drag, status: done}
-  - {id: airflow_on_body, kind: experimental, topic: drag, status: planned}
+  - {id: airflow_on_body, kind: experimental, topic: drag, status: done}

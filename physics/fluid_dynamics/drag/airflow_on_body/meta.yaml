@@ -1,0 +1,30 @@
+id: airflow_on_body
+title: Rotor airflow on the body
+kind: experimental
+sector: fluid_dynamics
+topic: drag
+also_in: []
+fields: [aerodynamics, propulsion_physics]
+
+formula: "F_b = C_b * rho * A_s * v_b**2 / 2"
+unit_check: automatic
+symbols:
+  F_b: {meaning: downward force on the body, unit: N}
+  C_b: {meaning: measured vertical drag coefficient of the body, unit: '1'}
+  rho: {meaning: air density, unit: kg/m^3}
+  A_s: {meaning: 'body area in the airflow, seen from above', unit: m^2}
+  v_b: {meaning: speed of the rotor's airflow at the body, unit: m/s}
+constraints: [C_b >= 0, rho > 0, A_s >= 0, v_b >= 0]
+assumes: [steady hover away from the ground, same airflow speed and drag coefficient over the whole area]
+does_not_apply_to: ['close to the ground, unless tested', 'climbing or descending, unless tested']
+
+derived_from: []
+same_effect_as: []
+related: [air_drag, hover_air_speed]
+
+lean_status: stated
+sources:
+  - {supports: 'Pages 37–38: equation 2.7 for the downward force on part of a body. This formula is for a part with uniform airflow', url: 'https://ntrs.nasa.gov/api/citations/19790009640/downloads/19790009640.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

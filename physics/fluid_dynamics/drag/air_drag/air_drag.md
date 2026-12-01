@@ -50,6 +50,7 @@ Use a `C_d` measured for a similar shape and direction of airflow, and in simila
 
 - **Topic:** [Drag](../drag.md)
 - **Fields:** [Aerodynamics](../../../../fields/field_aerodynamics.md), [Vehicle Dynamics](../../../../fields/field_vehicle_dynamics.md), [Ballistics](../../../../fields/field_ballistics.md)
+- **Related:** [Rotor airflow on the body](../airflow_on_body/airflow_on_body.md)
 
 ## Sources
 
