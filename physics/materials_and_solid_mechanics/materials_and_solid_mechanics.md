@@ -5,7 +5,7 @@ tags: [sector]
 # Materials and solid mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 23 of 28 rules done. **Reviewed by a person:** 0 of 23.
+**Core checklist:** 24 of 28 rules done. **Reviewed by a person:** 0 of 24.
 
 ## Topics
 
@@ -16,7 +16,7 @@ tags: [sector]
 - [Torsion](torsion/torsion.md): 1 rule
 - [Buckling](buckling/buckling.md): 1 rule
 - Fatigue: no rules yet
-- Fracture: no rules yet
+- [Fracture](fracture/fracture.md): 1 rule
 - [Contact](contact/contact.md): 1 rule
 - [Wear and lubrication](wear_and_lubrication/wear_and_lubrication.md): 3 rules
 - Material structure: no rules yet
@@ -26,7 +26,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `griffith_fracture` (planned)
 - `basquin_fatigue` (planned)
 - `paris_crack_growth` (planned)
 - `power_law_creep` (planned)

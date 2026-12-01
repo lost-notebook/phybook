@@ -1,0 +1,29 @@
+id: griffith_fracture
+title: Griffith's fracture stress
+kind: derived
+sector: materials_and_solid_mechanics
+topic: fracture
+also_in: []
+fields: [materials_physics, mechanics_of_materials]
+
+formula: "sigma_f = sqrt(2 * E * gam_s / (pi * a))"
+unit_check: automatic
+symbols:
+  sigma_f: {meaning: stress where the crack can start growing, unit: Pa}
+  E: {meaning: Young's modulus, unit: Pa}
+  gam_s: {meaning: energy needed to make each square metre of new surface, unit: J/m^2}
+  a: {meaning: half the length of a crack inside the plate, unit: m}
+constraints: [E > 0, gam_s > 0, a > 0]
+assumes: [very brittle material, 'wide, thin plate with one crack through it', pulled at right angles to the crack, energy is used only to make new surfaces]
+does_not_apply_to: [tough metals without a measured energy, safety checks on real parts]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Griffith's energy balance and fracture stress, url: 'https://web.mit.edu/course/3/3.11/www/modules/frac.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

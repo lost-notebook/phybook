@@ -24,7 +24,7 @@ rules:
   - {id: fick_first_law, kind: experimental, topic: diffusion, status: done}
   - {id: fick_second_law, kind: derived, topic: diffusion, status: done}
   - {id: diffusion_temperature, kind: experimental, topic: diffusion, status: done}
-  - {id: griffith_fracture, kind: derived, topic: fracture, status: planned}
+  - {id: griffith_fracture, kind: derived, topic: fracture, status: done}
   - {id: basquin_fatigue, kind: experimental, topic: fatigue, status: planned}
   - {id: paris_crack_growth, kind: experimental, topic: fatigue, status: planned}
   - {id: power_law_creep, kind: experimental, topic: creep, status: planned}

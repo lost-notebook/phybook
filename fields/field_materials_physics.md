@@ -17,6 +17,7 @@ tags: [field]
 | [Diffusion and temperature](../physics/materials_and_solid_mechanics/diffusion/diffusion_temperature/diffusion_temperature.md) | `D = D_0 * exp(-Q / (R * T))` | Experimental formula | Stated, not proved |
 | [Fick's first law](../physics/materials_and_solid_mechanics/diffusion/fick_first_law/fick_first_law.md) | `J = -D * dc_dx` | Experimental formula | Stated, not proved |
 | [Fick's second law](../physics/materials_and_solid_mechanics/diffusion/fick_second_law/fick_second_law.md) | `c_t = D * c_xx` | Derived formula | Proved from its stated assumptions |
+| [Griffith's fracture stress](../physics/materials_and_solid_mechanics/fracture/griffith_fracture/griffith_fracture.md) | `sigma_f = sqrt(2 * E * gam_s / (pi * a))` | Derived formula | Proved from its stated assumptions |
 | [Thermal expansion](../physics/materials_and_solid_mechanics/thermal_expansion/linear_thermal_expansion/linear_thermal_expansion.md) | `dL = alpha * L_0 * dT` | Experimental formula | Stated, not proved |
 | [Thermal stress in a fixed bar](../physics/materials_and_solid_mechanics/thermal_expansion/thermal_stress/thermal_stress.md) | `sigma = -E * alpha * dT` | Derived formula | Proved from its stated assumptions |
 
