@@ -1,0 +1,21 @@
+id: ladder
+title: Ladder against a wall
+fields:
+- statics
+- tribology
+directions: Up and toward the wall are positive. Torques are measured about the bottom of the ladder.
+parts: []
+properties:
+  W:
+    meaning: weight of the ladder
+    unit: N
+  L:
+    meaning: length of the ladder
+    unit: m
+  theta:
+    meaning: angle between the ladder and the ground
+    unit: rad
+rules: []
+situations: []
+results: []
+missing_rules: []

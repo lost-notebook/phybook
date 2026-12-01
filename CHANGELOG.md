@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add ladder against a wall object
+
+- **Changed:** `ladder`
+- **What:** Added its parts, properties, directions and signs, and links to rules.
+- **Why:** Needed for Statics, Tribology, Vehicle Dynamics and Vibrations.
+
 ## 2026-12-01: Add angle where an object tips rule
 
 - **Changed:** `tipping_angle`

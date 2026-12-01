@@ -27,4 +27,5 @@ tags: [field]
 ## Objects
 
 - [Box on a ramp](../objects/box_on_ramp/box_on_ramp.md)
+- [Ladder against a wall](../objects/ladder/ladder.md)
 <!-- END GENERATED: links -->
