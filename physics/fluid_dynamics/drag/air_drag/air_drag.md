@@ -52,8 +52,8 @@ Use a `C_d` measured for a similar shape and direction of airflow, and in simila
 - **Fields:** [Aerodynamics](../../../../fields/field_aerodynamics.md), [Vehicle Dynamics](../../../../fields/field_vehicle_dynamics.md), [Ballistics](../../../../fields/field_ballistics.md)
 - **Used to derive:** [Terminal speed](../terminal_speed/terminal_speed.md)
 - **Related:** [Mach number](../../compressible_flow/mach_number/mach_number.md), [Rotor airflow on the body](../airflow_on_body/airflow_on_body.md), [Induced drag coefficient](../induced_drag/induced_drag.md), [Lift](../../lift/lift_force/lift_force.md), [Lift-to-drag ratio](../../lift/lift_to_drag_ratio/lift_to_drag_ratio.md), [Motor with propeller: climb acceleration](../../../../objects/motor_with_propeller/results/motor_with_propeller_climb_acceleration/motor_with_propeller_climb_acceleration.md), [Motor with propeller: descent acceleration](../../../../objects/motor_with_propeller/results/motor_with_propeller_descent_acceleration/motor_with_propeller_descent_acceleration.md)
-- **Situations:** [Motor with propeller: Climbing](../../../../objects/motor_with_propeller/situations/motor_with_propeller_climbing.md), [Motor with propeller: Descending](../../../../objects/motor_with_propeller/situations/motor_with_propeller_descending.md)
-- **Objects:** [Motor with propeller](../../../../objects/motor_with_propeller/motor_with_propeller.md)
+- **Situations:** [Motor with propeller: Climbing](../../../../objects/motor_with_propeller/situations/motor_with_propeller_climbing.md), [Motor with propeller: Descending](../../../../objects/motor_with_propeller/situations/motor_with_propeller_descending.md), [Paper plane: Steady glide](../../../../objects/paper_plane/situations/paper_plane_gliding.md)
+- **Objects:** [Motor with propeller](../../../../objects/motor_with_propeller/motor_with_propeller.md), [Paper plane](../../../../objects/paper_plane/paper_plane.md)
 
 ## Sources
 

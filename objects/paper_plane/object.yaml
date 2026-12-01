@@ -23,6 +23,33 @@ properties:
     meaning: measured total drag coefficient
     unit: '1'
 rules: []
-situations: []
+situations:
+- id: paper_plane_gliding
+  title: Steady glide
+  conditions:
+  - still air
+  - steady speed and direction
+  - no thrust
+  - not stalled
+  effects:
+  - name: weight
+    direction: straight down
+    calculate_with: weight
+  - name: lift
+    direction: at right angles to the glide path, upward
+    calculate_with: lift_force
+  - name: air drag
+    direction: backward along the glide path
+    calculate_with: air_drag
+  other_rules:
+  - weight_on_slope
+  - newton_second_law
+  - dynamic_pressure
+  - lift_to_drag_ratio
+  - glide_ratio
+  - induced_drag
+  - reynolds_number
+  results: []
+  missing_rules: []
 results: []
 missing_rules: []

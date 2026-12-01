@@ -51,6 +51,8 @@ Use it for ordinary wings below stall, well below the speed of sound. Use the sa
 - **Topic:** [Drag](../drag.md)
 - **Fields:** [Aerodynamics](../../../../fields/field_aerodynamics.md)
 - **Related:** [Air drag](../air_drag/air_drag.md), [Lift](../../lift/lift_force/lift_force.md)
+- **Situations:** [Paper plane: Steady glide](../../../../objects/paper_plane/situations/paper_plane_gliding.md)
+- **Objects:** [Paper plane](../../../../objects/paper_plane/paper_plane.md)
 
 ## Sources
 
