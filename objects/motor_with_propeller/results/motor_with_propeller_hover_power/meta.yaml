@@ -21,7 +21,7 @@ related: [weight, propeller_disk_area]
 
 lean_status: proved
 sources:
-  - {supports: 'Ideal power as thrust times the air speed at the disk, and why real power is higher', url: 'https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node86.html'}
+  - {supports: 'Ideal power as thrust times the air speed at the disk, and that real power is usually about 15% higher', url: 'https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node86.html'}
   - {supports: 'Equation 2.9 on page 38, which gives the air speed', url: 'https://ntrs.nasa.gov/api/citations/19790009640/downloads/19790009640.pdf'}
 review:
   physics: pending

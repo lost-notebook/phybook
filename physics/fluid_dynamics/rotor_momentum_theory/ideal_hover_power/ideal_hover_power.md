@@ -56,6 +56,6 @@ Use it as an ideal minimum for steady hover in still air, away from the ground. 
 
 ## Sources
 
-- <https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node86.html>: Ideal power as thrust times the air speed at the disk, and why real power is higher
+- <https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node86.html>: Ideal power as thrust times the air speed at the disk, and that real power is usually about 15% higher
 - <https://ntrs.nasa.gov/api/citations/19790009640/downloads/19790009640.pdf>: Equation 2.9 on page 38, which gives the air speed
 <!-- END GENERATED: links -->

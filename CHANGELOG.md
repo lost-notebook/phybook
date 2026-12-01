@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Correct source descriptions for hover power
+
+- **Changed:** `ideal_hover_power`, `motor_with_propeller_hover_power` and `drone_hover_power`
+- **What:** Says the source gives a typical difference between ideal and real power, not the reason for it. Both reviews stay pending.
+- **Why:** The source doesn't explain why real power is higher. The formulas are unchanged.
+
 ## 2026-12-01: Add a correct source for von Mises stress
 
 - **Changed:** `von_mises_stress`

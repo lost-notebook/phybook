@@ -54,6 +54,6 @@ Use the disk area of **one** propeller. Don't use this alone to estimate flight 
 
 ## Sources
 
-- <https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node86.html>: Ideal propeller power and why real power is higher
+- <https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node86.html>: Ideal propeller power
 - <https://ntrs.nasa.gov/api/citations/19790009640/downloads/19790009640.pdf>: Equation 2.9 on page 38: hover thrust from momentum theory
 <!-- END GENERATED: links -->
