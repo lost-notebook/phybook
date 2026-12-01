@@ -1,0 +1,28 @@
+id: instantaneous_velocity
+title: Instantaneous velocity
+kind: definition
+sector: classical_mechanics
+topic: motion
+also_in: []
+fields: [kinematics]
+
+formula: "v(t) = dx/dt"
+unit_check: manual
+symbols:
+  v: {meaning: velocity at time t, unit: m/s}
+  x: {meaning: position at time t, unit: m}
+  t: {meaning: time, unit: s}
+constraints: []
+assumes: [position changes smoothly enough to have a velocity at every moment]
+does_not_apply_to: [instant jumps in velocity]
+
+derived_from: []
+same_effect_as: []
+related: [average_velocity]
+
+lean_status: stated
+sources:
+  - {supports: Velocity at one moment as the derivative of position, url: 'https://openstax.org/books/university-physics-volume-1/pages/3-2-instantaneous-velocity-and-speed'}
+review:
+  physics: pending
+  lean_meaning: pending
