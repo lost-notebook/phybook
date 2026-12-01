@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add Newton's first law rule
+
+- **Changed:** `newton_first_law`
+- **What:** Added this law, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for Kinematics and Dynamics.
+
 ## 2026-12-01: Add centripetal acceleration rule
 
 - **Changed:** `centripetal_acceleration`

@@ -1,0 +1,28 @@
+id: newton_first_law
+title: Newton's first law
+kind: law
+sector: classical_mechanics
+topic: dynamics
+also_in: []
+fields: [dynamics]
+
+formula: "if F_net(t) = 0 at all times, then v is constant"
+unit_check: manual
+symbols:
+  F_net: {meaning: net outside force along one direction, unit: N}
+  v: {meaning: velocity along the same direction, unit: m/s}
+  t: {meaning: time, unit: s}
+constraints: []
+assumes: [non-accelerating reference frame]
+does_not_apply_to: [accelerating reference frames]
+
+derived_from: []
+same_effect_as: []
+related: [newton_second_law]
+
+lean_status: stated
+sources:
+  - {supports: An object keeps its velocity unless a net outside force acts on it, url: 'https://openstax.org/books/university-physics-volume-1/pages/5-2-newtons-first-law'}
+review:
+  physics: pending
+  lean_meaning: pending
