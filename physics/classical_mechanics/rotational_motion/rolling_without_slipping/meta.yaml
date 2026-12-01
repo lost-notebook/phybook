@@ -1,0 +1,28 @@
+id: rolling_without_slipping
+title: Rolling without slipping
+kind: definition
+sector: classical_mechanics
+topic: rotational_motion
+also_in: []
+fields: [rotational_dynamics, vehicle_dynamics, tribology]
+
+formula: "v = R * omega"
+unit_check: automatic
+symbols:
+  v: {meaning: speed of the wheel's centre, unit: m/s}
+  R: {meaning: wheel radius, unit: m}
+  omega: {meaning: angular speed, unit: rad/s}
+constraints: [R > 0]
+assumes: ['round, rigid wheel', the wheel doesn't slip, flat surface that isn't moving]
+does_not_apply_to: [slipping or skidding wheels]
+
+derived_from: []
+same_effect_as: []
+related: [tangential_speed, static_friction_limit]
+
+lean_status: stated
+sources:
+  - {supports: 'Rolling without slipping, and speed from radius and angular speed', url: 'https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion'}
+review:
+  physics: pending
+  lean_meaning: pending

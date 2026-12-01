@@ -48,7 +48,7 @@ Use it for a point at a fixed distance from a fixed axis. If the axis is also mo
 - **Fields:** [Rotational Dynamics](../../../../fields/field_rotational_dynamics.md), [Kinematics](../../../../fields/field_kinematics.md)
 - **Builds on:** [Angular velocity](../angular_velocity/angular_velocity.md), [Instantaneous velocity](../../motion/instantaneous_velocity/instantaneous_velocity.md)
 - **Used to derive:** [Rotational kinetic energy](../rotational_kinetic_energy/rotational_kinetic_energy.md)
-- **Related:** [Angular speed from turns per second](../spin_rate/spin_rate.md), [Centripetal acceleration](../../motion/centripetal_acceleration/centripetal_acceleration.md)
+- **Related:** [Angular speed from turns per second](../spin_rate/spin_rate.md), [Centripetal acceleration](../../motion/centripetal_acceleration/centripetal_acceleration.md), [Rolling without slipping](../rolling_without_slipping/rolling_without_slipping.md)
 
 ## Sources
 

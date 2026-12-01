@@ -24,6 +24,7 @@ tags: [field]
 | [Moment of inertia of a solid disk](../physics/classical_mechanics/rotational_motion/disk_moment_of_inertia/disk_moment_of_inertia.md) | `I = M * R**2 / 2` | Derived formula | Proved from its stated assumptions |
 | [Newton's second law for rotation](../physics/classical_mechanics/rotational_motion/rotational_second_law/rotational_second_law.md) | `tau_net = I * alpha` | Law | Stated, not proved |
 | [Parallel-axis theorem](../physics/classical_mechanics/rotational_motion/parallel_axis_theorem/parallel_axis_theorem.md) | `I = I_cm + M * d**2` | Derived formula | Proved from its stated assumptions |
+| [Rolling without slipping](../physics/classical_mechanics/rotational_motion/rolling_without_slipping/rolling_without_slipping.md) | `v = R * omega` | Definition | Stated, not proved |
 | [Rotational kinetic energy](../physics/classical_mechanics/rotational_motion/rotational_kinetic_energy/rotational_kinetic_energy.md) | `K = I * omega**2 / 2` | Derived formula | Proved from its stated assumptions |
 | [Rotational power](../physics/classical_mechanics/rotational_motion/rotational_power/rotational_power.md) | `P = tau * omega` | Definition | Stated, not proved |
 | [Speed of a point on a spinning object](../physics/classical_mechanics/rotational_motion/tangential_speed/tangential_speed.md) | `v = r * omega` | Derived formula | Proved from its stated assumptions |

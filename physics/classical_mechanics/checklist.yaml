@@ -58,4 +58,4 @@ rules:
   - {id: rotational_power, kind: definition, topic: rotational_motion, status: done}
   - {id: angular_momentum, kind: definition, topic: rotational_motion, status: done}
   - {id: angular_momentum_conservation, kind: law, topic: rotational_motion, status: done}
-  - {id: rolling_without_slipping, kind: definition, topic: rotational_motion, status: planned}
+  - {id: rolling_without_slipping, kind: definition, topic: rotational_motion, status: done}

@@ -5,7 +5,7 @@ tags: [sector]
 # Classical mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 57 of 58 rules done. **Reviewed by a person:** 0 of 57.
+**Core checklist:** 58 of 58 rules done. **Reviewed by a person:** 0 of 58.
 
 ## Topics
 
@@ -15,17 +15,13 @@ tags: [sector]
 - [Gravity](gravity/gravity.md): 2 rules
 - [Energy](energy/energy.md): 8 rules
 - [Momentum](momentum/momentum.md): 8 rules
-- [Rotational motion](rotational_motion/rotational_motion.md): 14 rules
+- [Rotational motion](rotational_motion/rotational_motion.md): 15 rules
 - [Friction](friction/friction.md): 3 rules
 - Oscillations: no rules yet
 - Lagrangian and Hamiltonian mechanics: no rules yet
 - Statics: no rules yet
 - Vehicle dynamics: no rules yet
 - Ballistics: no rules yet
-
-## Not done yet
-
-- `rolling_without_slipping` (planned)
 
 ## Related rules stored elsewhere
 
