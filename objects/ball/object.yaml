@@ -1,0 +1,22 @@
+id: ball
+title: Ball
+fields:
+- kinematics
+- dynamics
+- aerodynamics
+- ballistics
+directions: Up is positive for height, velocity and acceleration. Weight and drag are given as sizes,
+  along with the direction each one acts.
+parts: []
+properties:
+  m:
+    meaning: mass
+    unit: kg
+  v_y:
+    meaning: upward launch velocity
+    unit: m/s
+rules:
+- weight
+situations: []
+results: []
+missing_rules: []

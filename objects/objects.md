@@ -7,6 +7,7 @@ tags: [book]
 This book shows what acts on an object in each situation, and links to the rules in Book 1 that describe it. It adds only what is specific to the object.
 
 <!-- BEGIN GENERATED: links -->
+- [Ball](ball/ball.md)
 - [Motor](motor/motor.md)
 - [Motor with propeller](motor_with_propeller/motor_with_propeller.md)
 - [Propeller](propeller/propeller.md)
