@@ -1,0 +1,29 @@
+id: doped_carriers
+title: Carriers in an n-type semiconductor
+kind: derived
+sector: condensed_matter
+topic: semiconductors
+also_in: []
+fields: [solid_state_physics, electronics]
+
+formula: "n = N_D; p = n_i**2 / N_D"
+unit_check: automatic
+symbols:
+  n: {meaning: electrons in each cubic metre, unit: 1/m^3}
+  N_D: {meaning: added donor atoms in each cubic metre, unit: 1/m^3}
+  p: {meaning: holes in each cubic metre, unit: 1/m^3}
+  n_i: {meaning: undoped carrier concentration at this temperature, unit: 1/m^3}
+constraints: [N_D > 0, n_i > 0]
+assumes: [every donor gives up one electron, many more donor atoms than undoped carriers, thermal equilibrium and no very heavy doping, no other kind of doping]
+does_not_apply_to: [very low or very high temperatures, very heavy doping]
+
+derived_from: [mass_action]
+same_effect_as: []
+related: [intrinsic_concentration]
+
+lean_status: proved
+sources:
+  - {supports: Doping and majority carriers, url: 'https://openstax.org/books/university-physics-volume-3/pages/9-6-semiconductors-and-doping'}
+review:
+  physics: pending
+  lean_meaning: pending

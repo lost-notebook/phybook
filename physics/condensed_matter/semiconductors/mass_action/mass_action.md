@@ -54,7 +54,7 @@ Use it in equilibrium. Light or an applied voltage can change the product. Very 
 - **Topic:** [Semiconductors](../semiconductors.md)
 - **Also in:** [Statistical mechanics](../../../statistical_mechanics/statistical_mechanics.md)
 - **Fields:** [Solid-State Physics](../../../../fields/field_solid_state_physics.md)
-- **Used to derive:** [Carriers in an undoped semiconductor](../intrinsic_concentration/intrinsic_concentration.md)
+- **Used to derive:** [Carriers in an n-type semiconductor](../doped_carriers/doped_carriers.md), [Carriers in an undoped semiconductor](../intrinsic_concentration/intrinsic_concentration.md)
 
 ## Sources
 

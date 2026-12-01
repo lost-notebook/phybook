@@ -7,6 +7,6 @@ rules:
   - {id: fermi_energy, kind: derived, topic: electron_bands, status: done}
   - {id: mass_action, kind: derived, topic: semiconductors, status: done}
   - {id: intrinsic_concentration, kind: derived, topic: semiconductors, status: done}
-  - {id: doped_carriers, kind: derived, topic: semiconductors, status: planned}
+  - {id: doped_carriers, kind: derived, topic: semiconductors, status: done}
   - {id: hall_voltage, kind: derived, topic: semiconductors, status: planned}
   - {id: built_in_voltage, kind: derived, topic: semiconductors, status: planned}

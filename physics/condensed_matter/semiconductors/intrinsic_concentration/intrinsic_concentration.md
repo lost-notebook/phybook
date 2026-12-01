@@ -51,6 +51,7 @@ Silicon has `E_g ≈ 1.12 eV`. At 300 K, its undoped concentration is about 10¹
 - **Topic:** [Semiconductors](../semiconductors.md)
 - **Fields:** [Solid-State Physics](../../../../fields/field_solid_state_physics.md)
 - **Builds on:** [Electrons and holes in a semiconductor](../mass_action/mass_action.md)
+- **Related:** [Carriers in an n-type semiconductor](../doped_carriers/doped_carriers.md)
 
 ## Sources
 
