@@ -1,0 +1,28 @@
+id: hubble_law
+title: Hubble–Lemaître law
+kind: experimental
+sector: astrophysics_and_cosmology
+topic: expansion_of_the_universe
+also_in: []
+fields: [astrophysics_and_cosmology]
+
+formula: "v_h = H_0 * d"
+unit_check: automatic
+symbols:
+  v_h: {meaning: recession speed, unit: m/s}
+  H_0: {meaning: present expansion rate, unit: 1/s}
+  d: {meaning: present proper distance, unit: m}
+constraints: [H_0 > 0, d >= 0]
+assumes: [universe is nearly the same in every direction on very large scales, distance means proper distance now, local motion is handled separately]
+does_not_apply_to: [objects within galaxies, large redshifts without a universe model]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Hubble's law and the expanding universe, url: 'https://openstax.org/books/university-physics-volume-3/pages/11-6-the-big-bang'}
+review:
+  physics: pending
+  lean_meaning: pending
