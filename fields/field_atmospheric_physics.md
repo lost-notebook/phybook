@@ -20,6 +20,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Air pressure with height (constant temperature)](../physics/earth_and_environmental_physics/atmosphere/barometric_formula/barometric_formula.md) | `p = p_0 * exp(-M * g * h / (R * T))` | Derived formula | Proved from its stated assumptions |
+| [Relative humidity](../physics/earth_and_environmental_physics/weather/relative_humidity/relative_humidity.md) | `RH = e / e_s` | Definition | Stated, not proved |
 
 ## Objects
 

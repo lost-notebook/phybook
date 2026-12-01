@@ -1,0 +1,28 @@
+id: relative_humidity
+title: Relative humidity
+kind: definition
+sector: earth_and_environmental_physics
+topic: weather
+also_in: []
+fields: [atmospheric_physics]
+
+formula: "RH = e / e_s"
+unit_check: automatic
+symbols:
+  RH: {meaning: 'relative humidity, where 1 is 100%', unit: '1'}
+  e: {meaning: actual pressure of the water vapour, unit: Pa}
+  e_s: {meaning: saturation vapour pressure at the same temperature, unit: Pa}
+constraints: [e >= 0, e_s > 0]
+assumes: [both pressures are over the same kind of surface and at the same temperature]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: 'Vapour pressure, saturation and relative humidity', url: 'https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes'}
+review:
+  physics: pending
+  lean_meaning: pending

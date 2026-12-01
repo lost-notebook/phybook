@@ -2,7 +2,7 @@
 status: agreed
 rules:
   - {id: barometric_formula, kind: derived, topic: atmosphere, status: done}
-  - {id: relative_humidity, kind: definition, topic: weather, status: planned}
+  - {id: relative_humidity, kind: definition, topic: weather, status: done}
   - {id: clausius_clapeyron, kind: derived, topic: weather, status: planned}
   - {id: dry_lapse_rate, kind: derived, topic: atmosphere, status: planned}
   - {id: potential_temperature, kind: definition, topic: atmosphere, status: planned}
