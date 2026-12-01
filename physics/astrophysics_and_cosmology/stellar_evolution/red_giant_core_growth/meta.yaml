@@ -1,0 +1,29 @@
+id: red_giant_core_growth
+title: Red giant luminosity and core growth
+kind: law
+sector: astrophysics_and_cosmology
+topic: stellar_evolution
+also_in: []
+fields: [astrophysics_and_cosmology, nuclear_physics]
+
+formula: "Lum = eps * mdot * c_0**2"
+unit_check: automatic
+symbols:
+  Lum: {meaning: star's luminosity, unit: W}
+  eps: {meaning: 'fraction of rest energy released, about 0.007 for hydrogen', unit: '1'}
+  mdot: {meaning: rate hydrogen burns and the helium core grows, unit: kg/s}
+  c_0: {meaning: speed of light in empty space, unit: m/s}
+constraints: [eps > 0, eps < 1, mdot >= 0, c_0 > 0]
+assumes: [low-mass star on the red giant branch, hydrogen burns in a thin shell around a helium core, this burning provides all its luminosity]
+does_not_apply_to: [stars burning helium, stars that get significant energy from other sources]
+
+derived_from: []
+same_effect_as: []
+related: [star_luminosity, relativistic_energy]
+
+lean_status: stated
+sources:
+  - {supports: Luminosity from hydrogen burning and core growth in red giants, url: 'https://ocw.mit.edu/courses/8-901-astrophysics-i-spring-2006/3be00d8feb60af7efdf62202d83f4627_ps5.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

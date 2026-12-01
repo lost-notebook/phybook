@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add red giant luminosity and core growth rule
+
+- **Changed:** `red_giant_core_growth`
+- **What:** Added this law, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for the remaining topics.
+
 ## 2026-12-01: Add plasma beta rule
 
 - **Changed:** `plasma_beta`

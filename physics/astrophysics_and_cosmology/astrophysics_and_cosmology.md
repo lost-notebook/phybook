@@ -5,13 +5,13 @@ tags: [sector]
 # Astrophysics and cosmology
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 6 of 10 rules done. **Reviewed by a person:** 0 of 6.
+**Core checklist:** 7 of 10 rules done. **Reviewed by a person:** 0 of 7.
 
 ## Topics
 
 - [Orbits](orbits/orbits.md): 3 rules
 - [Stars](stars/stars.md): 1 rule
-- Stellar evolution: no rules yet
+- [Stellar evolution](stellar_evolution/stellar_evolution.md): 1 rule
 - Compact objects: no rules yet
 - Galaxies: no rules yet
 - [Expansion of the universe](expansion_of_the_universe/expansion_of_the_universe.md): 2 rules
@@ -19,7 +19,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `red_giant_core_growth` (planned)
 - `chandrasekhar_limit` (planned)
 - `galaxy_enclosed_mass` (planned)
 - `background_temperature` (planned)

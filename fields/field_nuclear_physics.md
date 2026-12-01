@@ -31,6 +31,12 @@ tags: [field]
 |---|---|---|---|
 | [Baryon number conservation](../physics/particle_physics_and_quantum_fields/particles_and_conservation_laws/baryon_number_conservation/baryon_number_conservation.md) | `sum of b_j over starting particles = sum of b_j over final particles` | Law | Stated, not proved |
 
+### [Astrophysics and cosmology](../physics/astrophysics_and_cosmology/astrophysics_and_cosmology.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Red giant luminosity and core growth](../physics/astrophysics_and_cosmology/stellar_evolution/red_giant_core_growth/red_giant_core_growth.md) | `Lum = eps * mdot * c_0**2` | Law | Stated, not proved |
+
 ## Objects
 
 No objects yet.

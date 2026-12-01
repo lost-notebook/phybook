@@ -49,7 +49,7 @@ Real stars don't have one exact surface temperature. If a star is round, effecti
 - **Topic:** [Stars](../stars.md)
 - **Fields:** [Astrophysics and Cosmology](../../../../fields/field_astrophysics_and_cosmology.md)
 - **Builds on:** [Stefan–Boltzmann law](../../../thermodynamics_and_heat_transfer/thermal_radiation/stefan_boltzmann_law/stefan_boltzmann_law.md)
-- **Related:** [Simple planet temperature](../../../earth_and_environmental_physics/climate_and_energy_balance/planet_temperature/planet_temperature.md)
+- **Related:** [Simple planet temperature](../../../earth_and_environmental_physics/climate_and_energy_balance/planet_temperature/planet_temperature.md), [Red giant luminosity and core growth](../../stellar_evolution/red_giant_core_growth/red_giant_core_growth.md)
 
 ## Sources
 
