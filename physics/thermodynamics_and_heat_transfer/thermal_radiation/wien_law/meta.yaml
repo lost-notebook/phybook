@@ -1,0 +1,28 @@
+id: wien_law
+title: Wien's displacement law
+kind: law
+sector: thermodynamics_and_heat_transfer
+topic: thermal_radiation
+also_in: [astrophysics_and_cosmology]
+fields: [astrophysics_and_cosmology, heat_transfer]
+
+formula: "lam_max = b_w / T"
+unit_check: automatic
+symbols:
+  lam_max: {meaning: 'peak wavelength, when plotted by wavelength', unit: m}
+  b_w: {meaning: 'Wien''s displacement constant, about 2.898 × 10⁻³ m·K', unit: m*K}
+  T: {meaning: absolute temperature, unit: K}
+constraints: [b_w > 0, T > 0]
+assumes: [ideal black surface, peak is found from intensity for each unit of wavelength]
+does_not_apply_to: [peaks in graphs using frequency]
+
+derived_from: []
+same_effect_as: []
+related: [stefan_boltzmann_law]
+
+lean_status: stated
+sources:
+  - {supports: Wien's displacement law, url: 'https://openstax.org/books/university-physics-volume-3/pages/6-1-blackbody-radiation'}
+review:
+  physics: pending
+  lean_meaning: pending

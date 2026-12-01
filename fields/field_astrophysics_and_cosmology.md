@@ -15,6 +15,12 @@ tags: [field]
 |---|---|---|---|
 | [Gravitational energy of two objects](../physics/classical_mechanics/gravity/gravitational_potential_energy_general/gravitational_potential_energy_general.md) | `U = -G * M * m / r` | Definition | Stated, not proved |
 
+### [Thermodynamics and heat transfer](../physics/thermodynamics_and_heat_transfer/thermodynamics_and_heat_transfer.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Wien's displacement law](../physics/thermodynamics_and_heat_transfer/thermal_radiation/wien_law/wien_law.md) | `lam_max = b_w / T` | Law | Stated, not proved |
+
 ### [Relativity](../physics/relativity/relativity.md)
 
 | Rule | Formula | Kind | Lean |

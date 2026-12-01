@@ -33,6 +33,7 @@ tags: [field]
 | [Thermal resistance](../physics/thermodynamics_and_heat_transfer/conduction/thermal_resistance/thermal_resistance.md) | `R_t = dT / q` | Definition | Stated, not proved |
 | [Thermal resistance of a flat wall](../physics/thermodynamics_and_heat_transfer/conduction/wall_thermal_resistance/wall_thermal_resistance.md) | `R_t = L / (k * A)` | Derived formula | Proved from its stated assumptions |
 | [Thermal resistances in series](../physics/thermodynamics_and_heat_transfer/conduction/series_thermal_resistance/series_thermal_resistance.md) | `R_total = R_1 + R_2` | Derived formula | Proved from its stated assumptions |
+| [Wien's displacement law](../physics/thermodynamics_and_heat_transfer/thermal_radiation/wien_law/wien_law.md) | `lam_max = b_w / T` | Law | Stated, not proved |
 
 ### [Electromagnetism](../physics/electromagnetism/electromagnetism.md)
 

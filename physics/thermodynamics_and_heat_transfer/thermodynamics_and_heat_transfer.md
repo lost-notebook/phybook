@@ -5,7 +5,7 @@ tags: [sector]
 # Thermodynamics and heat transfer
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 36 of 37 rules done. **Reviewed by a person:** 0 of 36.
+**Core checklist:** 37 of 37 rules done. **Reviewed by a person:** 0 of 37.
 
 ## Topics
 
@@ -17,12 +17,8 @@ tags: [sector]
 - [Phase changes](phase_changes/phase_changes.md): 1 rule
 - [Conduction](conduction/conduction.md): 4 rules
 - [Convection](convection/convection.md): 5 rules
-- [Thermal radiation](thermal_radiation/thermal_radiation.md): 2 rules
+- [Thermal radiation](thermal_radiation/thermal_radiation.md): 3 rules
 - [Combustion](combustion/combustion.md): 7 rules
-
-## Not done yet
-
-- `wien_law` (planned)
 
 ## Related rules stored elsewhere
 

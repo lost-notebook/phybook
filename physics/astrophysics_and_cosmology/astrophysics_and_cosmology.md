@@ -27,4 +27,5 @@ tags: [sector]
 - [Saha equation](../plasma_physics/plasma_properties/saha_equation/saha_equation.md)
 - [Schwarzschild radius](../relativity/black_holes/schwarzschild_radius/schwarzschild_radius.md)
 - [Simple planet temperature](../earth_and_environmental_physics/climate_and_energy_balance/planet_temperature/planet_temperature.md)
+- [Wien's displacement law](../thermodynamics_and_heat_transfer/thermal_radiation/wien_law/wien_law.md)
 <!-- END GENERATED: links -->
