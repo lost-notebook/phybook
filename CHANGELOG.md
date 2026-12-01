@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add sources for the Biot number
+
+- **Changed:** `biot_number`
+- **What:** A NASA report now supports using volume divided by surface area. A NIST paper supports the 0.1 guideline with that length, except for spheres. The formula, conditions, note and Lean files are unchanged, and the reviews were already pending. The guideline still needs a source for spheres that uses volume divided by surface area.
+- **Why:** The existing source doesn't include this length or the 0.1 guideline. NIST uses the diameter for spheres.
+
 ## 2026-12-01: Add a source for the heat exchanger correction factor
 
 - **Changed:** `heat_exchanger_rate`

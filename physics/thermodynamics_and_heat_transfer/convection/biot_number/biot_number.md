@@ -54,4 +54,6 @@ Use the conductivity of the **solid**, not the fluid. Sources may define the len
 ## Sources
 
 - <https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node129.html>: Biot number, and when an object can be treated as having one temperature
+- <https://ntrs.nasa.gov/api/citations/20040070814/downloads/20040070814.pdf>: The Biot number, with L as volume divided by surface area (pages 1 and 6)
+- <https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=907480>: The 0.1 guideline, using volume divided by surface area, except for spheres, where it uses the diameter (page 612, PDF page 7)
 <!-- END GENERATED: links -->

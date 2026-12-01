@@ -24,6 +24,8 @@ related: [newton_convection, fourier_conduction]
 lean_status: stated
 sources:
   - {supports: 'Biot number, and when an object can be treated as having one temperature', url: 'https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node129.html'}
+  - {supports: 'The Biot number, with L as volume divided by surface area (pages 1 and 6)', url: 'https://ntrs.nasa.gov/api/citations/20040070814/downloads/20040070814.pdf'}
+  - {supports: 'The 0.1 guideline, using volume divided by surface area, except for spheres, where it uses the diameter (page 612, PDF page 7)', url: 'https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=907480'}
 review:
   physics: pending
   lean_meaning: pending
