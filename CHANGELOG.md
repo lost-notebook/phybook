@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Say the shelf ends can turn freely
+
+- **Changed:** `loaded_shelf_sag` and `loaded_shelf_even_load`
+- **What:** Says the ends are supported but free to turn, and adds the missing beam conditions. Both reviews stay pending.
+- **Why:** The beam rule already needs these conditions. The formula is unchanged.
+
 ## 2026-12-01: Add the temperature condition to bending stress
 
 - **Changed:** `bending_stress`

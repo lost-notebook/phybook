@@ -21,8 +21,8 @@ d = 5 * W * L**3 / (32 * E * b * h**3)
 | `h` | thickness | `m` |
 
 - **Conditions:** `W >= 0`; `L > 0`; `E > 0`; `b > 0`; `h > 0`
-- **Assumes:** small strains, within the elastic range; uniform material with the same properties in every direction; long, slender, straight beam; flat cross-sections stay flat and at right angles to the beam; rectangular shelf with a support at each end; even load between supports; small sag, with shear ignored
-- **Doesn't apply to:** safe load limits; sagging over time
+- **Assumes:** small strains, within the elastic range; uniform material with the same properties in every direction; long, slender, straight beam; flat cross-sections stay flat and at right angles to the beam; rectangular shelf; both ends are supported but free to turn; even load between supports; small sag, with shear ignored
+- **Doesn't apply to:** safe load limits; sagging over time; shelves with fixed ends; short, deep shelves
 - **Lean:** Proved from its stated assumptions ([Formula.lean](Formula.lean), [Proof.lean](Proof.lean))
 - **Units:** checked automatically
 - **Human review:** physics pending, Lean meaning pending
@@ -38,7 +38,7 @@ A shelf spans 1.0 m, is 0.20 m deep and 0.020 m thick, and carries 200 N. With `
 
 ## When it works
 
-Use it for a small elastic sag. Check the stress and supports separately. Wood and chipboard can keep sagging over time.
+Use it for a small elastic sag when both ends are **supported but free to turn**. Don't use it for fixed ends. Check the stress and supports separately. Wood and chipboard can keep sagging over time.
 
 ## Common mistakes
 

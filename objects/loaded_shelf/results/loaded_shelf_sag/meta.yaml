@@ -14,8 +14,8 @@ symbols:
   b: {meaning: depth from front to back, unit: m}
   h: {meaning: thickness, unit: m}
 constraints: [W >= 0, L > 0, E > 0, b > 0, h > 0]
-assumes: ['small strains, within the elastic range', uniform material with the same properties in every direction, 'long, slender, straight beam', flat cross-sections stay flat and at right angles to the beam, rectangular shelf with a support at each end, even load between supports, 'small sag, with shear ignored']
-does_not_apply_to: [safe load limits, sagging over time]
+assumes: ['small strains, within the elastic range', uniform material with the same properties in every direction, 'long, slender, straight beam', flat cross-sections stay flat and at right angles to the beam, rectangular shelf, both ends are supported but free to turn, even load between supports, 'small sag, with shear ignored']
+does_not_apply_to: [safe load limits, sagging over time, shelves with fixed ends, 'short, deep shelves']
 
 derived_from: [uniform_load, rectangle_second_moment, beam_sag_uniform_load]
 same_effect_as: []
