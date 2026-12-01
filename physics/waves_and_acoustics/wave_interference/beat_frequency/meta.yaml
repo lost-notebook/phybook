@@ -1,0 +1,28 @@
+id: beat_frequency
+title: Beats
+kind: derived
+sector: waves_and_acoustics
+topic: wave_interference
+also_in: []
+fields: [wave_physics, acoustics]
+
+formula: "f_b = abs(f_1 - f_2)"
+unit_check: automatic
+symbols:
+  f_b: {meaning: number of beats each second, unit: Hz}
+  f_1: {meaning: frequency of sound 1, unit: Hz}
+  f_2: {meaning: frequency of sound 2, unit: Hz}
+constraints: [f_1 > 0, f_2 > 0]
+assumes: [two steady sounds with similar frequencies and equal amplitudes]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [wave_superposition]
+
+lean_status: proved
+sources:
+  - {supports: Beat frequency from two similar frequencies, url: 'https://openstax.org/books/university-physics-volume-1/pages/17-6-beats'}
+review:
+  physics: pending
+  lean_meaning: pending

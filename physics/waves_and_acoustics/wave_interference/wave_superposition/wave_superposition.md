@@ -46,6 +46,7 @@ Use it for small waves. Very strong waves, such as shock waves, can change each 
 - **Topic:** [Interference](../wave_interference.md)
 - **Fields:** [Wave Physics](../../../../fields/field_wave_physics.md), [Acoustics](../../../../fields/field_acoustics.md), [Optics](../../../../fields/field_optics.md)
 - **Used to derive:** [Interference of two equal waves](../two_wave_interference/two_wave_interference.md)
+- **Related:** [Beats](../beat_frequency/beat_frequency.md)
 
 ## Sources
 

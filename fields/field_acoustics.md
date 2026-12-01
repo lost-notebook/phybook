@@ -14,6 +14,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Adding waves](../physics/waves_and_acoustics/wave_interference/wave_superposition/wave_superposition.md) | `y = y_1 + y_2` | Law | Stated, not proved |
+| [Beats](../physics/waves_and_acoustics/wave_interference/beat_frequency/beat_frequency.md) | `f_b = abs(f_1 - f_2)` | Derived formula | Proved from its stated assumptions |
 | [Interference of two equal waves](../physics/waves_and_acoustics/wave_interference/two_wave_interference/two_wave_interference.md) | `A_r = 2 * A * cos(phi / 2)` | Derived formula | Proved from its stated assumptions |
 | [Wave speed on a string](../physics/waves_and_acoustics/wave_motion/string_wave_speed/string_wave_speed.md) | `v = sqrt(F_T / mu)` | Derived formula | Proved from its stated assumptions |
 | [Wave speed, frequency and wavelength](../physics/waves_and_acoustics/wave_motion/wave_speed/wave_speed.md) | `v = f * lam` | Derived formula | Proved from its stated assumptions |
