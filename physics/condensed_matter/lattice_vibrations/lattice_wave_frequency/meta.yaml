@@ -1,0 +1,30 @@
+id: lattice_wave_frequency
+title: Vibrations in a line of atoms
+kind: derived
+sector: condensed_matter
+topic: lattice_vibrations
+also_in: []
+fields: [solid_state_physics, vibrations_and_oscillations]
+
+formula: "omega = 2 * sqrt(K / m) * abs(sin(k * a / 2))"
+unit_check: automatic
+symbols:
+  omega: {meaning: angular frequency, unit: rad/s}
+  K: {meaning: spring constant between neighbouring atoms, unit: N/m}
+  m: {meaning: mass of each atom, unit: kg}
+  k: {meaning: wave number, unit: rad/m}
+  a: {meaning: distance between neighbouring atoms, unit: m}
+constraints: [K > 0, m > 0, a > 0]
+assumes: [long line of identical atoms, only nearest neighbours interact, small vibrations]
+does_not_apply_to: [crystals with several kinds of atom or long-range forces]
+
+derived_from: []
+same_effect_as: []
+related: [coupled_oscillators, group_velocity]
+
+lean_status: proved
+sources:
+  - {supports: Phonons and normal modes of a line of particles, url: 'https://ocw.mit.edu/courses/8-334-statistical-mechanics-ii-statistical-physics-of-fields-spring-2014/ad9f1dde0c56577985cff4aa363d23c3_MIT8_334S14_Lec1.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

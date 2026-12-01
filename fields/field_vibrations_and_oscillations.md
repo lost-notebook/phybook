@@ -44,6 +44,12 @@ tags: [field]
 |---|---|---|---|
 | [Quantum harmonic oscillator](../physics/quantum_mechanics/quantum_systems/quantum_oscillator/quantum_oscillator.md) | `E_n = (n + 1/2) * hbar * omega` | Law | Stated, not proved |
 
+### [Condensed matter](../physics/condensed_matter/condensed_matter.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Vibrations in a line of atoms](../physics/condensed_matter/lattice_vibrations/lattice_wave_frequency/lattice_wave_frequency.md) | `omega = 2 * sqrt(K / m) * abs(sin(k * a / 2))` | Derived formula | Proved from its stated assumptions |
+
 ## Objects
 
 - [Playground swing](../objects/playground_swing/playground_swing.md)

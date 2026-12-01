@@ -46,7 +46,7 @@ Use it when the group keeps its shape for a while. In materials that absorb stro
 
 - **Topic:** [Wave motion](../wave_motion.md)
 - **Fields:** [Wave Physics](../../../../fields/field_wave_physics.md), [Optics](../../../../fields/field_optics.md)
-- **Related:** [Phase velocity](../phase_velocity/phase_velocity.md)
+- **Related:** [Phase velocity](../phase_velocity/phase_velocity.md), [Vibrations in a line of atoms](../../../condensed_matter/lattice_vibrations/lattice_wave_frequency/lattice_wave_frequency.md)
 
 ## Sources
 

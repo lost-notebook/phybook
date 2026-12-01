@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add vibrations in a line of atoms rule
+
+- **Changed:** `lattice_wave_frequency`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for the remaining topics.
+
 ## 2026-12-01: Add attraction energy of two ions rule
 
 - **Changed:** `ionic_attraction`

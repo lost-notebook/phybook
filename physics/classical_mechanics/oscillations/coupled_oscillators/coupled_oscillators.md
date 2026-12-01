@@ -52,7 +52,7 @@ Use it for this symmetrical setup. Different masses or springs need a more gener
 
 - **Topic:** [Oscillations](../oscillations.md)
 - **Fields:** [Vibrations and Oscillations](../../../../fields/field_vibrations_and_oscillations.md)
-- **Related:** [Hooke's law for a spring](../../forces/spring_force/spring_force.md), [Simple harmonic motion](../simple_harmonic_motion/simple_harmonic_motion.md)
+- **Related:** [Hooke's law for a spring](../../forces/spring_force/spring_force.md), [Simple harmonic motion](../simple_harmonic_motion/simple_harmonic_motion.md), [Vibrations in a line of atoms](../../../condensed_matter/lattice_vibrations/lattice_wave_frequency/lattice_wave_frequency.md)
 
 ## Sources
 
