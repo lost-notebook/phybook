@@ -1,0 +1,29 @@
+id: specific_heat
+title: Heat needed to change temperature
+kind: experimental
+sector: thermodynamics_and_heat_transfer
+topic: temperature
+also_in: []
+fields: [thermodynamics, heat_transfer]
+
+formula: "Q = m * c * dT"
+unit_check: automatic
+symbols:
+  Q: {meaning: heat added, unit: J}
+  m: {meaning: mass, unit: kg}
+  c: {meaning: measured specific heat, unit: J/(kg*K)}
+  dT: {meaning: change in temperature, unit: K}
+constraints: [m > 0, c > 0]
+assumes: ['no change of state, such as melting', c stays almost constant over this temperature range, c matches how the material is heated]
+does_not_apply_to: ['melting, freezing, boiling or condensing']
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: 'Heat from mass, specific heat and temperature change', url: 'https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry'}
+review:
+  physics: pending
+  lean_meaning: pending

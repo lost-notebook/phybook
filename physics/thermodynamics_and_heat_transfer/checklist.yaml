@@ -4,7 +4,7 @@ rules:
   - {id: celsius_to_kelvin, kind: definition, topic: temperature, status: done}
   - {id: zeroth_law, kind: law, topic: laws_of_thermodynamics, status: done}
   - {id: ideal_gas_law, kind: experimental, topic: gases, status: done}
-  - {id: specific_heat, kind: experimental, topic: temperature, status: planned}
+  - {id: specific_heat, kind: experimental, topic: temperature, status: done}
   - {id: latent_heat, kind: experimental, topic: phase_changes, status: planned}
   - {id: first_law_thermodynamics, kind: law, topic: laws_of_thermodynamics, status: planned}
   - {id: constant_pressure_work, kind: derived, topic: gases, status: planned}

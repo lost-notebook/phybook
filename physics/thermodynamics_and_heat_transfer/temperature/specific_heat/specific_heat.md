@@ -1,0 +1,55 @@
+---
+tags: [rule, experimental]
+---
+
+# Heat needed to change temperature
+
+<!-- BEGIN GENERATED: facts -->
+**Experimental formula**
+
+```text
+Q = m * c * dT
+```
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| `Q` | heat added | `J` |
+| `m` | mass | `kg` |
+| `c` | measured specific heat | `J/(kg*K)` |
+| `dT` | change in temperature | `K` |
+
+- **Conditions:** `m > 0`; `c > 0`
+- **Assumes:** no change of state, such as melting; c stays almost constant over this temperature range; c matches how the material is heated
+- **Doesn't apply to:** melting, freezing, boiling or condensing
+- **Lean:** Stated, not proved ([Formula.lean](Formula.lean))
+- **Units:** checked automatically
+- **Human review:** physics pending, Lean meaning pending
+<!-- END GENERATED: facts -->
+
+## What it means
+
+Specific heat tells you how much heat is needed to warm 1 kg of a material by 1 K. Water's is high, so it takes a lot of heat to warm up. A negative result means the material gives off heat.
+
+## Worked example
+
+Heating 0.25 kg of water by 60 K, with `c ≈ 4190 J/(kg·K)`, takes `0.25 × 4190 × 60 ≈ 63 000 J` (made-up mass and temperature change).
+
+## When it works
+
+Use it when the material doesn't melt, freeze, boil or condense. Gases need the right value for constant pressure or constant volume.
+
+## Common mistakes
+
+- Using it while ice melts or water boils.
+- Using a gas's constant-volume value for heating at constant pressure.
+
+<!-- BEGIN GENERATED: links -->
+## Connections
+
+- **Topic:** [Temperature](../temperature.md)
+- **Fields:** [Thermodynamics](../../../../fields/field_thermodynamics.md), [Heat Transfer](../../../../fields/field_heat_transfer.md)
+
+## Sources
+
+- <https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry>: Heat from mass, specific heat and temperature change
+<!-- END GENERATED: links -->
