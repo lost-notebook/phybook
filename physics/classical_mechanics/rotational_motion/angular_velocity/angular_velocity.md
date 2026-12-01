@@ -45,7 +45,7 @@ Use it for an object turning smoothly about a fixed axis. Let the angle keep inc
 
 - **Topic:** [Rotational motion](../rotational_motion.md)
 - **Fields:** [Rotational Dynamics](../../../../fields/field_rotational_dynamics.md), [Kinematics](../../../../fields/field_kinematics.md)
-- **Used to derive:** [Spin with constant angular acceleration](../constant_angular_acceleration/constant_angular_acceleration.md)
+- **Used to derive:** [Spin with constant angular acceleration](../constant_angular_acceleration/constant_angular_acceleration.md), [Speed of a point on a spinning object](../tangential_speed/tangential_speed.md)
 - **Related:** [Instantaneous velocity](../../motion/instantaneous_velocity/instantaneous_velocity.md), [Angular acceleration](../angular_acceleration/angular_acceleration.md), [Angular speed from turns per second](../spin_rate/spin_rate.md)
 
 ## Sources

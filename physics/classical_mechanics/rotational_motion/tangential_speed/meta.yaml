@@ -1,0 +1,28 @@
+id: tangential_speed
+title: Speed of a point on a spinning object
+kind: derived
+sector: classical_mechanics
+topic: rotational_motion
+also_in: []
+fields: [rotational_dynamics, kinematics]
+
+formula: "v = r * omega"
+unit_check: automatic
+symbols:
+  v: {meaning: velocity along the circle, unit: m/s}
+  r: {meaning: distance from the axis, unit: m}
+  omega: {meaning: angular velocity, unit: rad/s}
+constraints: [r > 0]
+assumes: [rigid object turning about a fixed axis, constant distance from the axis]
+does_not_apply_to: []
+
+derived_from: [angular_velocity, instantaneous_velocity]
+same_effect_as: []
+related: [spin_rate, centripetal_acceleration]
+
+lean_status: proved
+sources:
+  - {supports: Tangential speed as radius times angular speed, url: 'https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities'}
+review:
+  physics: pending
+  lean_meaning: pending
