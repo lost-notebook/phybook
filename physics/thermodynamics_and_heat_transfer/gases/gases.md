@@ -10,4 +10,5 @@ tags: [topic]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Ideal gas law](ideal_gas_law/ideal_gas_law.md) | `p * V = n * R * T` | Experimental formula | Stated, not proved |
+| [Work by a gas at constant pressure](constant_pressure_work/constant_pressure_work.md) | `W = p * dV` | Derived formula | Proved from its stated assumptions |
 <!-- END GENERATED: links -->

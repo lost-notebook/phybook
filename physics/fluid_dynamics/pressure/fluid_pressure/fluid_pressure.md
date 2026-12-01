@@ -46,7 +46,7 @@ Use the part of the force at right angles to the surface. If pressure varies, th
 
 - **Topic:** [Pressure](../pressure.md)
 - **Fields:** [Fluid Mechanics](../../../../fields/field_fluid_mechanics.md)
-- **Used to derive:** [Archimedes' principle](../../buoyancy/buoyant_force/buoyant_force.md), [Hydraulic press](../hydraulic_press/hydraulic_press.md), [Pressure with depth](../hydrostatic_pressure/hydrostatic_pressure.md)
+- **Used to derive:** [Archimedes' principle](../../buoyancy/buoyant_force/buoyant_force.md), [Hydraulic press](../hydraulic_press/hydraulic_press.md), [Pressure with depth](../hydrostatic_pressure/hydrostatic_pressure.md), [Work by a gas at constant pressure](../../../thermodynamics_and_heat_transfer/gases/constant_pressure_work/constant_pressure_work.md)
 
 ## Sources
 
