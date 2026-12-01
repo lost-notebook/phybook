@@ -1,0 +1,28 @@
+id: length_contraction
+title: Length contraction
+kind: derived
+sector: relativity
+topic: time_dilation_and_length_contraction
+also_in: []
+fields: [relativity]
+
+formula: "L = L_0 / gam"
+unit_check: automatic
+symbols:
+  L: {meaning: 'length along the motion, measured in the other frame', unit: m}
+  L_0: {meaning: length in the object's own frame (proper length), unit: m}
+  gam: {meaning: Lorentz factor, unit: '1'}
+constraints: [L_0 > 0, gam >= 1]
+assumes: [object moves at constant velocity, length is along the motion, both ends are measured at the same time in the other frame]
+does_not_apply_to: [lengths at right angles to the motion, strong gravity]
+
+derived_from: [time_dilation]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Length contraction, url: 'https://openstax.org/books/university-physics-volume-3/pages/5-4-length-contraction'}
+review:
+  physics: pending
+  lean_meaning: pending

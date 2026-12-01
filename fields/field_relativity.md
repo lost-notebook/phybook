@@ -13,6 +13,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Length contraction](../physics/relativity/time_dilation_and_length_contraction/length_contraction/length_contraction.md) | `L = L_0 / gam` | Derived formula | Proved from its stated assumptions |
 | [Lorentz factor](../physics/relativity/spacetime/lorentz_factor/lorentz_factor.md) | `gam = 1 / sqrt(1 - v**2 / c_0**2)` | Definition | Stated, not proved |
 | [Time dilation](../physics/relativity/time_dilation_and_length_contraction/time_dilation/time_dilation.md) | `dt = gam * dtau` | Derived formula | Proved from its stated assumptions |
 
