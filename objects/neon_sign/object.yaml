@@ -14,7 +14,32 @@ properties:
     meaning: distance between electrodes
     unit: m
 rules: []
-situations: []
+situations:
+- id: neon_sign_starting
+  title: Starting to glow
+  conditions:
+  - sealed low-pressure gas
+  - steady voltage
+  - simple, uniform electric field
+  effects:
+  - name: electric force on positive ions
+    direction: toward the negative electrode
+    calculate_with: electric_field
+  - name: electric force on electrons
+    direction: toward the positive electrode
+    calculate_with: electric_field
+  other_rules:
+  - paschen_law
+  - voltage
+  - uniform_field_voltage
+  - photon_energy
+  - debye_length
+  - plasma_parameter
+  - plasma_frequency
+  results: []
+  missing_rules:
+  - colours of light from each gas
+  - brightness and electrical power
 results: []
 missing_rules:
 - colours of light from each gas

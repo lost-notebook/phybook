@@ -48,6 +48,8 @@ Use it for each direction separately. The force on a negative charge points in t
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md)
 - **Used to derive:** [Hall voltage](../../../condensed_matter/semiconductors/hall_voltage/hall_voltage.md), [Electric field of a point charge](../point_charge_field/point_charge_field.md), [Voltage in a uniform electric field](../uniform_field_voltage/uniform_field_voltage.md), [Drift across electric and magnetic fields](../../../plasma_physics/charged_particle_motion/exb_drift_speed/exb_drift_speed.md)
 - **Related:** [Lorentz force](../../magnetism/lorentz_force/lorentz_force.md), [Electron plasma frequency](../../../plasma_physics/plasma_waves/plasma_frequency/plasma_frequency.md)
+- **Situations:** [Neon sign: Starting to glow](../../../../objects/neon_sign/situations/neon_sign_starting.md)
+- **Objects:** [Neon sign](../../../../objects/neon_sign/neon_sign.md)
 
 ## Sources
 

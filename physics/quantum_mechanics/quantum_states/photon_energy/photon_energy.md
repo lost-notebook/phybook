@@ -50,8 +50,8 @@ Use it for each photon. Brighter light of the same colour has more photons, not 
 - **Used to derive:** [Approximate LED wavelength](../../../optics/light_sources_and_detectors/led_wavelength/led_wavelength.md), [Photodiode response](../../../optics/light_sources_and_detectors/photodiode_response/photodiode_response.md)
 - **Used in results:** [Solar cell: longest useful wavelength](../../../../objects/solar_cell/results/solar_cell_longest_wavelength/solar_cell_longest_wavelength.md)
 - **Related:** [Compton scattering](../../../nuclear_physics/radiation_and_matter/compton_shift/compton_shift.md)
-- **Situations:** [Silicon solar cell: In sunlight](../../../../objects/solar_cell/situations/solar_cell_in_sunlight.md)
-- **Objects:** [Silicon solar cell](../../../../objects/solar_cell/solar_cell.md)
+- **Situations:** [Neon sign: Starting to glow](../../../../objects/neon_sign/situations/neon_sign_starting.md), [Silicon solar cell: In sunlight](../../../../objects/solar_cell/situations/solar_cell_in_sunlight.md)
+- **Objects:** [Neon sign](../../../../objects/neon_sign/neon_sign.md), [Silicon solar cell](../../../../objects/solar_cell/solar_cell.md)
 
 ## Sources
 

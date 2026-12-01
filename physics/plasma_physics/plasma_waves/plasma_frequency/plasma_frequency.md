@@ -51,6 +51,8 @@ Divide by `2π` to get hertz. Hot electrons and magnetic fields can change plasm
 - **Fields:** [Plasma Physics](../../../../fields/field_plasma_physics.md)
 - **Builds on:** [Newton's second law](../../../classical_mechanics/dynamics/newton_second_law/newton_second_law.md), [Simple harmonic motion](../../../classical_mechanics/oscillations/simple_harmonic_motion/simple_harmonic_motion.md)
 - **Related:** [Electron Debye length](../../plasma_properties/debye_length/debye_length.md), [Electric field](../../../electromagnetism/electrostatics/electric_field/electric_field.md)
+- **Situations:** [Neon sign: Starting to glow](../../../../objects/neon_sign/situations/neon_sign_starting.md)
+- **Objects:** [Neon sign](../../../../objects/neon_sign/neon_sign.md)
 
 ## Sources
 

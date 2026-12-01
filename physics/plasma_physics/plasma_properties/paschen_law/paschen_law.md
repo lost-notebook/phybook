@@ -51,6 +51,8 @@ Use matching measured constants. Sharp points, dirty surfaces, changing voltage 
 
 - **Topic:** [Plasma properties](../plasma_properties.md)
 - **Fields:** [Plasma Physics](../../../../fields/field_plasma_physics.md), [Electromagnetism](../../../../fields/field_electromagnetism.md)
+- **Situations:** [Neon sign: Starting to glow](../../../../objects/neon_sign/situations/neon_sign_starting.md)
+- **Objects:** [Neon sign](../../../../objects/neon_sign/neon_sign.md)
 
 ## Sources
 

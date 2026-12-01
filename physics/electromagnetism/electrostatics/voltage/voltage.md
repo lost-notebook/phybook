@@ -49,6 +49,8 @@ Use it when the work doesn't depend on the path. Changing magnetic fields can ma
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md), [Electronics](../../../../fields/field_electronics.md)
 - **Used to derive:** [Voltage in a uniform electric field](../uniform_field_voltage/uniform_field_voltage.md)
 - **Related:** [Work](../../../classical_mechanics/energy/work/work.md), [Kirchhoff's voltage law](../../circuits/kirchhoff_voltage_law/kirchhoff_voltage_law.md)
+- **Situations:** [Neon sign: Starting to glow](../../../../objects/neon_sign/situations/neon_sign_starting.md)
+- **Objects:** [Neon sign](../../../../objects/neon_sign/neon_sign.md)
 
 ## Sources
 
