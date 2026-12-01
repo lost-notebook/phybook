@@ -22,4 +22,6 @@ tags: [situation]
 
 Plucking sets off a mix of harmonics at once. Where you pluck changes **how strong each one is**, not the string's ideal frequencies. Pressing the string against a fret makes it shorter and raises its pitch. Tightening it makes waves travel faster, which also raises the pitch.
 
+The wave equation proof needs a smooth shape. A perfectly sharp pluck has a **corner**, so the proof doesn't cover it.
+
 Real vibrations fade as energy becomes sound and heat.

@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Explain the smooth shape limit for a guitar string
+
+- **Changed:** `guitar_string_plucked`
+- **What:** Says the wave equation proof doesn't cover a perfectly sharp pluck.
+- **Why:** A sharp corner isn't smooth enough for the proof.
+
 ## 2026-12-01: Cover waves in both directions in the wave equation
 
 - **Changed:** `wave_equation`
