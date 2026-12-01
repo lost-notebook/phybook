@@ -27,5 +27,5 @@ tags: [field]
 
 ## Objects
 
-No objects yet.
+- [Paper clip](../objects/paper_clip/paper_clip.md)
 <!-- END GENERATED: links -->

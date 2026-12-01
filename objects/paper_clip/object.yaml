@@ -1,0 +1,18 @@
+id: paper_clip
+title: Paper clip
+fields:
+- materials_physics
+- mechanics_of_materials
+directions: Stretching is positive and squashing is negative.
+parts: []
+properties:
+  d_w:
+    meaning: wire diameter
+    unit: m
+  R_b:
+    meaning: radius of the bend, measured to the centre of the wire
+    unit: m
+rules: []
+situations: []
+results: []
+missing_rules: []
