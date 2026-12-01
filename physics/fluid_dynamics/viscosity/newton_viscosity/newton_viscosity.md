@@ -48,7 +48,7 @@ Use it for water, air and many oils when the flow is smooth. Paint, blood and ke
 
 - **Topic:** [Viscosity](../viscosity.md)
 - **Fields:** [Fluid Mechanics](../../../../fields/field_fluid_mechanics.md), [Tribology](../../../../fields/field_tribology.md)
-- **Related:** [Reynolds number for a pipe](../../turbulence/reynolds_number/reynolds_number.md)
+- **Related:** [Reynolds number for a pipe](../../turbulence/reynolds_number/reynolds_number.md), [Poiseuille's law](../poiseuille_flow/poiseuille_flow.md)
 
 ## Sources
 

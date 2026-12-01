@@ -21,6 +21,7 @@ tags: [field]
 | [Mass flow rate](../physics/fluid_dynamics/fluid_flow/mass_flow_rate/mass_flow_rate.md) | `m_dot = rho * A * v` | Definition | Stated, not proved |
 | [Newton's law of viscosity](../physics/fluid_dynamics/viscosity/newton_viscosity/newton_viscosity.md) | `tau = mu * v / L` | Experimental formula | Stated, not proved |
 | [Pascal's principle](../physics/fluid_dynamics/pressure/pascals_principle/pascals_principle.md) | `dp_1 = dp_2` | Law | Stated, not proved |
+| [Poiseuille's law](../physics/fluid_dynamics/viscosity/poiseuille_flow/poiseuille_flow.md) | `Q = pi * dp * R**4 / (8 * mu * L)` | Derived formula | Proved from its stated assumptions |
 | [Pressure](../physics/fluid_dynamics/pressure/fluid_pressure/fluid_pressure.md) | `p = F / A` | Definition | Stated, not proved |
 | [Pressure with depth](../physics/fluid_dynamics/pressure/hydrostatic_pressure/hydrostatic_pressure.md) | `p = p_0 + rho * g * h` | Derived formula | Proved from its stated assumptions |
 | [Reynolds number for a pipe](../physics/fluid_dynamics/turbulence/reynolds_number/reynolds_number.md) | `Re = rho * v * D / mu` | Definition | Stated, not proved |

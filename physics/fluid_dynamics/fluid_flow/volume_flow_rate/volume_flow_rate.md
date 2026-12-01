@@ -46,7 +46,7 @@ Use the average speed **straight through** the area. The speed is usually higher
 
 - **Topic:** [Fluid flow](../fluid_flow.md)
 - **Fields:** [Fluid Mechanics](../../../../fields/field_fluid_mechanics.md)
-- **Related:** [Mass flow rate](../mass_flow_rate/mass_flow_rate.md)
+- **Related:** [Mass flow rate](../mass_flow_rate/mass_flow_rate.md), [Poiseuille's law](../../viscosity/poiseuille_flow/poiseuille_flow.md)
 
 ## Sources
 

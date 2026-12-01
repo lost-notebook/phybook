@@ -1,0 +1,31 @@
+id: poiseuille_flow
+title: Poiseuille's law
+kind: derived
+sector: fluid_dynamics
+topic: viscosity
+also_in: []
+fields: [fluid_mechanics, biomechanics]
+
+formula: "Q = pi * dp * R**4 / (8 * mu * L)"
+unit_check: automatic
+symbols:
+  Q: {meaning: volume flow rate, unit: m^3/s}
+  dp: {meaning: pressure lost along the pipe, unit: Pa}
+  R: {meaning: inside radius of the pipe, unit: m}
+  mu: {meaning: dynamic viscosity, unit: Pa*s}
+  L: {meaning: pipe length, unit: m}
+constraints: [R > 0, mu > 0, L > 0]
+assumes: ['steady, smooth flow', 'long, straight, round, level pipe', constant density and viscosity, flow isn't affected by the ends of the pipe, fluid doesn't slip at the wall]
+does_not_apply_to: [turbulent flow, short pipes, fluids whose viscosity depends on how fast they're sheared]
+
+derived_from: []
+same_effect_as: []
+related: [newton_viscosity, reynolds_number, volume_flow_rate]
+
+lean_status: proved
+sources:
+  - {supports: Poiseuille's law and its conditions, url: 'https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence'}
+  - {supports: 'Viscous flow in pipes, and the friction factor for smooth flow', url: 'https://web.mit.edu/snively/www/2_006%20Coursenotes.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
