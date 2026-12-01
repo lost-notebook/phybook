@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add loudspeaker: level change with distance result
+
+- **Changed:** `loudspeaker_level_change`
+- **What:** Added this object result, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Wave Physics, Acoustics and Optics.
+
 ## 2026-12-01: Add situation: Loudspeaker, playing in an open space
 
 - **Changed:** `loudspeaker_open_space`

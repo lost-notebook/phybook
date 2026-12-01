@@ -28,8 +28,10 @@ situations:
   - absorption_area
   - sabine_reverberation
   - acoustic_impedance
-  results: []
+  results:
+  - loudspeaker_level_change
   missing_rules:
   - sound level in a room with reflections
-results: []
+results:
+- loudspeaker_level_change
 missing_rules: []
