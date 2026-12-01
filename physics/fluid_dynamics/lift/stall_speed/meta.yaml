@@ -1,0 +1,30 @@
+id: stall_speed
+title: Stall speed in level flight
+kind: derived
+sector: fluid_dynamics
+topic: lift
+also_in: []
+fields: [aerodynamics]
+
+formula: "v_s = sqrt(2 * W / (rho * S * C_Lmax))"
+unit_check: automatic
+symbols:
+  v_s: {meaning: stall speed, unit: m/s}
+  W: {meaning: size of the weight, unit: N}
+  rho: {meaning: air density, unit: kg/m^3}
+  S: {meaning: wing reference area, unit: m^2}
+  C_Lmax: {meaning: largest measured lift coefficient, unit: '1'}
+constraints: [W > 0, rho > 0, S > 0, C_Lmax > 0]
+assumes: ['steady, level flight', lift balances all the weight, C_Lmax was measured in matching conditions]
+does_not_apply_to: [turns or pulling up, setting safe flying speeds]
+
+derived_from: [lift_force, newton_second_law]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: 'Page 77: the lowest flying speed, from air density, the largest lift coefficient and wing loading', url: 'https://www.nasa.gov/wp-content/uploads/2014/10/563411main_ftnl_student_manual.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -28,6 +28,7 @@ tags: [field]
 | [Reynolds number for a pipe](../physics/fluid_dynamics/turbulence/reynolds_number/reynolds_number.md) | `Re = rho * v * D / mu` | Definition | Stated, not proved |
 | [Rotor airflow on the body](../physics/fluid_dynamics/drag/airflow_on_body/airflow_on_body.md) | `F_b = C_b * rho * A_s * v_b**2 / 2` | Experimental formula | Stated, not proved |
 | [Rotor ground effect (Cheeseman–Bennett)](../physics/fluid_dynamics/propellers/ground_effect/ground_effect.md) | `T_g = T / (1 - (R / (4 * z))**2)` | Experimental formula | Stated, not proved |
+| [Stall speed in level flight](../physics/fluid_dynamics/lift/stall_speed/stall_speed.md) | `v_s = sqrt(2 * W / (rho * S * C_Lmax))` | Derived formula | Proved from its stated assumptions |
 | [Steady glide](../physics/fluid_dynamics/lift/glide_ratio/glide_ratio.md) | `d / h = L / F_d` | Derived formula | Proved from its stated assumptions |
 | [Terminal speed](../physics/fluid_dynamics/drag/terminal_speed/terminal_speed.md) | `v_t = sqrt(2 * W / (C_d * rho * A_b))` | Derived formula | Proved from its stated assumptions |
 

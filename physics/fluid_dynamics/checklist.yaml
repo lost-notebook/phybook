@@ -34,6 +34,6 @@ rules:
   - {id: lift_to_drag_ratio, kind: definition, topic: lift, status: done}
   - {id: glide_ratio, kind: derived, topic: lift, status: done}
   - {id: terminal_speed, kind: derived, topic: drag, status: done}
-  - {id: stall_speed, kind: derived, topic: lift, status: planned}
+  - {id: stall_speed, kind: derived, topic: lift, status: done}
   - {id: induced_drag, kind: experimental, topic: drag, status: planned}
   - {id: mach_number, kind: definition, topic: compressible_flow, status: planned}
