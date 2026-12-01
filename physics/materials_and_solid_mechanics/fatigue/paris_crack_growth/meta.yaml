@@ -1,0 +1,29 @@
+id: paris_crack_growth
+title: Paris's law for crack growth
+kind: experimental
+sector: materials_and_solid_mechanics
+topic: fatigue
+also_in: []
+fields: [materials_physics, mechanics_of_materials]
+
+formula: "da_dN = C_p * dK**m_p"
+unit_check: manual
+symbols:
+  da_dN: {meaning: crack growth per cycle, unit: m}
+  C_p: {meaning: measured constant; its units depend on m_p, unit: varies}
+  dK: {meaning: change in stress intensity during each cycle, unit: Pa*m^0.5}
+  m_p: {meaning: measured exponent, unit: '1'}
+constraints: [C_p > 0, dK > 0, m_p > 0]
+assumes: [steady crack growth, 'material, load ratio and surroundings match the tests']
+does_not_apply_to: [very small cracks, growth just before failure, safety decisions]
+
+derived_from: []
+same_effect_as: []
+related: [griffith_fracture, basquin_fatigue]
+
+lean_status: stated
+sources:
+  - {supports: Fatigue crack growth, url: 'https://ocw.mit.edu/courses/16-01-unified-engineering-i-ii-iii-iv-fall-2005-spring-2006/f46ab73b31f6a4622ba62ab4e5366e95_gm19_20notes2.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

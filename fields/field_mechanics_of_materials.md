@@ -28,6 +28,7 @@ tags: [field]
 | [Hooke's law for shear](../physics/materials_and_solid_mechanics/elasticity/shear_modulus/shear_modulus.md) | `tau = G * gam` | Experimental formula | Stated, not proved |
 | [Normal strain](../physics/materials_and_solid_mechanics/strain/normal_strain/normal_strain.md) | `eps = dL / L_0` | Definition | Stated, not proved |
 | [Normal stress](../physics/materials_and_solid_mechanics/stress/normal_stress/normal_stress.md) | `sigma = F / A` | Definition | Stated, not proved |
+| [Paris's law for crack growth](../physics/materials_and_solid_mechanics/fatigue/paris_crack_growth/paris_crack_growth.md) | `da_dN = C_p * dK**m_p` | Experimental formula | Stated, not proved |
 | [Poisson's ratio](../physics/materials_and_solid_mechanics/elasticity/poisson_ratio/poisson_ratio.md) | `nu = -eps_t / eps_l` | Definition | Stated, not proved |
 | [Sag of a beam with a central load](../physics/materials_and_solid_mechanics/bending/beam_sag_point_load/beam_sag_point_load.md) | `d = F * L**3 / (48 * E * I)` | Derived formula | Proved from its stated assumptions |
 | [Sag of a beam with an even load](../physics/materials_and_solid_mechanics/bending/beam_sag_uniform_load/beam_sag_uniform_load.md) | `d = 5 * w * L**4 / (384 * E * I)` | Derived formula | Proved from its stated assumptions |

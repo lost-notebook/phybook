@@ -48,6 +48,7 @@ Fatigue life varies a lot, even between similar parts. Scratches, corrosion and 
 
 - **Topic:** [Fatigue](../fatigue.md)
 - **Fields:** [Materials Physics](../../../../fields/field_materials_physics.md), [Mechanics of Materials](../../../../fields/field_mechanics_of_materials.md)
+- **Related:** [Paris's law for crack growth](../paris_crack_growth/paris_crack_growth.md)
 
 ## Sources
 

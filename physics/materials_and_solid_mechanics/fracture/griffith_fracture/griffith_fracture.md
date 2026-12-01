@@ -50,6 +50,7 @@ Use it for very brittle materials, such as glass. In most metals, bending near t
 
 - **Topic:** [Fracture](../fracture.md)
 - **Fields:** [Materials Physics](../../../../fields/field_materials_physics.md), [Mechanics of Materials](../../../../fields/field_mechanics_of_materials.md)
+- **Related:** [Paris's law for crack growth](../../fatigue/paris_crack_growth/paris_crack_growth.md)
 
 ## Sources
 
