@@ -50,7 +50,7 @@ Use it for point charges at rest, or for charged spheres that don't overlap if t
 - **Topic:** [Electrostatics](../electrostatics.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md)
 - **Used to derive:** [Hydrogen energy levels (Bohr model)](../../../atomic_and_molecular_physics/hydrogen_atom/bohr_hydrogen_energy/bohr_hydrogen_energy.md), [Electric field of a point charge](../point_charge_field/point_charge_field.md)
-- **Related:** [Newton's law of gravitation](../../../classical_mechanics/gravity/universal_gravitation/universal_gravitation.md), [Attraction energy of two ions](../../../atomic_and_molecular_physics/molecular_bonds/ionic_attraction/ionic_attraction.md)
+- **Related:** [Newton's law of gravitation](../../../classical_mechanics/gravity/universal_gravitation/universal_gravitation.md), [Attraction energy of two ions](../../../atomic_and_molecular_physics/molecular_bonds/ionic_attraction/ionic_attraction.md), [Electric barrier to nuclear fusion](../../../nuclear_physics/fusion/fusion_coulomb_barrier/fusion_coulomb_barrier.md)
 
 ## Sources
 

@@ -20,6 +20,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Approximate nuclear radius](../physics/nuclear_physics/nuclear_structure/nuclear_radius/nuclear_radius.md) | `r_n = r_0 * A_n**(1/3)` | Experimental formula | Stated, not proved |
+| [Electric barrier to nuclear fusion](../physics/nuclear_physics/fusion/fusion_coulomb_barrier/fusion_coulomb_barrier.md) | `U = k * Z_1 * Z_2 * e**2 / r` | Law | Stated, not proved |
 | [Energy released in a nuclear reaction](../physics/nuclear_physics/nuclear_reactions/nuclear_reaction_energy/nuclear_reaction_energy.md) | `Q = (m_i - m_f) * c_0**2` | Derived formula | Proved from its stated assumptions |
 | [Fission energy from binding energies](../physics/nuclear_physics/fission/fission_energy/fission_energy.md) | `Q = B_f - B_i` | Derived formula | Proved from its stated assumptions |
 | [Nuclear binding energy](../physics/nuclear_physics/binding_energy/nuclear_binding_energy/nuclear_binding_energy.md) | `E_b = (Z * m_p + N_n * m_n - m_nuc) * c_0**2` | Derived formula | Proved from its stated assumptions |

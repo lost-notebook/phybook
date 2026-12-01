@@ -9,6 +9,12 @@ tags: [field]
 
 ## Rules
 
+### [Nuclear physics](../physics/nuclear_physics/nuclear_physics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Electric barrier to nuclear fusion](../physics/nuclear_physics/fusion/fusion_coulomb_barrier/fusion_coulomb_barrier.md) | `U = k * Z_1 * Z_2 * e**2 / r` | Law | Stated, not proved |
+
 ### [Plasma physics](../physics/plasma_physics/plasma_physics.md)
 
 | Rule | Formula | Kind | Lean |

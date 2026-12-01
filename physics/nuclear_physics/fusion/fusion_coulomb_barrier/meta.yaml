@@ -1,0 +1,32 @@
+id: fusion_coulomb_barrier
+title: Electric barrier to nuclear fusion
+kind: law
+sector: nuclear_physics
+topic: fusion
+also_in: []
+fields: [nuclear_physics, plasma_physics, astrophysics_and_cosmology]
+
+formula: "U = k * Z_1 * Z_2 * e**2 / r"
+unit_check: automatic
+symbols:
+  U: {meaning: electric potential energy, unit: J}
+  k: {meaning: Coulomb constant, unit: N*m^2/C^2}
+  Z_1: {meaning: protons in nucleus 1, unit: '1'}
+  Z_2: {meaning: protons in nucleus 2, unit: '1'}
+  e: {meaning: size of an electron's charge, unit: C}
+  r: {meaning: distance between their centres, unit: m}
+constraints: [k > 0, Z_1 > 0, Z_2 > 0, e > 0, r > 0]
+assumes: [bare nuclei act like points or charged spheres that don't overlap, no shielding by electrons, outside the strong force's short range]
+does_not_apply_to: [fusion rates, distances where the strong force matters]
+
+derived_from: []
+same_effect_as: []
+related: [coulombs_law, nuclear_reaction_energy]
+
+lean_status: stated
+sources:
+  - {supports: The Coulomb barrier and quantum tunnelling in fusion, url: 'https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/64c30ac67eed358ce881c26506539bdd_MIT8_701f20_lec9.8.pdf'}
+  - {supports: Electric potential energy of charges, url: 'https://openstax.org/books/university-physics-volume-2/pages/7-1-electric-potential-energy'}
+review:
+  physics: pending
+  lean_meaning: pending

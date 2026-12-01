@@ -29,6 +29,12 @@ tags: [field]
 | [Gravitational time dilation](../physics/relativity/relativistic_gravity/gravitational_time_dilation/gravitational_time_dilation.md) | `dtau = dt * sqrt(1 - R_s / r)` | Derived formula | Proved from its stated assumptions |
 | [Schwarzschild radius](../physics/relativity/black_holes/schwarzschild_radius/schwarzschild_radius.md) | `R_s = 2 * G * M / c_0**2` | Definition | Stated, not proved |
 
+### [Nuclear physics](../physics/nuclear_physics/nuclear_physics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Electric barrier to nuclear fusion](../physics/nuclear_physics/fusion/fusion_coulomb_barrier/fusion_coulomb_barrier.md) | `U = k * Z_1 * Z_2 * e**2 / r` | Law | Stated, not proved |
+
 ### [Astrophysics and cosmology](../physics/astrophysics_and_cosmology/astrophysics_and_cosmology.md)
 
 | Rule | Formula | Kind | Lean |
