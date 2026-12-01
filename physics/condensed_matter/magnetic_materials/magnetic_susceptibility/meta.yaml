@@ -1,0 +1,28 @@
+id: magnetic_susceptibility
+title: Magnetic field in a simple material
+kind: experimental
+sector: condensed_matter
+topic: magnetic_materials
+also_in: []
+fields: [solid_state_physics, electromagnetism]
+
+formula: "B = (1 + chi) * B_0"
+unit_check: automatic
+symbols:
+  B: {meaning: magnetic field inside the material, unit: T}
+  chi: {meaning: measured magnetic susceptibility, unit: '1'}
+  B_0: {meaning: field the same currents would make without the material, unit: T}
+constraints: [chi > -1]
+assumes: [linear material with the same properties in every direction, 'material completely fills a long, straight coil', constant temperature]
+does_not_apply_to: [iron and other materials with strong magnetic memory, shapes that create significant extra fields]
+
+derived_from: []
+same_effect_as: []
+related: [wire_magnetic_field]
+
+lean_status: stated
+sources:
+  - {supports: Magnetic susceptibility and magnetic materials, url: 'https://openstax.org/books/university-physics-volume-2/pages/12-7-magnetism-in-matter'}
+review:
+  physics: pending
+  lean_meaning: pending

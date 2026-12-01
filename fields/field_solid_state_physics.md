@@ -46,6 +46,7 @@ tags: [field]
 | [Electrons and holes in a semiconductor](../physics/condensed_matter/semiconductors/mass_action/mass_action.md) | `n * p = N_c * N_v * exp(-E_g / (k_B * T))` | Derived formula | Proved from its stated assumptions |
 | [Fermi energy of free electrons](../physics/condensed_matter/electron_bands/fermi_energy/fermi_energy.md) | `E_F = hbar**2 * (3 * pi**2 * n)**(2/3) / (2 * m_e)` | Derived formula | Proved from its stated assumptions |
 | [Hall voltage](../physics/condensed_matter/semiconductors/hall_voltage/hall_voltage.md) | `V_H = i * B / (n * q * t)` | Derived formula | Proved from its stated assumptions |
+| [Magnetic field in a simple material](../physics/condensed_matter/magnetic_materials/magnetic_susceptibility/magnetic_susceptibility.md) | `B = (1 + chi) * B_0` | Experimental formula | Stated, not proved |
 | [Vibrations in a line of atoms](../physics/condensed_matter/lattice_vibrations/lattice_wave_frequency/lattice_wave_frequency.md) | `omega = 2 * sqrt(K / m) * abs(sin(k * a / 2))` | Derived formula | Proved from its stated assumptions |
 
 ## Objects

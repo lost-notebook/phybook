@@ -69,6 +69,7 @@ tags: [field]
 |---|---|---|---|
 | [Drude conductivity](../physics/condensed_matter/electron_bands/drude_conductivity/drude_conductivity.md) | `sigma = n * e**2 * tau / m_e` | Derived formula | Proved from its stated assumptions |
 | [Hall voltage](../physics/condensed_matter/semiconductors/hall_voltage/hall_voltage.md) | `V_H = i * B / (n * q * t)` | Derived formula | Proved from its stated assumptions |
+| [Magnetic field in a simple material](../physics/condensed_matter/magnetic_materials/magnetic_susceptibility/magnetic_susceptibility.md) | `B = (1 + chi) * B_0` | Experimental formula | Stated, not proved |
 
 ### [Plasma physics](../physics/plasma_physics/plasma_physics.md)
 

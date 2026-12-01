@@ -11,5 +11,5 @@ rules:
   - {id: hall_voltage, kind: derived, topic: semiconductors, status: done}
   - {id: built_in_voltage, kind: derived, topic: semiconductors, status: done}
   - {id: lattice_wave_frequency, kind: derived, topic: lattice_vibrations, status: done}
-  - {id: magnetic_susceptibility, kind: experimental, topic: magnetic_materials, status: planned}
+  - {id: magnetic_susceptibility, kind: experimental, topic: magnetic_materials, status: done}
   - {id: superconductor_critical_field, kind: experimental, topic: superconductivity, status: planned}
