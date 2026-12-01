@@ -5,7 +5,7 @@ tags: [sector]
 # Waves and acoustics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 12 of 20 rules done. **Reviewed by a person:** 0 of 12.
+**Core checklist:** 13 of 20 rules done. **Reviewed by a person:** 0 of 13.
 
 ## Topics
 
@@ -14,12 +14,11 @@ tags: [sector]
 - [Interference](wave_interference/wave_interference.md): 3 rules
 - [Standing waves](standing_waves/standing_waves.md): 1 rule
 - Resonance: no rules yet
-- [Sound](sound/sound.md): 2 rules
+- [Sound](sound/sound.md): 3 rules
 - Doppler effect: no rules yet
 
 ## Not done yet
 
-- `spherical_spreading` (planned)
 - `sound_level` (planned)
 - `open_pipe_frequency` (planned)
 - `closed_pipe_frequency` (planned)

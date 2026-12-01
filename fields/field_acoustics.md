@@ -17,6 +17,7 @@ tags: [field]
 | [Beats](../physics/waves_and_acoustics/wave_interference/beat_frequency/beat_frequency.md) | `f_b = abs(f_1 - f_2)` | Derived formula | Proved from its stated assumptions |
 | [Interference of two equal waves](../physics/waves_and_acoustics/wave_interference/two_wave_interference/two_wave_interference.md) | `A_r = 2 * A * cos(phi / 2)` | Derived formula | Proved from its stated assumptions |
 | [Sound intensity](../physics/waves_and_acoustics/sound/sound_intensity/sound_intensity.md) | `I = P / A` | Definition | Stated, not proved |
+| [Sound spreading with distance](../physics/waves_and_acoustics/sound/spherical_spreading/spherical_spreading.md) | `I = P / (4 * pi * r**2)` | Derived formula | Proved from its stated assumptions |
 | [Speed of sound in a gas](../physics/waves_and_acoustics/sound/gas_sound_speed/gas_sound_speed.md) | `c = sqrt(gamma * R * T / M)` | Derived formula | Proved from its stated assumptions |
 | [Standing waves on a string](../physics/waves_and_acoustics/standing_waves/string_standing_wave/string_standing_wave.md) | `f_n = n * v / (2 * L)` | Derived formula | Proved from its stated assumptions |
 | [Wave speed on a string](../physics/waves_and_acoustics/wave_motion/string_wave_speed/string_wave_speed.md) | `v = sqrt(F_T / mu)` | Derived formula | Proved from its stated assumptions |

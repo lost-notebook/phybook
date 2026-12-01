@@ -45,6 +45,7 @@ Use the area at right angles to the sound's direction.
 
 - **Topic:** [Sound](../sound.md)
 - **Fields:** [Acoustics](../../../../fields/field_acoustics.md)
+- **Used to derive:** [Sound spreading with distance](../spherical_spreading/spherical_spreading.md)
 
 ## Sources
 

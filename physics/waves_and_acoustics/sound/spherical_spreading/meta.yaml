@@ -1,0 +1,28 @@
+id: spherical_spreading
+title: Sound spreading with distance
+kind: derived
+sector: waves_and_acoustics
+topic: sound
+also_in: []
+fields: [acoustics, radiation_physics]
+
+formula: "I = P / (4 * pi * r**2)"
+unit_check: automatic
+symbols:
+  I: {meaning: intensity, unit: W/m^2}
+  P: {meaning: total power sent out, unit: W}
+  r: {meaning: distance from the source, unit: m}
+constraints: [P >= 0, r > 0]
+assumes: [small source that sends power equally in all directions, nothing is absorbed or reflected]
+does_not_apply_to: ['echoing rooms, if reflections matter', close to large sources]
+
+derived_from: [sound_intensity]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Intensity around a source that spreads equally in all directions, url: 'https://openstax.org/books/university-physics-volume-1/pages/17-3-sound-intensity'}
+review:
+  physics: pending
+  lean_meaning: pending
