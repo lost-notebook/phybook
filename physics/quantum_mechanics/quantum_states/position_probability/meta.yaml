@@ -1,0 +1,29 @@
+id: position_probability
+title: Probability of finding a particle
+kind: definition
+sector: quantum_mechanics
+topic: quantum_states
+also_in: []
+fields: [quantum_mechanics]
+
+formula: "P = integral of abs(psi)**2 from x_1 to x_2"
+unit_check: manual
+symbols:
+  P: {meaning: probability of finding the particle in the interval, unit: '1'}
+  psi: {meaning: 'one-dimensional wave function, whose squared size has total area 1', unit: 1/m^0.5}
+  x_1: {meaning: start of the interval, unit: m}
+  x_2: {meaning: end of the interval, unit: m}
+constraints: [x_1 <= x_2]
+assumes: [one particle moving in one direction, total probability is 1]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Wave functions and probability, url: 'https://openstax.org/books/university-physics-volume-3/pages/7-1-wave-functions'}
+review:
+  physics: pending
+  lean_meaning: pending
