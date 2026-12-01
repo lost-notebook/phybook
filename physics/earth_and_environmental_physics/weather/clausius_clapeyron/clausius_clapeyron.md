@@ -51,7 +51,7 @@ Use it over a small temperature range. Latent heat changes with temperature. It 
 - **Topic:** [Weather](../weather.md)
 - **Also in:** [Thermodynamics and heat transfer](../../../thermodynamics_and_heat_transfer/thermodynamics_and_heat_transfer.md)
 - **Fields:** [Atmospheric Physics](../../../../fields/field_atmospheric_physics.md), [Thermodynamics](../../../../fields/field_thermodynamics.md)
-- **Related:** [Relative humidity](../relative_humidity/relative_humidity.md), [Latent heat](../../../thermodynamics_and_heat_transfer/phase_changes/latent_heat/latent_heat.md), [Pressure and temperature at a phase change](../../../statistical_mechanics/phase_transitions/phase_boundary_slope/phase_boundary_slope.md)
+- **Related:** [Relative humidity](../relative_humidity/relative_humidity.md), [Latent heat](../../../thermodynamics_and_heat_transfer/phase_changes/latent_heat/latent_heat.md), [Cooling rate of rising saturated air](../../atmosphere/moist_lapse_rate/moist_lapse_rate.md), [Pressure and temperature at a phase change](../../../statistical_mechanics/phase_transitions/phase_boundary_slope/phase_boundary_slope.md)
 - **Situations:** [Rain cloud: Forming in rising air](../../../../objects/rain_cloud/situations/rain_cloud_forming.md)
 - **Objects:** [Rain cloud](../../../../objects/rain_cloud/rain_cloud.md)
 

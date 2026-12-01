@@ -21,6 +21,7 @@ tags: [field]
 |---|---|---|---|
 | [Air pressure with height (constant temperature)](../physics/earth_and_environmental_physics/atmosphere/barometric_formula/barometric_formula.md) | `p = p_0 * exp(-M * g * h / (R * T))` | Derived formula | Proved from its stated assumptions |
 | [Cooling of rising dry air](../physics/earth_and_environmental_physics/atmosphere/dry_lapse_rate/dry_lapse_rate.md) | `Gam = g / c_p` | Derived formula | Proved from its stated assumptions |
+| [Cooling rate of rising saturated air](../physics/earth_and_environmental_physics/atmosphere/moist_lapse_rate/moist_lapse_rate.md) | `Gam_m = (g / c_p) * (1 + L * q_s / (R_d * T)) / (1 + gam)` | Derived formula | Proved from its stated assumptions |
 | [Coriolis acceleration](../physics/earth_and_environmental_physics/weather/coriolis_parameter/coriolis_parameter.md) | `f_c = 2 * Omega * sin(phi); a_c = f_c * v` | Law | Stated, not proved |
 | [Geostrophic wind](../physics/earth_and_environmental_physics/weather/geostrophic_wind/geostrophic_wind.md) | `v_g = G_p / (rho * abs(f_c))` | Derived formula | Proved from its stated assumptions |
 | [Potential temperature](../physics/earth_and_environmental_physics/atmosphere/potential_temperature/potential_temperature.md) | `theta = T * (p_0 / p)**kap` | Definition | Stated, not proved |

@@ -49,6 +49,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Cooling of rising dry air](../physics/earth_and_environmental_physics/atmosphere/dry_lapse_rate/dry_lapse_rate.md) | `Gam = g / c_p` | Derived formula | Proved from its stated assumptions |
+| [Cooling rate of rising saturated air](../physics/earth_and_environmental_physics/atmosphere/moist_lapse_rate/moist_lapse_rate.md) | `Gam_m = (g / c_p) * (1 + L * q_s / (R_d * T)) / (1 + gam)` | Derived formula | Proved from its stated assumptions |
 | [Vapour pressure and temperature (Clausius–Clapeyron)](../physics/earth_and_environmental_physics/weather/clausius_clapeyron/clausius_clapeyron.md) | `e_2 = e_1 * exp((L_m / R) * (1 / T_1 - 1 / T_2))` | Derived formula | Proved from its stated assumptions |
 
 ## Objects

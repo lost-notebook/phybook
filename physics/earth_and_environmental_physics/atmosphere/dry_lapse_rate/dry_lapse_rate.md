@@ -48,7 +48,7 @@ Use it while the air stays unsaturated. In a cloud, condensing water releases he
 - **Topic:** [Atmosphere](../atmosphere.md)
 - **Fields:** [Atmospheric Physics](../../../../fields/field_atmospheric_physics.md), [Thermodynamics](../../../../fields/field_thermodynamics.md)
 - **Used in results:** [Rain cloud: height of the cloud base](../../../../objects/rain_cloud/results/rain_cloud_base_height/rain_cloud_base_height.md)
-- **Related:** [Ideal gas with no heat transfer](../../../thermodynamics_and_heat_transfer/gases/adiabatic_process/adiabatic_process.md), [First law of thermodynamics](../../../thermodynamics_and_heat_transfer/laws_of_thermodynamics/first_law_thermodynamics/first_law_thermodynamics.md), [Air pressure with height (constant temperature)](../barometric_formula/barometric_formula.md), [Potential temperature](../potential_temperature/potential_temperature.md)
+- **Related:** [Ideal gas with no heat transfer](../../../thermodynamics_and_heat_transfer/gases/adiabatic_process/adiabatic_process.md), [First law of thermodynamics](../../../thermodynamics_and_heat_transfer/laws_of_thermodynamics/first_law_thermodynamics/first_law_thermodynamics.md), [Air pressure with height (constant temperature)](../barometric_formula/barometric_formula.md), [Cooling rate of rising saturated air](../moist_lapse_rate/moist_lapse_rate.md), [Potential temperature](../potential_temperature/potential_temperature.md)
 - **Situations:** [Rain cloud: Forming in rising air](../../../../objects/rain_cloud/situations/rain_cloud_forming.md)
 - **Objects:** [Rain cloud](../../../../objects/rain_cloud/rain_cloud.md)
 

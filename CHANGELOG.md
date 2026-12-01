@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add cooling rate of rising saturated air rule
+
+- **Changed:** `moist_lapse_rate`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for the last missing topics.
+
 ## 2026-12-01: Add W boson mass from the Higgs field rule
 
 - **Changed:** `w_boson_mass`
