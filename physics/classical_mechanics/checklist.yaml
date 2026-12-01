@@ -79,7 +79,7 @@ rules:
   - {id: tyre_slip, kind: definition, topic: vehicle_dynamics, status: done}
   - {id: oscillation_period, kind: definition, topic: oscillations, status: done}
   - {id: simple_harmonic_motion, kind: derived, topic: oscillations, status: done}
-  - {id: spring_oscillator_period, kind: derived, topic: oscillations, status: planned}
+  - {id: spring_oscillator_period, kind: derived, topic: oscillations, status: done}
   - {id: pendulum_period, kind: derived, topic: oscillations, status: planned}
   - {id: damped_frequency, kind: derived, topic: oscillations, status: planned}
   - {id: critical_damping, kind: derived, topic: oscillations, status: planned}

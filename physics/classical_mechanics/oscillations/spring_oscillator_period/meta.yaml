@@ -1,0 +1,28 @@
+id: spring_oscillator_period
+title: Period of a mass on a spring
+kind: derived
+sector: classical_mechanics
+topic: oscillations
+also_in: []
+fields: [vibrations_and_oscillations]
+
+formula: "T = 2 * pi * sqrt(m / k)"
+unit_check: automatic
+symbols:
+  T: {meaning: period, unit: s}
+  m: {meaning: mass, unit: kg}
+  k: {meaning: spring constant, unit: N/m}
+constraints: [m > 0, k > 0]
+assumes: [ideal spring with mass small enough to ignore, no damping, motion along the spring, moves in simple harmonic motion]
+does_not_apply_to: [significant damping, heavy springs]
+
+derived_from: [simple_harmonic_motion, spring_force, newton_second_law, oscillation_period]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Period of a mass on a spring, url: 'https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion'}
+review:
+  physics: pending
+  lean_meaning: pending
