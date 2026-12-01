@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Correct the source description for belt friction
+
+- **Changed:** `belt_friction`
+- **What:** Says the source requires radians, not that it explains why. Both reviews stay pending.
+- **Why:** The source doesn't explain why the angle is in radians. The rule is unchanged.
+
 ## 2026-12-01: Correct source descriptions for hover power
 
 - **Changed:** `ideal_hover_power`, `motor_with_propeller_hover_power` and `drone_hover_power`

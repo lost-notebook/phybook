@@ -23,7 +23,7 @@ related: [static_friction_limit]
 
 lean_status: proved
 sources:
-  - {supports: 'The capstan friction formula, its assumptions and why the angle is in radians', url: 'https://web.mit.edu/sp255/www/reference_vault/Friction%20Large%20Format.pdf'}
+  - {supports: 'The capstan friction formula, its assumptions and that the angle must be in radians', url: 'https://web.mit.edu/sp255/www/reference_vault/Friction%20Large%20Format.pdf'}
 review:
   physics: pending
   lean_meaning: pending

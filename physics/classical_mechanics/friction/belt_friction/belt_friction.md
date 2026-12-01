@@ -53,5 +53,5 @@ It gives the **greatest** tension before slipping, so the actual tension can be 
 
 ## Sources
 
-- <https://web.mit.edu/sp255/www/reference_vault/Friction%20Large%20Format.pdf>: The capstan friction formula, its assumptions and why the angle is in radians
+- <https://web.mit.edu/sp255/www/reference_vault/Friction%20Large%20Format.pdf>: The capstan friction formula, its assumptions and that the angle must be in radians
 <!-- END GENERATED: links -->
