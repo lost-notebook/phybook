@@ -20,6 +20,7 @@ situations:
 - id: ladder_at_rest
   title: At rest
   conditions:
+  - at rest
   - level ground
   - no friction at the wall
   - uniform ladder with nobody on it

@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Explain the friction limit for the ladder
+
+- **Changed:** `ladder_at_rest` and `ladder_friction`
+- **What:** Adds "at rest" to the situation, explains the friction limit and cites its source. Both reviews stay pending.
+- **Why:** The formula gives the friction needed to stay at rest. It only matches the actual friction if the ladder can stay at rest. The formula and Lean files are unchanged.
+
 ## 2026-12-01: Exclude ground torque for the motor with propeller
 
 - **Changed:** `motor_with_propeller_on_ground`

@@ -35,7 +35,7 @@ A 200 N ladder leans at 60° (made-up values). It needs `200 / (2 × tan(60°)) 
 
 ## When it works
 
-Compare it with the static friction limit, where the normal force is the ladder's weight. A person near the top can increase the friction needed a lot. Too steep a ladder can also tip backward.
+The ladder can stay at rest only if `f ≤ μ_s N`, where the normal force `N` is the ladder's weight, `W`. If not, it slips. The formula then gives the friction **needed**, not the actual friction. A person near the top can increase the friction needed a lot. Too steep a ladder can also tip backward.
 
 ## Common mistakes
 
@@ -53,4 +53,5 @@ Compare it with the static friction limit, where the normal force is the ladder'
 ## Sources
 
 - <https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium>: Using force and torque balances
+- <https://openstax.org/books/university-physics-volume-1/pages/6-2-friction>: The limit on static friction
 <!-- END GENERATED: links -->

@@ -21,6 +21,7 @@ related: []
 lean_status: proved
 sources:
   - {supports: Using force and torque balances, url: 'https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium'}
+  - {supports: The limit on static friction, url: 'https://openstax.org/books/university-physics-volume-1/pages/6-2-friction'}
 review:
   physics: pending
   lean_meaning: pending

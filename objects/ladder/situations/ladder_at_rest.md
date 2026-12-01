@@ -7,7 +7,7 @@ tags: [situation]
 <!-- BEGIN GENERATED: links -->
 **Object:** [Ladder against a wall](../ladder.md)
 
-**Conditions:** level ground; no friction at the wall; uniform ladder with nobody on it
+**Conditions:** at rest; level ground; no friction at the wall; uniform ladder with nobody on it
 
 | Effect | Direction | Calculate with | Also described by (don't add again) |
 |---|---|---|---|
