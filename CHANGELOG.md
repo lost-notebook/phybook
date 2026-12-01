@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add situation: Ball, bouncing on a floor, with air drag ignored
+
+- **Changed:** `ball_bouncing`
+- **What:** Added what acts on the object in this situation, and the rules that apply.
+- **Why:** Needed for Classical Mechanics and Rotational Dynamics.
+
 ## 2026-12-01: Add rolling without slipping rule
 
 - **Changed:** `rolling_without_slipping`

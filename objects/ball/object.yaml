@@ -40,6 +40,29 @@ situations:
   results:
   - ball_maximum_height
   missing_rules: []
+- id: ball_bouncing
+  title: Bouncing on a floor, with air drag ignored
+  conditions:
+  - dropped from rest, straight down
+  - hard, level floor that doesn't move
+  - air drag small enough to ignore
+  - no spin
+  effects:
+  - name: weight
+    direction: down
+    calculate_with: weight
+  - name: push from the floor, only while touching it
+    direction: up
+  other_rules:
+  - constant_acceleration_speed
+  - gravitational_potential_energy
+  - kinetic_energy
+  - mechanical_energy_conservation
+  - impulse_momentum_theorem
+  - coefficient_of_restitution
+  results: []
+  missing_rules:
+  - how the floor's push changes during a bounce
 results:
 - ball_maximum_height
 missing_rules: []

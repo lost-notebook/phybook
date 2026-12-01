@@ -50,6 +50,8 @@ Use a value measured for the same two materials in similar conditions. It depend
 - **Also in:** [Materials and solid mechanics](../../../materials_and_solid_mechanics/materials_and_solid_mechanics.md)
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md), [Ballistics](../../../../fields/field_ballistics.md)
 - **Related:** [Elastic collision along a line](../elastic_collision/elastic_collision.md), [Collision where objects stick together](../inelastic_collision/inelastic_collision.md)
+- **Situations:** [Ball: Bouncing on a floor, with air drag ignored](../../../../objects/ball/situations/ball_bouncing.md)
+- **Objects:** [Ball](../../../../objects/ball/ball.md)
 
 ## Sources
 

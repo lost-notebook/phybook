@@ -49,6 +49,8 @@ Use it at everyday speeds. If the object is also spinning, use the speed of its 
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
 - **Used to derive:** [Work–energy theorem](../work_energy_theorem/work_energy_theorem.md), [Elastic collision along a line](../../momentum/elastic_collision/elastic_collision.md), [Rotational kinetic energy](../../rotational_motion/rotational_kinetic_energy/rotational_kinetic_energy.md)
 - **Related:** [Momentum](../../momentum/linear_momentum/linear_momentum.md)
+- **Situations:** [Ball: Bouncing on a floor, with air drag ignored](../../../../objects/ball/situations/ball_bouncing.md)
+- **Objects:** [Ball](../../../../objects/ball/ball.md)
 
 ## Sources
 
