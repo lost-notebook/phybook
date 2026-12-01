@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add convection (Newton's law of cooling) rule
+
+- **Changed:** `newton_convection`
+- **What:** Added this experimental formula, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for Thermodynamics and Heat Transfer.
+
 ## 2026-12-01: Add thermal resistances in series rule
 
 - **Changed:** `series_thermal_resistance`

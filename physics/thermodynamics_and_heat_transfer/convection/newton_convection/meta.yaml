@@ -1,0 +1,31 @@
+id: newton_convection
+title: Convection (Newton's law of cooling)
+kind: experimental
+sector: thermodynamics_and_heat_transfer
+topic: convection
+also_in: []
+fields: [heat_transfer]
+
+formula: "q = h * A * (T_s - T_f)"
+unit_check: automatic
+symbols:
+  q: {meaning: heat flow from the surface to the fluid, unit: W}
+  h: {meaning: measured convection coefficient, unit: W/(m^2*K)}
+  A: {meaning: surface area, unit: m^2}
+  T_s: {meaning: surface temperature, unit: K}
+  T_f: {meaning: fluid temperature away from the surface, unit: K}
+constraints: [h > 0, A > 0]
+assumes: [h is a suitable average for this surface and flow, the surface is at one temperature]
+does_not_apply_to: [conditions that don't match h]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Convection heat transfer and its coefficient, url: 'https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node121.html'}
+  - {supports: Conduction and convection together, url: 'https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node123.html'}
+review:
+  physics: pending
+  lean_meaning: pending

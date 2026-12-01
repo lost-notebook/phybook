@@ -22,7 +22,7 @@ rules:
   - {id: thermal_resistance, kind: definition, topic: conduction, status: done}
   - {id: wall_thermal_resistance, kind: derived, topic: conduction, status: done}
   - {id: series_thermal_resistance, kind: derived, topic: conduction, status: done}
-  - {id: newton_convection, kind: experimental, topic: convection, status: planned}
+  - {id: newton_convection, kind: experimental, topic: convection, status: done}
   - {id: stefan_boltzmann_law, kind: law, topic: thermal_radiation, status: planned}
   - {id: net_radiation, kind: derived, topic: thermal_radiation, status: planned}
   - {id: biot_number, kind: definition, topic: convection, status: planned}
