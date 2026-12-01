@@ -24,6 +24,7 @@ tags: [field]
 | [Battery voltage under load](../physics/electromagnetism/batteries/battery_terminal_voltage/battery_terminal_voltage.md) | `V = emf - i * r` | Experimental formula | Stated, not proved |
 | [Capacitance](../physics/electromagnetism/electrostatics/capacitance/capacitance.md) | `C = Q / V` | Definition | Stated, not proved |
 | [DC motor torque](../physics/electromagnetism/electric_motors/dc_motor_torque/dc_motor_torque.md) | `tau = K_t * i` | Experimental formula | Stated, not proved |
+| [DC motor voltage at steady current](../physics/electromagnetism/electric_motors/motor_voltage_balance/motor_voltage_balance.md) | `V = i * R + E_b` | Derived formula | Proved from its stated assumptions |
 | [Electric current](../physics/electromagnetism/circuits/electric_current/electric_current.md) | `i = dQ / dt` | Definition | Stated, not proved |
 | [Electrical power](../physics/electromagnetism/circuits/electrical_power/electrical_power.md) | `P = V * i` | Definition | Stated, not proved |
 | [Energy stored in a capacitor](../physics/electromagnetism/electrostatics/capacitor_energy/capacitor_energy.md) | `U = C * V**2 / 2` | Derived formula | Proved from its stated assumptions |

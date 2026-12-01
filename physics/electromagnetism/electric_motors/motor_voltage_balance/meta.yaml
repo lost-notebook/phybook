@@ -1,0 +1,29 @@
+id: motor_voltage_balance
+title: DC motor voltage at steady current
+kind: derived
+sector: electromagnetism
+topic: electric_motors
+also_in: []
+fields: [electromagnetism, electronics]
+
+formula: "V = i * R + E_b"
+unit_check: automatic
+symbols:
+  V: {meaning: voltage across the motor, unit: V}
+  i: {meaning: steady current through the windings, unit: A}
+  R: {meaning: winding resistance, unit: ohm}
+  E_b: {meaning: back-EMF, unit: V}
+constraints: [R > 0]
+assumes: [simple DC motor, 'steady current, so winding inductance has no effect', resistance includes brushes and wires up to where V is measured, the resistance follows Ohm's law]
+does_not_apply_to: [rapidly changing current]
+
+derived_from: [ohms_law, kirchhoff_voltage_law]
+same_effect_as: []
+related: [motor_back_emf]
+
+lean_status: proved
+sources:
+  - {supports: The DC motor circuit with winding resistance and back-EMF, url: 'https://ocw.mit.edu/courses/2-12-introduction-to-robotics-fall-2005/9158f91fc935aae58345446fc110f6e7_chapter2.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

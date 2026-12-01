@@ -24,6 +24,7 @@ tags: [field]
 | [Capacitance](../physics/electromagnetism/electrostatics/capacitance/capacitance.md) | `C = Q / V` | Definition | Stated, not proved |
 | [Coulomb's law](../physics/electromagnetism/electrostatics/coulombs_law/coulombs_law.md) | `F = k * q_1 * q_2 / r**2` | Law | Stated, not proved |
 | [DC motor torque](../physics/electromagnetism/electric_motors/dc_motor_torque/dc_motor_torque.md) | `tau = K_t * i` | Experimental formula | Stated, not proved |
+| [DC motor voltage at steady current](../physics/electromagnetism/electric_motors/motor_voltage_balance/motor_voltage_balance.md) | `V = i * R + E_b` | Derived formula | Proved from its stated assumptions |
 | [Electric current](../physics/electromagnetism/circuits/electric_current/electric_current.md) | `i = dQ / dt` | Definition | Stated, not proved |
 | [Electric field](../physics/electromagnetism/electrostatics/electric_field/electric_field.md) | `E = F / q` | Definition | Stated, not proved |
 | [Electric field of a point charge](../physics/electromagnetism/electrostatics/point_charge_field/point_charge_field.md) | `E = k * Q / r**2` | Derived formula | Proved from its stated assumptions |
