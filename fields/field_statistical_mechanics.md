@@ -16,6 +16,7 @@ tags: [field]
 | [Average energy of a two-level system](../physics/statistical_mechanics/partition_functions/two_level_energy/two_level_energy.md) | `U = eps_l / (exp(eps_l / (k_B * T)) + 1)` | Derived formula | Proved from its stated assumptions |
 | [Boltzmann probability ratio](../physics/statistical_mechanics/ensembles/boltzmann_ratio/boltzmann_ratio.md) | `P_2 / P_1 = exp(-(E_2 - E_1) / (k_B * T))` | Law | Stated, not proved |
 | [Boltzmann's entropy formula](../physics/statistical_mechanics/microstates/boltzmann_entropy/boltzmann_entropy.md) | `S = k_B * log(W_m)` | Law | Stated, not proved |
+| [Gas pressure from moving molecules](../physics/statistical_mechanics/kinetic_theory/kinetic_gas_pressure/kinetic_gas_pressure.md) | `p * V = N * m * v2 / 3` | Derived formula | Proved from its stated assumptions |
 
 ## Objects
 

@@ -1,0 +1,30 @@
+id: kinetic_gas_pressure
+title: Gas pressure from moving molecules
+kind: derived
+sector: statistical_mechanics
+topic: kinetic_theory
+also_in: []
+fields: [statistical_mechanics, thermodynamics]
+
+formula: "p * V = N * m * v2 / 3"
+unit_check: automatic
+symbols:
+  p: {meaning: pressure, unit: Pa}
+  V: {meaning: volume, unit: m^3}
+  N: {meaning: number of molecules, unit: '1'}
+  m: {meaning: mass of one molecule, unit: kg}
+  v2: {meaning: average of the molecular speeds squared, unit: m^2/s^2}
+constraints: [V > 0, N > 0, m > 0]
+assumes: [many molecules that act like points, elastic wall collisions, motion is the same in every direction on average, no forces between molecules except during brief collisions]
+does_not_apply_to: [dense gases where forces between molecules matter]
+
+derived_from: [fluid_pressure]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Gas pressure from molecular motion, url: 'https://openstax.org/books/university-physics-volume-2/pages/2-2-pressure-temperature-and-rms-speed'}
+review:
+  physics: pending
+  lean_meaning: pending
