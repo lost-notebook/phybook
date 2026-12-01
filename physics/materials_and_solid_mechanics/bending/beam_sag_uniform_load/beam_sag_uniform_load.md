@@ -49,6 +49,7 @@ Use it when both ends can turn freely. Fixed ends sag less. Short, deep beams al
 
 - **Topic:** [Bending](../bending.md)
 - **Fields:** [Mechanics of Materials](../../../../fields/field_mechanics_of_materials.md)
+- **Used in results:** [Loaded shelf: sag at the middle](../../../../objects/loaded_shelf/results/loaded_shelf_sag/loaded_shelf_sag.md)
 - **Related:** [Bending stress](../bending_stress/bending_stress.md), [Second moment of area of a rectangle](../rectangle_second_moment/rectangle_second_moment.md)
 - **Situations:** [Loaded shelf: Carrying an even load](../../../../objects/loaded_shelf/situations/loaded_shelf_even_load.md)
 - **Objects:** [Loaded shelf](../../../../objects/loaded_shelf/loaded_shelf.md)

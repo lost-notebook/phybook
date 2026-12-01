@@ -49,6 +49,7 @@ Use it to work out support forces. **Don't use it to find bending inside the loa
 
 - **Topic:** [Statics](../statics.md)
 - **Fields:** [Statics](../../../../fields/field_statics.md), [Mechanics of Materials](../../../../fields/field_mechanics_of_materials.md)
+- **Used in results:** [Loaded shelf: sag at the middle](../../../../objects/loaded_shelf/results/loaded_shelf_sag/loaded_shelf_sag.md)
 - **Situations:** [Ladder against a wall: At rest](../../../../objects/ladder/situations/ladder_at_rest.md), [Loaded shelf: Carrying an even load](../../../../objects/loaded_shelf/situations/loaded_shelf_even_load.md)
 - **Objects:** [Ladder against a wall](../../../../objects/ladder/ladder.md), [Loaded shelf](../../../../objects/loaded_shelf/loaded_shelf.md)
 

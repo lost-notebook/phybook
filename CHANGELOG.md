@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add loaded shelf: sag at the middle result
+
+- **Changed:** `loaded_shelf_sag`
+- **What:** Added this object result, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Mechanics of Materials, Materials Physics and Solid-State Physics.
+
 ## 2026-12-01: Add situation: Loaded shelf, carrying an even load
 
 - **Changed:** `loaded_shelf_even_load`
