@@ -1,0 +1,30 @@
+id: rod_extension
+title: Stretch of a rod
+kind: derived
+sector: materials_and_solid_mechanics
+topic: elasticity
+also_in: []
+fields: [mechanics_of_materials]
+
+formula: "dL = F * L_0 / (A * E)"
+unit_check: automatic
+symbols:
+  dL: {meaning: change in length, unit: m}
+  F: {meaning: pulling force, unit: N}
+  L_0: {meaning: original length, unit: m}
+  A: {meaning: cross-sectional area, unit: m^2}
+  E: {meaning: Young's modulus, unit: Pa}
+constraints: [L_0 > 0, A > 0, E > 0]
+assumes: [straight rod with the same area and force all along it, 'small strains, within the elastic range', uniform material with the same properties in every direction]
+does_not_apply_to: [yielding or buckling]
+
+derived_from: [normal_stress, normal_strain, youngs_modulus]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: 'Stress, strain and elastic moduli', url: 'https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -47,6 +47,7 @@ Use it before the material yields, when stress acts in only one direction. Rubbe
 
 - **Topic:** [Elasticity](../elasticity.md)
 - **Fields:** [Mechanics of Materials](../../../../fields/field_mechanics_of_materials.md)
+- **Used to derive:** [Stretch of a rod](../rod_extension/rod_extension.md)
 - **Related:** [Hooke's law for a spring](../../../classical_mechanics/forces/spring_force/spring_force.md), [Hooke's law for shear](../shear_modulus/shear_modulus.md)
 
 ## Sources

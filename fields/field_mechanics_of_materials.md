@@ -24,6 +24,7 @@ tags: [field]
 | [Normal strain](../physics/materials_and_solid_mechanics/strain/normal_strain/normal_strain.md) | `eps = dL / L_0` | Definition | Stated, not proved |
 | [Normal stress](../physics/materials_and_solid_mechanics/stress/normal_stress/normal_stress.md) | `sigma = F / A` | Definition | Stated, not proved |
 | [Poisson's ratio](../physics/materials_and_solid_mechanics/elasticity/poisson_ratio/poisson_ratio.md) | `nu = -eps_t / eps_l` | Definition | Stated, not proved |
+| [Stretch of a rod](../physics/materials_and_solid_mechanics/elasticity/rod_extension/rod_extension.md) | `dL = F * L_0 / (A * E)` | Derived formula | Proved from its stated assumptions |
 
 ## Objects
 
