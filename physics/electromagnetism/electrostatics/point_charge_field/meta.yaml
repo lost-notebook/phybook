@@ -1,0 +1,29 @@
+id: point_charge_field
+title: Electric field of a point charge
+kind: derived
+sector: electromagnetism
+topic: electrostatics
+also_in: []
+fields: [electromagnetism]
+
+formula: "E = k * Q / r**2"
+unit_check: automatic
+symbols:
+  E: {meaning: 'electric field, positive when it points away from the charge', unit: N/C}
+  k: {meaning: Coulomb constant, unit: N*m^2/C^2}
+  Q: {meaning: charge that makes the field, unit: C}
+  r: {meaning: distance from the charge, unit: m}
+constraints: [k > 0, r > 0]
+assumes: [point charge at rest, 'in a vacuum, or approximately in air']
+does_not_apply_to: []
+
+derived_from: [coulombs_law, electric_field]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Electric field of a point charge, url: 'https://openstax.org/books/university-physics-volume-2/pages/5-4-electric-field'}
+review:
+  physics: pending
+  lean_meaning: pending

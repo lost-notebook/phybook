@@ -46,6 +46,7 @@ Use it for each direction separately. The force on a negative charge points in t
 
 - **Topic:** [Electrostatics](../electrostatics.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md)
+- **Used to derive:** [Electric field of a point charge](../point_charge_field/point_charge_field.md)
 
 ## Sources
 
