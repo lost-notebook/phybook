@@ -46,6 +46,7 @@ Use it for separate masses that are small compared with their distance from the 
 
 - **Topic:** [Rotational motion](../rotational_motion.md)
 - **Fields:** [Rotational Dynamics](../../../../fields/field_rotational_dynamics.md)
+- **Related:** [Moment of inertia of a solid disk](../disk_moment_of_inertia/disk_moment_of_inertia.md)
 
 ## Sources
 

@@ -52,7 +52,7 @@ rules:
   - {id: tangential_speed, kind: derived, topic: rotational_motion, status: done}
   - {id: torque, kind: definition, topic: rotational_motion, status: done}
   - {id: moment_of_inertia, kind: definition, topic: rotational_motion, status: done}
-  - {id: disk_moment_of_inertia, kind: derived, topic: rotational_motion, status: planned}
+  - {id: disk_moment_of_inertia, kind: derived, topic: rotational_motion, status: done}
   - {id: parallel_axis_theorem, kind: derived, topic: rotational_motion, status: planned}
   - {id: rotational_kinetic_energy, kind: derived, topic: rotational_motion, status: planned}
   - {id: rotational_power, kind: definition, topic: rotational_motion, status: planned}
