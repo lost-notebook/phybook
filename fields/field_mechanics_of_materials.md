@@ -9,7 +9,11 @@ tags: [field]
 
 ## Rules
 
-No rules yet.
+### [Classical mechanics](../physics/classical_mechanics/classical_mechanics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Evenly spread load](../physics/classical_mechanics/statics/uniform_load/uniform_load.md) | `F = w * L; x_F = L / 2` | Derived formula | Proved from its stated assumptions |
 
 ## Objects
 

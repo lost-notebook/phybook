@@ -1,0 +1,29 @@
+id: uniform_load
+title: Evenly spread load
+kind: derived
+sector: classical_mechanics
+topic: statics
+also_in: []
+fields: [statics, mechanics_of_materials]
+
+formula: "F = w * L; x_F = L / 2"
+unit_check: automatic
+symbols:
+  F: {meaning: total load, unit: N}
+  w: {meaning: load on each metre, unit: N/m}
+  L: {meaning: length of the load, unit: m}
+  x_F: {meaning: distance from the start of the load to where the total acts, unit: m}
+constraints: [w > 0, L > 0]
+assumes: [the same load on every metre, used to balance forces and torques on a rigid object]
+does_not_apply_to: [bending inside the loaded part]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Weight of a uniform beam acting at its middle, url: 'https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium'}
+review:
+  physics: pending
+  lean_meaning: pending
