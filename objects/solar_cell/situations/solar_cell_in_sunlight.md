@@ -13,11 +13,11 @@ tags: [situation]
 |---|---|---|---|
 | light absorbed | into the cell | [Photon energy](../../../physics/quantum_mechanics/quantum_states/photon_energy/photon_energy.md) | – |
 
-**Other rules:** [Wave speed, frequency and wavelength](../../../physics/waves_and_acoustics/wave_motion/wave_speed/wave_speed.md), [Ideal diode equation](../../../physics/electromagnetism/electronics/diode_equation/diode_equation.md), [Built-in voltage of a p–n junction](../../../physics/condensed_matter/semiconductors/built_in_voltage/built_in_voltage.md)
+**Other rules:** [Wave speed, frequency and wavelength](../../../physics/waves_and_acoustics/wave_motion/wave_speed/wave_speed.md)
 
 **Results:** [Solar cell: longest useful wavelength](../results/solar_cell_longest_wavelength/solar_cell_longest_wavelength.md)
 
-**Missing rules:** current, power and efficiency in sunlight
+**Missing rules:** current, power and efficiency in sunlight; photocurrent and current–voltage rule for a cell in light; heat lost by the cell
 <!-- END GENERATED: links -->
 
 A photon usually needs at least the band gap's energy to create an electron and a hole. If it has more, the extra energy mostly becomes **heat**. Photons with less energy mostly pass through or are lost in other ways.

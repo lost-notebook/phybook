@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Remove unsuitable rules from solar cell in sunlight
+
+- **Changed:** `solar_cell_in_sunlight`
+- **What:** Removes the diode and built-in voltage rules. Lists the photocurrent and heat loss gaps.
+- **Why:** The diode rule leaves out current made by light, and the built-in voltage rule doesn't apply in light.
+
 ## 2026-12-01: Remove elastic rules from paper clip bending
 
 - **Changed:** `paper_clip_bending`

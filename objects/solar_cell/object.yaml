@@ -23,13 +23,15 @@ situations:
     calculate_with: photon_energy
   other_rules:
   - wave_speed
-  - diode_equation
-  - built_in_voltage
   results:
   - solar_cell_longest_wavelength
   missing_rules:
   - current, power and efficiency in sunlight
+  - photocurrent and current–voltage rule for a cell in light
+  - heat lost by the cell
 results:
 - solar_cell_longest_wavelength
 missing_rules:
 - current, power and efficiency in sunlight
+- photocurrent and current–voltage rule for a cell in light
+- heat lost by the cell
