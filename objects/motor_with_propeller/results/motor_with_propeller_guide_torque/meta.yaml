@@ -1,0 +1,26 @@
+id: motor_with_propeller_guide_torque
+title: 'Motor with propeller: guide torque'
+kind: derived
+object: motor_with_propeller
+fields: [rotational_dynamics, propulsion_physics]
+
+formula: "tau_g = Q"
+unit_check: automatic
+symbols:
+  tau_g: {meaning: size of the guide's torque on the motor body, unit: N*m}
+  Q: {meaning: size of the air's torque on the propeller, unit: N*m}
+constraints: [Q >= 0]
+assumes: [steady spin, the motor body doesn't turn, no other outside torque, airflow puts no torque on the body]
+does_not_apply_to: [a propeller changing speed, a unit without a guide]
+
+derived_from: [rotational_second_law]
+same_effect_as: []
+related: [propeller_torque, newton_third_law]
+
+lean_status: proved
+sources:
+  - {supports: Adding torques for a rigid body turning about a fixed axis, url: 'https://openstax.org/books/university-physics-volume-1/pages/10-7-newtons-second-law-for-rotation'}
+  - {supports: 'Two objects push on each other equally hard, in opposite directions', url: 'https://openstax.org/books/university-physics-volume-1/pages/5-5-newtons-third-law'}
+review:
+  physics: pending
+  lean_meaning: pending
