@@ -1,0 +1,29 @@
+id: lensmaker_equation
+title: Lensmaker's equation
+kind: derived
+sector: optics
+topic: lenses_and_mirrors
+also_in: []
+fields: [optics]
+
+formula: "1 / f = (n - 1) * (1 / R_1 - 1 / R_2)"
+unit_check: automatic
+symbols:
+  f: {meaning: focal length, unit: m}
+  n: {meaning: lens index divided by the surrounding material's index, unit: '1'}
+  R_1: {meaning: 'radius of the first surface, positive if its centre is on the far side', unit: m}
+  R_2: {meaning: 'radius of the second surface, using the same sign rule', unit: m}
+constraints: [n > 0, R_1 != 0, R_2 != 0]
+assumes: [thin lens with the same material on both sides, rays stay close to the lens axis at small angles]
+does_not_apply_to: [thick lenses]
+
+derived_from: []
+same_effect_as: []
+related: [snells_law, thin_lens_equation]
+
+lean_status: proved
+sources:
+  - {supports: The lensmaker's equation and how it is worked out, url: 'https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses'}
+review:
+  physics: pending
+  lean_meaning: pending

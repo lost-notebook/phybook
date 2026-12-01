@@ -47,7 +47,7 @@ Use negative distances for virtual images and negative focal lengths for divergi
 
 - **Topic:** [Lenses and mirrors](../lenses_and_mirrors.md)
 - **Fields:** [Optics](../../../../fields/field_optics.md)
-- **Related:** [Image magnification](../image_magnification/image_magnification.md), [Curved mirror equation](../mirror_equation/mirror_equation.md)
+- **Related:** [Image magnification](../image_magnification/image_magnification.md), [Lensmaker's equation](../lensmaker_equation/lensmaker_equation.md), [Curved mirror equation](../mirror_equation/mirror_equation.md)
 
 ## Sources
 

@@ -49,7 +49,7 @@ Use each material's index for that colour. If this would need `sin θ₂` to be 
 - **Topic:** [Refraction](../refraction.md)
 - **Fields:** [Optics](../../../../fields/field_optics.md), [Photonics](../../../../fields/field_photonics.md)
 - **Used to derive:** [Critical angle](../../reflection/critical_angle/critical_angle.md)
-- **Related:** [Refractive index](../refractive_index/refractive_index.md)
+- **Related:** [Refractive index](../refractive_index/refractive_index.md), [Lensmaker's equation](../../lenses_and_mirrors/lensmaker_equation/lensmaker_equation.md)
 
 ## Sources
 

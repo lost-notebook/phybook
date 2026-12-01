@@ -8,7 +8,7 @@ rules:
   - {id: thin_lens_equation, kind: derived, topic: lenses_and_mirrors, status: done}
   - {id: mirror_equation, kind: derived, topic: lenses_and_mirrors, status: done}
   - {id: image_magnification, kind: definition, topic: lenses_and_mirrors, status: done}
-  - {id: lensmaker_equation, kind: derived, topic: lenses_and_mirrors, status: planned}
+  - {id: lensmaker_equation, kind: derived, topic: lenses_and_mirrors, status: done}
   - {id: double_slit_maxima, kind: derived, topic: optical_interference, status: planned}
   - {id: diffraction_grating_maxima, kind: derived, topic: diffraction, status: planned}
   - {id: single_slit_minima, kind: derived, topic: diffraction, status: planned}

@@ -27,6 +27,7 @@ tags: [field]
 | [Curved mirror equation](../physics/optics/lenses_and_mirrors/mirror_equation/mirror_equation.md) | `1 / d_o + 1 / d_i = 2 / R` | Derived formula | Proved from its stated assumptions |
 | [Image magnification](../physics/optics/lenses_and_mirrors/image_magnification/image_magnification.md) | `M = -d_i / d_o` | Definition | Stated, not proved |
 | [Law of reflection](../physics/optics/reflection/law_of_reflection/law_of_reflection.md) | `theta_r = theta_i` | Law | Stated, not proved |
+| [Lensmaker's equation](../physics/optics/lenses_and_mirrors/lensmaker_equation/lensmaker_equation.md) | `1 / f = (n - 1) * (1 / R_1 - 1 / R_2)` | Derived formula | Proved from its stated assumptions |
 | [Refractive index](../physics/optics/refraction/refractive_index/refractive_index.md) | `n = c_0 / v` | Definition | Stated, not proved |
 | [Snell's law](../physics/optics/refraction/snells_law/snells_law.md) | `n_1 * sin(theta_1) = n_2 * sin(theta_2)` | Law | Stated, not proved |
 | [Thin lens equation](../physics/optics/lenses_and_mirrors/thin_lens_equation/thin_lens_equation.md) | `1 / f = 1 / d_o + 1 / d_i` | Derived formula | Proved from its stated assumptions |
