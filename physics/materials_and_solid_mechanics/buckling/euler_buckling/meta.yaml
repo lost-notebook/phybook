@@ -1,0 +1,29 @@
+id: euler_buckling
+title: Euler buckling
+kind: derived
+sector: materials_and_solid_mechanics
+topic: buckling
+also_in: []
+fields: [mechanics_of_materials]
+
+formula: "P_cr = pi**2 * E * I / L**2"
+unit_check: automatic
+symbols:
+  P_cr: {meaning: ideal buckling load, unit: N}
+  E: {meaning: Young's modulus, unit: Pa}
+  I: {meaning: smallest second moment of area, unit: m^4}
+  L: {meaning: length between the ends, unit: m}
+constraints: [E > 0, I > 0, L > 0]
+assumes: ['small strains, within the elastic range', uniform material with the same properties in every direction, 'long, slender, straight beam', flat cross-sections stay flat and at right angles to the beam, 'perfectly straight column, with the load exactly in the middle', both ends are held in place but free to turn]
+does_not_apply_to: [safe design loads, short columns that yield first, other end conditions]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: 'Buckling load of a column with ends that can turn, and the effect of other end conditions', url: 'https://web.mit.edu/16.unified/www/SPRING/materials/Lectures/M4.7-Unified09.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

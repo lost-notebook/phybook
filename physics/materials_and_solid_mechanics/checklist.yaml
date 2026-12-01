@@ -17,7 +17,7 @@ rules:
   - {id: bending_stress, kind: derived, topic: bending, status: done}
   - {id: beam_sag_point_load, kind: derived, topic: bending, status: done}
   - {id: beam_sag_uniform_load, kind: derived, topic: bending, status: done}
-  - {id: euler_buckling, kind: derived, topic: buckling, status: planned}
+  - {id: euler_buckling, kind: derived, topic: buckling, status: done}
   - {id: von_mises_stress, kind: definition, topic: stress, status: planned}
   - {id: linear_thermal_expansion, kind: experimental, topic: thermal_expansion, status: planned}
   - {id: thermal_stress, kind: derived, topic: thermal_expansion, status: planned}

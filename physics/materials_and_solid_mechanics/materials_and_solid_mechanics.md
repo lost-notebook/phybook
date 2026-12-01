@@ -5,7 +5,7 @@ tags: [sector]
 # Materials and solid mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 16 of 28 rules done. **Reviewed by a person:** 0 of 16.
+**Core checklist:** 17 of 28 rules done. **Reviewed by a person:** 0 of 17.
 
 ## Topics
 
@@ -14,7 +14,7 @@ tags: [sector]
 - [Elasticity](elasticity/elasticity.md): 4 rules
 - [Bending](bending/bending.md): 5 rules
 - [Torsion](torsion/torsion.md): 1 rule
-- Buckling: no rules yet
+- [Buckling](buckling/buckling.md): 1 rule
 - Fatigue: no rules yet
 - Fracture: no rules yet
 - [Contact](contact/contact.md): 1 rule
@@ -26,7 +26,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `euler_buckling` (planned)
 - `von_mises_stress` (planned)
 - `linear_thermal_expansion` (planned)
 - `thermal_stress` (planned)
