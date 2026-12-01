@@ -35,7 +35,7 @@ With 0.90 m legs and `g = 9.81 m/s²`, the limit is `√(9.81 × 0.90) ≈ 3.0 m
 
 ## When it works
 
-Most people start to run at a **lower** speed, often at a Froude number near 0.5. Real legs bend and push, so this is only a simple limit. Race walkers can also use different movements.
+Most people start to run at a **lower** speed, often at a Froude number near 0.5. Real legs bend and push, so **this is only a rough estimate for real people**. The formula is exact only for the simple model. Race walkers can go faster: the source's 20 km record speeds are 3.9 m/s for women and 4.3 m/s for men.
 
 ## Common mistakes
 
@@ -52,6 +52,6 @@ Most people start to run at a **lower** speed, often at a Froude number near 0.5
 
 ## Sources
 
-- <https://web.mit.edu/aeroastro/www/people/dnewman/pdf2/Exoskeleton%20Energetics_2017.pdf>: Froude number and the change between walking and running
+- <https://ocw.mit.edu/courses/res-6-011-the-art-of-insight-in-science-and-engineering-mastering-complexity-fall-2014/3bca850386a3005c22134fa62fb3bad5_MITRES_6-011F14_art_insfin.pdf>: Estimated walking speed limit from this model, real walk-to-run changes and race walking speeds (book pages 143–144, PDF pages 162–163)
 - <https://openstax.org/books/university-physics-volume-1/pages/6-3-centripetal-force>: Centripetal force
 <!-- END GENERATED: links -->

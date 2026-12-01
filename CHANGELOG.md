@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Replace the source for the walking speed limit
+
+- **Changed:** `walking_speed_limit`
+- **What:** An MIT OpenCourseWare book replaces the old source. It uses the same model for the limit, and also covers the real walk-to-run change and race walking speeds. The note now says that the limit is only a rough estimate for real people. The formula, conditions and Lean files are unchanged, and the reviews were already pending.
+- **Why:** The old source didn't support the `√(gL)` limit.
+
 ## 2026-12-01: Limit crack growth cycles that squeeze the crack
 
 - **Changed:** `paris_crack_growth`
