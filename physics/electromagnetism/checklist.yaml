@@ -29,7 +29,7 @@ rules:
   - {id: kirchhoff_current_law, kind: law, topic: circuits, status: done}
   - {id: kirchhoff_voltage_law, kind: law, topic: circuits, status: done}
   - {id: series_resistors, kind: derived, topic: circuits, status: done}
-  - {id: parallel_resistors, kind: derived, topic: circuits, status: planned}
+  - {id: parallel_resistors, kind: derived, topic: circuits, status: done}
   - {id: voltage_divider, kind: derived, topic: circuits, status: planned}
   - {id: rc_charging, kind: derived, topic: circuits, status: planned}
   - {id: rl_current, kind: derived, topic: circuits, status: planned}

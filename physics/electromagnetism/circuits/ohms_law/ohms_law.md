@@ -47,7 +47,7 @@ It works for resistors and many metals at a steady temperature. It doesn't work 
 
 - **Topic:** [Circuits](../circuits.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md), [Electronics](../../../../fields/field_electronics.md)
-- **Used to derive:** [Resistive heating](../resistive_heating/resistive_heating.md), [Resistors in series](../series_resistors/series_resistors.md)
+- **Used to derive:** [Resistors in parallel](../parallel_resistors/parallel_resistors.md), [Resistive heating](../resistive_heating/resistive_heating.md), [Resistors in series](../series_resistors/series_resistors.md)
 - **Related:** [Electrical power](../electrical_power/electrical_power.md), [Thermal resistance](../../../thermodynamics_and_heat_transfer/conduction/thermal_resistance/thermal_resistance.md)
 
 ## Sources

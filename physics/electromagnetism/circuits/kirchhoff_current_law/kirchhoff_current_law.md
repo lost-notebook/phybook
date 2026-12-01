@@ -43,6 +43,7 @@ It works in ordinary circuits. At very high frequencies, charge can build up for
 
 - **Topic:** [Circuits](../circuits.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md), [Electronics](../../../../fields/field_electronics.md)
+- **Used to derive:** [Resistors in parallel](../parallel_resistors/parallel_resistors.md)
 - **Related:** [Electric current](../electric_current/electric_current.md)
 
 ## Sources
