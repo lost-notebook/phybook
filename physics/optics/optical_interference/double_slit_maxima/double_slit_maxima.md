@@ -48,7 +48,7 @@ Use it when the screen is far away, or a lens focuses the light. The light at th
 
 - **Topic:** [Interference](../optical_interference.md)
 - **Fields:** [Optics](../../../../fields/field_optics.md)
-- **Related:** [Adding waves](../../../waves_and_acoustics/wave_interference/wave_superposition/wave_superposition.md), [Bright lines from a diffraction grating](../../diffraction/diffraction_grating_maxima/diffraction_grating_maxima.md)
+- **Related:** [Adding waves](../../../waves_and_acoustics/wave_interference/wave_superposition/wave_superposition.md), [Bright lines from a diffraction grating](../../diffraction/diffraction_grating_maxima/diffraction_grating_maxima.md), [Dark lines from a single slit](../../diffraction/single_slit_minima/single_slit_minima.md)
 
 ## Sources
 

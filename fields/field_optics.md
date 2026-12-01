@@ -27,6 +27,7 @@ tags: [field]
 | [Bright lines from a double slit](../physics/optics/optical_interference/double_slit_maxima/double_slit_maxima.md) | `d * sin(theta) = m * lam` | Derived formula | Proved from its stated assumptions |
 | [Critical angle](../physics/optics/reflection/critical_angle/critical_angle.md) | `sin(theta_c) = n_2 / n_1` | Derived formula | Proved from its stated assumptions |
 | [Curved mirror equation](../physics/optics/lenses_and_mirrors/mirror_equation/mirror_equation.md) | `1 / d_o + 1 / d_i = 2 / R` | Derived formula | Proved from its stated assumptions |
+| [Dark lines from a single slit](../physics/optics/diffraction/single_slit_minima/single_slit_minima.md) | `a * sin(theta) = m * lam` | Derived formula | Proved from its stated assumptions |
 | [Image magnification](../physics/optics/lenses_and_mirrors/image_magnification/image_magnification.md) | `M = -d_i / d_o` | Definition | Stated, not proved |
 | [Law of reflection](../physics/optics/reflection/law_of_reflection/law_of_reflection.md) | `theta_r = theta_i` | Law | Stated, not proved |
 | [Lensmaker's equation](../physics/optics/lenses_and_mirrors/lensmaker_equation/lensmaker_equation.md) | `1 / f = (n - 1) * (1 / R_1 - 1 / R_2)` | Derived formula | Proved from its stated assumptions |

@@ -1,0 +1,29 @@
+id: single_slit_minima
+title: Dark lines from a single slit
+kind: derived
+sector: optics
+topic: diffraction
+also_in: []
+fields: [optics]
+
+formula: "a * sin(theta) = m * lam"
+unit_check: automatic
+symbols:
+  a: {meaning: slit width, unit: m}
+  theta: {meaning: angle from straight ahead, unit: rad}
+  m: {meaning: 'dark line number: ±1, ±2, ..., but not 0', unit: '1'}
+  lam: {meaning: wavelength, unit: m}
+constraints: [a > 0, lam > 0, m is a whole number but not 0]
+assumes: [light with one wavelength hits the slit straight on, pattern is viewed far away]
+does_not_apply_to: [patterns close to the slit]
+
+derived_from: []
+same_effect_as: []
+related: [double_slit_maxima]
+
+lean_status: proved
+sources:
+  - {supports: Where the dark lines appear, url: 'https://openstax.org/books/university-physics-volume-3/pages/4-1-single-slit-diffraction'}
+review:
+  physics: pending
+  lean_meaning: pending
