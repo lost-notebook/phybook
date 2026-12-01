@@ -5,7 +5,7 @@ tags: [sector]
 # Particle physics and quantum fields
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 3 of 3 rules done. **Reviewed by a person:** 0 of 3.
+**Core checklist:** 3 of 7 rules done. **Reviewed by a person:** 0 of 3.
 
 ## Topics
 
@@ -16,4 +16,11 @@ tags: [sector]
 - Strong force: no rules yet
 - Electroweak force: no rules yet
 - Higgs mechanism: no rules yet
+
+## Not done yet
+
+- `translation_symmetry` (planned)
+- `klein_gordon_dispersion` (planned)
+- `fine_structure_constant` (planned)
+- `exchange_force_range` (planned)
 <!-- END GENERATED: links -->

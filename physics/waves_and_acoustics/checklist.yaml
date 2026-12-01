@@ -21,3 +21,5 @@ rules:
   - {id: acoustic_impedance, kind: definition, topic: sound, status: done}
   - {id: absorption_area, kind: definition, topic: sound, status: done}
   - {id: sabine_reverberation, kind: experimental, topic: sound, status: done}
+  - {id: vibration_energy, kind: derived, topic: vibration, status: planned}
+  - {id: resonance_amplitude, kind: derived, topic: resonance, status: planned}

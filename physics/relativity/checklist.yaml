@@ -11,3 +11,5 @@ rules:
   - {id: relativistic_energy, kind: definition, topic: relativistic_energy_and_momentum, status: done}
   - {id: energy_momentum_relation, kind: derived, topic: relativistic_energy_and_momentum, status: done}
   - {id: schwarzschild_radius, kind: definition, topic: black_holes, status: done}
+  - {id: einstein_field_equations, kind: law, topic: curved_spacetime, status: planned}
+  - {id: gravitational_time_dilation, kind: derived, topic: relativistic_gravity, status: planned}

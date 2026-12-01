@@ -5,7 +5,7 @@ tags: [sector]
 # Nuclear physics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 12 of 12 rules done. **Reviewed by a person:** 0 of 12.
+**Core checklist:** 12 of 14 rules done. **Reviewed by a person:** 0 of 12.
 
 ## Topics
 
@@ -17,4 +17,9 @@ tags: [sector]
 - Fusion: no rules yet
 - [Radiation and matter](radiation_and_matter/radiation_and_matter.md): 3 rules
 - [Radiation dose](radiation_dose/radiation_dose.md): 3 rules
+
+## Not done yet
+
+- `fission_energy` (planned)
+- `fusion_coulomb_barrier` (planned)
 <!-- END GENERATED: links -->

@@ -13,18 +13,18 @@ This book holds the laws, definitions and formulas. Each rule is stored once, un
 | [Materials and solid mechanics](materials_and_solid_mechanics/materials_and_solid_mechanics.md) | 28 of 28 done |
 | [Fluid dynamics](fluid_dynamics/fluid_dynamics.md) | 47 of 47 done |
 | [Thermodynamics and heat transfer](thermodynamics_and_heat_transfer/thermodynamics_and_heat_transfer.md) | 37 of 37 done |
-| [Statistical mechanics](statistical_mechanics/statistical_mechanics.md) | 8 of 8 done |
-| [Waves and acoustics](waves_and_acoustics/waves_and_acoustics.md) | 20 of 20 done |
+| [Statistical mechanics](statistical_mechanics/statistical_mechanics.md) | 8 of 9 done |
+| [Waves and acoustics](waves_and_acoustics/waves_and_acoustics.md) | 20 of 22 done |
 | [Electromagnetism](electromagnetism/electromagnetism.md) | 40 of 40 done |
 | [Optics](optics/optics.md) | 19 of 19 done |
-| [Relativity](relativity/relativity.md) | 10 of 10 done |
-| [Quantum mechanics](quantum_mechanics/quantum_mechanics.md) | 8 of 8 done |
-| [Atomic and molecular physics](atomic_and_molecular_physics/atomic_and_molecular_physics.md) | 3 of 3 done |
-| [Condensed matter](condensed_matter/condensed_matter.md) | 9 of 9 done |
-| [Nuclear physics](nuclear_physics/nuclear_physics.md) | 12 of 12 done |
-| [Particle physics and quantum fields](particle_physics_and_quantum_fields/particle_physics_and_quantum_fields.md) | 3 of 3 done |
-| [Plasma physics](plasma_physics/plasma_physics.md) | 7 of 7 done |
-| [Astrophysics and cosmology](astrophysics_and_cosmology/astrophysics_and_cosmology.md) | 6 of 6 done |
+| [Relativity](relativity/relativity.md) | 10 of 12 done |
+| [Quantum mechanics](quantum_mechanics/quantum_mechanics.md) | 8 of 10 done |
+| [Atomic and molecular physics](atomic_and_molecular_physics/atomic_and_molecular_physics.md) | 3 of 6 done |
+| [Condensed matter](condensed_matter/condensed_matter.md) | 9 of 12 done |
+| [Nuclear physics](nuclear_physics/nuclear_physics.md) | 12 of 14 done |
+| [Particle physics and quantum fields](particle_physics_and_quantum_fields/particle_physics_and_quantum_fields.md) | 3 of 7 done |
+| [Plasma physics](plasma_physics/plasma_physics.md) | 7 of 9 done |
+| [Astrophysics and cosmology](astrophysics_and_cosmology/astrophysics_and_cosmology.md) | 6 of 10 done |
 | [Earth and environmental physics](earth_and_environmental_physics/earth_and_environmental_physics.md) | 13 of 13 done |
 | [Biophysics](biophysics/biophysics.md) | 7 of 7 done |
 <!-- END GENERATED: links -->

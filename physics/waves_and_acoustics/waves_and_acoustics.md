@@ -5,7 +5,7 @@ tags: [sector]
 # Waves and acoustics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 20 of 20 rules done. **Reviewed by a person:** 0 of 20.
+**Core checklist:** 20 of 22 rules done. **Reviewed by a person:** 0 of 20.
 
 ## Topics
 
@@ -16,4 +16,9 @@ tags: [sector]
 - Resonance: no rules yet
 - [Sound](sound/sound.md): 7 rules
 - [Doppler effect](doppler_effect/doppler_effect.md): 1 rule
+
+## Not done yet
+
+- `vibration_energy` (planned)
+- `resonance_amplitude` (planned)
 <!-- END GENERATED: links -->

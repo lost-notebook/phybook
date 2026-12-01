@@ -5,7 +5,7 @@ tags: [sector]
 # Relativity
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 10 of 10 rules done. **Reviewed by a person:** 0 of 10.
+**Core checklist:** 10 of 12 rules done. **Reviewed by a person:** 0 of 10.
 
 ## Topics
 
@@ -15,4 +15,9 @@ tags: [sector]
 - Curved spacetime: no rules yet
 - Gravity: no rules yet
 - [Black holes](black_holes/black_holes.md): 1 rule
+
+## Not done yet
+
+- `einstein_field_equations` (planned)
+- `gravitational_time_dilation` (planned)
 <!-- END GENERATED: links -->

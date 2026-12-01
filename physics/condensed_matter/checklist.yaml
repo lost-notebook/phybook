@@ -10,3 +10,6 @@ rules:
   - {id: doped_carriers, kind: derived, topic: semiconductors, status: done}
   - {id: hall_voltage, kind: derived, topic: semiconductors, status: done}
   - {id: built_in_voltage, kind: derived, topic: semiconductors, status: done}
+  - {id: lattice_wave_frequency, kind: derived, topic: lattice_vibrations, status: planned}
+  - {id: magnetic_susceptibility, kind: experimental, topic: magnetic_materials, status: planned}
+  - {id: superconductor_critical_field, kind: experimental, topic: superconductivity, status: planned}

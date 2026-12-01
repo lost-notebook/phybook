@@ -5,7 +5,7 @@ tags: [sector]
 # Astrophysics and cosmology
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 6 of 6 rules done. **Reviewed by a person:** 0 of 6.
+**Core checklist:** 6 of 10 rules done. **Reviewed by a person:** 0 of 6.
 
 ## Topics
 
@@ -16,6 +16,13 @@ tags: [sector]
 - Galaxies: no rules yet
 - [Expansion of the universe](expansion_of_the_universe/expansion_of_the_universe.md): 2 rules
 - Early universe: no rules yet
+
+## Not done yet
+
+- `red_giant_core_growth` (planned)
+- `chandrasekhar_limit` (planned)
+- `galaxy_enclosed_mass` (planned)
+- `background_temperature` (planned)
 
 ## Related rules stored elsewhere
 

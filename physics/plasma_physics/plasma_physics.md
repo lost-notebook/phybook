@@ -5,7 +5,7 @@ tags: [sector]
 # Plasma physics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 7 of 7 rules done. **Reviewed by a person:** 0 of 7.
+**Core checklist:** 7 of 9 rules done. **Reviewed by a person:** 0 of 7.
 
 ## Topics
 
@@ -14,4 +14,9 @@ tags: [sector]
 - [Plasma waves](plasma_waves/plasma_waves.md): 1 rule
 - Magnetohydrodynamics: no rules yet
 - Confinement: no rules yet
+
+## Not done yet
+
+- `magnetic_pressure` (planned)
+- `plasma_beta` (planned)
 <!-- END GENERATED: links -->
