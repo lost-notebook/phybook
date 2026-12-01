@@ -46,7 +46,7 @@ Use the **local** speed of sound, which changes with temperature. Air moving aro
 
 - **Topic:** [Compressible flow](../compressible_flow.md)
 - **Fields:** [Aerodynamics](../../../../fields/field_aerodynamics.md), [Ballistics](../../../../fields/field_ballistics.md)
-- **Related:** [Air drag](../../drag/air_drag/air_drag.md)
+- **Related:** [Air drag](../../drag/air_drag/air_drag.md), [Speed of sound in a gas](../../../waves_and_acoustics/sound/gas_sound_speed/gas_sound_speed.md)
 
 ## Sources
 

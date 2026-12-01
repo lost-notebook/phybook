@@ -23,4 +23,5 @@ tags: [sector]
 ## Related rules stored elsewhere
 
 - [Resistive heating](../electromagnetism/circuits/resistive_heating/resistive_heating.md)
+- [Speed of sound in a gas](../waves_and_acoustics/sound/gas_sound_speed/gas_sound_speed.md)
 <!-- END GENERATED: links -->

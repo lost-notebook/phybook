@@ -5,7 +5,7 @@ tags: [sector]
 # Waves and acoustics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 10 of 20 rules done. **Reviewed by a person:** 0 of 10.
+**Core checklist:** 11 of 20 rules done. **Reviewed by a person:** 0 of 11.
 
 ## Topics
 
@@ -14,12 +14,11 @@ tags: [sector]
 - [Interference](wave_interference/wave_interference.md): 3 rules
 - [Standing waves](standing_waves/standing_waves.md): 1 rule
 - Resonance: no rules yet
-- Sound: no rules yet
+- [Sound](sound/sound.md): 1 rule
 - Doppler effect: no rules yet
 
 ## Not done yet
 
-- `gas_sound_speed` (planned)
 - `sound_intensity` (planned)
 - `spherical_spreading` (planned)
 - `sound_level` (planned)

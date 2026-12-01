@@ -34,6 +34,12 @@ tags: [field]
 | [Steady glide](../physics/fluid_dynamics/lift/glide_ratio/glide_ratio.md) | `d / h = L / F_d` | Derived formula | Proved from its stated assumptions |
 | [Terminal speed](../physics/fluid_dynamics/drag/terminal_speed/terminal_speed.md) | `v_t = sqrt(2 * W / (C_d * rho * A_b))` | Derived formula | Proved from its stated assumptions |
 
+### [Waves and acoustics](../physics/waves_and_acoustics/waves_and_acoustics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Speed of sound in a gas](../physics/waves_and_acoustics/sound/gas_sound_speed/gas_sound_speed.md) | `c = sqrt(gamma * R * T / M)` | Derived formula | Proved from its stated assumptions |
+
 ## Objects
 
 - [Ball](../objects/ball/ball.md)

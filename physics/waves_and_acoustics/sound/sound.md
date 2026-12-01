@@ -1,0 +1,13 @@
+---
+tags: [topic]
+---
+
+# Sound
+
+<!-- BEGIN GENERATED: links -->
+**Sector:** [Waves and acoustics](../waves_and_acoustics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Speed of sound in a gas](gas_sound_speed/gas_sound_speed.md) | `c = sqrt(gamma * R * T / M)` | Derived formula | Proved from its stated assumptions |
+<!-- END GENERATED: links -->

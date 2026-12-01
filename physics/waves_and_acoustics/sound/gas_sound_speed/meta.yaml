@@ -1,0 +1,30 @@
+id: gas_sound_speed
+title: Speed of sound in a gas
+kind: derived
+sector: waves_and_acoustics
+topic: sound
+also_in: [thermodynamics_and_heat_transfer]
+fields: [acoustics, aerodynamics, atmospheric_physics]
+
+formula: "c = sqrt(gamma * R * T / M)"
+unit_check: automatic
+symbols:
+  c: {meaning: speed of sound, unit: m/s}
+  gamma: {meaning: ratio of specific heats, unit: '1'}
+  R: {meaning: gas constant, unit: J/(mol*K)}
+  T: {meaning: absolute temperature, unit: K}
+  M: {meaning: mass of one mole, unit: kg/mol}
+constraints: [gamma > 1, R > 0, T > 0, M > 0]
+assumes: [ideal gas, small sound waves with no heat transfer]
+does_not_apply_to: [strong shock waves, gases close to becoming liquid]
+
+derived_from: [ideal_gas_law, mass_density]
+same_effect_as: []
+related: [mach_number]
+
+lean_status: proved
+sources:
+  - {supports: Speed of sound in an ideal gas, url: 'https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound'}
+review:
+  physics: pending
+  lean_meaning: pending
