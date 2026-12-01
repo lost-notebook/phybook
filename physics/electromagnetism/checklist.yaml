@@ -38,5 +38,5 @@ rules:
   - {id: battery_terminal_voltage, kind: experimental, topic: batteries, status: done}
   - {id: diode_equation, kind: experimental, topic: electronics, status: done}
   - {id: mosfet_saturation, kind: experimental, topic: electronics, status: done}
-  - {id: op_amp_gain, kind: derived, topic: electronics, status: planned}
+  - {id: op_amp_gain, kind: derived, topic: electronics, status: done}
   - {id: motor_voltage_balance, kind: derived, topic: electric_motors, status: planned}

@@ -36,6 +36,7 @@ tags: [field]
 | [MOSFET current in saturation](../physics/electromagnetism/electronics/mosfet_saturation/mosfet_saturation.md) | `i_D = K * (v_GS - V_T)**2 / 2` | Experimental formula | Stated, not proved |
 | [Motor back-EMF](../physics/electromagnetism/electric_motors/motor_back_emf/motor_back_emf.md) | `E_b = K_t * omega` | Derived formula | Proved from its stated assumptions |
 | [Motor shaft torque](../physics/electromagnetism/electric_motors/motor_shaft_torque/motor_shaft_torque.md) | `tau_s = tau - tau_f` | Experimental formula | Stated, not proved |
+| [Non-inverting op-amp](../physics/electromagnetism/electronics/op_amp_gain/op_amp_gain.md) | `V_out = V_in * (R_1 + R_2) / R_2` | Derived formula | Proved from its stated assumptions |
 | [Ohm's law](../physics/electromagnetism/circuits/ohms_law/ohms_law.md) | `V = i * R` | Experimental formula | Stated, not proved |
 | [Parallel-plate capacitor](../physics/electromagnetism/electrostatics/parallel_plate_capacitor/parallel_plate_capacitor.md) | `C = eps * A / d` | Derived formula | Proved from its stated assumptions |
 | [RC circuit charging](../physics/electromagnetism/circuits/rc_charging/rc_charging.md) | `v = V_0 * (1 - exp(-t / (R * C)))` | Derived formula | Proved from its stated assumptions |

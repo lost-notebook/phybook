@@ -49,6 +49,7 @@ Use it when whatever you connect to the output draws very little current. If it 
 - **Topic:** [Circuits](../circuits.md)
 - **Fields:** [Electronics](../../../../fields/field_electronics.md), [Electromagnetism](../../../../fields/field_electromagnetism.md)
 - **Builds on:** [Resistors in series](../series_resistors/series_resistors.md), [Ohm's law](../ohms_law/ohms_law.md)
+- **Used to derive:** [Non-inverting op-amp](../../electronics/op_amp_gain/op_amp_gain.md)
 
 ## Sources
 
