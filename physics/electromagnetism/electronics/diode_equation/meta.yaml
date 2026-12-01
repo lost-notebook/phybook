@@ -16,8 +16,8 @@ symbols:
   k_B: {meaning: Boltzmann constant, unit: J/K}
   T: {meaning: absolute temperature of the junction, unit: K}
 constraints: [I_0 > 0, e_q > 0, k_B > 0, T > 0]
-assumes: [ideal p–n junction, I_0 matches this diode and temperature, no breakdown, the diode's extra resistance can be ignored]
-does_not_apply_to: [reverse breakdown, high currents without allowing for extra resistance]
+assumes: [ideal p–n junction, I_0 matches this diode and temperature, no breakdown, the diode's extra resistance can be ignored, current produced by light can be ignored]
+does_not_apply_to: [reverse breakdown, high currents without allowing for extra resistance, 'junctions where light produces noticeable current, such as working solar cells']
 
 derived_from: []
 same_effect_as: []
@@ -26,6 +26,7 @@ related: []
 lean_status: stated
 sources:
   - {supports: Current through an ideal p–n junction diode, url: 'https://openstax.org/books/university-physics-volume-3/pages/9-7-semiconductor-devices'}
+  - {supports: Separate diode equations with and without current produced by light (slide 13), url: 'https://ocw.mit.edu/courses/2-627-fundamentals-of-photovoltaics-fall-2013/05acc0e68da1e76e03e54df54fdcfcf8_MIT2_627F13_lec06.pdf'}
 review:
   physics: pending
   lean_meaning: pending

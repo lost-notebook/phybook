@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add the light condition to the diode equation
+
+- **Changed:** `diode_equation`
+- **What:** Says current produced by light must be small enough to ignore, and adds a source. Both reviews stay pending.
+- **Why:** This formula leaves out current produced by light. The LED light is the only object that uses it, and its page gets this condition in the next change.
+
 ## 2026-12-01: Limit how sharply the paper clip can bend
 
 - **Changed:** `paper_clip_surface_strain`

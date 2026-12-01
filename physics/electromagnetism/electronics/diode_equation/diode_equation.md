@@ -21,8 +21,8 @@ I = I_0 * (exp(e_q * V / (k_B * T)) - 1)
 | `T` | absolute temperature of the junction | `K` |
 
 - **Conditions:** `I_0 > 0`; `e_q > 0`; `k_B > 0`; `T > 0`
-- **Assumes:** ideal p–n junction; I_0 matches this diode and temperature; no breakdown; the diode's extra resistance can be ignored
-- **Doesn't apply to:** reverse breakdown; high currents without allowing for extra resistance
+- **Assumes:** ideal p–n junction; I_0 matches this diode and temperature; no breakdown; the diode's extra resistance can be ignored; current produced by light can be ignored
+- **Doesn't apply to:** reverse breakdown; high currents without allowing for extra resistance; junctions where light produces noticeable current, such as working solar cells
 - **Lean:** Stated, not proved ([Formula.lean](Formula.lean))
 - **Units:** checked automatically
 - **Human review:** physics pending, Lean meaning pending
@@ -38,7 +38,7 @@ A diode has `I_0 = 1.0 × 10⁻¹² A` at 300 K, where `k_B T / e ≈ 0.0259 V`.
 
 ## When it works
 
-Many real diodes need an extra number, called an ideality factor, and their internal resistance matters at high current. `I_0` changes a lot with temperature, so always use a value for the diode's actual temperature. This doesn't cover reverse breakdown.
+Many real diodes need an extra number, called an ideality factor, and their internal resistance matters at high current. `I_0` changes a lot with temperature, so always use a value for the diode's actual temperature. This doesn't cover reverse breakdown. If light produces noticeable current, as in a working solar cell, the equation needs another term.
 
 ## Common mistakes
 
@@ -59,4 +59,5 @@ Many real diodes need an extra number, called an ideality factor, and their inte
 ## Sources
 
 - <https://openstax.org/books/university-physics-volume-3/pages/9-7-semiconductor-devices>: Current through an ideal p–n junction diode
+- <https://ocw.mit.edu/courses/2-627-fundamentals-of-photovoltaics-fall-2013/05acc0e68da1e76e03e54df54fdcfcf8_MIT2_627F13_lec06.pdf>: Separate diode equations with and without current produced by light (slide 13)
 <!-- END GENERATED: links -->
