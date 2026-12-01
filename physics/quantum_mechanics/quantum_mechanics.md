@@ -5,7 +5,7 @@ tags: [sector]
 # Quantum mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 9 of 10 rules done. **Reviewed by a person:** 0 of 9.
+**Core checklist:** 10 of 10 rules done. **Reviewed by a person:** 0 of 10.
 
 ## Topics
 
@@ -15,11 +15,7 @@ tags: [sector]
 - [Quantum systems](quantum_systems/quantum_systems.md): 2 rules
 - [Angular momentum and spin](angular_momentum_and_spin/angular_momentum_and_spin.md): 1 rule
 - [Perturbation theory](perturbation_theory/perturbation_theory.md): 1 rule
-- Entanglement: no rules yet
-
-## Not done yet
-
-- `chsh_limit` (planned)
+- [Entanglement](entanglement/entanglement.md): 1 rule
 
 ## Related rules stored elsewhere
 

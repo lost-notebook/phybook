@@ -1,0 +1,26 @@
+id: chsh_limit
+title: CHSH limit for local hidden variables
+kind: derived
+sector: quantum_mechanics
+topic: entanglement
+also_in: []
+fields: [quantum_mechanics]
+
+formula: "abs(S) <= 2"
+unit_check: manual
+symbols:
+  S: {meaning: CHSH value for four experiment settings, unit: '1'}
+constraints: []
+assumes: [each result is set locally by shared hidden information, hidden information doesn't depend on the chosen settings, results are between −1 and 1, 'finite number of hidden states, for this proof']
+does_not_apply_to: [quantum states without these assumptions]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: 'Bell''s inequality, the CHSH value and quantum results above 2', url: 'https://ocw.mit.edu/courses/sts-042-einstein-oppenheimer-feynman-physics-in-the-20th-century-fall-2020/mitsts_042j_f20_lecnote_bellsinequality.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
