@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Show the assumptions for double slit maxima
+
+- **Changed:** `double_slit_maxima`
+- **What:** The note now gives the two starting equations used in the proof.
+- **Why:** Readers can see what Lean assumes. The formula and proof are unchanged.
+
 ## 2026-12-01: Fix number of rotational states
 
 - **Changed:** `molecular_rotation`

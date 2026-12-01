@@ -30,6 +30,8 @@ d * sin(theta) = m * lam
 
 Light from the two slits travels different distances. Where the difference is a **whole number of wavelengths**, the waves arrive in step and make a bright line.
 
+Lean starts with the path difference between neighbouring slits, `Δ = d sin θ`, and the bright-line condition, `Δ = mλ`.
+
 ## Worked example
 
 Slits 0.00010 m apart are lit with 500 nm light. For `m = 1`, `sin θ = 5.0 × 10⁻⁷ / (1.0 × 10⁻⁴) = 0.0050` (made-up values).
