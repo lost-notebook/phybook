@@ -45,7 +45,7 @@ Use relativistic momentum at high speeds. A state with several momenta doesn't h
 
 - **Topic:** [Quantum states](../quantum_states.md)
 - **Fields:** [Quantum Mechanics](../../../../fields/field_quantum_mechanics.md)
-- **Related:** [Photon energy](../photon_energy/photon_energy.md)
+- **Related:** [Photon energy](../photon_energy/photon_energy.md), [Klein–Gordon frequency of a free field](../../../particle_physics_and_quantum_fields/quantum_fields/klein_gordon_dispersion/klein_gordon_dispersion.md)
 
 ## Sources
 

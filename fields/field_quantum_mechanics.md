@@ -30,6 +30,12 @@ tags: [field]
 | [Hydrogen energy levels (Bohr model)](../physics/atomic_and_molecular_physics/hydrogen_atom/bohr_hydrogen_energy/bohr_hydrogen_energy.md) | `E_n = -m_e * k**2 * e**4 / (2 * n**2 * hbar**2)` | Derived formula | Proved from its stated assumptions |
 | [Rotational energy of a simple molecule](../physics/atomic_and_molecular_physics/molecular_motion/molecular_rotation/molecular_rotation.md) | `E_l = l * (l + 1) * hbar**2 / (2 * I)` | Law | Stated, not proved |
 
+### [Particle physics and quantum fields](../physics/particle_physics_and_quantum_fields/particle_physics_and_quantum_fields.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Klein–Gordon frequency of a free field](../physics/particle_physics_and_quantum_fields/quantum_fields/klein_gordon_dispersion/klein_gordon_dispersion.md) | `omega**2 = (c_0 * k)**2 + (m * c_0**2 / hbar)**2` | Derived formula | Proved from its stated assumptions |
+
 ## Objects
 
 No objects yet.

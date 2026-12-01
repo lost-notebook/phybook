@@ -31,6 +31,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Invariant mass of several particles](../physics/particle_physics_and_quantum_fields/particles_and_conservation_laws/invariant_mass/invariant_mass.md) | `M_inv = sqrt(E_t**2 - (p_t * c_0)**2) / c_0**2` | Definition | Stated, not proved |
+| [Klein–Gordon frequency of a free field](../physics/particle_physics_and_quantum_fields/quantum_fields/klein_gordon_dispersion/klein_gordon_dispersion.md) | `omega**2 = (c_0 * k)**2 + (m * c_0**2 / hbar)**2` | Derived formula | Proved from its stated assumptions |
 
 ## Objects
 

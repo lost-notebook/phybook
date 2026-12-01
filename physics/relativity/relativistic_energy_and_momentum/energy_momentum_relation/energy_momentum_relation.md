@@ -48,6 +48,7 @@ Use it for free particles. For several particles, combine their energy and their
 - **Topic:** [Relativistic energy and momentum](../relativistic_energy_and_momentum.md)
 - **Fields:** [Relativity](../../../../fields/field_relativity.md), [Particle Physics and Quantum Fields](../../../../fields/field_particle_physics_and_quantum_fields.md)
 - **Builds on:** [Lorentz factor](../../spacetime/lorentz_factor/lorentz_factor.md), [Relativistic momentum](../relativistic_momentum/relativistic_momentum.md), [Relativistic energy](../relativistic_energy/relativistic_energy.md)
+- **Used to derive:** [Klein–Gordon frequency of a free field](../../../particle_physics_and_quantum_fields/quantum_fields/klein_gordon_dispersion/klein_gordon_dispersion.md)
 - **Related:** [Invariant mass of several particles](../../../particle_physics_and_quantum_fields/particles_and_conservation_laws/invariant_mass/invariant_mass.md)
 
 ## Sources

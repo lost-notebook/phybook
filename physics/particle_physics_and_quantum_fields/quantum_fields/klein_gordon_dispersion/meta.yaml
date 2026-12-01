@@ -1,0 +1,30 @@
+id: klein_gordon_dispersion
+title: Klein–Gordon frequency of a free field
+kind: derived
+sector: particle_physics_and_quantum_fields
+topic: quantum_fields
+also_in: []
+fields: [particle_physics_and_quantum_fields, quantum_mechanics, relativity]
+
+formula: "omega**2 = (c_0 * k)**2 + (m * c_0**2 / hbar)**2"
+unit_check: automatic
+symbols:
+  omega: {meaning: angular frequency, unit: rad/s}
+  c_0: {meaning: speed of light in empty space, unit: m/s}
+  k: {meaning: wave number, unit: rad/m}
+  m: {meaning: rest mass, unit: kg}
+  hbar: {meaning: reduced Planck constant, unit: J*s}
+constraints: [c_0 > 0, m >= 0, hbar > 0]
+assumes: [free relativistic scalar field, one wave with one frequency]
+does_not_apply_to: [interacting fields]
+
+derived_from: [energy_momentum_relation]
+same_effect_as: []
+related: [wave_equation, de_broglie_wavelength]
+
+lean_status: proved
+sources:
+  - {supports: The Klein–Gordon equation and relativistic fields, url: 'https://ocw.mit.edu/courses/8-323-relativistic-quantum-field-theory-i-spring-2023/1JJCeeqqOswjWCNy_08ITgFhsfEHkFRcC_transcript.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

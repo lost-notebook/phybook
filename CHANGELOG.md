@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add Klein–Gordon frequency of a free field rule
+
+- **Changed:** `klein_gordon_dispersion`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for the remaining topics.
+
 ## 2026-12-01: Add momentum from space symmetry rule
 
 - **Changed:** `translation_symmetry`

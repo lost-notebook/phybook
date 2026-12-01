@@ -47,7 +47,7 @@ Use it for small waves on an ideal string, sound in still air and light in empty
 
 - **Topic:** [Wave motion](../wave_motion.md)
 - **Fields:** [Wave Physics](../../../../fields/field_wave_physics.md)
-- **Related:** [Speed of electromagnetic waves](../../../electromagnetism/electromagnetic_waves/electromagnetic_wave_speed/electromagnetic_wave_speed.md)
+- **Related:** [Speed of electromagnetic waves](../../../electromagnetism/electromagnetic_waves/electromagnetic_wave_speed/electromagnetic_wave_speed.md), [Klein–Gordon frequency of a free field](../../../particle_physics_and_quantum_fields/quantum_fields/klein_gordon_dispersion/klein_gordon_dispersion.md)
 - **Situations:** [Guitar string: After being plucked](../../../../objects/guitar_string/situations/guitar_string_plucked.md)
 - **Objects:** [Guitar string](../../../../objects/guitar_string/guitar_string.md)
 
