@@ -9,6 +9,12 @@ tags: [field]
 
 ## Rules
 
+### [Classical mechanics](../physics/classical_mechanics/classical_mechanics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Projectile range on level ground](../physics/classical_mechanics/motion/projectile_range/projectile_range.md) | `R = v_0**2 * sin(2 * theta) / g` | Derived formula | Proved from its stated assumptions |
+
 ### [Fluid dynamics](../physics/fluid_dynamics/fluid_dynamics.md)
 
 | Rule | Formula | Kind | Lean |

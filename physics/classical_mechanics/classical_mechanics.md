@@ -5,11 +5,11 @@ tags: [sector]
 # Classical mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 16 of 26 rules done. **Reviewed by a person:** 0 of 16.
+**Core checklist:** 17 of 26 rules done. **Reviewed by a person:** 0 of 17.
 
 ## Topics
 
-- [Motion](motion/motion.md): 10 rules
+- [Motion](motion/motion.md): 11 rules
 - [Forces](forces/forces.md): 3 rules
 - [Dynamics](dynamics/dynamics.md): 2 rules
 - Gravity: no rules yet
@@ -25,7 +25,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `projectile_range` (planned)
 - `centripetal_acceleration` (planned)
 - `newton_first_law` (planned)
 - `weight_on_slope` (planned)

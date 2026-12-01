@@ -54,6 +54,7 @@ Use it for short flights of slow, heavy, compact objects. Air drag can matter a 
 - **Topic:** [Motion](../motion.md)
 - **Fields:** [Kinematics](../../../../fields/field_kinematics.md)
 - **Builds on:** [Position with constant acceleration](../constant_acceleration_position/constant_acceleration_position.md)
+- **Used to derive:** [Projectile range on level ground](../projectile_range/projectile_range.md)
 
 ## Sources
 
