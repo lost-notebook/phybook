@@ -50,6 +50,8 @@ Use it for dry surfaces that aren't sliding. It's an approximation based on expe
 - **Fields:** [Dynamics](../../../../fields/field_dynamics.md), [Tribology](../../../../fields/field_tribology.md), [Statics](../../../../fields/field_statics.md)
 - **Used to derive:** [Angle where sliding starts](../sliding_angle/sliding_angle.md)
 - **Related:** [Kinetic friction](../kinetic_friction/kinetic_friction.md)
+- **Situations:** [Box on a ramp: At rest](../../../../objects/box_on_ramp/situations/box_on_ramp_at_rest.md)
+- **Objects:** [Box on a ramp](../../../../objects/box_on_ramp/box_on_ramp.md)
 
 ## Sources
 

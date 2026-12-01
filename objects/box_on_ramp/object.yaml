@@ -20,6 +20,28 @@ properties:
     meaning: coefficient of kinetic friction
     unit: '1'
 rules: []
-situations: []
+situations:
+- id: box_on_ramp_at_rest
+  title: At rest
+  conditions:
+  - not moving
+  - dry surfaces
+  - friction needed is no more than its limit
+  effects:
+  - name: weight
+    direction: straight down
+    calculate_with: weight
+  - name: normal force
+    direction: away from the ramp
+    calculate_with: slope_normal_force
+  - name: static friction
+    direction: up the ramp
+    calculate_with: static_friction_limit
+  other_rules:
+  - weight_on_slope
+  - newton_second_law
+  - sliding_angle
+  results: []
+  missing_rules: []
 results: []
 missing_rules: []

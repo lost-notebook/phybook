@@ -49,6 +49,8 @@ Use it while the object stays on a flat slope and nothing else pushes it into or
 - **Builds on:** [Newton's second law](../../dynamics/newton_second_law/newton_second_law.md), [Weight on a slope](../weight_on_slope/weight_on_slope.md)
 - **Used to derive:** [Angle where sliding starts](../../friction/sliding_angle/sliding_angle.md)
 - **Related:** [Ground support](../ground_support/ground_support.md)
+- **Situations:** [Box on a ramp: At rest](../../../../objects/box_on_ramp/situations/box_on_ramp_at_rest.md)
+- **Objects:** [Box on a ramp](../../../../objects/box_on_ramp/box_on_ramp.md)
 
 ## Sources
 

@@ -21,4 +21,12 @@ A box on a flat, dry ramp that doesn't move. Weight, the normal force and fricti
 ## Connections
 
 - **Fields:** [Dynamics](../../fields/field_dynamics.md), [Statics](../../fields/field_statics.md), [Tribology](../../fields/field_tribology.md)
+
+### Situations
+
+- [At rest](situations/box_on_ramp_at_rest.md): [Weight](../../physics/classical_mechanics/forces/weight/weight.md), [Normal force on a slope](../../physics/classical_mechanics/forces/slope_normal_force/slope_normal_force.md), [Maximum static friction](../../physics/classical_mechanics/friction/static_friction_limit/static_friction_limit.md), [Weight on a slope](../../physics/classical_mechanics/forces/weight_on_slope/weight_on_slope.md), [Newton's second law](../../physics/classical_mechanics/dynamics/newton_second_law/newton_second_law.md), [Angle where sliding starts](../../physics/classical_mechanics/friction/sliding_angle/sliding_angle.md)
+
+### Physics by sector
+
+- **[Classical mechanics](../../physics/classical_mechanics/classical_mechanics.md):** [Weight](../../physics/classical_mechanics/forces/weight/weight.md), [Normal force on a slope](../../physics/classical_mechanics/forces/slope_normal_force/slope_normal_force.md), [Maximum static friction](../../physics/classical_mechanics/friction/static_friction_limit/static_friction_limit.md), [Weight on a slope](../../physics/classical_mechanics/forces/weight_on_slope/weight_on_slope.md), [Newton's second law](../../physics/classical_mechanics/dynamics/newton_second_law/newton_second_law.md), [Angle where sliding starts](../../physics/classical_mechanics/friction/sliding_angle/sliding_angle.md)
 <!-- END GENERATED: links -->
