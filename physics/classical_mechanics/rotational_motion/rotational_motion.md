@@ -10,6 +10,7 @@ tags: [topic]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Angular acceleration](angular_acceleration/angular_acceleration.md) | `alpha(t) = d(omega)/dt` | Definition | Stated, not proved |
+| [Angular momentum](angular_momentum/angular_momentum.md) | `L = I * omega` | Definition | Stated, not proved |
 | [Angular speed from turns per second](spin_rate/spin_rate.md) | `omega = 2 * pi * n` | Definition | Stated, not proved |
 | [Angular velocity](angular_velocity/angular_velocity.md) | `omega(t) = d(theta)/dt` | Definition | Stated, not proved |
 | [Moment of inertia](moment_of_inertia/moment_of_inertia.md) | `I = sum of m_j * r_j**2 over all particles j` | Definition | Stated, not proved |

@@ -1,0 +1,28 @@
+id: angular_momentum
+title: Angular momentum
+kind: definition
+sector: classical_mechanics
+topic: rotational_motion
+also_in: []
+fields: [rotational_dynamics]
+
+formula: "L = I * omega"
+unit_check: automatic
+symbols:
+  L: {meaning: angular momentum about the axis, unit: kg*m^2/s}
+  I: {meaning: moment of inertia about the same axis, unit: kg*m^2}
+  omega: {meaning: angular velocity, unit: rad/s}
+constraints: [I > 0]
+assumes: [rigid object turning about a fixed axis]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [linear_momentum]
+
+lean_status: stated
+sources:
+  - {supports: Angular momentum of a rigid object, url: 'https://openstax.org/books/university-physics-volume-1/pages/11-2-angular-momentum'}
+review:
+  physics: pending
+  lean_meaning: pending

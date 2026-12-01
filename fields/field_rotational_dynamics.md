@@ -14,6 +14,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Angular acceleration](../physics/classical_mechanics/rotational_motion/angular_acceleration/angular_acceleration.md) | `alpha(t) = d(omega)/dt` | Definition | Stated, not proved |
+| [Angular momentum](../physics/classical_mechanics/rotational_motion/angular_momentum/angular_momentum.md) | `L = I * omega` | Definition | Stated, not proved |
 | [Angular speed from turns per second](../physics/classical_mechanics/rotational_motion/spin_rate/spin_rate.md) | `omega = 2 * pi * n` | Definition | Stated, not proved |
 | [Angular velocity](../physics/classical_mechanics/rotational_motion/angular_velocity/angular_velocity.md) | `omega(t) = d(theta)/dt` | Definition | Stated, not proved |
 | [Centripetal acceleration](../physics/classical_mechanics/motion/centripetal_acceleration/centripetal_acceleration.md) | `a_c = v**2 / r` | Derived formula | Proved from its stated assumptions |

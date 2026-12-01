@@ -56,6 +56,6 @@ rules:
   - {id: parallel_axis_theorem, kind: derived, topic: rotational_motion, status: done}
   - {id: rotational_kinetic_energy, kind: derived, topic: rotational_motion, status: done}
   - {id: rotational_power, kind: definition, topic: rotational_motion, status: done}
-  - {id: angular_momentum, kind: definition, topic: rotational_motion, status: planned}
+  - {id: angular_momentum, kind: definition, topic: rotational_motion, status: done}
   - {id: angular_momentum_conservation, kind: law, topic: rotational_motion, status: planned}
   - {id: rolling_without_slipping, kind: definition, topic: rotational_motion, status: planned}
