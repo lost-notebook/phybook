@@ -27,6 +27,12 @@ tags: [field]
 | [Weight](../physics/classical_mechanics/forces/weight/weight.md) | `W = m * g` | Definition | Stated, not proved |
 | [Weight on a slope](../physics/classical_mechanics/forces/weight_on_slope/weight_on_slope.md) | `W_par = W * sin(theta); W_perp = W * cos(theta)` | Definition | Stated, not proved |
 
+### [Biophysics](../physics/biophysics/biophysics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Push from the ground on a moving body](../physics/biophysics/body_mechanics/ground_reaction_force/ground_reaction_force.md) | `N_g = m * (g + a)` | Derived formula | Proved from its stated assumptions |
+
 ## Objects
 
 - [Ball](../objects/ball/ball.md)

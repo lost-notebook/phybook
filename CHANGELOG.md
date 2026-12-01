@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add push from the ground on a moving body rule
+
+- **Changed:** `ground_reaction_force`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Combustion, Propulsion and Biomechanics.
+
 ## 2026-12-01: Add muscle force at a joint rule
 
 - **Changed:** `muscle_force_at_joint`
