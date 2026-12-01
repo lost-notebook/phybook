@@ -1,0 +1,29 @@
+id: einstein_field_equations
+title: Einstein field equations
+kind: law
+sector: relativity
+topic: curved_spacetime
+also_in: []
+fields: [relativity, astrophysics_and_cosmology]
+
+formula: "G_ab = (8 * pi * G / c_0**4) * T_ab for every pair of spacetime directions a, b"
+unit_check: manual
+symbols:
+  G_ab: {meaning: component of Einstein's curvature tensor, unit: 1/m^2}
+  G: {meaning: gravitational constant, unit: N*m^2/kg^2}
+  c_0: {meaning: speed of light in empty space, unit: m/s}
+  T_ab: {meaning: matching component of energy and momentum, unit: J/m^3}
+constraints: [G > 0, c_0 > 0]
+assumes: [classical general relativity, no cosmological constant, both tensors use the same basis and sign rules, all space and time coordinates are measured in metres]
+does_not_apply_to: [quantum gravity, models that need a cosmological constant]
+
+derived_from: []
+same_effect_as: []
+related: [schwarzschild_radius]
+
+lean_status: stated
+sources:
+  - {supports: 'The Einstein field equation, with the speed of light included', url: 'https://ocw.mit.edu/courses/8-033-introduction-to-relativity-and-spacetime-physics-fall-2024/mit8_033_f24_lec18.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

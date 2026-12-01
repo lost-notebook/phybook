@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add Einstein field equations rule
+
+- **Changed:** `einstein_field_equations`
+- **What:** Added this law, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for the remaining topics.
+
 ## 2026-12-01: Add pressure and temperature at a phase change rule
 
 - **Changed:** `phase_boundary_slope`

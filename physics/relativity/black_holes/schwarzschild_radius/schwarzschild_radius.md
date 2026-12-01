@@ -49,6 +49,7 @@ The Newtonian escape-speed formula gives the same size, but that isn't a full ex
 - **Topic:** [Black holes](../black_holes.md)
 - **Also in:** [Astrophysics and cosmology](../../../astrophysics_and_cosmology/astrophysics_and_cosmology.md)
 - **Fields:** [Relativity](../../../../fields/field_relativity.md), [Astrophysics and Cosmology](../../../../fields/field_astrophysics_and_cosmology.md)
+- **Related:** [Einstein field equations](../../curved_spacetime/einstein_field_equations/einstein_field_equations.md)
 
 ## Sources
 
