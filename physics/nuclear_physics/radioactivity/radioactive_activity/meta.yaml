@@ -1,0 +1,28 @@
+id: radioactive_activity
+title: Radioactive activity
+kind: definition
+sector: nuclear_physics
+topic: radioactivity
+also_in: []
+fields: [radiation_physics]
+
+formula: "A_c = lam * N"
+unit_check: automatic
+symbols:
+  A_c: {meaning: average number of decays each second, unit: Bq}
+  lam: {meaning: decay constant, unit: 1/s}
+  N: {meaning: number of unstable nuclei, unit: '1'}
+constraints: [lam > 0, N >= 0]
+assumes: [one type of unstable nucleus]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [radioactive_decay]
+
+lean_status: stated
+sources:
+  - {supports: 'Radioactive decay, half-life and activity', url: 'https://openstax.org/books/university-physics-volume-3/pages/10-3-radioactive-decay'}
+review:
+  physics: pending
+  lean_meaning: pending
