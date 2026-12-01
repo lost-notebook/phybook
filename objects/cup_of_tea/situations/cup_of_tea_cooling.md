@@ -15,6 +15,8 @@ tags: [situation]
 
 **Other rules:** [Heat needed to change temperature](../../../physics/thermodynamics_and_heat_transfer/temperature/specific_heat/specific_heat.md), [Cooling over time](../../../physics/thermodynamics_and_heat_transfer/convection/newton_cooling/newton_cooling.md), [Thermal resistance](../../../physics/thermodynamics_and_heat_transfer/conduction/thermal_resistance/thermal_resistance.md), [Biot number](../../../physics/thermodynamics_and_heat_transfer/convection/biot_number/biot_number.md)
 
+**Results:** [Cup of tea: cooling time](../results/cup_of_tea_cooling_time/cup_of_tea_cooling_time.md)
+
 **Missing rules:** evaporation from an open cup; heat stored in the cup
 <!-- END GENERATED: links -->
 

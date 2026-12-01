@@ -40,9 +40,11 @@ situations:
   - newton_cooling
   - thermal_resistance
   - biot_number
-  results: []
+  results:
+  - cup_of_tea_cooling_time
   missing_rules:
   - evaporation from an open cup
   - heat stored in the cup
-results: []
+results:
+- cup_of_tea_cooling_time
 missing_rules: []

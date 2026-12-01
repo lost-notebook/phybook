@@ -1,0 +1,31 @@
+id: cup_of_tea_cooling_time
+title: 'Cup of tea: cooling time'
+kind: derived
+object: cup_of_tea
+fields: [heat_transfer]
+
+formula: "t = (m * c / (h * A)) * log((T_0 - T_f) / (T - T_f))"
+unit_check: automatic
+symbols:
+  t: {meaning: time needed, unit: s}
+  m: {meaning: mass of the tea, unit: kg}
+  c: {meaning: specific heat of the tea, unit: J/(kg*K)}
+  h: {meaning: measured overall heat-loss coefficient, unit: W/(m^2*K)}
+  A: {meaning: area used to find h, unit: m^2}
+  T_0: {meaning: starting temperature, unit: K}
+  T_f: {meaning: room temperature, unit: K}
+  T: {meaning: target temperature, unit: K}
+constraints: [m > 0, c > 0, h > 0, A > 0, T > T_f, T_0 >= T]
+assumes: [stirred tea at one temperature, no evaporation, steady room temperature, constant overall heat-loss coefficient, heat stored in the cup can be ignored, target temperature is above room temperature]
+does_not_apply_to: [open cups with significant evaporation, cooling to exactly room temperature]
+
+derived_from: [newton_cooling]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: 'An object cooling by convection, with one temperature throughout', url: 'https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node129.html'}
+review:
+  physics: pending
+  lean_meaning: pending

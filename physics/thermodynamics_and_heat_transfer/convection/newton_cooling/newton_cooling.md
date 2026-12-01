@@ -56,6 +56,7 @@ Evaporation, radiation and natural convection can make the cooling pattern diffe
 - **Topic:** [Convection](../convection.md)
 - **Fields:** [Heat Transfer](../../../../fields/field_heat_transfer.md)
 - **Builds on:** [Convection (Newton's law of cooling)](../newton_convection/newton_convection.md)
+- **Used in results:** [Cup of tea: cooling time](../../../../objects/cup_of_tea/results/cup_of_tea_cooling_time/cup_of_tea_cooling_time.md)
 - **Related:** [Heat needed to change temperature](../../temperature/specific_heat/specific_heat.md), [Biot number](../biot_number/biot_number.md)
 - **Situations:** [Cup of tea: Cooling in a covered cup](../../../../objects/cup_of_tea/situations/cup_of_tea_cooling.md)
 - **Objects:** [Cup of tea](../../../../objects/cup_of_tea/cup_of_tea.md)

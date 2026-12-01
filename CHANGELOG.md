@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add cup of tea: cooling time result
+
+- **Changed:** `cup_of_tea_cooling_time`
+- **What:** Added this object result, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Thermodynamics and Heat Transfer.
+
 ## 2026-12-01: Add situation: Cup of tea, cooling in a covered cup
 
 - **Changed:** `cup_of_tea_cooling`
