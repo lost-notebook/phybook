@@ -1,0 +1,32 @@
+id: nuclear_binding_energy
+title: Nuclear binding energy
+kind: derived
+sector: nuclear_physics
+topic: binding_energy
+also_in: []
+fields: [nuclear_physics]
+
+formula: "E_b = (Z * m_p + N_n * m_n - m_nuc) * c_0**2"
+unit_check: automatic
+symbols:
+  E_b: {meaning: nuclear binding energy, unit: J}
+  Z: {meaning: number of protons, unit: '1'}
+  m_p: {meaning: proton mass, unit: kg}
+  N_n: {meaning: number of neutrons, unit: '1'}
+  m_n: {meaning: neutron mass, unit: kg}
+  m_nuc: {meaning: 'nucleus mass, without electrons', unit: kg}
+  c_0: {meaning: speed of light in empty space, unit: m/s}
+constraints: [Z >= 0, N_n >= 0, m_p > 0, m_n > 0, m_nuc > 0, c_0 > 0]
+assumes: [nucleus and separated particles are at rest, electron binding energy isn't included]
+does_not_apply_to: []
+
+derived_from: [relativistic_energy]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Mass difference and binding energy, url: 'https://openstax.org/books/university-physics-volume-3/pages/10-2-nuclear-binding-energy'}
+review:
+  physics: pending
+  lean_meaning: pending
