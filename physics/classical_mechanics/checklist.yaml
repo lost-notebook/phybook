@@ -32,7 +32,7 @@ rules:
   - {id: work, kind: definition, topic: energy, status: done}
   - {id: kinetic_energy, kind: definition, topic: energy, status: done}
   - {id: work_energy_theorem, kind: derived, topic: energy, status: done}
-  - {id: gravitational_potential_energy, kind: definition, topic: energy, status: planned}
+  - {id: gravitational_potential_energy, kind: definition, topic: energy, status: done}
   - {id: spring_potential_energy, kind: definition, topic: energy, status: planned}
   - {id: conservative_work, kind: definition, topic: energy, status: planned}
   - {id: mechanical_energy_conservation, kind: derived, topic: energy, status: planned}

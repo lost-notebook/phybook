@@ -1,0 +1,29 @@
+id: gravitational_potential_energy
+title: Gravitational energy near the Earth's surface
+kind: definition
+sector: classical_mechanics
+topic: energy
+also_in: []
+fields: [classical_mechanics]
+
+formula: "U = m * g * h"
+unit_check: automatic
+symbols:
+  U: {meaning: gravitational potential energy, unit: J}
+  m: {meaning: mass, unit: kg}
+  g: {meaning: strength of gravity, unit: m/s^2}
+  h: {meaning: height above a chosen zero level, unit: m}
+constraints: [m > 0, g > 0]
+assumes: [g stays almost the same over the change in height]
+does_not_apply_to: ['large changes in height, such as in spaceflight']
+
+derived_from: []
+same_effect_as: []
+related: [weight]
+
+lean_status: stated
+sources:
+  - {supports: Gravitational potential energy near the Earth's surface, url: 'https://openstax.org/books/university-physics-volume-1/pages/8-1-potential-energy-of-a-system'}
+review:
+  physics: pending
+  lean_meaning: pending
