@@ -1,0 +1,29 @@
+id: fibre_loss
+title: Power loss in an optical fibre
+kind: experimental
+sector: optics
+topic: optical_fibres
+also_in: []
+fields: [photonics]
+
+formula: "P = P_0 * 10**(-a_dB * L / 10)"
+unit_check: manual
+symbols:
+  P: {meaning: optical power after distance L, unit: W}
+  P_0: {meaning: power entering the fibre, unit: W}
+  a_dB: {meaning: measured loss in decibels for each metre, unit: dB/m}
+  L: {meaning: fibre length, unit: m}
+constraints: [P_0 > 0, a_dB >= 0, L >= 0]
+assumes: [same loss all along the fibre, loss matches the wavelength and conditions, no amplifiers]
+does_not_apply_to: ['losses at joins, connectors or bends']
+
+derived_from: []
+same_effect_as: []
+related: [sound_level]
+
+lean_status: stated
+sources:
+  - {supports: Measuring power loss in optical fibres, url: 'https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nbsspecialpublication637v2.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
