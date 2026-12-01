@@ -50,6 +50,8 @@ Use it for dry or unsaturated air. Condensation changes it. For moist air, scien
 - **Topic:** [Atmosphere](../atmosphere.md)
 - **Fields:** [Atmospheric Physics](../../../../fields/field_atmospheric_physics.md)
 - **Related:** [Cooling of rising dry air](../dry_lapse_rate/dry_lapse_rate.md), [Ideal gas with no heat transfer](../../../thermodynamics_and_heat_transfer/gases/adiabatic_process/adiabatic_process.md)
+- **Situations:** [Rain cloud: Forming in rising air](../../../../objects/rain_cloud/situations/rain_cloud_forming.md)
+- **Objects:** [Rain cloud](../../../../objects/rain_cloud/rain_cloud.md)
 
 ## Sources
 

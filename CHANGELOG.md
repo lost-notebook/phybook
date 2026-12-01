@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add situation: Rain cloud, forming in rising air
+
+- **Changed:** `rain_cloud_forming`
+- **What:** Added what acts on the object in this situation, and the rules that apply.
+- **Why:** Needed for the Medium-priority fields.
+
 ## 2026-12-01: Add rain cloud object
 
 - **Changed:** `rain_cloud`

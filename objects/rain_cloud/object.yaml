@@ -13,7 +13,31 @@ properties:
     meaning: temperature at the cloud base
     unit: K
 rules: []
-situations: []
+situations:
+- id: rain_cloud_forming
+  title: Forming in rising air
+  conditions:
+  - rising air is unsaturated
+  - it doesn't mix or exchange heat with the air around it
+  - its pressure matches the air around it
+  effects:
+  - name: weight
+    direction: down
+    calculate_with: weight
+  - name: pressure from the surrounding air
+    direction: net force up
+    calculate_with: buoyant_force
+  other_rules:
+  - dry_lapse_rate
+  - potential_temperature
+  - relative_humidity
+  - clausius_clapeyron
+  - latent_heat
+  - barometric_formula
+  results: []
+  missing_rules:
+  - moist-air lapse rate
+  - how raindrops grow
 results: []
 missing_rules:
 - moist-air lapse rate

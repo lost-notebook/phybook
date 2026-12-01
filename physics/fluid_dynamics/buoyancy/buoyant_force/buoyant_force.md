@@ -52,6 +52,8 @@ For a floating object, use only the volume **below the surface**. If no fluid ca
 - **Topic:** [Buoyancy](../buoyancy.md)
 - **Fields:** [Fluid Mechanics](../../../../fields/field_fluid_mechanics.md)
 - **Builds on:** [Pressure with depth](../../pressure/hydrostatic_pressure/hydrostatic_pressure.md), [Pressure](../../pressure/fluid_pressure/fluid_pressure.md)
+- **Situations:** [Rain cloud: Forming in rising air](../../../../objects/rain_cloud/situations/rain_cloud_forming.md)
+- **Objects:** [Rain cloud](../../../../objects/rain_cloud/rain_cloud.md)
 
 ## Sources
 

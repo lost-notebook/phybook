@@ -47,6 +47,8 @@ Below freezing, saturation over ice differs from saturation over liquid water. S
 - **Topic:** [Weather](../weather.md)
 - **Fields:** [Atmospheric Physics](../../../../fields/field_atmospheric_physics.md)
 - **Related:** [Vapour pressure and temperature (Clausius–Clapeyron)](../clausius_clapeyron/clausius_clapeyron.md)
+- **Situations:** [Rain cloud: Forming in rising air](../../../../objects/rain_cloud/situations/rain_cloud_forming.md)
+- **Objects:** [Rain cloud](../../../../objects/rain_cloud/rain_cloud.md)
 
 ## Sources
 
