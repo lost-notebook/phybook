@@ -15,7 +15,7 @@ symbols:
   m_p: {meaning: measured exponent, unit: '1'}
 constraints: [C_p > 0, dK > 0, m_p > 0]
 assumes: [steady crack growth, 'material, load ratio and surroundings match the tests', the yielded zone at the crack tip is small compared with the crack and the part's relevant dimensions (small-scale yielding)]
-does_not_apply_to: [very small cracks, growth just before failure, safety decisions, large-scale yielding]
+does_not_apply_to: ['cycles that squeeze the crack, unless dK is calculated the same way as it was for C_p', very small cracks, growth just before failure, safety decisions, large-scale yielding]
 
 derived_from: []
 same_effect_as: []
@@ -23,7 +23,7 @@ related: [griffith_fracture, basquin_fatigue]
 
 lean_status: stated
 sources:
-  - {supports: Fatigue crack growth, url: 'https://ocw.mit.edu/courses/16-01-unified-engineering-i-ii-iii-iv-fall-2005-spring-2006/f46ab73b31f6a4622ba62ab4e5366e95_gm19_20notes2.pdf'}
+  - {supports: 'Fatigue crack growth (page 7), and one way to find K_min when the minimum stress is zero or below (page 9)', url: 'https://ocw.mit.edu/courses/16-01-unified-engineering-i-ii-iii-iv-fall-2005-spring-2006/f46ab73b31f6a4622ba62ab4e5366e95_gm19_20notes2.pdf'}
   - {supports: 'Small-scale yielding, and its link to Paris''s law (page 30 of the PDF)', url: 'https://ntrs.nasa.gov/api/citations/19990063917/downloads/19990063917.pdf'}
 review:
   physics: pending

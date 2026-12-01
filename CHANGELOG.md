@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Limit crack growth cycles that squeeze the crack
+
+- **Changed:** `paris_crack_growth`
+- **What:** The rule now leaves out cycles that squeeze the crack, unless `dK` is calculated the same way as it was for `C_p`. The note gives the MIT method as an example. The formula and Lean file are unchanged, and the reviews were already pending.
+- **Why:** Different ways of calculating `dK` can give different values, so `C_p` works only with the method used to measure it.
+
 ## 2026-12-01: Limit bending stress to small rotations
 
 - **Changed:** `bending_stress`, `loaded_shelf_even_load`
