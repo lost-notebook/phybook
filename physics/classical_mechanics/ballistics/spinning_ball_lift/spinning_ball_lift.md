@@ -51,6 +51,8 @@ For accurate results, use a measured lift coefficient in the lift rule. Seams, r
 - **Topic:** [Ballistics](../ballistics.md)
 - **Fields:** [Ballistics](../../../../fields/field_ballistics.md), [Aerodynamics](../../../../fields/field_aerodynamics.md)
 - **Describes the same effect as:** [Lift](../../../fluid_dynamics/lift/lift_force/lift_force.md)
+- **Situations:** [Football: Spinning through the air](../../../../objects/football/situations/football_in_flight.md)
+- **Objects:** [Football](../../../../objects/football/football.md)
 
 ## Sources
 

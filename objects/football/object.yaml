@@ -21,7 +21,34 @@ properties:
     meaning: measured lift coefficient for this speed and spin
     unit: '1'
 rules: []
-situations: []
+situations:
+- id: football_in_flight
+  title: Spinning through the air
+  conditions:
+  - between the kick and landing
+  - air speed and spin direction are known
+  effects:
+  - name: weight
+    direction: down
+    calculate_with: weight
+  - name: air drag
+    direction: opposite to its motion through the air
+    calculate_with: air_drag
+  - name: sideways force from spin
+    direction: at right angles to the airflow and spin axis
+    calculate_with: lift_force
+    also_described_by:
+    - spinning_ball_lift
+  other_rules:
+  - newton_second_law
+  - relative_velocity
+  - drag_deceleration
+  - drag_speed_loss
+  - reynolds_number
+  - projectile_motion
+  results: []
+  missing_rules:
+  - full path with changing drag, lift and wind
 results: []
 missing_rules:
 - full path with changing drag, lift and wind

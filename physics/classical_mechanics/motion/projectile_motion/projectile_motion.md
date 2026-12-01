@@ -55,8 +55,8 @@ Use it for short flights of slow, heavy, compact objects. Air drag can matter a 
 - **Fields:** [Kinematics](../../../../fields/field_kinematics.md)
 - **Builds on:** [Position with constant acceleration](../constant_acceleration_position/constant_acceleration_position.md)
 - **Used to derive:** [Projectile range on level ground](../projectile_range/projectile_range.md)
-- **Situations:** [Ball: Thrown, with air drag ignored](../../../../objects/ball/situations/ball_thrown.md)
-- **Objects:** [Ball](../../../../objects/ball/ball.md)
+- **Situations:** [Ball: Thrown, with air drag ignored](../../../../objects/ball/situations/ball_thrown.md), [Football: Spinning through the air](../../../../objects/football/situations/football_in_flight.md)
+- **Objects:** [Ball](../../../../objects/ball/ball.md), [Football](../../../../objects/football/football.md)
 
 ## Sources
 
