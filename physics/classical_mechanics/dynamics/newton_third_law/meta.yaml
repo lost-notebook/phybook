@@ -1,0 +1,27 @@
+id: newton_third_law
+title: Newton's third law
+kind: law
+sector: classical_mechanics
+topic: dynamics
+also_in: []
+fields: [dynamics]
+
+formula: "F_AB = -F_BA"
+unit_check: automatic
+symbols:
+  F_AB: {meaning: force of A on B along one direction, unit: N}
+  F_BA: {meaning: force of B on A along the same direction, unit: N}
+constraints: []
+assumes: [both forces are part of the same interaction]
+does_not_apply_to: [interactions where the fields carry significant momentum]
+
+derived_from: []
+same_effect_as: []
+related: [newton_second_law]
+
+lean_status: stated
+sources:
+  - {supports: 'The law, and that the two forces act on different objects', url: 'https://openstax.org/books/university-physics-volume-1/pages/5-5-newtons-third-law'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -2,7 +2,7 @@
 status: agreed
 rules:
   - {id: newton_second_law, kind: law, topic: dynamics, status: done}
-  - {id: newton_third_law, kind: law, topic: dynamics, status: planned}
+  - {id: newton_third_law, kind: law, topic: dynamics, status: done}
   - {id: weight, kind: definition, topic: forces, status: planned}
   - {id: ground_support, kind: derived, topic: forces, status: planned}
   - {id: load_factor, kind: definition, topic: forces, status: planned}

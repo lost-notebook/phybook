@@ -1,0 +1,55 @@
+---
+tags: [rule, law]
+---
+
+# Newton's third law
+
+<!-- BEGIN GENERATED: facts -->
+**Law**
+
+```text
+F_AB = -F_BA
+```
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| `F_AB` | force of A on B along one direction | `N` |
+| `F_BA` | force of B on A along the same direction | `N` |
+
+- **Assumes:** both forces are part of the same interaction
+- **Doesn't apply to:** interactions where the fields carry significant momentum
+- **Lean:** Stated, not proved ([Formula.lean](Formula.lean))
+- **Units:** checked automatically
+- **Human review:** physics pending, Lean meaning pending
+<!-- END GENERATED: facts -->
+
+## What it means
+
+When one object pushes another, the second pushes back equally hard in the opposite direction. The two forces act on **different objects**.
+
+For example, a propeller pushes air down, and the air pushes the propeller up. That upward push is thrust.
+
+## Worked example
+
+A propeller pushes air down with a force of 10 N (made-up value). If up is positive, the force on the air is −10 N and the force on the propeller is +10 N.
+
+## When it works
+
+It works for contact forces and other everyday forces between two objects. In some electromagnetic problems, the fields also carry momentum, so this simple form may not be enough.
+
+## Common mistakes
+
+- Saying the two forces cancel. They act on different objects, so they can't cancel on either one.
+- Treating weight and ground support as a pair. The pair to an object's weight is its pull on the Earth.
+
+<!-- BEGIN GENERATED: links -->
+## Connections
+
+- **Topic:** [Dynamics](../dynamics.md)
+- **Fields:** [Dynamics](../../../../fields/field_dynamics.md)
+- **Related:** [Newton's second law](../newton_second_law/newton_second_law.md)
+
+## Sources
+
+- <https://openstax.org/books/university-physics-volume-1/pages/5-5-newtons-third-law>: The law, and that the two forces act on different objects
+<!-- END GENERATED: links -->
