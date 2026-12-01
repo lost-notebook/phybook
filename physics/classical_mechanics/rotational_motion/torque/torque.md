@@ -1,0 +1,56 @@
+---
+tags: [rule, definition]
+---
+
+# Torque
+
+<!-- BEGIN GENERATED: facts -->
+**Definition**
+
+```text
+tau = r * F * sin(theta)
+```
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| `tau` | size of the torque about the axis | `N*m` |
+| `r` | distance from the axis to where the force acts | `m` |
+| `F` | size of the force | `N` |
+| `theta` | angle between the force and the line from the axis | `rad` |
+
+- **Conditions:** `r >= 0`; `F >= 0`; `theta >= 0`; `theta <= pi`
+- **Assumes:** the force acts in a plane at right angles to the axis
+- **Lean:** Stated, not proved ([Formula.lean](Formula.lean))
+- **Units:** checked automatically
+- **Human review:** physics pending, Lean meaning pending
+<!-- END GENERATED: facts -->
+
+## What it means
+
+Torque measures how strongly a force tries to turn something about an axis. Pushing farther from the axis, or closer to a right angle, gives more torque.
+
+## Worked example
+
+You push at right angles on a spanner, 0.20 m from the bolt, with 50 N (made-up values). The torque is `0.20 × 50 × sin 90° = 10 N·m`.
+
+## When it works
+
+This gives the size of the torque. Choose one direction of turning as positive when you add torques. Always say which axis you're using.
+
+## Common mistakes
+
+- Leaving out the angle.
+- Adding torques measured about different axes.
+- Calling the unit joules. Torque and energy have the same dimension, but they aren't the same thing.
+
+<!-- BEGIN GENERATED: links -->
+## Connections
+
+- **Topic:** [Rotational motion](../rotational_motion.md)
+- **Fields:** [Rotational Dynamics](../../../../fields/field_rotational_dynamics.md), [Statics](../../../../fields/field_statics.md)
+- **Related:** [Newton's second law for rotation](../rotational_second_law/rotational_second_law.md)
+
+## Sources
+
+- <https://openstax.org/books/university-physics-volume-1/pages/10-6-torque>: Torque from a force, its distance and its angle
+<!-- END GENERATED: links -->

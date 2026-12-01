@@ -15,4 +15,5 @@ tags: [topic]
 | [Newton's second law for rotation](rotational_second_law/rotational_second_law.md) | `tau_net = I * alpha` | Law | Stated, not proved |
 | [Speed of a point on a spinning object](tangential_speed/tangential_speed.md) | `v = r * omega` | Derived formula | Proved from its stated assumptions |
 | [Spin with constant angular acceleration](constant_angular_acceleration/constant_angular_acceleration.md) | `omega = omega_0 + alpha * t; theta = theta_0 + omega_0 * t + alpha * t**2 / 2` | Derived formula | Proved from its stated assumptions |
+| [Torque](torque/torque.md) | `tau = r * F * sin(theta)` | Definition | Stated, not proved |
 <!-- END GENERATED: links -->
