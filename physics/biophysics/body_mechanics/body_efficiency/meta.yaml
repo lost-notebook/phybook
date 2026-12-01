@@ -1,0 +1,29 @@
+id: body_efficiency
+title: Body's mechanical efficiency
+kind: definition
+sector: biophysics
+topic: body_mechanics
+also_in: []
+fields: [biomechanics]
+
+formula: "eta_b = W_m / E_m"
+unit_check: automatic
+symbols:
+  eta_b: {meaning: 'mechanical efficiency, where 1 is 100%', unit: '1'}
+  W_m: {meaning: useful mechanical work, unit: J}
+  E_m: {meaning: chemical energy used by the body during the activity, unit: J}
+constraints: [W_m >= 0, E_m > 0]
+assumes: [steady activity, work and energy are for the same time, the source says whether resting energy is included]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [work, engine_efficiency]
+
+lean_status: stated
+sources:
+  - {supports: Efficiency as useful output divided by energy input, url: 'https://openstax.org/books/college-physics-2e/pages/7-6-conservation-of-energy'}
+  - {supports: How the body turns food energy into useful work and other forms, url: 'https://openstax.org/books/college-physics-2e/pages/7-8-work-energy-and-power-in-humans'}
+review:
+  physics: pending
+  lean_meaning: pending

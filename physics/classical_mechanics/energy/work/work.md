@@ -50,7 +50,7 @@ Use it for a constant force and a straight path. If the force changes, add up th
 - **Topic:** [Energy](../energy.md)
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
 - **Used to derive:** [Work–energy theorem](../work_energy_theorem/work_energy_theorem.md), [Voltage in a uniform electric field](../../../electromagnetism/electrostatics/uniform_field_voltage/uniform_field_voltage.md), [Work by a gas at constant pressure](../../../thermodynamics_and_heat_transfer/gases/constant_pressure_work/constant_pressure_work.md)
-- **Related:** [Work and potential energy](../conservative_work/conservative_work.md), [Power from a moving force](../mechanical_power/mechanical_power.md), [Voltage](../../../electromagnetism/electrostatics/voltage/voltage.md)
+- **Related:** [Body's mechanical efficiency](../../../biophysics/body_mechanics/body_efficiency/body_efficiency.md), [Work and potential energy](../conservative_work/conservative_work.md), [Power from a moving force](../mechanical_power/mechanical_power.md), [Voltage](../../../electromagnetism/electrostatics/voltage/voltage.md)
 
 ## Sources
 

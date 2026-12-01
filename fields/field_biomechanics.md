@@ -25,6 +25,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Body's mechanical efficiency](../physics/biophysics/body_mechanics/body_efficiency/body_efficiency.md) | `eta_b = W_m / E_m` | Definition | Stated, not proved |
 | [Muscle force at a joint](../physics/biophysics/body_mechanics/muscle_force_at_joint/muscle_force_at_joint.md) | `F_m = (W_l * d_l + W_b * d_b) / d_m` | Derived formula | Proved from its stated assumptions |
 | [Muscle speed and force (Hill)](../physics/biophysics/muscles/hill_muscle/hill_muscle.md) | `v / v_max = (1 - F / F_max) / (1 + C * F / F_max)` | Experimental formula | Stated, not proved |
 | [Push from the ground on a moving body](../physics/biophysics/body_mechanics/ground_reaction_force/ground_reaction_force.md) | `N_g = m * (g + a)` | Derived formula | Proved from its stated assumptions |
