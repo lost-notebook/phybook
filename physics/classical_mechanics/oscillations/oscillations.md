@@ -15,5 +15,6 @@ tags: [topic]
 | [Period and angular frequency](oscillation_period/oscillation_period.md) | `T = 2 * pi / omega` | Definition | Stated, not proved |
 | [Period of a mass on a spring](spring_oscillator_period/spring_oscillator_period.md) | `T = 2 * pi * sqrt(m / k)` | Derived formula | Proved from its stated assumptions |
 | [Period of a simple pendulum (small swings)](pendulum_period/pendulum_period.md) | `T = 2 * pi * sqrt(L / g)` | Derived formula | Proved from its stated assumptions |
+| [Quality factor](quality_factor/quality_factor.md) | `Q = m * omega_0 / b` | Definition | Stated, not proved |
 | [Simple harmonic motion](simple_harmonic_motion/simple_harmonic_motion.md) | `a(t) = -omega**2 * x(t)` | Derived formula | Proved from its stated assumptions |
 <!-- END GENERATED: links -->

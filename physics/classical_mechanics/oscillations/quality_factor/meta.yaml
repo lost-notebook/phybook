@@ -1,0 +1,29 @@
+id: quality_factor
+title: Quality factor
+kind: definition
+sector: classical_mechanics
+topic: oscillations
+also_in: []
+fields: [vibrations_and_oscillations]
+
+formula: "Q = m * omega_0 / b"
+unit_check: automatic
+symbols:
+  Q: {meaning: quality factor, unit: '1'}
+  m: {meaning: mass, unit: kg}
+  omega_0: {meaning: angular frequency without damping, unit: rad/s}
+  b: {meaning: damping coefficient, unit: kg/s}
+constraints: [m > 0, omega_0 > 0, b > 0]
+assumes: [damping force is proportional to speed]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [forced_amplitude]
+
+lean_status: stated
+sources:
+  - {supports: Quality factor and resonance, url: 'https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations'}
+review:
+  physics: pending
+  lean_meaning: pending

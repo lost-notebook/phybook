@@ -21,6 +21,7 @@ tags: [field]
 | [Period and angular frequency](../physics/classical_mechanics/oscillations/oscillation_period/oscillation_period.md) | `T = 2 * pi / omega` | Definition | Stated, not proved |
 | [Period of a mass on a spring](../physics/classical_mechanics/oscillations/spring_oscillator_period/spring_oscillator_period.md) | `T = 2 * pi * sqrt(m / k)` | Derived formula | Proved from its stated assumptions |
 | [Period of a simple pendulum (small swings)](../physics/classical_mechanics/oscillations/pendulum_period/pendulum_period.md) | `T = 2 * pi * sqrt(L / g)` | Derived formula | Proved from its stated assumptions |
+| [Quality factor](../physics/classical_mechanics/oscillations/quality_factor/quality_factor.md) | `Q = m * omega_0 / b` | Definition | Stated, not proved |
 | [Simple harmonic motion](../physics/classical_mechanics/oscillations/simple_harmonic_motion/simple_harmonic_motion.md) | `a(t) = -omega**2 * x(t)` | Derived formula | Proved from its stated assumptions |
 
 ### [Electromagnetism](../physics/electromagnetism/electromagnetism.md)
