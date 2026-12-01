@@ -1,0 +1,28 @@
+id: acoustic_impedance
+title: Acoustic impedance
+kind: definition
+sector: waves_and_acoustics
+topic: sound
+also_in: []
+fields: [acoustics]
+
+formula: "Z = rho * c"
+unit_check: automatic
+symbols:
+  Z: {meaning: characteristic acoustic impedance, unit: Pa*s/m}
+  rho: {meaning: density of the material, unit: kg/m^3}
+  c: {meaning: speed of sound in the material, unit: m/s}
+constraints: [rho > 0, c > 0]
+assumes: [small plane sound wave, losses can be ignored]
+does_not_apply_to: [close to a small sound source]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Characteristic acoustic impedance for plane waves, url: 'https://web.mit.edu/6.014/www/handouts/lecture24_notes.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
