@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Replace the source for the Betz limit
+
+- **Changed:** `betz_limit`
+- **What:** Uses an MIT OpenCourseWare source that works out the limit. The NASA source stays. Both reviews stay pending.
+- **Why:** The old source covered propellers, not turbines, and didn't include the limit. The rule is unchanged.
+
 ## 2026-12-01: Replace the source for laser threshold
 
 - **Changed:** `laser_threshold`

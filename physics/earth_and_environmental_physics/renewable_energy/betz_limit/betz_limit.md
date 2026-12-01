@@ -55,6 +55,6 @@ Real turbines take less because of blade drag and other losses. Rotors inside du
 
 ## Sources
 
-- <https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node86.html>: The rotor model used in the proof: momentum, power and average speed at the disk
+- <https://ocw.mit.edu/courses/2-60j-fundamentals-of-advanced-energy-conversion-spring-2020/68aba3c8ecd226970e77565ae4ba3a03_MIT2_60s20_lec22.pdf>: The turbine model, and how it leads to the Betz limit (slide 15)
 - <https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/propeller-thrust/>: Rotor thrust from momentum, and the speed at the disk
 <!-- END GENERATED: links -->
