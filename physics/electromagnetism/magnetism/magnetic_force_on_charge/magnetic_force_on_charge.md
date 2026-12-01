@@ -48,7 +48,7 @@ Use the right-hand rule to find the direction. If there's also an electric field
 
 - **Topic:** [Magnetism](../magnetism.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md)
-- **Used to derive:** [Magnetic force on a wire](../magnetic_force_on_wire/magnetic_force_on_wire.md)
+- **Used to derive:** [Hall voltage](../../../condensed_matter/semiconductors/hall_voltage/hall_voltage.md), [Magnetic force on a wire](../magnetic_force_on_wire/magnetic_force_on_wire.md)
 - **Describes the same effect as:** [Lorentz force](../lorentz_force/lorentz_force.md)
 
 ## Sources

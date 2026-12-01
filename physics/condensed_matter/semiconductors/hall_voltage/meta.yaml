@@ -1,0 +1,31 @@
+id: hall_voltage
+title: Hall voltage
+kind: derived
+sector: condensed_matter
+topic: semiconductors
+also_in: []
+fields: [solid_state_physics, electromagnetism]
+
+formula: "V_H = i * B / (n * q * t)"
+unit_check: automatic
+symbols:
+  V_H: {meaning: size of the Hall voltage, unit: V}
+  i: {meaning: current, unit: A}
+  B: {meaning: magnetic field at right angles to the strip, unit: T}
+  n: {meaning: moving charges in each cubic metre, unit: 1/m^3}
+  q: {meaning: size of each charge, unit: C}
+  t: {meaning: 'strip thickness, along the magnetic field', unit: m}
+constraints: [i >= 0, B >= 0, n > 0, q > 0, t > 0]
+assumes: [flat strip with one kind of moving charge, uniform magnetic field at right angles to the strip, steady current, all charges drift at the same average speed]
+does_not_apply_to: [materials where electrons and holes both matter]
+
+derived_from: [electric_field, magnetic_force_on_charge, uniform_field_voltage]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: The Hall effect and charge concentration, url: 'https://openstax.org/books/university-physics-volume-3/pages/9-6-semiconductors-and-doping'}
+review:
+  physics: pending
+  lean_meaning: pending

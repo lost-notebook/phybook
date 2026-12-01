@@ -8,5 +8,5 @@ rules:
   - {id: mass_action, kind: derived, topic: semiconductors, status: done}
   - {id: intrinsic_concentration, kind: derived, topic: semiconductors, status: done}
   - {id: doped_carriers, kind: derived, topic: semiconductors, status: done}
-  - {id: hall_voltage, kind: derived, topic: semiconductors, status: planned}
+  - {id: hall_voltage, kind: derived, topic: semiconductors, status: done}
   - {id: built_in_voltage, kind: derived, topic: semiconductors, status: planned}

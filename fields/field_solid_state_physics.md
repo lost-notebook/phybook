@@ -32,6 +32,7 @@ tags: [field]
 | [Drude conductivity](../physics/condensed_matter/electron_bands/drude_conductivity/drude_conductivity.md) | `sigma = n * e**2 * tau / m_e` | Derived formula | Proved from its stated assumptions |
 | [Electrons and holes in a semiconductor](../physics/condensed_matter/semiconductors/mass_action/mass_action.md) | `n * p = N_c * N_v * exp(-E_g / (k_B * T))` | Derived formula | Proved from its stated assumptions |
 | [Fermi energy of free electrons](../physics/condensed_matter/electron_bands/fermi_energy/fermi_energy.md) | `E_F = hbar**2 * (3 * pi**2 * n)**(2/3) / (2 * m_e)` | Derived formula | Proved from its stated assumptions |
+| [Hall voltage](../physics/condensed_matter/semiconductors/hall_voltage/hall_voltage.md) | `V_H = i * B / (n * q * t)` | Derived formula | Proved from its stated assumptions |
 
 ## Objects
 

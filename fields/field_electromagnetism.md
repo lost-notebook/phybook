@@ -61,6 +61,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Drude conductivity](../physics/condensed_matter/electron_bands/drude_conductivity/drude_conductivity.md) | `sigma = n * e**2 * tau / m_e` | Derived formula | Proved from its stated assumptions |
+| [Hall voltage](../physics/condensed_matter/semiconductors/hall_voltage/hall_voltage.md) | `V_H = i * B / (n * q * t)` | Derived formula | Proved from its stated assumptions |
 
 ## Objects
 
