@@ -9,6 +9,7 @@ tags: [topic]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Ideal rotor power](rotor_disk_power/rotor_disk_power.md) | `P = T * v_i` | Definition | Stated, not proved |
 | [Rotor energy balance](rotor_energy_balance/rotor_energy_balance.md) | `T * v_i = m_dot * w**2 / 2` | Law | Stated, not proved |
 | [Rotor momentum balance](rotor_momentum_balance/rotor_momentum_balance.md) | `T = m_dot * w` | Law | Stated, not proved |
 <!-- END GENERATED: links -->
