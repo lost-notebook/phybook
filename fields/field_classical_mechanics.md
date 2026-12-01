@@ -13,6 +13,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Conservation of mechanical energy](../physics/classical_mechanics/energy/mechanical_energy_conservation/mechanical_energy_conservation.md) | `K_i + U_i = K_f + U_f` | Derived formula | Proved from its stated assumptions |
 | [Energy stored in a spring](../physics/classical_mechanics/energy/spring_potential_energy/spring_potential_energy.md) | `U = k * x**2 / 2` | Definition | Stated, not proved |
 | [Gravitational energy near the Earth's surface](../physics/classical_mechanics/energy/gravitational_potential_energy/gravitational_potential_energy.md) | `U = m * g * h` | Definition | Stated, not proved |
 | [Kinetic energy](../physics/classical_mechanics/energy/kinetic_energy/kinetic_energy.md) | `K = m * v**2 / 2` | Definition | Stated, not proved |

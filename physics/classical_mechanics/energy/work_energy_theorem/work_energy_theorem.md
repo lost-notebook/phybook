@@ -49,6 +49,7 @@ Include the work done by **every** force. If the object changes shape, heats up 
 - **Topic:** [Energy](../energy.md)
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
 - **Builds on:** [Newton's second law](../../dynamics/newton_second_law/newton_second_law.md), [Velocity and position with constant acceleration](../../motion/constant_acceleration_speed/constant_acceleration_speed.md), [Work](../work/work.md), [Kinetic energy](../kinetic_energy/kinetic_energy.md)
+- **Used to derive:** [Conservation of mechanical energy](../mechanical_energy_conservation/mechanical_energy_conservation.md)
 
 ## Sources
 
