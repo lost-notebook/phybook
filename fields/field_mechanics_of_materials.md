@@ -22,6 +22,7 @@ tags: [field]
 | [Hooke's law for materials](../physics/materials_and_solid_mechanics/elasticity/youngs_modulus/youngs_modulus.md) | `sigma = E * eps` | Experimental formula | Stated, not proved |
 | [Normal strain](../physics/materials_and_solid_mechanics/strain/normal_strain/normal_strain.md) | `eps = dL / L_0` | Definition | Stated, not proved |
 | [Normal stress](../physics/materials_and_solid_mechanics/stress/normal_stress/normal_stress.md) | `sigma = F / A` | Definition | Stated, not proved |
+| [Poisson's ratio](../physics/materials_and_solid_mechanics/elasticity/poisson_ratio/poisson_ratio.md) | `nu = -eps_t / eps_l` | Definition | Stated, not proved |
 
 ## Objects
 

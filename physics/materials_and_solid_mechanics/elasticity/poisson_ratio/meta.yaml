@@ -1,0 +1,28 @@
+id: poisson_ratio
+title: Poisson's ratio
+kind: definition
+sector: materials_and_solid_mechanics
+topic: elasticity
+also_in: []
+fields: [mechanics_of_materials]
+
+formula: "nu = -eps_t / eps_l"
+unit_check: automatic
+symbols:
+  nu: {meaning: Poisson's ratio, unit: '1'}
+  eps_t: {meaning: sideways strain, unit: '1'}
+  eps_l: {meaning: strain along the force, unit: '1'}
+constraints: [eps_l != 0]
+assumes: [pulled or squashed in one direction only, small elastic strains]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: The Poisson effect and the definition of Poisson's ratio, url: 'https://web.mit.edu/course/3/3.11/www/modules/pv.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
