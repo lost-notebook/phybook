@@ -49,6 +49,7 @@ Use a coefficient for the right temperature range. Some materials expand differe
 - **Topic:** [Thermal expansion](../thermal_expansion.md)
 - **Also in:** [Thermodynamics and heat transfer](../../../thermodynamics_and_heat_transfer/thermodynamics_and_heat_transfer.md)
 - **Fields:** [Materials Physics](../../../../fields/field_materials_physics.md), [Heat Transfer](../../../../fields/field_heat_transfer.md)
+- **Used to derive:** [Thermal stress in a fixed bar](../thermal_stress/thermal_stress.md)
 
 ## Sources
 

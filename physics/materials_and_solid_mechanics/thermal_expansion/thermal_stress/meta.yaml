@@ -1,0 +1,29 @@
+id: thermal_stress
+title: Thermal stress in a fixed bar
+kind: derived
+sector: materials_and_solid_mechanics
+topic: thermal_expansion
+also_in: []
+fields: [materials_physics, mechanics_of_materials]
+
+formula: "sigma = -E * alpha * dT"
+unit_check: automatic
+symbols:
+  sigma: {meaning: 'stress, negative when squashed', unit: Pa}
+  E: {meaning: Young's modulus, unit: Pa}
+  alpha: {meaning: expansion coefficient, unit: 1/K}
+  dT: {meaning: change in temperature, unit: K}
+constraints: [E > 0]
+assumes: [ends can't move, bar is free to expand sideways, starts without stress, 'small strains, within the elastic range', uniform material with the same properties in every direction]
+does_not_apply_to: [supports that move, yielding or buckling]
+
+derived_from: [linear_thermal_expansion, normal_strain, youngs_modulus]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Thermal stress when expansion is prevented, url: 'https://openstax.org/books/university-physics-volume-2/pages/1-3-thermal-expansion'}
+review:
+  physics: pending
+  lean_meaning: pending

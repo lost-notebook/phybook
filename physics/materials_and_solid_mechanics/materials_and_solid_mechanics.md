@@ -5,7 +5,7 @@ tags: [sector]
 # Materials and solid mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 19 of 28 rules done. **Reviewed by a person:** 0 of 19.
+**Core checklist:** 20 of 28 rules done. **Reviewed by a person:** 0 of 20.
 
 ## Topics
 
@@ -21,12 +21,11 @@ tags: [sector]
 - [Wear and lubrication](wear_and_lubrication/wear_and_lubrication.md): 3 rules
 - Material structure: no rules yet
 - Diffusion: no rules yet
-- [Thermal expansion](thermal_expansion/thermal_expansion.md): 1 rule
+- [Thermal expansion](thermal_expansion/thermal_expansion.md): 2 rules
 - Creep: no rules yet
 
 ## Not done yet
 
-- `thermal_stress` (planned)
 - `fick_first_law` (planned)
 - `fick_second_law` (planned)
 - `diffusion_temperature` (planned)
