@@ -16,6 +16,28 @@ properties:
     meaning: largest angle from vertical
     unit: rad
 rules: []
-situations: []
+situations:
+- id: playground_swing_swinging
+  title: Swinging freely
+  conditions:
+  - nobody is pushing
+  - rider isn't moving their body
+  - friction and air drag ignored
+  - chains stay tight
+  effects:
+  - name: weight
+    direction: down
+    calculate_with: weight
+  - name: pull from the chains
+    direction: along the chains, toward the pivot
+    calculate_with: newton_second_law
+  other_rules:
+  - pendulum_period
+  - mechanical_energy_conservation
+  - centripetal_force
+  - load_factor
+  results: []
+  missing_rules:
+  - how a rider makes a swing go higher
 results: []
 missing_rules: []

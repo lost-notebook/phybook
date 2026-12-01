@@ -50,6 +50,8 @@ It's very close for small swings. At 20° from vertical, the true period is a bi
 - **Topic:** [Oscillations](../oscillations.md)
 - **Fields:** [Vibrations and Oscillations](../../../../fields/field_vibrations_and_oscillations.md)
 - **Builds on:** [Simple harmonic motion](../simple_harmonic_motion/simple_harmonic_motion.md), [Period and angular frequency](../oscillation_period/oscillation_period.md)
+- **Situations:** [Playground swing: Swinging freely](../../../../objects/playground_swing/situations/playground_swing_swinging.md)
+- **Objects:** [Playground swing](../../../../objects/playground_swing/playground_swing.md)
 
 ## Sources
 

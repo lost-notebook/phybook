@@ -50,8 +50,8 @@ Use it for circular motion at constant speed. If the speed changes, there's also
 - **Fields:** [Dynamics](../../../../fields/field_dynamics.md), [Rotational Dynamics](../../../../fields/field_rotational_dynamics.md), [Vehicle Dynamics](../../../../fields/field_vehicle_dynamics.md)
 - **Builds on:** [Centripetal acceleration](../../motion/centripetal_acceleration/centripetal_acceleration.md), [Newton's second law](../newton_second_law/newton_second_law.md)
 - **Used to derive:** [Banked turn without friction](../../vehicle_dynamics/banked_turn/banked_turn.md), [Flat-road cornering limit](../../vehicle_dynamics/cornering_limit/cornering_limit.md)
-- **Situations:** [Car: Steady cornering](../../../../objects/car/situations/car_cornering.md)
-- **Objects:** [Car](../../../../objects/car/car.md)
+- **Situations:** [Car: Steady cornering](../../../../objects/car/situations/car_cornering.md), [Playground swing: Swinging freely](../../../../objects/playground_swing/situations/playground_swing_swinging.md)
+- **Objects:** [Car](../../../../objects/car/car.md), [Playground swing](../../../../objects/playground_swing/playground_swing.md)
 
 ## Sources
 

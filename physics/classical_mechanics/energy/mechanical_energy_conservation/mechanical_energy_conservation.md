@@ -48,8 +48,8 @@ Use it when friction, air drag, motors and other non-conservative forces do no w
 - **Topic:** [Energy](../energy.md)
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
 - **Builds on:** [Work–energy theorem](../work_energy_theorem/work_energy_theorem.md), [Work and potential energy](../conservative_work/conservative_work.md)
-- **Situations:** [Ball: Bouncing on a floor, with air drag ignored](../../../../objects/ball/situations/ball_bouncing.md)
-- **Objects:** [Ball](../../../../objects/ball/ball.md)
+- **Situations:** [Ball: Bouncing on a floor, with air drag ignored](../../../../objects/ball/situations/ball_bouncing.md), [Playground swing: Swinging freely](../../../../objects/playground_swing/situations/playground_swing_swinging.md)
+- **Objects:** [Ball](../../../../objects/ball/ball.md), [Playground swing](../../../../objects/playground_swing/playground_swing.md)
 
 ## Sources
 
