@@ -1,0 +1,29 @@
+id: glide_ratio
+title: Steady glide
+kind: derived
+sector: fluid_dynamics
+topic: lift
+also_in: []
+fields: [aerodynamics]
+
+formula: "d / h = L / F_d"
+unit_check: automatic
+symbols:
+  d: {meaning: horizontal distance travelled through the air, unit: m}
+  h: {meaning: height lost, unit: m}
+  L: {meaning: size of the lift, unit: N}
+  F_d: {meaning: size of the drag, unit: N}
+constraints: [h > 0, F_d > 0]
+assumes: [no engine thrust, still air, steady speed and direction, 'weight, lift and drag are the only forces']
+does_not_apply_to: [powered flight, changing speed or direction, 'wind, unless distance is measured through the air']
+
+derived_from: [weight_on_slope, newton_second_law]
+same_effect_as: []
+related: [lift_to_drag_ratio]
+
+lean_status: proved
+sources:
+  - {supports: How the glide angle relates to lift and drag, url: 'https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/'}
+review:
+  physics: pending
+  lean_meaning: pending

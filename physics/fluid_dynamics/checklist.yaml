@@ -32,7 +32,7 @@ rules:
   - {id: dynamic_pressure, kind: definition, topic: lift, status: done}
   - {id: lift_force, kind: experimental, topic: lift, status: done}
   - {id: lift_to_drag_ratio, kind: definition, topic: lift, status: done}
-  - {id: glide_ratio, kind: derived, topic: lift, status: planned}
+  - {id: glide_ratio, kind: derived, topic: lift, status: done}
   - {id: terminal_speed, kind: derived, topic: drag, status: planned}
   - {id: stall_speed, kind: derived, topic: lift, status: planned}
   - {id: induced_drag, kind: experimental, topic: drag, status: planned}
