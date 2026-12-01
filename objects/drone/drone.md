@@ -38,6 +38,7 @@ This page covers only an ideal hover. It doesn't cover the flight controller, ho
 ### Results
 
 - [Drone: thrust from each propeller](results/drone_rotor_thrust/drone_rotor_thrust.md) (Proved from its stated assumptions)
+- [Drone: ideal hover power](results/drone_hover_power/drone_hover_power.md) (Proved from its stated assumptions)
 
 ### Missing rules
 

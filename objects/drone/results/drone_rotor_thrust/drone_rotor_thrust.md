@@ -47,6 +47,7 @@ Use it only when the centre of mass is in the middle and the drone isn't tilted.
 - **Object:** [Drone with four propellers](../../drone.md)
 - **Fields:** [Propulsion Physics](../../../../fields/field_propulsion_physics.md), [Dynamics](../../../../fields/field_dynamics.md)
 - **Builds on:** [Balanced forces](../../../../physics/classical_mechanics/statics/force_equilibrium/force_equilibrium.md)
+- **Used in results:** [Drone: ideal hover power](../drone_hover_power/drone_hover_power.md)
 - **Related:** [Weight](../../../../physics/classical_mechanics/forces/weight/weight.md), [Propeller thrust](../../../../physics/fluid_dynamics/propellers/propeller_thrust/propeller_thrust.md)
 - **Situations:** [Drone with four propellers: Hovering away from the ground](../../situations/drone_hovering.md)
 

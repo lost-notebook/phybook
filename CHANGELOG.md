@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add drone: ideal hover power result
+
+- **Changed:** `drone_hover_power`
+- **What:** Added this object result, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Combustion, Propulsion and Biomechanics.
+
 ## 2026-12-01: Add drone: thrust from each propeller result
 
 - **Changed:** `drone_rotor_thrust`

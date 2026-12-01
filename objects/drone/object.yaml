@@ -76,11 +76,13 @@ situations:
   - battery_terminal_voltage
   results:
   - drone_rotor_thrust
+  - drone_hover_power
   missing_rules:
   - how propellers affect each other
   - flight controller and stability
 results:
 - drone_rotor_thrust
+- drone_hover_power
 missing_rules:
 - flight controller and sensors
 - tilting and moving sideways
