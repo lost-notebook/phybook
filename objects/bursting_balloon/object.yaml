@@ -1,0 +1,20 @@
+id: bursting_balloon
+title: Bursting balloon
+fields:
+- explosion_physics
+- thermodynamics
+directions: Pressure above the surrounding air is positive, and outward is positive.
+parts: []
+properties:
+  r:
+    meaning: balloon radius
+    unit: m
+  dp:
+    meaning: pressure inside minus pressure outside
+    unit: Pa
+rules: []
+situations: []
+results: []
+missing_rules:
+- energy stored in stretched rubber
+- exact burst sound and pressure

@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add bursting balloon object
+
+- **Changed:** `bursting_balloon`
+- **What:** Added its parts, properties, directions and signs, and links to rules.
+- **Why:** Needed for the Medium-priority fields.
+
 ## 2026-12-01: Add extra internal energy in compressed gas rule
 
 - **Changed:** `compressed_gas_energy`

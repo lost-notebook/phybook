@@ -42,6 +42,7 @@ tags: [field]
 
 ## Objects
 
+- [Bursting balloon](../objects/bursting_balloon/bursting_balloon.md)
 - [Cup of tea](../objects/cup_of_tea/cup_of_tea.md)
 - [Rain cloud](../objects/rain_cloud/rain_cloud.md)
 - [Refrigerator](../objects/refrigerator/refrigerator.md)
