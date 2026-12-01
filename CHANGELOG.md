@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add ladder: friction needed result
+
+- **Changed:** `ladder_friction`
+- **What:** Added this object result, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Statics, Tribology, Vehicle Dynamics and Vibrations.
+
 ## 2026-12-01: Add situation: Ladder against a wall, at rest
 
 - **Changed:** `ladder_at_rest`

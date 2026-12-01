@@ -1,0 +1,26 @@
+id: ladder_friction
+title: 'Ladder: friction needed'
+kind: derived
+object: ladder
+fields: [statics, tribology]
+
+formula: "f = W / (2 * tan(theta))"
+unit_check: automatic
+symbols:
+  f: {meaning: friction needed at the bottom, unit: N}
+  W: {meaning: weight of the ladder, unit: N}
+  theta: {meaning: angle between the ladder and the ground, unit: rad}
+constraints: [W > 0, theta > 0, theta < pi/2]
+assumes: [ladder at rest on level ground, no friction at the wall, uniform ladder with nobody on it]
+does_not_apply_to: [a ladder with a person on it, deciding whether a ladder is safe]
+
+derived_from: [force_equilibrium, torque_equilibrium]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Using force and torque balances, url: 'https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium'}
+review:
+  physics: pending
+  lean_meaning: pending

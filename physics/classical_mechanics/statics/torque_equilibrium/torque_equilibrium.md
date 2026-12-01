@@ -46,6 +46,7 @@ Measure every torque about the same axis. The proof is for a fixed axis. Use any
 - **Fields:** [Statics](../../../../fields/field_statics.md)
 - **Builds on:** [Newton's second law for rotation](../../rotational_motion/rotational_second_law/rotational_second_law.md)
 - **Used to derive:** [Ideal lever](../lever/lever.md), [Angle where an object tips](../tipping_angle/tipping_angle.md)
+- **Used in results:** [Ladder: friction needed](../../../../objects/ladder/results/ladder_friction/ladder_friction.md)
 - **Related:** [Torque](../../rotational_motion/torque/torque.md), [Balanced forces](../force_equilibrium/force_equilibrium.md)
 - **Situations:** [Ladder against a wall: At rest](../../../../objects/ladder/situations/ladder_at_rest.md)
 - **Objects:** [Ladder against a wall](../../../../objects/ladder/ladder.md)

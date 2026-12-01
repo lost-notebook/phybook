@@ -40,7 +40,9 @@ situations:
   - center_of_gravity
   - torque
   - uniform_load
-  results: []
+  results:
+  - ladder_friction
   missing_rules: []
-results: []
+results:
+- ladder_friction
 missing_rules: []

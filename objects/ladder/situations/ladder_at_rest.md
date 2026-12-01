@@ -17,6 +17,8 @@ tags: [situation]
 | static friction from the ground | toward the wall | [Maximum static friction](../../../physics/classical_mechanics/friction/static_friction_limit/static_friction_limit.md) | – |
 
 **Other rules:** [Centre of gravity](../../../physics/classical_mechanics/statics/center_of_gravity/center_of_gravity.md), [Torque](../../../physics/classical_mechanics/rotational_motion/torque/torque.md), [Evenly spread load](../../../physics/classical_mechanics/statics/uniform_load/uniform_load.md)
+
+**Results:** [Ladder: friction needed](../results/ladder_friction/ladder_friction.md)
 <!-- END GENERATED: links -->
 
 The wall pushes the ladder away, and friction at the bottom balances that push. The flatter the ladder, the harder the wall pushes, so **the bottom needs more friction**. The ladder slips if it needs more than the static friction limit.
