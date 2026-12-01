@@ -18,7 +18,7 @@ rules:
   - {id: relative_velocity, kind: law, topic: motion, status: done}
   - {id: projectile_motion, kind: derived, topic: motion, status: done}
   - {id: projectile_range, kind: derived, topic: motion, status: done}
-  - {id: centripetal_acceleration, kind: derived, topic: motion, status: planned}
+  - {id: centripetal_acceleration, kind: derived, topic: motion, status: done}
   - {id: newton_first_law, kind: law, topic: dynamics, status: planned}
   - {id: weight_on_slope, kind: definition, topic: forces, status: planned}
   - {id: slope_normal_force, kind: derived, topic: forces, status: planned}
