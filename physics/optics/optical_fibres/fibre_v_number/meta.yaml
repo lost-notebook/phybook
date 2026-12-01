@@ -1,0 +1,29 @@
+id: fibre_v_number
+title: Fibre V number
+kind: definition
+sector: optics
+topic: optical_fibres
+also_in: []
+fields: [photonics]
+
+formula: "V_f = 2 * pi * a * NA / lam"
+unit_check: automatic
+symbols:
+  V_f: {meaning: V number, unit: '1'}
+  a: {meaning: radius of the fibre's core, unit: m}
+  NA: {meaning: numerical aperture, unit: '1'}
+  lam: {meaning: wavelength in empty space, unit: m}
+constraints: [a > 0, NA > 0, lam > 0]
+assumes: ['round core and cladding, each with one refractive index', the two indices are close]
+does_not_apply_to: [fibre designs with a different single-mode limit]
+
+derived_from: []
+same_effect_as: []
+related: [fibre_numerical_aperture]
+
+lean_status: stated
+sources:
+  - {supports: The V number and when only one pattern of light is guided, url: 'https://ocw.mit.edu/courses/3-46-photonic-materials-and-devices-spring-2006/2229d0701ea240ed993e2a499432519b_3_46l5_waveguide.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

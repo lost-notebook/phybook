@@ -48,6 +48,7 @@ Use it for fibres wide enough for the ray model. Very narrow fibres need wave op
 - **Topic:** [Optical fibres](../optical_fibres.md)
 - **Fields:** [Photonics](../../../../fields/field_photonics.md), [Optics](../../../../fields/field_optics.md)
 - **Builds on:** [Snell's law](../../refraction/snells_law/snells_law.md), [Critical angle](../../reflection/critical_angle/critical_angle.md)
+- **Related:** [Fibre V number](../fibre_v_number/fibre_v_number.md)
 
 ## Sources
 
