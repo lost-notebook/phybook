@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add numerical aperture of an optical fibre rule
+
+- **Changed:** `fibre_numerical_aperture`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for the Medium-priority fields.
+
 ## 2026-12-01: Add laser gain needed to start rule
 
 - **Changed:** `laser_threshold`

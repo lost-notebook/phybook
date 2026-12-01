@@ -15,7 +15,7 @@ rules:
   - {id: rayleigh_criterion, kind: definition, topic: diffraction, status: done}
   - {id: malus_law, kind: derived, topic: polarisation, status: done}
   - {id: laser_threshold, kind: derived, topic: lasers, status: done}
-  - {id: fibre_numerical_aperture, kind: derived, topic: optical_fibres, status: planned}
+  - {id: fibre_numerical_aperture, kind: derived, topic: optical_fibres, status: done}
   - {id: fibre_loss, kind: experimental, topic: optical_fibres, status: planned}
   - {id: fibre_v_number, kind: definition, topic: optical_fibres, status: planned}
   - {id: photodiode_response, kind: derived, topic: light_sources_and_detectors, status: planned}

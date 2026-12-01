@@ -1,0 +1,28 @@
+id: fibre_numerical_aperture
+title: Numerical aperture of an optical fibre
+kind: derived
+sector: optics
+topic: optical_fibres
+also_in: []
+fields: [photonics, optics]
+
+formula: "NA = sqrt(n_1**2 - n_2**2)"
+unit_check: automatic
+symbols:
+  NA: {meaning: numerical aperture, unit: '1'}
+  n_1: {meaning: refractive index of the fibre's core, unit: '1'}
+  n_2: {meaning: refractive index around the core (cladding), unit: '1'}
+constraints: [n_2 > 0, n_1 > n_2, NA <= 1]
+assumes: [core and cladding each have one refractive index, light enters from air through a flat end, light treated as rays through the fibre's middle, NA is no more than 1]
+does_not_apply_to: [fibres so narrow that rays don't describe the light, bent fibres]
+
+derived_from: [snells_law, critical_angle]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Numerical aperture and how much light a fibre accepts, url: 'https://ocw.mit.edu/courses/3-46-photonic-materials-and-devices-spring-2006/2229d0701ea240ed993e2a499432519b_3_46l5_waveguide.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
