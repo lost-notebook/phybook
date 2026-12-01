@@ -5,7 +5,7 @@ tags: [sector]
 # Thermodynamics and heat transfer
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 17 of 28 rules done. **Reviewed by a person:** 0 of 17.
+**Core checklist:** 18 of 28 rules done. **Reviewed by a person:** 0 of 18.
 
 ## Topics
 
@@ -15,14 +15,13 @@ tags: [sector]
 - [Entropy](entropy/entropy.md): 1 rule
 - [Heat engines](heat_engines/heat_engines.md): 6 rules
 - [Phase changes](phase_changes/phase_changes.md): 1 rule
-- Conduction: no rules yet
+- [Conduction](conduction/conduction.md): 1 rule
 - Convection: no rules yet
 - Thermal radiation: no rules yet
 - Combustion: no rules yet
 
 ## Not done yet
 
-- `fourier_conduction` (planned)
 - `thermal_resistance` (planned)
 - `wall_thermal_resistance` (planned)
 - `series_thermal_resistance` (planned)

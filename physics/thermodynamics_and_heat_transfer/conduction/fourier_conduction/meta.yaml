@@ -1,0 +1,32 @@
+id: fourier_conduction
+title: Fourier's law for a flat wall
+kind: experimental
+sector: thermodynamics_and_heat_transfer
+topic: conduction
+also_in: []
+fields: [heat_transfer]
+
+formula: "q = k * A * (T_1 - T_2) / L"
+unit_check: automatic
+symbols:
+  q: {meaning: heat flow from side 1 to side 2, unit: W}
+  k: {meaning: measured thermal conductivity, unit: W/(m*K)}
+  A: {meaning: area of the wall, unit: m^2}
+  T_1: {meaning: temperature of side 1, unit: K}
+  T_2: {meaning: temperature of side 2, unit: K}
+  L: {meaning: thickness of the wall, unit: m}
+constraints: [k > 0, A > 0, L > 0]
+assumes: [steady heat flow straight through a flat wall, constant thermal conductivity, no heat is produced inside the wall]
+does_not_apply_to: [walls still warming up or cooling down, 'curved walls, such as thick pipes']
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Steady heat conduction through a flat slab, url: 'https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node117.html'}
+  - {supports: Rate of heat conduction through a slab, url: 'https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -1,0 +1,13 @@
+---
+tags: [topic]
+---
+
+# Conduction
+
+<!-- BEGIN GENERATED: links -->
+**Sector:** [Thermodynamics and heat transfer](../thermodynamics_and_heat_transfer.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Fourier's law for a flat wall](fourier_conduction/fourier_conduction.md) | `q = k * A * (T_1 - T_2) / L` | Experimental formula | Stated, not proved |
+<!-- END GENERATED: links -->
