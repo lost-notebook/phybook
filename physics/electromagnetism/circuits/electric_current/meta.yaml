@@ -1,0 +1,28 @@
+id: electric_current
+title: Electric current
+kind: definition
+sector: electromagnetism
+topic: circuits
+also_in: []
+fields: [electromagnetism, electronics]
+
+formula: "i = dQ / dt"
+unit_check: automatic
+symbols:
+  i: {meaning: average current, unit: A}
+  dQ: {meaning: charge that passes a point, unit: C}
+  dt: {meaning: time taken, unit: s}
+constraints: [dt > 0]
+assumes: [charge is counted as positive in the chosen direction]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Current as the charge passing each second, url: 'https://openstax.org/books/university-physics-volume-2/pages/9-1-electrical-current'}
+review:
+  physics: pending
+  lean_meaning: pending

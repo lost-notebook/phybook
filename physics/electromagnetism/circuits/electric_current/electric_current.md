@@ -1,0 +1,52 @@
+---
+tags: [rule, definition]
+---
+
+# Electric current
+
+<!-- BEGIN GENERATED: facts -->
+**Definition**
+
+```text
+i = dQ / dt
+```
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| `i` | average current | `A` |
+| `dQ` | charge that passes a point | `C` |
+| `dt` | time taken | `s` |
+
+- **Conditions:** `dt > 0`
+- **Assumes:** charge is counted as positive in the chosen direction
+- **Lean:** Stated, not proved ([Formula.lean](Formula.lean))
+- **Units:** checked automatically
+- **Human review:** physics pending, Lean meaning pending
+<!-- END GENERATED: facts -->
+
+## What it means
+
+Current is how much charge passes a point each second. By convention, it points the way positive charge would move. In metal wires, electrons actually drift **the other way**.
+
+## Worked example
+
+6.0 C passes through a wire in 3.0 s (made-up values). The average current is `6.0 / 3.0 = 2.0 A`.
+
+## When it works
+
+This gives the average current over time. For the current at one moment, use the rate at which charge passes.
+
+## Common mistakes
+
+- Thinking current gets used up in a circuit. Energy is transferred, but the charge keeps moving.
+
+<!-- BEGIN GENERATED: links -->
+## Connections
+
+- **Topic:** [Circuits](../circuits.md)
+- **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md), [Electronics](../../../../fields/field_electronics.md)
+
+## Sources
+
+- <https://openstax.org/books/university-physics-volume-2/pages/9-1-electrical-current>: Current as the charge passing each second
+<!-- END GENERATED: links -->
