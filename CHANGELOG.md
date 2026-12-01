@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add highest pressure in a round Hertz contact rule
+
+- **Changed:** `hertz_peak_pressure`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Statics, Tribology, Vehicle Dynamics and Vibrations.
+
 ## 2026-12-01: Add rope or belt around a drum rule
 
 - **Changed:** `belt_friction`

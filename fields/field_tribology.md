@@ -20,6 +20,12 @@ tags: [field]
 | [Rolling without slipping](../physics/classical_mechanics/rotational_motion/rolling_without_slipping/rolling_without_slipping.md) | `v = R * omega` | Definition | Stated, not proved |
 | [Rope or belt around a drum](../physics/classical_mechanics/friction/belt_friction/belt_friction.md) | `T_2 = T_1 * exp(mu * phi)` | Derived formula | Proved from its stated assumptions |
 
+### [Materials and solid mechanics](../physics/materials_and_solid_mechanics/materials_and_solid_mechanics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Highest pressure in a round Hertz contact](../physics/materials_and_solid_mechanics/contact/hertz_peak_pressure/hertz_peak_pressure.md) | `p_max = 3 * F / (2 * pi * a**2)` | Derived formula | Proved from its stated assumptions |
+
 ### [Fluid dynamics](../physics/fluid_dynamics/fluid_dynamics.md)
 
 | Rule | Formula | Kind | Lean |

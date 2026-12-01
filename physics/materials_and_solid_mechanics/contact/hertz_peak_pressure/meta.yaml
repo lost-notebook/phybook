@@ -1,0 +1,28 @@
+id: hertz_peak_pressure
+title: Highest pressure in a round Hertz contact
+kind: derived
+sector: materials_and_solid_mechanics
+topic: contact
+also_in: []
+fields: [tribology]
+
+formula: "p_max = 3 * F / (2 * pi * a**2)"
+unit_check: automatic
+symbols:
+  p_max: {meaning: highest contact pressure, unit: Pa}
+  F: {meaning: force pressing the surfaces together, unit: N}
+  a: {meaning: radius of the contact area, unit: m}
+constraints: [F > 0, a > 0]
+assumes: ['smooth, elastic surfaces with a round contact area', contact area is small compared with the curves of both surfaces, no friction or sticking between the surfaces, materials don't yield]
+does_not_apply_to: [permanent bending or denting, 'long, narrow contacts']
+
+derived_from: []
+same_effect_as: []
+related: [fluid_pressure]
+
+lean_status: proved
+sources:
+  - {supports: 'Equations 3.5 and 3.6 on pages 6–7: Hertz''s pressure pattern and highest pressure, with his assumptions', url: 'https://ntrs.nasa.gov/api/citations/19810023007/downloads/19810023007.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

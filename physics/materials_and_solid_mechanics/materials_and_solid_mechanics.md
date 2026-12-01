@@ -5,7 +5,7 @@ tags: [sector]
 # Materials and solid mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 0 of 4 rules done. **Reviewed by a person:** 0 of 0.
+**Core checklist:** 1 of 4 rules done. **Reviewed by a person:** 0 of 1.
 
 ## Topics
 
@@ -17,7 +17,7 @@ tags: [sector]
 - Buckling: no rules yet
 - Fatigue: no rules yet
 - Fracture: no rules yet
-- Contact: no rules yet
+- [Contact](contact/contact.md): 1 rule
 - Wear and lubrication: no rules yet
 - Material structure: no rules yet
 - Diffusion: no rules yet
@@ -26,7 +26,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `hertz_peak_pressure` (planned)
 - `archard_wear` (planned)
 - `petrov_bearing_torque` (planned)
 - `film_parameter` (planned)
