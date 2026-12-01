@@ -5,7 +5,7 @@ tags: [sector]
 # Thermodynamics and heat transfer
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 12 of 28 rules done. **Reviewed by a person:** 0 of 12.
+**Core checklist:** 13 of 28 rules done. **Reviewed by a person:** 0 of 13.
 
 ## Topics
 
@@ -13,7 +13,7 @@ tags: [sector]
 - [Laws of thermodynamics](laws_of_thermodynamics/laws_of_thermodynamics.md): 3 rules
 - [Gases](gases/gases.md): 4 rules
 - [Entropy](entropy/entropy.md): 1 rule
-- [Heat engines](heat_engines/heat_engines.md): 1 rule
+- [Heat engines](heat_engines/heat_engines.md): 2 rules
 - [Phase changes](phase_changes/phase_changes.md): 1 rule
 - Conduction: no rules yet
 - Convection: no rules yet
@@ -22,7 +22,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `engine_efficiency` (planned)
 - `carnot_limit` (planned)
 - `refrigerator_balance` (planned)
 - `refrigerator_performance` (planned)

@@ -13,7 +13,7 @@ rules:
   - {id: entropy_change, kind: definition, topic: entropy, status: done}
   - {id: second_law_thermodynamics, kind: law, topic: laws_of_thermodynamics, status: done}
   - {id: heat_engine_balance, kind: derived, topic: heat_engines, status: done}
-  - {id: engine_efficiency, kind: definition, topic: heat_engines, status: planned}
+  - {id: engine_efficiency, kind: definition, topic: heat_engines, status: done}
   - {id: carnot_limit, kind: derived, topic: heat_engines, status: planned}
   - {id: refrigerator_balance, kind: derived, topic: heat_engines, status: planned}
   - {id: refrigerator_performance, kind: definition, topic: heat_engines, status: planned}

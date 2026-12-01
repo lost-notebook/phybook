@@ -1,0 +1,28 @@
+id: engine_efficiency
+title: Heat engine efficiency
+kind: definition
+sector: thermodynamics_and_heat_transfer
+topic: heat_engines
+also_in: []
+fields: [thermodynamics, combustion_physics, vehicle_dynamics]
+
+formula: "e = W / Q_h"
+unit_check: automatic
+symbols:
+  e: {meaning: 'efficiency, where 1 is 100%', unit: '1'}
+  W: {meaning: work done by the engine in one cycle, unit: J}
+  Q_h: {meaning: heat taken from the hot source in one cycle, unit: J}
+constraints: [Q_h > 0]
+assumes: [complete cycle]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [heat_engine_balance]
+
+lean_status: stated
+sources:
+  - {supports: Efficiency as work divided by the heat taken in, url: 'https://openstax.org/books/university-physics-volume-2/pages/4-2-heat-engines'}
+review:
+  physics: pending
+  lean_meaning: pending

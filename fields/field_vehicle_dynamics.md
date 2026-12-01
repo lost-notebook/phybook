@@ -24,6 +24,12 @@ tags: [field]
 |---|---|---|---|
 | [Air drag](../physics/fluid_dynamics/drag/air_drag/air_drag.md) | `F_d = C_d * rho * A_b * v**2 / 2` | Experimental formula | Stated, not proved |
 
+### [Thermodynamics and heat transfer](../physics/thermodynamics_and_heat_transfer/thermodynamics_and_heat_transfer.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Heat engine efficiency](../physics/thermodynamics_and_heat_transfer/heat_engines/engine_efficiency/engine_efficiency.md) | `e = W / Q_h` | Definition | Stated, not proved |
+
 ## Objects
 
 - [Bicycle wheel](../objects/bicycle_wheel/bicycle_wheel.md)
