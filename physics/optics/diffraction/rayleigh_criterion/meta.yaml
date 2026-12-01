@@ -1,0 +1,28 @@
+id: rayleigh_criterion
+title: Rayleigh's resolution limit
+kind: definition
+sector: optics
+topic: diffraction
+also_in: []
+fields: [optics]
+
+formula: "theta = 1.22 * lam / D"
+unit_check: automatic
+symbols:
+  theta: {meaning: smallest angle between two points that can just be told apart, unit: rad}
+  lam: {meaning: wavelength, unit: m}
+  D: {meaning: diameter of the opening, unit: m}
+constraints: [lam > 0, D > 0]
+assumes: [round opening, limited only by diffraction, two equally bright points whose light isn't in step, small angle]
+does_not_apply_to: [openings that aren't round]
+
+derived_from: []
+same_effect_as: []
+related: [single_slit_minima]
+
+lean_status: stated
+sources:
+  - {supports: Rayleigh's criterion for a round opening, url: 'https://openstax.org/books/university-physics-volume-3/pages/4-5-circular-apertures-and-resolution'}
+review:
+  physics: pending
+  lean_meaning: pending

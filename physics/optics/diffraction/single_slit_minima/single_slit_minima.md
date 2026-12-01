@@ -48,7 +48,7 @@ Use it far from the slit, or with a lens that focuses the light. The centre, whe
 
 - **Topic:** [Diffraction](../diffraction.md)
 - **Fields:** [Optics](../../../../fields/field_optics.md)
-- **Related:** [Bright lines from a double slit](../../optical_interference/double_slit_maxima/double_slit_maxima.md)
+- **Related:** [Bright lines from a double slit](../../optical_interference/double_slit_maxima/double_slit_maxima.md), [Rayleigh's resolution limit](../rayleigh_criterion/rayleigh_criterion.md)
 
 ## Sources
 
