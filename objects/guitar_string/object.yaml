@@ -32,7 +32,6 @@ situations:
   - wave_speed
   - string_standing_wave
   - wave_superposition
-  - beat_frequency
   results:
   - guitar_string_frequency
   missing_rules:

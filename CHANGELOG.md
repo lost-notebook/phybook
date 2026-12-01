@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Remove beats from a single guitar string
+
+- **Changed:** `guitar_string_plucked`
+- **What:** Removes the beat frequency rule.
+- **Why:** Beats need two sounds with similar frequencies, but this situation has one ideal string.
+
 ## 2026-12-01: Remove plasma rules from starting neon sign
 
 - **Changed:** `neon_sign_starting`
