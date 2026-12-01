@@ -39,6 +39,7 @@ tags: [field]
 - [Box on a ramp](../objects/box_on_ramp/box_on_ramp.md)
 - [Car](../objects/car/car.md)
 - [Drone with four propellers](../objects/drone/drone.md)
+- [Football](../objects/football/football.md)
 - [Motor with propeller](../objects/motor_with_propeller/motor_with_propeller.md)
 - [Paper plane](../objects/paper_plane/paper_plane.md)
 - [Playground swing](../objects/playground_swing/playground_swing.md)

@@ -49,6 +49,7 @@ tags: [field]
 - [Ball](../objects/ball/ball.md)
 - [Car](../objects/car/car.md)
 - [Drone with four propellers](../objects/drone/drone.md)
+- [Football](../objects/football/football.md)
 - [Motor with propeller](../objects/motor_with_propeller/motor_with_propeller.md)
 - [Paper plane](../objects/paper_plane/paper_plane.md)
 - [Propeller](../objects/propeller/propeller.md)

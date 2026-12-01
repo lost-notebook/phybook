@@ -1,0 +1,27 @@
+id: football
+title: Football
+fields:
+- ballistics
+- aerodynamics
+- dynamics
+directions: Forward along the ball's path is positive. Drag acts backward, while the sideways force depends
+  on the spin direction.
+parts: []
+properties:
+  m:
+    meaning: mass
+    unit: kg
+  r:
+    meaning: radius
+    unit: m
+  C_d:
+    meaning: drag coefficient
+    unit: '1'
+  C_L:
+    meaning: measured lift coefficient for this speed and spin
+    unit: '1'
+rules: []
+situations: []
+results: []
+missing_rules:
+- full path with changing drag, lift and wind
