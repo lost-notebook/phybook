@@ -14,6 +14,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Celsius to kelvin](../physics/thermodynamics_and_heat_transfer/temperature/celsius_to_kelvin/celsius_to_kelvin.md) | `T_K = T_C + 273.15` | Definition | Stated, not proved |
+| [Zeroth law of thermodynamics](../physics/thermodynamics_and_heat_transfer/laws_of_thermodynamics/zeroth_law/zeroth_law.md) | `if A and C are in thermal equilibrium, and B and C are too, then A and B are in thermal equilibrium` | Law | Stated, not proved |
 
 ## Objects
 

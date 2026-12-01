@@ -1,0 +1,28 @@
+id: zeroth_law
+title: Zeroth law of thermodynamics
+kind: law
+sector: thermodynamics_and_heat_transfer
+topic: laws_of_thermodynamics
+also_in: []
+fields: [thermodynamics]
+
+formula: "if A and C are in thermal equilibrium, and B and C are too, then A and B are in thermal equilibrium"
+unit_check: manual
+symbols:
+  A: {meaning: first object, unit: '1'}
+  B: {meaning: second object, unit: '1'}
+  C: {meaning: 'third object, such as a thermometer', unit: '1'}
+constraints: []
+assumes: [each object has settled and its temperature is steady]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Thermal equilibrium and the zeroth law, url: 'https://openstax.org/books/university-physics-volume-2/pages/1-1-temperature-and-thermal-equilibrium'}
+review:
+  physics: pending
+  lean_meaning: pending

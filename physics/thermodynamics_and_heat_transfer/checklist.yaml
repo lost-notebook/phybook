@@ -2,7 +2,7 @@
 status: agreed
 rules:
   - {id: celsius_to_kelvin, kind: definition, topic: temperature, status: done}
-  - {id: zeroth_law, kind: law, topic: laws_of_thermodynamics, status: planned}
+  - {id: zeroth_law, kind: law, topic: laws_of_thermodynamics, status: done}
   - {id: ideal_gas_law, kind: experimental, topic: gases, status: planned}
   - {id: specific_heat, kind: experimental, topic: temperature, status: planned}
   - {id: latent_heat, kind: experimental, topic: phase_changes, status: planned}
