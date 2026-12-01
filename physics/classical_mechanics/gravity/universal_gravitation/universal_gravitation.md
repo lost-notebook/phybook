@@ -50,6 +50,7 @@ It works for small objects far apart, and for spheres that don't overlap. Very s
 
 - **Topic:** [Gravity](../gravity.md)
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
+- **Used to derive:** [Strength of gravity from a sphere](../surface_gravity/surface_gravity.md)
 - **Related:** [Newton's third law](../../dynamics/newton_third_law/newton_third_law.md)
 
 ## Sources
