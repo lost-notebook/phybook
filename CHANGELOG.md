@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add playground swing object
+
+- **Changed:** `playground_swing`
+- **What:** Added its parts, properties, directions and signs, and links to rules.
+- **Why:** Needed for Statics, Tribology, Vehicle Dynamics and Vibrations.
+
 ## 2026-12-01: Add two equal masses joined by springs rule
 
 - **Changed:** `coupled_oscillators`

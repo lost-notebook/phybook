@@ -34,4 +34,5 @@ tags: [field]
 - [Car](../objects/car/car.md)
 - [Motor with propeller](../objects/motor_with_propeller/motor_with_propeller.md)
 - [Paper plane](../objects/paper_plane/paper_plane.md)
+- [Playground swing](../objects/playground_swing/playground_swing.md)
 <!-- END GENERATED: links -->

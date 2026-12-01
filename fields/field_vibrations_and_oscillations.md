@@ -33,5 +33,5 @@ tags: [field]
 
 ## Objects
 
-No objects yet.
+- [Playground swing](../objects/playground_swing/playground_swing.md)
 <!-- END GENERATED: links -->

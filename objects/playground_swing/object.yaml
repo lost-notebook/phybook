@@ -1,0 +1,21 @@
+id: playground_swing
+title: Playground swing
+fields:
+- vibrations_and_oscillations
+- dynamics
+directions: Angles are measured from straight down. Height is zero at the lowest point.
+parts: []
+properties:
+  m:
+    meaning: mass
+    unit: kg
+  L:
+    meaning: distance from the pivot to the centre of mass
+    unit: m
+  theta_0:
+    meaning: largest angle from vertical
+    unit: rad
+rules: []
+situations: []
+results: []
+missing_rules: []
