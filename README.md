@@ -9,7 +9,7 @@ A physics library made of **two connected rule books**:
 
 For example, the [**motor with propeller**](objects/motor_with_propeller/motor_with_propeller.md) page shows what acts on it on the ground, while hovering, while climbing and while descending. It links to the formulas that apply, estimates its full-power thrust from the battery, motor and propeller, works out how much extra mass it can hover with, and lists any missing rules.
 
-> **Status:** Phybook is being built one rule at a time. Open [`home.md`](home.md) for the latest totals, or a sector page to see its progress. Fields and sectors without entries say so.
+> **Status:** Phybook is being built one rule at a time. Open [`home.md`](home.md) for the latest totals, or a sector page to see its progress. Every topic has at least one rule, but some planned rules are still missing.
 >
 > **An entry hasn't been fully reviewed by a person unless its page says both reviews are approved.** Its Lean status is shown separately.
 
@@ -21,7 +21,7 @@ For example, the [**motor with propeller**](objects/motor_with_propeller/motor_w
 
 ## What each part contains
 
-- **Rules for 18 sectors of physics**, from classical mechanics to cosmology. Each sector has its own checklist of core rules. Some checklists are still empty.
+- **Rules for 18 sectors of physics**, from classical mechanics to cosmology. Each sector has its own checklist of core rules. Rules that haven't been added yet are marked `planned`.
 - **Clear formulas**, with explanations, units, conditions, limits and sources.
 - **Lean 4 formulas** that can be reused in later proofs. Derived formulas are proved from stated assumptions, or clearly marked as not proved yet. Lean can't prove that a formula matches the real world, so each entry also needs human review.
 - **Object pages** that link each situation to the rules that apply, without copying them.

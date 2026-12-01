@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Update library status in the README
+
+- **Changed:** `README.md`
+- **What:** Says every topic has at least one rule and shows how planned rules are marked.
+- **Why:** The README still said some checklists were empty, which is no longer true.
+
 ## 2026-12-01: List missing rules as planned
 
 - **Changed:** checklists for classical mechanics, fluid dynamics, optics, and thermodynamics and heat transfer
