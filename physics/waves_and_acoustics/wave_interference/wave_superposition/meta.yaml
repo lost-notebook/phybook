@@ -1,0 +1,28 @@
+id: wave_superposition
+title: Adding waves
+kind: law
+sector: waves_and_acoustics
+topic: wave_interference
+also_in: []
+fields: [wave_physics, acoustics, optics]
+
+formula: "y = y_1 + y_2"
+unit_check: automatic
+symbols:
+  y: {meaning: total displacement, unit: m}
+  y_1: {meaning: displacement from wave 1, unit: m}
+  y_2: {meaning: displacement from wave 2, unit: m}
+constraints: []
+assumes: ['both waves act at the same place and time, in the same direction', small enough waves for their effects to simply add]
+does_not_apply_to: [shock waves and other very strong waves]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: The principle of superposition, url: 'https://openstax.org/books/university-physics-volume-1/pages/16-5-interference-of-waves'}
+review:
+  physics: pending
+  lean_meaning: pending
