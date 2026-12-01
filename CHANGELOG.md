@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add shared Obsidian settings
+
+- **Changed:** `.obsidian/app.json`, `.obsidian/graph.json`
+- **What:** Set Obsidian to use relative Markdown links. The graph uses a different colour for objects, situations, results, rules, topics, sectors and fields.
+- **Why:** So links also work on GitHub and the graph is easy to read.
+
 ## 2026-12-01: Keep personal Obsidian files out of Git
 
 - **Changed:** `.gitignore`

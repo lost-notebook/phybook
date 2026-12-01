@@ -1,0 +1,11 @@
+{
+  "alwaysUpdateLinks": false,
+  "newLinkFormat": "relative",
+  "useMarkdownLinks": true,
+  "userIgnoreFilters": [
+    "templates/",
+    "scripts/",
+    "README.md",
+    "CHANGELOG.md"
+  ]
+}

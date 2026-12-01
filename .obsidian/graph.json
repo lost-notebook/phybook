@@ -1,0 +1,58 @@
+{
+  "search": "-tag:#home -tag:#book -file:README -file:CHANGELOG",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": false,
+  "colorGroups": [
+    {
+      "query": "tag:#object",
+      "color": {
+        "a": 1,
+        "rgb": 14964526
+      }
+    },
+    {
+      "query": "tag:#situation",
+      "color": {
+        "a": 1,
+        "rgb": 15968018
+      }
+    },
+    {
+      "query": "tag:#result",
+      "color": {
+        "a": 1,
+        "rgb": 10632050
+      }
+    },
+    {
+      "query": "tag:#rule",
+      "color": {
+        "a": 1,
+        "rgb": 3049131
+      }
+    },
+    {
+      "query": "tag:#topic",
+      "color": {
+        "a": 1,
+        "rgb": 3912307
+      }
+    },
+    {
+      "query": "tag:#sector",
+      "color": {
+        "a": 1,
+        "rgb": 7101671
+      }
+    },
+    {
+      "query": "tag:#field",
+      "color": {
+        "a": 1,
+        "rgb": 15221651
+      }
+    }
+  ]
+}
