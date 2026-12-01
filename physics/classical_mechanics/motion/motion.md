@@ -14,4 +14,5 @@ tags: [topic]
 | [Displacement](displacement/displacement.md) | `dx = x_f - x_i` | Definition | Stated, not proved |
 | [Instantaneous acceleration](instantaneous_acceleration/instantaneous_acceleration.md) | `a(t) = dv/dt` | Definition | Stated, not proved |
 | [Instantaneous velocity](instantaneous_velocity/instantaneous_velocity.md) | `v(t) = dx/dt` | Definition | Stated, not proved |
+| [Velocity with constant acceleration](constant_acceleration_velocity/constant_acceleration_velocity.md) | `v = v_0 + a * t` | Derived formula | Proved from its stated assumptions |
 <!-- END GENERATED: links -->
