@@ -14,6 +14,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Adding waves](../physics/waves_and_acoustics/wave_interference/wave_superposition/wave_superposition.md) | `y = y_1 + y_2` | Law | Stated, not proved |
+| [Air column closed at one end](../physics/waves_and_acoustics/standing_waves/closed_pipe_frequency/closed_pipe_frequency.md) | `f_n = n * c / (4 * L)` | Derived formula | Proved from its stated assumptions |
 | [Air column open at both ends](../physics/waves_and_acoustics/standing_waves/open_pipe_frequency/open_pipe_frequency.md) | `f_n = n * c / (2 * L)` | Derived formula | Proved from its stated assumptions |
 | [Beats](../physics/waves_and_acoustics/wave_interference/beat_frequency/beat_frequency.md) | `f_b = abs(f_1 - f_2)` | Derived formula | Proved from its stated assumptions |
 | [Interference of two equal waves](../physics/waves_and_acoustics/wave_interference/two_wave_interference/two_wave_interference.md) | `A_r = 2 * A * cos(phi / 2)` | Derived formula | Proved from its stated assumptions |
