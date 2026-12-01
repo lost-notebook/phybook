@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add box on a ramp: acceleration while sliding down result
+
+- **Changed:** `box_on_ramp_sliding_acceleration`
+- **What:** Added this object result, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Kinematics and Dynamics.
+
 ## 2026-12-01: Add situation: Box on a ramp, sliding down
 
 - **Changed:** `box_on_ramp_sliding_down`

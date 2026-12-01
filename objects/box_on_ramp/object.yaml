@@ -62,7 +62,9 @@ situations:
   other_rules:
   - weight_on_slope
   - newton_second_law
-  results: []
+  results:
+  - box_on_ramp_sliding_acceleration
   missing_rules: []
-results: []
+results:
+- box_on_ramp_sliding_acceleration
 missing_rules: []

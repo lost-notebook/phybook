@@ -30,4 +30,8 @@ A box on a flat, dry ramp that doesn't move. Weight, the normal force and fricti
 ### Physics by sector
 
 - **[Classical mechanics](../../physics/classical_mechanics/classical_mechanics.md):** [Weight](../../physics/classical_mechanics/forces/weight/weight.md), [Normal force on a slope](../../physics/classical_mechanics/forces/slope_normal_force/slope_normal_force.md), [Maximum static friction](../../physics/classical_mechanics/friction/static_friction_limit/static_friction_limit.md), [Weight on a slope](../../physics/classical_mechanics/forces/weight_on_slope/weight_on_slope.md), [Newton's second law](../../physics/classical_mechanics/dynamics/newton_second_law/newton_second_law.md), [Angle where sliding starts](../../physics/classical_mechanics/friction/sliding_angle/sliding_angle.md), [Kinetic friction](../../physics/classical_mechanics/friction/kinetic_friction/kinetic_friction.md)
+
+### Results
+
+- [Box on a ramp: acceleration while sliding down](results/box_on_ramp_sliding_acceleration/box_on_ramp_sliding_acceleration.md) (Proved from its stated assumptions)
 <!-- END GENERATED: links -->
