@@ -1,0 +1,29 @@
+id: background_temperature
+title: Past temperature of the cosmic background
+kind: derived
+sector: astrophysics_and_cosmology
+topic: early_universe
+also_in: []
+fields: [astrophysics_and_cosmology]
+
+formula: "T = T_0 * (1 + z)"
+unit_check: automatic
+symbols:
+  T: {meaning: radiation temperature then, unit: K}
+  T_0: {meaning: 'radiation temperature now, about 2.73 K', unit: K}
+  z: {meaning: cosmological redshift, unit: '1'}
+constraints: [T_0 > 0, z > -1]
+assumes: [radiation expands freely after it last scattered strongly, universe is nearly the same in every direction, redshift is caused by cosmic expansion]
+does_not_apply_to: [times when particles were still heating the radiation]
+
+derived_from: []
+same_effect_as: []
+related: [cosmological_redshift, wien_law]
+
+lean_status: proved
+sources:
+  - {supports: Radiation temperature falls as the universe expands, url: 'https://ocw.mit.edu/courses/8-286-the-early-universe-fall-2013/3747051d1048b4df855d7574a3a8360c_PK1KNojfvMQ.pdf'}
+  - {supports: The cosmic microwave background and its temperature, url: 'https://openstax.org/books/astronomy-2e/pages/29-4-the-cosmic-microwave-background'}
+review:
+  physics: pending
+  lean_meaning: pending

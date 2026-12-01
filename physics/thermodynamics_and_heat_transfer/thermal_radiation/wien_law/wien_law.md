@@ -47,7 +47,7 @@ A graph using frequency instead of wavelength has its peak at a different place.
 - **Topic:** [Thermal radiation](../thermal_radiation.md)
 - **Also in:** [Astrophysics and cosmology](../../../astrophysics_and_cosmology/astrophysics_and_cosmology.md)
 - **Fields:** [Astrophysics and Cosmology](../../../../fields/field_astrophysics_and_cosmology.md), [Heat Transfer](../../../../fields/field_heat_transfer.md)
-- **Related:** [Stefan–Boltzmann law](../stefan_boltzmann_law/stefan_boltzmann_law.md)
+- **Related:** [Stefan–Boltzmann law](../stefan_boltzmann_law/stefan_boltzmann_law.md), [Past temperature of the cosmic background](../../../astrophysics_and_cosmology/early_universe/background_temperature/background_temperature.md)
 
 ## Sources
 

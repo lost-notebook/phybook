@@ -5,7 +5,7 @@ tags: [sector]
 # Astrophysics and cosmology
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 9 of 10 rules done. **Reviewed by a person:** 0 of 9.
+**Core checklist:** 10 of 10 rules done. **Reviewed by a person:** 0 of 10.
 
 ## Topics
 
@@ -15,11 +15,7 @@ tags: [sector]
 - [Compact objects](compact_objects/compact_objects.md): 1 rule
 - [Galaxies](galaxies/galaxies.md): 1 rule
 - [Expansion of the universe](expansion_of_the_universe/expansion_of_the_universe.md): 2 rules
-- Early universe: no rules yet
-
-## Not done yet
-
-- `background_temperature` (planned)
+- [Early universe](early_universe/early_universe.md): 1 rule
 
 ## Related rules stored elsewhere
 

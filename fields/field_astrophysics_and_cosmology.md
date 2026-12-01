@@ -46,6 +46,7 @@ tags: [field]
 | [Galaxy mass from rotation speed](../physics/astrophysics_and_cosmology/galaxies/galaxy_enclosed_mass/galaxy_enclosed_mass.md) | `M = v**2 * r / G` | Derived formula | Proved from its stated assumptions |
 | [Hubble–Lemaître law](../physics/astrophysics_and_cosmology/expansion_of_the_universe/hubble_law/hubble_law.md) | `v_h = H_0 * d` | Experimental formula | Stated, not proved |
 | [Kepler's third law for a circular orbit](../physics/astrophysics_and_cosmology/orbits/kepler_third_law/kepler_third_law.md) | `T**2 = 4 * pi**2 * r**3 / (G * M)` | Derived formula | Proved from its stated assumptions |
+| [Past temperature of the cosmic background](../physics/astrophysics_and_cosmology/early_universe/background_temperature/background_temperature.md) | `T = T_0 * (1 + z)` | Derived formula | Proved from its stated assumptions |
 | [Red giant luminosity and core growth](../physics/astrophysics_and_cosmology/stellar_evolution/red_giant_core_growth/red_giant_core_growth.md) | `Lum = eps * mdot * c_0**2` | Law | Stated, not proved |
 | [Simple star luminosity](../physics/astrophysics_and_cosmology/stars/star_luminosity/star_luminosity.md) | `Lum = 4 * pi * sigma * R**2 * T**4` | Derived formula | Proved from its stated assumptions |
 

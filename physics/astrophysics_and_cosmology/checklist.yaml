@@ -10,4 +10,4 @@ rules:
   - {id: red_giant_core_growth, kind: law, topic: stellar_evolution, status: done}
   - {id: chandrasekhar_limit, kind: law, topic: compact_objects, status: done}
   - {id: galaxy_enclosed_mass, kind: derived, topic: galaxies, status: done}
-  - {id: background_temperature, kind: derived, topic: early_universe, status: planned}
+  - {id: background_temperature, kind: derived, topic: early_universe, status: done}

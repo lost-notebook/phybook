@@ -46,7 +46,7 @@ Movement and gravity can also cause redshift. Turning a large redshift into dist
 
 - **Topic:** [Expansion of the universe](../expansion_of_the_universe.md)
 - **Fields:** [Astrophysics and Cosmology](../../../../fields/field_astrophysics_and_cosmology.md)
-- **Related:** [Hubble–Lemaître law](../hubble_law/hubble_law.md), [Doppler effect for sound](../../../waves_and_acoustics/doppler_effect/doppler_shift/doppler_shift.md)
+- **Related:** [Hubble–Lemaître law](../hubble_law/hubble_law.md), [Doppler effect for sound](../../../waves_and_acoustics/doppler_effect/doppler_shift/doppler_shift.md), [Past temperature of the cosmic background](../../early_universe/background_temperature/background_temperature.md)
 
 ## Sources
 
