@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Fix number of rotational states
+
+- **Changed:** `molecular_rotation`
+- **What:** Gives each level 2l + 1 rotational states. Level 0 has one.
+- **Why:** The old note said every level had several. The formula is unchanged.
+
 ## 2026-12-01: Fix refrigerator performance explanation
 
 - **Changed:** `refrigerator_performance`

@@ -36,12 +36,12 @@ With `I = 1.5 × 10⁻⁴⁶ kg·m²`, level 1 has energy `1 × 2 × (1.055 × 1
 
 ## When it works
 
-Fast rotation stretches a real molecule and changes its levels. Each level has several states in different directions.
+Fast rotation stretches a real molecule and changes its levels. Level `l` has `2l + 1` rotational states, so level 0 has one and higher levels have several.
 
 ## Common mistakes
 
 - Using a spin number for an electron.
-- Forgetting that several states share each level.
+- Forgetting the `2l + 1` states when comparing levels.
 
 <!-- BEGIN GENERATED: links -->
 ## Connections
