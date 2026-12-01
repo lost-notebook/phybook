@@ -2,7 +2,7 @@
 status: agreed
 rules:
   - {id: boltzmann_entropy, kind: law, topic: microstates, status: done}
-  - {id: boltzmann_ratio, kind: law, topic: ensembles, status: planned}
+  - {id: boltzmann_ratio, kind: law, topic: ensembles, status: done}
   - {id: two_level_energy, kind: derived, topic: partition_functions, status: planned}
   - {id: kinetic_gas_pressure, kind: derived, topic: kinetic_theory, status: planned}
   - {id: molecular_energy, kind: derived, topic: kinetic_theory, status: planned}

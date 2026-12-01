@@ -1,0 +1,31 @@
+id: boltzmann_ratio
+title: Boltzmann probability ratio
+kind: law
+sector: statistical_mechanics
+topic: ensembles
+also_in: []
+fields: [statistical_mechanics, thermodynamics]
+
+formula: "P_2 / P_1 = exp(-(E_2 - E_1) / (k_B * T))"
+unit_check: automatic
+symbols:
+  P_2: {meaning: probability of state 2, unit: '1'}
+  P_1: {meaning: probability of state 1, unit: '1'}
+  E_2: {meaning: energy of state 2, unit: J}
+  E_1: {meaning: energy of state 1, unit: J}
+  k_B: {meaning: Boltzmann constant, unit: J/K}
+  T: {meaning: absolute temperature, unit: K}
+constraints: [P_1 > 0, P_2 > 0, k_B > 0, T > 0]
+assumes: [system in equilibrium with surroundings at fixed temperature, each is one specific state, particle number stays fixed]
+does_not_apply_to: [systems that exchange particles, systems out of equilibrium]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Maxwell–Boltzmann distribution, url: 'https://openstax.org/books/university-physics-volume-2/pages/2-4-distribution-of-molecular-speeds'}
+review:
+  physics: pending
+  lean_meaning: pending
