@@ -12,6 +12,7 @@ This book shows what acts on an object in each situation, and links to the rules
 - [Box on a ramp](box_on_ramp/box_on_ramp.md)
 - [Motor](motor/motor.md)
 - [Motor with propeller](motor_with_propeller/motor_with_propeller.md)
+- [Paper plane](paper_plane/paper_plane.md)
 - [Propeller](propeller/propeller.md)
 - [Water tank and tap](water_tank_and_tap/water_tank_and_tap.md)
 <!-- END GENERATED: links -->

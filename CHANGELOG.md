@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add paper plane object
+
+- **Changed:** `paper_plane`
+- **What:** Added its parts, properties, directions and signs, and links to rules.
+- **Why:** Needed for Fluid Mechanics and Aerodynamics.
+
 ## 2026-12-01: Add water tank and tap: ideal flow rate result
 
 - **Changed:** `water_tank_and_tap_flow_rate`

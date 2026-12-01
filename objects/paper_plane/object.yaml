@@ -1,0 +1,28 @@
+id: paper_plane
+title: Paper plane
+fields:
+- aerodynamics
+- dynamics
+directions: Along the glide path, forward and down is positive. Across it, the direction of lift is positive.
+  Weight acts straight down.
+parts: []
+properties:
+  W:
+    meaning: weight
+    unit: N
+  S:
+    meaning: wing reference area
+    unit: m^2
+  A_b:
+    meaning: reference area used to measure drag
+    unit: m^2
+  C_L:
+    meaning: measured lift coefficient
+    unit: '1'
+  C_d:
+    meaning: measured total drag coefficient
+    unit: '1'
+rules: []
+situations: []
+results: []
+missing_rules: []

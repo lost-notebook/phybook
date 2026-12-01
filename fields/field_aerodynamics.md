@@ -38,5 +38,6 @@ tags: [field]
 
 - [Ball](../objects/ball/ball.md)
 - [Motor with propeller](../objects/motor_with_propeller/motor_with_propeller.md)
+- [Paper plane](../objects/paper_plane/paper_plane.md)
 - [Propeller](../objects/propeller/propeller.md)
 <!-- END GENERATED: links -->
