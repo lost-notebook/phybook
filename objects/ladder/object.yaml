@@ -35,11 +35,12 @@ situations:
     calculate_with: torque_equilibrium
   - name: static friction from the ground
     direction: toward the wall
-    calculate_with: static_friction_limit
+    calculate_with: force_equilibrium
   other_rules:
   - center_of_gravity
   - torque
   - uniform_load
+  - static_friction_limit
   results:
   - ladder_friction
   missing_rules: []

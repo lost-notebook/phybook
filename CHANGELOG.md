@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Fix the friction link for the ladder
+
+- **Changed:** `ladder_at_rest`
+- **What:** Finds friction from balanced forces. The static friction rule is listed only as a limit.
+- **Why:** Static friction is only as large as needed, and isn't always at its limit.
+
 ## 2026-12-01: Add missing forces to the wind turbine
 
 - **Changed:** `wind_turbine_running`
