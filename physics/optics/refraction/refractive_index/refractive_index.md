@@ -45,7 +45,7 @@ The index changes slightly with colour, which is why prisms spread light into a 
 
 - **Topic:** [Refraction](../refraction.md)
 - **Fields:** [Optics](../../../../fields/field_optics.md)
-- **Related:** [Phase velocity](../../../waves_and_acoustics/wave_motion/phase_velocity/phase_velocity.md)
+- **Related:** [Phase velocity](../../../waves_and_acoustics/wave_motion/phase_velocity/phase_velocity.md), [Snell's law](../snells_law/snells_law.md)
 
 ## Sources
 

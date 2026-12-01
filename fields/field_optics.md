@@ -25,6 +25,7 @@ tags: [field]
 |---|---|---|---|
 | [Law of reflection](../physics/optics/reflection/law_of_reflection/law_of_reflection.md) | `theta_r = theta_i` | Law | Stated, not proved |
 | [Refractive index](../physics/optics/refraction/refractive_index/refractive_index.md) | `n = c_0 / v` | Definition | Stated, not proved |
+| [Snell's law](../physics/optics/refraction/snells_law/snells_law.md) | `n_1 * sin(theta_1) = n_2 * sin(theta_2)` | Law | Stated, not proved |
 
 ## Objects
 

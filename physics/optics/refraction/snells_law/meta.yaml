@@ -1,0 +1,29 @@
+id: snells_law
+title: Snell's law
+kind: law
+sector: optics
+topic: refraction
+also_in: []
+fields: [optics, photonics]
+
+formula: "n_1 * sin(theta_1) = n_2 * sin(theta_2)"
+unit_check: automatic
+symbols:
+  n_1: {meaning: refractive index of material 1, unit: '1'}
+  theta_1: {meaning: angle in material 1, unit: rad}
+  n_2: {meaning: refractive index of material 2, unit: '1'}
+  theta_2: {meaning: angle in material 2, unit: rad}
+constraints: [n_1 > 0, n_2 > 0]
+assumes: [smooth boundary, materials that look the same in every direction, very little absorption, light treated as rays]
+does_not_apply_to: [materials where the index depends on direction]
+
+derived_from: []
+same_effect_as: []
+related: [refractive_index]
+
+lean_status: stated
+sources:
+  - {supports: Snell's law, url: 'https://openstax.org/books/university-physics-volume-3/pages/1-3-refraction'}
+review:
+  physics: pending
+  lean_meaning: pending
