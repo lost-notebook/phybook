@@ -17,7 +17,7 @@ This book holds the laws, definitions and formulas. Each rule is stored once, un
 | [Waves and acoustics](waves_and_acoustics/waves_and_acoustics.md) | 20 of 20 done |
 | [Electromagnetism](electromagnetism/electromagnetism.md) | 39 of 40 done |
 | [Optics](optics/optics.md) | 19 of 19 done |
-| [Relativity](relativity/relativity.md) | 1 of 10 done |
+| [Relativity](relativity/relativity.md) | 2 of 10 done |
 | [Quantum mechanics](quantum_mechanics/quantum_mechanics.md) | 1 of 8 done |
 | [Atomic and molecular physics](atomic_and_molecular_physics/atomic_and_molecular_physics.md) | 0 of 3 done |
 | [Condensed matter](condensed_matter/condensed_matter.md) | 9 of 9 done |

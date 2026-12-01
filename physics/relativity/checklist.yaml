@@ -2,7 +2,7 @@
 status: agreed
 rules:
   - {id: lorentz_factor, kind: definition, topic: spacetime, status: done}
-  - {id: time_dilation, kind: derived, topic: time_dilation_and_length_contraction, status: planned}
+  - {id: time_dilation, kind: derived, topic: time_dilation_and_length_contraction, status: done}
   - {id: length_contraction, kind: derived, topic: time_dilation_and_length_contraction, status: planned}
   - {id: lorentz_transformation, kind: law, topic: spacetime, status: planned}
   - {id: relativistic_velocity_addition, kind: derived, topic: spacetime, status: planned}

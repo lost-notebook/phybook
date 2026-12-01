@@ -1,0 +1,28 @@
+id: time_dilation
+title: Time dilation
+kind: derived
+sector: relativity
+topic: time_dilation_and_length_contraction
+also_in: []
+fields: [relativity]
+
+formula: "dt = gam * dtau"
+unit_check: automatic
+symbols:
+  dt: {meaning: time between two events in the other frame, unit: s}
+  gam: {meaning: Lorentz factor, unit: '1'}
+  dtau: {meaning: time measured by a clock at both events (proper time), unit: s}
+constraints: [dtau > 0, gam >= 1]
+assumes: [clock moves at constant velocity, gravity can be ignored]
+does_not_apply_to: [strong gravity]
+
+derived_from: [lorentz_factor]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Time dilation from a light clock, url: 'https://openstax.org/books/university-physics-volume-3/pages/5-3-time-dilation'}
+review:
+  physics: pending
+  lean_meaning: pending

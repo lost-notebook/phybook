@@ -46,6 +46,7 @@ Use it when gravity can be ignored. It isn't defined at the speed of light.
 
 - **Topic:** [Spacetime](../spacetime.md)
 - **Fields:** [Relativity](../../../../fields/field_relativity.md)
+- **Used to derive:** [Time dilation](../../time_dilation_and_length_contraction/time_dilation/time_dilation.md)
 
 ## Sources
 
