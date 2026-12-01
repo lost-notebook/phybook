@@ -1,0 +1,28 @@
+id: absorption_area
+title: Sound absorption area
+kind: definition
+sector: waves_and_acoustics
+topic: sound
+also_in: []
+fields: [acoustics]
+
+formula: "A = sum of a_j * S_j over all surfaces j"
+unit_check: manual
+symbols:
+  A: {meaning: total absorption area, unit: m^2}
+  a_j: {meaning: measured absorption coefficient of surface j, unit: '1'}
+  S_j: {meaning: area of surface j, unit: m^2}
+constraints: [a_j >= 0, S_j >= 0]
+assumes: [all coefficients are for the same range of frequencies]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: 'Equations 2 and 3: absorption area and average absorption coefficient', url: 'https://ntrs.nasa.gov/api/citations/20150023091/downloads/20150023091.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
