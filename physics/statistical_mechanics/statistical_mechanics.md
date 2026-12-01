@@ -5,7 +5,7 @@ tags: [sector]
 # Statistical mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 8 of 9 rules done. **Reviewed by a person:** 0 of 8.
+**Core checklist:** 9 of 9 rules done. **Reviewed by a person:** 0 of 9.
 
 ## Topics
 
@@ -14,11 +14,7 @@ tags: [sector]
 - [Partition functions](partition_functions/partition_functions.md): 1 rule
 - [Kinetic theory](kinetic_theory/kinetic_theory.md): 3 rules
 - [Quantum statistics](quantum_statistics/quantum_statistics.md): 2 rules
-- Phase transitions: no rules yet
-
-## Not done yet
-
-- `phase_boundary_slope` (planned)
+- [Phase transitions](phase_transitions/phase_transitions.md): 1 rule
 
 ## Related rules stored elsewhere
 

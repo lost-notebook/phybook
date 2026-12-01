@@ -1,0 +1,29 @@
+id: phase_boundary_slope
+title: Pressure and temperature at a phase change
+kind: derived
+sector: statistical_mechanics
+topic: phase_transitions
+also_in: [thermodynamics_and_heat_transfer]
+fields: [statistical_mechanics, thermodynamics]
+
+formula: "dp_dT = L_m / (T * dV_m)"
+unit_check: automatic
+symbols:
+  dp_dT: {meaning: slope of the boundary on a pressure–temperature graph, unit: Pa/K}
+  L_m: {meaning: heat absorbed by one mole when it changes state, unit: J/mol}
+  T: {meaning: absolute temperature, unit: K}
+  dV_m: {meaning: increase in volume for one mole, unit: m^3/mol}
+constraints: [T > 0, dV_m != 0]
+assumes: [two states are in equilibrium, latent heat and volume change are for the same direction and aren't zero]
+does_not_apply_to: [critical points]
+
+derived_from: []
+same_effect_as: []
+related: [clausius_clapeyron, entropy_change]
+
+lean_status: proved
+sources:
+  - {supports: The slope of a phase boundary, url: 'https://ocw.mit.edu/courses/5-60-thermodynamics-kinetics-spring-2008/b0a92c89aebdb34b4a6eee3829f8621d_5_60_lecture18.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

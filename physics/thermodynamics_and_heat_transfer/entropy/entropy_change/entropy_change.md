@@ -48,7 +48,7 @@ Use it for a large heat source or a reversible change at constant temperature. I
 - **Topic:** [Entropy](../entropy.md)
 - **Fields:** [Thermodynamics](../../../../fields/field_thermodynamics.md)
 - **Used to derive:** [Carnot limit on efficiency](../../heat_engines/carnot_limit/carnot_limit.md), [Carnot limit for a refrigerator](../../heat_engines/refrigerator_limit/refrigerator_limit.md)
-- **Related:** [Celsius to kelvin](../../temperature/celsius_to_kelvin/celsius_to_kelvin.md), [Boltzmann's entropy formula](../../../statistical_mechanics/microstates/boltzmann_entropy/boltzmann_entropy.md), [Second law of thermodynamics](../../laws_of_thermodynamics/second_law_thermodynamics/second_law_thermodynamics.md)
+- **Related:** [Celsius to kelvin](../../temperature/celsius_to_kelvin/celsius_to_kelvin.md), [Boltzmann's entropy formula](../../../statistical_mechanics/microstates/boltzmann_entropy/boltzmann_entropy.md), [Pressure and temperature at a phase change](../../../statistical_mechanics/phase_transitions/phase_boundary_slope/phase_boundary_slope.md), [Second law of thermodynamics](../../laws_of_thermodynamics/second_law_thermodynamics/second_law_thermodynamics.md)
 - **Situations:** [Refrigerator: Running steadily](../../../../objects/refrigerator/situations/refrigerator_running.md)
 - **Objects:** [Refrigerator](../../../../objects/refrigerator/refrigerator.md)
 

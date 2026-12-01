@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add pressure and temperature at a phase change rule
+
+- **Changed:** `phase_boundary_slope`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for the remaining topics.
+
 ## 2026-12-01: Add vibration size at the natural frequency rule
 
 - **Changed:** `resonance_amplitude`
