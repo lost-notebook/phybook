@@ -37,8 +37,10 @@ situations:
   - continuity_equation
   - reynolds_number
   - pipe_pressure_loss
-  results: []
+  results:
+  - water_tank_and_tap_flow_rate
   missing_rules:
   - pressure loss in taps and other fittings
-results: []
+results:
+- water_tank_and_tap_flow_rate
 missing_rules: []

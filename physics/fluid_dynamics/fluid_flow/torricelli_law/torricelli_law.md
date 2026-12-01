@@ -49,6 +49,7 @@ Use it for a small hole in a wide, open tank. Real flow is slower because of fri
 - **Topic:** [Fluid flow](../fluid_flow.md)
 - **Fields:** [Fluid Mechanics](../../../../fields/field_fluid_mechanics.md)
 - **Builds on:** [Bernoulli's equation](../bernoulli_equation/bernoulli_equation.md)
+- **Used in results:** [Water tank and tap: ideal flow rate](../../../../objects/water_tank_and_tap/results/water_tank_and_tap_flow_rate/water_tank_and_tap_flow_rate.md)
 - **Situations:** [Water tank and tap: Open, with friction ignored](../../../../objects/water_tank_and_tap/situations/water_tank_and_tap_flowing.md)
 - **Objects:** [Water tank and tap](../../../../objects/water_tank_and_tap/water_tank_and_tap.md)
 

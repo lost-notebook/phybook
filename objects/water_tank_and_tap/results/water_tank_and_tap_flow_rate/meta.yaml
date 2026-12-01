@@ -1,0 +1,28 @@
+id: water_tank_and_tap_flow_rate
+title: 'Water tank and tap: ideal flow rate'
+kind: derived
+object: water_tank_and_tap
+fields: [fluid_mechanics]
+
+formula: "Q = A_j * sqrt(2 * g * h)"
+unit_check: automatic
+symbols:
+  Q: {meaning: volume flow rate, unit: m^3/s}
+  A_j: {meaning: area of the stream where it's narrowest, unit: m^2}
+  g: {meaning: strength of gravity, unit: m/s^2}
+  h: {meaning: height of the surface above the opening, unit: m}
+constraints: [A_j > 0, g > 0, h >= 0]
+assumes: ['wide, open tank', small opening with no pipe, surface barely moves, no friction, constant density, water is level and evenly fast at the narrowest point]
+does_not_apply_to: [long pipes, real taps without measured losses]
+
+derived_from: [volume_flow_rate, torricelli_law]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Volume flow rate from area and average speed, url: 'https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics'}
+  - {supports: Bernoulli's equation, url: 'https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation'}
+review:
+  physics: pending
+  lean_meaning: pending
