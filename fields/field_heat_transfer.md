@@ -40,6 +40,12 @@ tags: [field]
 |---|---|---|---|
 | [Resistive heating](../physics/electromagnetism/circuits/resistive_heating/resistive_heating.md) | `P = i**2 * R` | Derived formula | Proved from its stated assumptions |
 
+### [Earth and environmental physics](../physics/earth_and_environmental_physics/earth_and_environmental_physics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Simple planet temperature](../physics/earth_and_environmental_physics/climate_and_energy_balance/planet_temperature/planet_temperature.md) | `T_e = (S_0 * (1 - a) / (4 * sigma))**(1/4)` | Derived formula | Proved from its stated assumptions |
+
 ## Objects
 
 - [Cup of tea](../objects/cup_of_tea/cup_of_tea.md)

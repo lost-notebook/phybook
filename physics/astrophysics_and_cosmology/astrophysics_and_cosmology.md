@@ -16,4 +16,8 @@ tags: [sector]
 - Galaxies: no rules yet
 - Expansion of the universe: no rules yet
 - Early universe: no rules yet
+
+## Related rules stored elsewhere
+
+- [Simple planet temperature](../earth_and_environmental_physics/climate_and_energy_balance/planet_temperature/planet_temperature.md)
 <!-- END GENERATED: links -->

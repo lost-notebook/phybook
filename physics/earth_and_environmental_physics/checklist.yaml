@@ -8,7 +8,7 @@ rules:
   - {id: potential_temperature, kind: definition, topic: atmosphere, status: done}
   - {id: coriolis_parameter, kind: law, topic: weather, status: done}
   - {id: geostrophic_wind, kind: derived, topic: weather, status: done}
-  - {id: planet_temperature, kind: derived, topic: climate_and_energy_balance, status: planned}
+  - {id: planet_temperature, kind: derived, topic: climate_and_energy_balance, status: done}
   - {id: simple_greenhouse, kind: derived, topic: climate_and_energy_balance, status: planned}
   - {id: gaussian_plume, kind: experimental, topic: pollution, status: planned}
   - {id: darcy_groundwater, kind: experimental, topic: groundwater, status: planned}

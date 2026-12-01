@@ -1,0 +1,29 @@
+id: planet_temperature
+title: Simple planet temperature
+kind: derived
+sector: earth_and_environmental_physics
+topic: climate_and_energy_balance
+also_in: [astrophysics_and_cosmology]
+fields: [environmental_physics, heat_transfer]
+
+formula: "T_e = (S_0 * (1 - a) / (4 * sigma))**(1/4)"
+unit_check: automatic
+symbols:
+  T_e: {meaning: effective radiating temperature, unit: K}
+  S_0: {meaning: sunlight intensity at the planet's distance, unit: W/m^2}
+  a: {meaning: fraction of sunlight reflected (albedo), unit: '1'}
+  sigma: {meaning: Stefan–Boltzmann constant, unit: W/(m^2*K^4)}
+constraints: [S_0 > 0, a >= 0, a < 1, sigma > 0]
+assumes: [average over the whole planet, incoming and outgoing energy balance, radiates like an ideal surface at one temperature, other heat sources can be ignored]
+does_not_apply_to: [ground temperature, detailed climate predictions]
+
+derived_from: [stefan_boltzmann_law]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: 'Earth''s energy balance, sunlight and outgoing heat', url: 'https://earthobservatory.nasa.gov/features/EnergyBalance'}
+review:
+  physics: pending
+  lean_meaning: pending
