@@ -36,11 +36,12 @@ situations:
     calculate_with: slope_normal_force
   - name: static friction
     direction: up the ramp
-    calculate_with: static_friction_limit
+    calculate_with: force_equilibrium
   other_rules:
   - weight_on_slope
   - newton_second_law
   - sliding_angle
+  - static_friction_limit
   results: []
   missing_rules: []
 - id: box_on_ramp_sliding_down
