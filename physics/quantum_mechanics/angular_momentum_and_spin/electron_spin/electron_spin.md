@@ -46,6 +46,7 @@ This gives the part along the measured direction, not the size of the total spin
 
 - **Topic:** [Angular momentum and spin](../angular_momentum_and_spin.md)
 - **Fields:** [Quantum Mechanics](../../../../fields/field_quantum_mechanics.md), [Atomic and Molecular Physics](../../../../fields/field_atomic_and_molecular_physics.md)
+- **Related:** [Electrons in a subshell](../../../atomic_and_molecular_physics/many_electron_atoms/subshell_capacity/subshell_capacity.md)
 
 ## Sources
 

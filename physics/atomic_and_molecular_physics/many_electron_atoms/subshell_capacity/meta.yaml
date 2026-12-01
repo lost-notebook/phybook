@@ -1,0 +1,27 @@
+id: subshell_capacity
+title: Electrons in a subshell
+kind: derived
+sector: atomic_and_molecular_physics
+topic: many_electron_atoms
+also_in: [quantum_mechanics]
+fields: [atomic_and_molecular_physics]
+
+formula: "N_s = 2 * (2 * l + 1)"
+unit_check: automatic
+symbols:
+  N_s: {meaning: most electrons allowed, unit: '1'}
+  l: {meaning: 'orbital number: 0, 1, 2, ...', unit: '1'}
+constraints: [l is a whole number from 0]
+assumes: [each electron has its own set of quantum numbers, independent-electron model of an atom]
+does_not_apply_to: [the order in which subshells fill]
+
+derived_from: []
+same_effect_as: []
+related: [electron_spin]
+
+lean_status: proved
+sources:
+  - {supports: The exclusion principle and subshells, url: 'https://openstax.org/books/university-physics-volume-3/pages/8-4-the-exclusion-principle-and-the-periodic-table'}
+review:
+  physics: pending
+  lean_meaning: pending

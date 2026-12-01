@@ -21,6 +21,7 @@ tags: [sector]
 
 - [Bose–Einstein distribution](../statistical_mechanics/quantum_statistics/bose_einstein_distribution/bose_einstein_distribution.md)
 - [Compton scattering](../nuclear_physics/radiation_and_matter/compton_shift/compton_shift.md)
+- [Electrons in a subshell](../atomic_and_molecular_physics/many_electron_atoms/subshell_capacity/subshell_capacity.md)
 - [Fermi energy of free electrons](../condensed_matter/electron_bands/fermi_energy/fermi_energy.md)
 - [Fermi–Dirac distribution](../statistical_mechanics/quantum_statistics/fermi_dirac_distribution/fermi_dirac_distribution.md)
 - [Hydrogen energy levels (Bohr model)](../atomic_and_molecular_physics/hydrogen_atom/bohr_hydrogen_energy/bohr_hydrogen_energy.md)

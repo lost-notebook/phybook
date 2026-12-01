@@ -5,12 +5,12 @@ tags: [sector]
 # Atomic and molecular physics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 3 of 6 rules done. **Reviewed by a person:** 0 of 3.
+**Core checklist:** 4 of 6 rules done. **Reviewed by a person:** 0 of 4.
 
 ## Topics
 
 - [Hydrogen atom](hydrogen_atom/hydrogen_atom.md): 1 rule
-- Many-electron atoms: no rules yet
+- [Many-electron atoms](many_electron_atoms/many_electron_atoms.md): 1 rule
 - [Spectra](spectra/spectra.md): 1 rule
 - Transitions: no rules yet
 - Molecular bonds: no rules yet
@@ -18,7 +18,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `subshell_capacity` (planned)
 - `transition_photon` (planned)
 - `ionic_attraction` (planned)
 <!-- END GENERATED: links -->
