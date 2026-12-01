@@ -1,0 +1,28 @@
+id: plasma_parameter
+title: Electrons in a Debye sphere
+kind: definition
+sector: plasma_physics
+topic: plasma_properties
+also_in: []
+fields: [plasma_physics]
+
+formula: "N_D = 4 * pi * n_e * lam_D**3 / 3"
+unit_check: automatic
+symbols:
+  N_D: {meaning: electrons inside one Debye sphere, unit: '1'}
+  n_e: {meaning: electrons in each cubic metre, unit: 1/m^3}
+  lam_D: {meaning: Debye length, unit: m}
+constraints: [n_e > 0, lam_D > 0]
+assumes: [both values are for the same plasma]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [debye_length]
+
+lean_status: stated
+sources:
+  - {supports: The plasma parameter, url: 'https://ocw.mit.edu/courses/22-611j-introduction-to-plasma-physics-i-fall-2003/0d55dc0f7c1c80046ebc862df0e8b314_chap1.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
