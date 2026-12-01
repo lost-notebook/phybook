@@ -27,3 +27,35 @@ rules:
   - {id: sliding_angle, kind: derived, topic: friction, status: done}
   - {id: spring_force, kind: experimental, topic: forces, status: done}
   - {id: centripetal_force, kind: derived, topic: dynamics, status: done}
+  - {id: universal_gravitation, kind: law, topic: gravity, status: planned}
+  - {id: surface_gravity, kind: derived, topic: gravity, status: planned}
+  - {id: work, kind: definition, topic: energy, status: planned}
+  - {id: kinetic_energy, kind: definition, topic: energy, status: planned}
+  - {id: work_energy_theorem, kind: derived, topic: energy, status: planned}
+  - {id: gravitational_potential_energy, kind: definition, topic: energy, status: planned}
+  - {id: spring_potential_energy, kind: definition, topic: energy, status: planned}
+  - {id: conservative_work, kind: definition, topic: energy, status: planned}
+  - {id: mechanical_energy_conservation, kind: derived, topic: energy, status: planned}
+  - {id: mechanical_power, kind: definition, topic: energy, status: planned}
+  - {id: linear_momentum, kind: definition, topic: momentum, status: planned}
+  - {id: impulse, kind: definition, topic: momentum, status: planned}
+  - {id: impulse_momentum_theorem, kind: derived, topic: momentum, status: planned}
+  - {id: momentum_conservation, kind: derived, topic: momentum, status: planned}
+  - {id: inelastic_collision, kind: derived, topic: momentum, status: planned}
+  - {id: elastic_collision, kind: derived, topic: momentum, status: planned}
+  - {id: coefficient_of_restitution, kind: experimental, topic: momentum, status: planned}
+  - {id: center_of_mass, kind: definition, topic: momentum, status: planned}
+  - {id: angular_velocity, kind: definition, topic: rotational_motion, status: planned}
+  - {id: angular_acceleration, kind: definition, topic: rotational_motion, status: planned}
+  - {id: spin_rate, kind: definition, topic: rotational_motion, status: planned}
+  - {id: constant_angular_acceleration, kind: derived, topic: rotational_motion, status: planned}
+  - {id: tangential_speed, kind: derived, topic: rotational_motion, status: planned}
+  - {id: torque, kind: definition, topic: rotational_motion, status: planned}
+  - {id: moment_of_inertia, kind: definition, topic: rotational_motion, status: planned}
+  - {id: disk_moment_of_inertia, kind: derived, topic: rotational_motion, status: planned}
+  - {id: parallel_axis_theorem, kind: derived, topic: rotational_motion, status: planned}
+  - {id: rotational_kinetic_energy, kind: derived, topic: rotational_motion, status: planned}
+  - {id: rotational_power, kind: definition, topic: rotational_motion, status: planned}
+  - {id: angular_momentum, kind: definition, topic: rotational_motion, status: planned}
+  - {id: angular_momentum_conservation, kind: law, topic: rotational_motion, status: planned}
+  - {id: rolling_without_slipping, kind: definition, topic: rotational_motion, status: planned}

@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add Classical Mechanics and Rotational Dynamics rules to the checklists
+
+- **Changed:** `physics/*/checklist.yaml`
+- **What:** Listed the core rules for Classical Mechanics and Rotational Dynamics as planned, under their main sectors.
+- **Why:** So the list is clear before the rules are added.
+
 ## 2026-12-01: Add box on a ramp: acceleration while sliding down result
 
 - **Changed:** `box_on_ramp_sliding_acceleration`
