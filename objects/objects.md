@@ -17,6 +17,7 @@ This book shows what acts on an object in each situation, and links to the rules
 - [Drone with four propellers](drone/drone.md)
 - [Gas stove](gas_stove/gas_stove.md)
 - [Guitar string](guitar_string/guitar_string.md)
+- [Human arm holding a weight](human_arm/human_arm.md)
 - [Ladder against a wall](ladder/ladder.md)
 - [Battery-powered LED light](led_light/led_light.md)
 - [Loaded shelf](loaded_shelf/loaded_shelf.md)

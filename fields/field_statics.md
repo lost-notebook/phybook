@@ -38,6 +38,7 @@ tags: [field]
 ## Objects
 
 - [Box on a ramp](../objects/box_on_ramp/box_on_ramp.md)
+- [Human arm holding a weight](../objects/human_arm/human_arm.md)
 - [Ladder against a wall](../objects/ladder/ladder.md)
 - [Loaded shelf](../objects/loaded_shelf/loaded_shelf.md)
 <!-- END GENERATED: links -->

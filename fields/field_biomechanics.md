@@ -35,5 +35,5 @@ tags: [field]
 
 ## Objects
 
-No objects yet.
+- [Human arm holding a weight](../objects/human_arm/human_arm.md)
 <!-- END GENERATED: links -->

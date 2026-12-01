@@ -1,0 +1,27 @@
+id: human_arm
+title: Human arm holding a weight
+fields:
+- biomechanics
+- statics
+directions: Up is positive. Torques that bend the elbow upward are positive.
+parts: []
+properties:
+  W_l:
+    meaning: load in the hand
+    unit: N
+  d_l:
+    meaning: distance from the elbow to the load's line of force
+    unit: m
+  W_b:
+    meaning: weight of the forearm and hand
+    unit: N
+  d_b:
+    meaning: distance from the elbow to that weight's line of force
+    unit: m
+  d_m:
+    meaning: distance from the elbow to the muscle's line of force
+    unit: m
+rules: []
+situations: []
+results: []
+missing_rules: []

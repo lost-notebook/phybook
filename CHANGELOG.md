@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add human arm holding a weight object
+
+- **Changed:** `human_arm`
+- **What:** Added its parts, properties, directions and signs, and links to rules.
+- **Why:** Needed for Combustion, Propulsion and Biomechanics.
+
 ## 2026-12-01: Add Body's mechanical efficiency rule
 
 - **Changed:** `body_efficiency`
