@@ -16,6 +16,7 @@ tags: [field]
 | [Angle where an object tips](../physics/classical_mechanics/statics/tipping_angle/tipping_angle.md) | `tan(theta) = b / h` | Derived formula | Proved from its stated assumptions |
 | [Centripetal force](../physics/classical_mechanics/dynamics/centripetal_force/centripetal_force.md) | `F_c = m * v**2 / r` | Derived formula | Proved from its stated assumptions |
 | [Power from a moving force](../physics/classical_mechanics/energy/mechanical_power/mechanical_power.md) | `P = F * v` | Definition | Stated, not proved |
+| [Rolling resistance](../physics/classical_mechanics/friction/rolling_resistance/rolling_resistance.md) | `F_rr = C_rr * N` | Experimental formula | Stated, not proved |
 | [Rolling without slipping](../physics/classical_mechanics/rotational_motion/rolling_without_slipping/rolling_without_slipping.md) | `v = R * omega` | Definition | Stated, not proved |
 | [Rotational power](../physics/classical_mechanics/rotational_motion/rotational_power/rotational_power.md) | `P = tau * omega` | Definition | Stated, not proved |
 

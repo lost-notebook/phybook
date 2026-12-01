@@ -49,7 +49,7 @@ Use it for dry surfaces that are sliding. It's an approximation, because `μ_k` 
 - **Also in:** [Materials and solid mechanics](../../../materials_and_solid_mechanics/materials_and_solid_mechanics.md)
 - **Fields:** [Dynamics](../../../../fields/field_dynamics.md), [Tribology](../../../../fields/field_tribology.md)
 - **Used in results:** [Box on a ramp: acceleration while sliding down](../../../../objects/box_on_ramp/results/box_on_ramp_sliding_acceleration/box_on_ramp_sliding_acceleration.md)
-- **Related:** [Maximum static friction](../static_friction_limit/static_friction_limit.md)
+- **Related:** [Maximum static friction](../static_friction_limit/static_friction_limit.md), [Rolling resistance](../rolling_resistance/rolling_resistance.md)
 - **Situations:** [Box on a ramp: Sliding down](../../../../objects/box_on_ramp/situations/box_on_ramp_sliding_down.md)
 - **Objects:** [Box on a ramp](../../../../objects/box_on_ramp/box_on_ramp.md)
 

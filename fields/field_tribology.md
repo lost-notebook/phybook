@@ -16,6 +16,7 @@ tags: [field]
 | [Angle where sliding starts](../physics/classical_mechanics/friction/sliding_angle/sliding_angle.md) | `tan(theta) = mu_s` | Derived formula | Proved from its stated assumptions |
 | [Kinetic friction](../physics/classical_mechanics/friction/kinetic_friction/kinetic_friction.md) | `f_k = mu_k * N` | Experimental formula | Stated, not proved |
 | [Maximum static friction](../physics/classical_mechanics/friction/static_friction_limit/static_friction_limit.md) | `f_max = mu_s * N` | Experimental formula | Stated, not proved |
+| [Rolling resistance](../physics/classical_mechanics/friction/rolling_resistance/rolling_resistance.md) | `F_rr = C_rr * N` | Experimental formula | Stated, not proved |
 | [Rolling without slipping](../physics/classical_mechanics/rotational_motion/rolling_without_slipping/rolling_without_slipping.md) | `v = R * omega` | Definition | Stated, not proved |
 
 ### [Fluid dynamics](../physics/fluid_dynamics/fluid_dynamics.md)

@@ -67,7 +67,7 @@ rules:
   - {id: uniform_load, kind: derived, topic: statics, status: done}
   - {id: truss_joint, kind: derived, topic: statics, status: done}
   - {id: tipping_angle, kind: derived, topic: statics, status: done}
-  - {id: rolling_resistance, kind: experimental, topic: friction, status: planned}
+  - {id: rolling_resistance, kind: experimental, topic: friction, status: done}
   - {id: belt_friction, kind: derived, topic: friction, status: planned}
   - {id: road_load, kind: derived, topic: vehicle_dynamics, status: planned}
   - {id: wheel_drive_force, kind: derived, topic: vehicle_dynamics, status: planned}

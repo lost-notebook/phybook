@@ -1,0 +1,28 @@
+id: rolling_resistance
+title: Rolling resistance
+kind: experimental
+sector: classical_mechanics
+topic: friction
+also_in: []
+fields: [tribology, vehicle_dynamics]
+
+formula: "F_rr = C_rr * N"
+unit_check: automatic
+symbols:
+  F_rr: {meaning: size of the rolling resistance, unit: N}
+  C_rr: {meaning: measured rolling resistance coefficient, unit: '1'}
+  N: {meaning: normal force on the wheel, unit: N}
+constraints: [C_rr >= 0, N >= 0]
+assumes: [steady rolling, 'C_rr matches the tyre, surface, pressure and speed']
+does_not_apply_to: [sliding wheels]
+
+derived_from: []
+same_effect_as: []
+related: [rolling_without_slipping, kinetic_friction]
+
+lean_status: stated
+sources:
+  - {supports: 'What affects rolling resistance, and its typical size compared with tyre load', url: 'https://ntrs.nasa.gov/api/citations/20250003470/downloads/Mobility%20Test%20Best%20Practices%20-%20STRIVES%20July2025.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
