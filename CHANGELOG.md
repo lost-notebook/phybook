@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add normal stress rule
+
+- **Changed:** `normal_stress`
+- **What:** Added this definition, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for Mechanics of Materials, Materials Physics and Solid-State Physics.
+
 ## 2026-12-01: Add Mechanics of Materials, Materials Physics and Solid-State Physics rules to the checklists
 
 - **Changed:** `physics/*/checklist.yaml`

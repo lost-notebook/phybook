@@ -15,6 +15,12 @@ tags: [field]
 |---|---|---|---|
 | [Evenly spread load](../physics/classical_mechanics/statics/uniform_load/uniform_load.md) | `F = w * L; x_F = L / 2` | Derived formula | Proved from its stated assumptions |
 
+### [Materials and solid mechanics](../physics/materials_and_solid_mechanics/materials_and_solid_mechanics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Normal stress](../physics/materials_and_solid_mechanics/stress/normal_stress/normal_stress.md) | `sigma = F / A` | Definition | Stated, not proved |
+
 ## Objects
 
 No objects yet.

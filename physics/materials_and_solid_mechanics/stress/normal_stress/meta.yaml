@@ -1,0 +1,28 @@
+id: normal_stress
+title: Normal stress
+kind: definition
+sector: materials_and_solid_mechanics
+topic: stress
+also_in: []
+fields: [mechanics_of_materials]
+
+formula: "sigma = F / A"
+unit_check: automatic
+symbols:
+  sigma: {meaning: 'normal stress, positive when pulled', unit: Pa}
+  F: {meaning: force at right angles to the area, unit: N}
+  A: {meaning: cross-sectional area, unit: m^2}
+constraints: [A > 0]
+assumes: [force is spread evenly over the area]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [fluid_pressure]
+
+lean_status: stated
+sources:
+  - {supports: 'Stress, strain and elastic moduli', url: 'https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus'}
+review:
+  physics: pending
+  lean_meaning: pending
