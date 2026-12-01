@@ -47,6 +47,8 @@ Use the same sign rules as the lens or mirror equation. This isn't how much a mi
 - **Topic:** [Lenses and mirrors](../lenses_and_mirrors.md)
 - **Fields:** [Optics](../../../../fields/field_optics.md)
 - **Related:** [Thin lens equation](../thin_lens_equation/thin_lens_equation.md), [Curved mirror equation](../mirror_equation/mirror_equation.md)
+- **Situations:** [Camera: Focused on an object](../../../../objects/camera/situations/camera_focused.md)
+- **Objects:** [Camera](../../../../objects/camera/camera.md)
 
 ## Sources
 

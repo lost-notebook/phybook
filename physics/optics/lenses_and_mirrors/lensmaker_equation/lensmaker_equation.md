@@ -49,6 +49,8 @@ Use it for thin lenses. For a lens in water, divide its index by water's index. 
 - **Topic:** [Lenses and mirrors](../lenses_and_mirrors.md)
 - **Fields:** [Optics](../../../../fields/field_optics.md)
 - **Related:** [Snell's law](../../refraction/snells_law/snells_law.md), [Thin lens equation](../thin_lens_equation/thin_lens_equation.md)
+- **Situations:** [Camera: Focused on an object](../../../../objects/camera/situations/camera_focused.md)
+- **Objects:** [Camera](../../../../objects/camera/camera.md)
 
 ## Sources
 

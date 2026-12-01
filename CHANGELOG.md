@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add situation: Camera, focused on an object
+
+- **Changed:** `camera_focused`
+- **What:** Added what acts on the object in this situation, and the rules that apply.
+- **Why:** Needed for Wave Physics, Acoustics and Optics.
+
 ## 2026-12-01: Add camera object
 
 - **Changed:** `camera`

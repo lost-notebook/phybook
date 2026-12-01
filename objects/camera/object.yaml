@@ -12,6 +12,25 @@ properties:
     meaning: diameter of the lens opening
     unit: m
 rules: []
-situations: []
+situations:
+- id: camera_focused
+  title: Focused on an object
+  conditions:
+  - thin converging lens
+  - object is farther away than the focal length
+  - rays stay close to the lens axis
+  effects:
+  - name: light bending at the lens
+    direction: toward the focused image
+    calculate_with: thin_lens_equation
+  other_rules:
+  - snells_law
+  - lensmaker_equation
+  - image_magnification
+  - rayleigh_criterion
+  results: []
+  missing_rules:
+  - depth of field
+  - brightness at the sensor
 results: []
 missing_rules: []

@@ -48,6 +48,8 @@ Use it when diffraction is the main limit. Poor focus, lens faults, moving air a
 - **Topic:** [Diffraction](../diffraction.md)
 - **Fields:** [Optics](../../../../fields/field_optics.md)
 - **Related:** [Dark lines from a single slit](../single_slit_minima/single_slit_minima.md)
+- **Situations:** [Camera: Focused on an object](../../../../objects/camera/situations/camera_focused.md)
+- **Objects:** [Camera](../../../../objects/camera/camera.md)
 
 ## Sources
 
