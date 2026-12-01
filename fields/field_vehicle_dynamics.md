@@ -23,6 +23,7 @@ tags: [field]
 | [Power from a moving force](../physics/classical_mechanics/energy/mechanical_power/mechanical_power.md) | `P = F * v` | Definition | Stated, not proved |
 | [Rolling resistance](../physics/classical_mechanics/friction/rolling_resistance/rolling_resistance.md) | `F_rr = C_rr * N` | Experimental formula | Stated, not proved |
 | [Rolling without slipping](../physics/classical_mechanics/rotational_motion/rolling_without_slipping/rolling_without_slipping.md) | `v = R * omega` | Definition | Stated, not proved |
+| [Rollover limit on a flat turn](../physics/classical_mechanics/vehicle_dynamics/rollover_limit/rollover_limit.md) | `a_y = g * t / (2 * h)` | Derived formula | Proved from its stated assumptions |
 | [Rotational power](../physics/classical_mechanics/rotational_motion/rotational_power/rotational_power.md) | `P = tau * omega` | Definition | Stated, not proved |
 | [Weight transfer while braking](../physics/classical_mechanics/vehicle_dynamics/weight_transfer/weight_transfer.md) | `dN = m * a_b * h / L` | Derived formula | Proved from its stated assumptions |
 

@@ -1,0 +1,29 @@
+id: rollover_limit
+title: Rollover limit on a flat turn
+kind: derived
+sector: classical_mechanics
+topic: vehicle_dynamics
+also_in: []
+fields: [vehicle_dynamics]
+
+formula: "a_y = g * t / (2 * h)"
+unit_check: automatic
+symbols:
+  a_y: {meaning: sideways acceleration when the inside wheels are about to lift, unit: m/s^2}
+  g: {meaning: strength of gravity, unit: m/s^2}
+  t: {meaning: distance between the left and right wheels, unit: m}
+  h: {meaning: height of the centre of mass above the road, unit: m}
+constraints: [g > 0, t > 0, h > 0]
+assumes: ['flat, level road', rigid vehicle in a steady turn, centre of mass midway between the left and right wheels, tyres don't slide first]
+does_not_apply_to: [safety checks, 'sudden steering, bumps or kerbs']
+
+derived_from: [weight, force_equilibrium, newton_second_law, torque_equilibrium]
+same_effect_as: []
+related: [tipping_angle, cornering_limit]
+
+lean_status: proved
+sources:
+  - {supports: Balancing forces and torques, url: 'https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium'}
+review:
+  physics: pending
+  lean_meaning: pending

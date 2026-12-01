@@ -47,7 +47,7 @@ Compare this with the angle where sliding starts. Whichever is smaller happens f
 - **Topic:** [Statics](../statics.md)
 - **Fields:** [Statics](../../../../fields/field_statics.md), [Vehicle Dynamics](../../../../fields/field_vehicle_dynamics.md)
 - **Builds on:** [Weight on a slope](../../forces/weight_on_slope/weight_on_slope.md), [Balanced torques](../torque_equilibrium/torque_equilibrium.md)
-- **Related:** [Angle where sliding starts](../../friction/sliding_angle/sliding_angle.md)
+- **Related:** [Angle where sliding starts](../../friction/sliding_angle/sliding_angle.md), [Rollover limit on a flat turn](../../vehicle_dynamics/rollover_limit/rollover_limit.md)
 
 ## Sources
 
