@@ -1,0 +1,32 @@
+id: cyclotron_motion
+title: Circular motion in a magnetic field
+kind: derived
+sector: plasma_physics
+topic: charged_particle_motion
+also_in: []
+fields: [plasma_physics, electromagnetism]
+
+formula: "omega_c = q * B / m; r_c = m * v / (q * B)"
+unit_check: automatic
+symbols:
+  omega_c: {meaning: size of the angular frequency, unit: rad/s}
+  q: {meaning: size of the charge, unit: C}
+  B: {meaning: size of the magnetic field, unit: T}
+  m: {meaning: particle mass, unit: kg}
+  r_c: {meaning: radius of the circle (gyroradius), unit: m}
+  v: {meaning: speed at right angles to the field, unit: m/s}
+constraints: [q > 0, B > 0, m > 0, v > 0]
+assumes: ['uniform, steady magnetic field', no electric field or collisions, speed much lower than the speed of light]
+does_not_apply_to: [speeds close to the speed of light, strong electric fields or collisions]
+
+derived_from: [magnetic_force_on_charge, centripetal_force, tangential_speed]
+same_effect_as: []
+related: [lorentz_force]
+
+lean_status: proved
+sources:
+  - {supports: Cyclotron frequency and Larmor radius, url: 'https://descanso.jpl.nasa.gov/SciTechBook/series1/Goebel_03_Chap3_plasphys.pdf'}
+  - {supports: Magnetic force on moving charges, url: 'https://openstax.org/books/university-physics-volume-2/pages/11-2-magnetic-fields-and-lines'}
+review:
+  physics: pending
+  lean_meaning: pending

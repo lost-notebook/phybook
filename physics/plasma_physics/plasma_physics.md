@@ -5,19 +5,18 @@ tags: [sector]
 # Plasma physics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 3 of 7 rules done. **Reviewed by a person:** 0 of 3.
+**Core checklist:** 4 of 7 rules done. **Reviewed by a person:** 0 of 4.
 
 ## Topics
 
 - [Plasma properties](plasma_properties/plasma_properties.md): 2 rules
-- Charged-particle motion: no rules yet
+- [Charged-particle motion](charged_particle_motion/charged_particle_motion.md): 1 rule
 - [Plasma waves](plasma_waves/plasma_waves.md): 1 rule
 - Magnetohydrodynamics: no rules yet
 - Confinement: no rules yet
 
 ## Not done yet
 
-- `cyclotron_motion` (planned)
 - `exb_drift_speed` (planned)
 - `saha_equation` (planned)
 - `paschen_law` (planned)

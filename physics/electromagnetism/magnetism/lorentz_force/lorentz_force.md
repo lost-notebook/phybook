@@ -49,7 +49,7 @@ Use vectors and the right-hand rule. A negative charge feels the opposite force.
 - **Topic:** [Magnetism](../magnetism.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md)
 - **Describes the same effect as:** [Size of the magnetic force on a charge](../magnetic_force_on_charge/magnetic_force_on_charge.md)
-- **Related:** [Electric field](../../electrostatics/electric_field/electric_field.md), [Maxwell's equations (integral form)](../../maxwells_equations/maxwell_equations/maxwell_equations.md)
+- **Related:** [Electric field](../../electrostatics/electric_field/electric_field.md), [Maxwell's equations (integral form)](../../maxwells_equations/maxwell_equations/maxwell_equations.md), [Circular motion in a magnetic field](../../../plasma_physics/charged_particle_motion/cyclotron_motion/cyclotron_motion.md)
 
 ## Sources
 

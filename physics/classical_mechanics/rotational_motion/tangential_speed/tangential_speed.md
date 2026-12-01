@@ -47,7 +47,7 @@ Use it for a point at a fixed distance from a fixed axis. If the axis is also mo
 - **Topic:** [Rotational motion](../rotational_motion.md)
 - **Fields:** [Rotational Dynamics](../../../../fields/field_rotational_dynamics.md), [Kinematics](../../../../fields/field_kinematics.md)
 - **Builds on:** [Angular velocity](../angular_velocity/angular_velocity.md), [Instantaneous velocity](../../motion/instantaneous_velocity/instantaneous_velocity.md)
-- **Used to derive:** [Rotational kinetic energy](../rotational_kinetic_energy/rotational_kinetic_energy.md), [Bearing friction (Petrov)](../../../materials_and_solid_mechanics/wear_and_lubrication/petrov_bearing_torque/petrov_bearing_torque.md)
+- **Used to derive:** [Rotational kinetic energy](../rotational_kinetic_energy/rotational_kinetic_energy.md), [Bearing friction (Petrov)](../../../materials_and_solid_mechanics/wear_and_lubrication/petrov_bearing_torque/petrov_bearing_torque.md), [Circular motion in a magnetic field](../../../plasma_physics/charged_particle_motion/cyclotron_motion/cyclotron_motion.md)
 - **Related:** [Angular speed from turns per second](../spin_rate/spin_rate.md), [Centripetal acceleration](../../motion/centripetal_acceleration/centripetal_acceleration.md), [Rolling without slipping](../rolling_without_slipping/rolling_without_slipping.md)
 - **Situations:** [Bicycle wheel: Rolling at a steady speed](../../../../objects/bicycle_wheel/situations/bicycle_wheel_rolling.md)
 - **Objects:** [Bicycle wheel](../../../../objects/bicycle_wheel/bicycle_wheel.md)

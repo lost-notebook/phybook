@@ -63,6 +63,12 @@ tags: [field]
 | [Drude conductivity](../physics/condensed_matter/electron_bands/drude_conductivity/drude_conductivity.md) | `sigma = n * e**2 * tau / m_e` | Derived formula | Proved from its stated assumptions |
 | [Hall voltage](../physics/condensed_matter/semiconductors/hall_voltage/hall_voltage.md) | `V_H = i * B / (n * q * t)` | Derived formula | Proved from its stated assumptions |
 
+### [Plasma physics](../physics/plasma_physics/plasma_physics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Circular motion in a magnetic field](../physics/plasma_physics/charged_particle_motion/cyclotron_motion/cyclotron_motion.md) | `omega_c = q * B / m; r_c = m * v / (q * B)` | Derived formula | Proved from its stated assumptions |
+
 ## Objects
 
 - [Battery-powered LED light](../objects/led_light/led_light.md)
