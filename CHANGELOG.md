@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add guitar string: lowest frequency result
+
+- **Changed:** `guitar_string_frequency`
+- **What:** Added this object result, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Wave Physics, Acoustics and Optics.
+
 ## 2026-12-01: Add situation: Guitar string, after being plucked
 
 - **Changed:** `guitar_string_plucked`

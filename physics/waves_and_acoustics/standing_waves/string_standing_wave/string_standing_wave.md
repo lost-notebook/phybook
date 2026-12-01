@@ -49,6 +49,7 @@ Use a whole number for `n`. On a real string, stiffness makes the higher frequen
 - **Topic:** [Standing waves](../standing_waves.md)
 - **Fields:** [Wave Physics](../../../../fields/field_wave_physics.md), [Acoustics](../../../../fields/field_acoustics.md)
 - **Builds on:** [Wave speed, frequency and wavelength](../../wave_motion/wave_speed/wave_speed.md)
+- **Used in results:** [Guitar string: lowest frequency](../../../../objects/guitar_string/results/guitar_string_frequency/guitar_string_frequency.md)
 - **Related:** [Air column closed at one end](../closed_pipe_frequency/closed_pipe_frequency.md), [Air column open at both ends](../open_pipe_frequency/open_pipe_frequency.md)
 - **Situations:** [Guitar string: After being plucked](../../../../objects/guitar_string/situations/guitar_string_plucked.md)
 - **Objects:** [Guitar string](../../../../objects/guitar_string/guitar_string.md)

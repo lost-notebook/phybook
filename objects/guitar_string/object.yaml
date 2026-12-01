@@ -33,8 +33,10 @@ situations:
   - string_standing_wave
   - wave_superposition
   - beat_frequency
-  results: []
+  results:
+  - guitar_string_frequency
   missing_rules:
   - how the guitar body turns vibrations into sound
-results: []
+results:
+- guitar_string_frequency
 missing_rules: []

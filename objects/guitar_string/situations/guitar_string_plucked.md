@@ -15,6 +15,8 @@ tags: [situation]
 
 **Other rules:** [Wave equation](../../../physics/waves_and_acoustics/wave_motion/wave_equation/wave_equation.md), [Wave speed, frequency and wavelength](../../../physics/waves_and_acoustics/wave_motion/wave_speed/wave_speed.md), [Standing waves on a string](../../../physics/waves_and_acoustics/standing_waves/string_standing_wave/string_standing_wave.md), [Adding waves](../../../physics/waves_and_acoustics/wave_interference/wave_superposition/wave_superposition.md), [Beats](../../../physics/waves_and_acoustics/wave_interference/beat_frequency/beat_frequency.md)
 
+**Results:** [Guitar string: lowest frequency](../results/guitar_string_frequency/guitar_string_frequency.md)
+
 **Missing rules:** how the guitar body turns vibrations into sound
 <!-- END GENERATED: links -->
 

@@ -1,0 +1,28 @@
+id: guitar_string_frequency
+title: 'Guitar string: lowest frequency'
+kind: derived
+object: guitar_string
+fields: [wave_physics, acoustics]
+
+formula: "f_1 = sqrt(F_T / mu) / (2 * L)"
+unit_check: automatic
+symbols:
+  f_1: {meaning: lowest frequency, unit: Hz}
+  F_T: {meaning: tension, unit: N}
+  mu: {meaning: mass of each metre of string, unit: kg/m}
+  L: {meaning: vibrating length, unit: m}
+constraints: [F_T > 0, mu > 0, L > 0]
+assumes: [ideal string fixed at both ends, small vibrations]
+does_not_apply_to: [very stiff or thick strings]
+
+derived_from: [string_wave_speed, string_standing_wave]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Standing waves on a string fixed at both ends, url: 'https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance'}
+  - {supports: Wave speed on a string, url: 'https://openstax.org/books/university-physics-volume-1/pages/16-3-wave-speed-on-a-stretched-string'}
+review:
+  physics: pending
+  lean_meaning: pending
