@@ -49,7 +49,7 @@ Use it for circular motion at constant speed. If the speed changes, there's also
 - **Topic:** [Dynamics](../dynamics.md)
 - **Fields:** [Dynamics](../../../../fields/field_dynamics.md), [Rotational Dynamics](../../../../fields/field_rotational_dynamics.md), [Vehicle Dynamics](../../../../fields/field_vehicle_dynamics.md)
 - **Builds on:** [Centripetal acceleration](../../motion/centripetal_acceleration/centripetal_acceleration.md), [Newton's second law](../newton_second_law/newton_second_law.md)
-- **Used to derive:** [Flat-road cornering limit](../../vehicle_dynamics/cornering_limit/cornering_limit.md)
+- **Used to derive:** [Banked turn without friction](../../vehicle_dynamics/banked_turn/banked_turn.md), [Flat-road cornering limit](../../vehicle_dynamics/cornering_limit/cornering_limit.md)
 
 ## Sources
 

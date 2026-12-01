@@ -14,6 +14,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Angle where an object tips](../physics/classical_mechanics/statics/tipping_angle/tipping_angle.md) | `tan(theta) = b / h` | Derived formula | Proved from its stated assumptions |
+| [Banked turn without friction](../physics/classical_mechanics/vehicle_dynamics/banked_turn/banked_turn.md) | `tan(theta) = v**2 / (g * r)` | Derived formula | Proved from its stated assumptions |
 | [Braking distance](../physics/classical_mechanics/vehicle_dynamics/braking_distance/braking_distance.md) | `d = v**2 / (2 * mu * g)` | Derived formula | Proved from its stated assumptions |
 | [Centripetal force](../physics/classical_mechanics/dynamics/centripetal_force/centripetal_force.md) | `F_c = m * v**2 / r` | Derived formula | Proved from its stated assumptions |
 | [Driving force from engine torque](../physics/classical_mechanics/vehicle_dynamics/wheel_drive_force/wheel_drive_force.md) | `F = eta * G * tau_e / R` | Derived formula | Proved from its stated assumptions |

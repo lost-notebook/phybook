@@ -9,6 +9,7 @@ tags: [topic]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Banked turn without friction](banked_turn/banked_turn.md) | `tan(theta) = v**2 / (g * r)` | Derived formula | Proved from its stated assumptions |
 | [Braking distance](braking_distance/braking_distance.md) | `d = v**2 / (2 * mu * g)` | Derived formula | Proved from its stated assumptions |
 | [Driving force from engine torque](wheel_drive_force/wheel_drive_force.md) | `F = eta * G * tau_e / R` | Derived formula | Proved from its stated assumptions |
 | [Flat-road cornering limit](cornering_limit/cornering_limit.md) | `v_max = sqrt(mu_s * g * r)` | Derived formula | Proved from its stated assumptions |

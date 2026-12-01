@@ -74,7 +74,7 @@ rules:
   - {id: braking_distance, kind: derived, topic: vehicle_dynamics, status: done}
   - {id: weight_transfer, kind: derived, topic: vehicle_dynamics, status: done}
   - {id: cornering_limit, kind: derived, topic: vehicle_dynamics, status: done}
-  - {id: banked_turn, kind: derived, topic: vehicle_dynamics, status: planned}
+  - {id: banked_turn, kind: derived, topic: vehicle_dynamics, status: done}
   - {id: rollover_limit, kind: derived, topic: vehicle_dynamics, status: planned}
   - {id: tyre_slip, kind: definition, topic: vehicle_dynamics, status: planned}
   - {id: oscillation_period, kind: definition, topic: oscillations, status: planned}
