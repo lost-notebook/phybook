@@ -1,3 +1,23 @@
 # Core rules for this sector. Status: planned, in_progress or done.
-status: not_agreed_yet
-rules: []
+status: agreed
+rules:
+  - {id: wave_speed, kind: derived, topic: wave_motion, status: planned}
+  - {id: wave_equation, kind: derived, topic: wave_motion, status: planned}
+  - {id: string_wave_speed, kind: derived, topic: wave_motion, status: planned}
+  - {id: wave_superposition, kind: law, topic: wave_interference, status: planned}
+  - {id: two_wave_interference, kind: derived, topic: wave_interference, status: planned}
+  - {id: beat_frequency, kind: derived, topic: wave_interference, status: planned}
+  - {id: string_standing_wave, kind: derived, topic: standing_waves, status: planned}
+  - {id: string_wave_power, kind: derived, topic: wave_motion, status: planned}
+  - {id: phase_velocity, kind: definition, topic: wave_motion, status: planned}
+  - {id: group_velocity, kind: definition, topic: wave_motion, status: planned}
+  - {id: gas_sound_speed, kind: derived, topic: sound, status: planned}
+  - {id: sound_intensity, kind: definition, topic: sound, status: planned}
+  - {id: spherical_spreading, kind: derived, topic: sound, status: planned}
+  - {id: sound_level, kind: definition, topic: sound, status: planned}
+  - {id: open_pipe_frequency, kind: derived, topic: standing_waves, status: planned}
+  - {id: closed_pipe_frequency, kind: derived, topic: standing_waves, status: planned}
+  - {id: doppler_shift, kind: derived, topic: doppler_effect, status: planned}
+  - {id: acoustic_impedance, kind: definition, topic: sound, status: planned}
+  - {id: absorption_area, kind: definition, topic: sound, status: planned}
+  - {id: sabine_reverberation, kind: experimental, topic: sound, status: planned}

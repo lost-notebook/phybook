@@ -1,3 +1,16 @@
 # Core rules for this sector. Status: planned, in_progress or done.
-status: not_agreed_yet
-rules: []
+status: agreed
+rules:
+  - {id: law_of_reflection, kind: law, topic: reflection, status: planned}
+  - {id: refractive_index, kind: definition, topic: refraction, status: planned}
+  - {id: snells_law, kind: law, topic: refraction, status: planned}
+  - {id: critical_angle, kind: derived, topic: reflection, status: planned}
+  - {id: thin_lens_equation, kind: derived, topic: lenses_and_mirrors, status: planned}
+  - {id: mirror_equation, kind: derived, topic: lenses_and_mirrors, status: planned}
+  - {id: image_magnification, kind: definition, topic: lenses_and_mirrors, status: planned}
+  - {id: lensmaker_equation, kind: derived, topic: lenses_and_mirrors, status: planned}
+  - {id: double_slit_maxima, kind: derived, topic: optical_interference, status: planned}
+  - {id: diffraction_grating_maxima, kind: derived, topic: diffraction, status: planned}
+  - {id: single_slit_minima, kind: derived, topic: diffraction, status: planned}
+  - {id: rayleigh_criterion, kind: definition, topic: diffraction, status: planned}
+  - {id: malus_law, kind: derived, topic: polarisation, status: planned}
