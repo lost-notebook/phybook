@@ -14,6 +14,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Mass flow rate](../physics/fluid_dynamics/fluid_flow/mass_flow_rate/mass_flow_rate.md) | `m_dot = rho * A * v` | Definition | Stated, not proved |
+| [Rotor momentum balance](../physics/fluid_dynamics/rotor_momentum_theory/rotor_momentum_balance/rotor_momentum_balance.md) | `T = m_dot * w` | Law | Stated, not proved |
 
 ## Objects
 

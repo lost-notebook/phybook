@@ -1,0 +1,28 @@
+id: rotor_momentum_balance
+title: Rotor momentum balance
+kind: law
+sector: fluid_dynamics
+topic: rotor_momentum_theory
+also_in: []
+fields: [propulsion_physics]
+
+formula: "T = m_dot * w"
+unit_check: automatic
+symbols:
+  T: {meaning: thrust, unit: N}
+  m_dot: {meaning: mass of air passing through the rotor each second, unit: kg/s}
+  w: {meaning: air speed far below the rotor, unit: m/s}
+constraints: [T > 0, m_dot > 0, w > 0]
+assumes: [steady hover in still air, ideal uniform airflow without swirl, constant air density, away from the ground]
+does_not_apply_to: [climbing, descending, forward flight, close to the ground]
+
+derived_from: []
+same_effect_as: []
+related: [mass_flow_rate, newton_third_law]
+
+lean_status: stated
+sources:
+  - {supports: 'Thrust from the change in air momentum. In hover, the incoming air starts at rest', url: 'https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node86.html'}
+review:
+  physics: pending
+  lean_meaning: pending

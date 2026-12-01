@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add rotor momentum balance rule
+
+- **Changed:** `rotor_momentum_balance`
+- **What:** Added this law, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for the motor-with-propeller example.
+
 ## 2026-12-01: Add mass flow rate rule
 
 - **Changed:** `mass_flow_rate`

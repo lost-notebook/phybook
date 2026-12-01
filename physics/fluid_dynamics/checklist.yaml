@@ -2,7 +2,7 @@
 status: agreed
 rules:
   - {id: mass_flow_rate, kind: definition, topic: fluid_flow, status: done}
-  - {id: rotor_momentum_balance, kind: law, topic: rotor_momentum_theory, status: planned}
+  - {id: rotor_momentum_balance, kind: law, topic: rotor_momentum_theory, status: done}
   - {id: rotor_energy_balance, kind: law, topic: rotor_momentum_theory, status: planned}
   - {id: rotor_disk_power, kind: definition, topic: rotor_momentum_theory, status: planned}
   - {id: far_wake_speed, kind: derived, topic: rotor_momentum_theory, status: planned}
