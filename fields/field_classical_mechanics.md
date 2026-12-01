@@ -13,6 +13,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Centre of mass of two objects](../physics/classical_mechanics/momentum/center_of_mass/center_of_mass.md) | `x_cm = (m_1 * x_1 + m_2 * x_2) / (m_1 + m_2)` | Definition | Stated, not proved |
 | [Coefficient of restitution](../physics/classical_mechanics/momentum/coefficient_of_restitution/coefficient_of_restitution.md) | `e = v_after / v_before` | Experimental formula | Stated, not proved |
 | [Collision where objects stick together](../physics/classical_mechanics/momentum/inelastic_collision/inelastic_collision.md) | `v_f = (m_1 * v_1 + m_2 * v_2) / (m_1 + m_2)` | Derived formula | Proved from its stated assumptions |
 | [Conservation of mechanical energy](../physics/classical_mechanics/energy/mechanical_energy_conservation/mechanical_energy_conservation.md) | `K_i + U_i = K_f + U_f` | Derived formula | Proved from its stated assumptions |

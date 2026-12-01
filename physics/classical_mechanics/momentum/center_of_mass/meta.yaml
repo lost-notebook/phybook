@@ -1,0 +1,30 @@
+id: center_of_mass
+title: Centre of mass of two objects
+kind: definition
+sector: classical_mechanics
+topic: momentum
+also_in: []
+fields: [classical_mechanics, statics]
+
+formula: "x_cm = (m_1 * x_1 + m_2 * x_2) / (m_1 + m_2)"
+unit_check: automatic
+symbols:
+  x_cm: {meaning: position of the centre of mass, unit: m}
+  m_1: {meaning: mass of object 1, unit: kg}
+  x_1: {meaning: position of object 1, unit: m}
+  m_2: {meaning: mass of object 2, unit: kg}
+  x_2: {meaning: position of object 2, unit: m}
+constraints: [m_1 > 0, m_2 > 0]
+assumes: [each position is that object's own centre of mass]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Centre of mass as an average position weighted by mass, url: 'https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass'}
+review:
+  physics: pending
+  lean_meaning: pending
