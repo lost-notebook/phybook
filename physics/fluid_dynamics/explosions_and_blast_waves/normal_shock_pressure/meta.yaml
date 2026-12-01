@@ -1,0 +1,29 @@
+id: normal_shock_pressure
+title: Pressure jump across a normal shock
+kind: law
+sector: fluid_dynamics
+topic: explosions_and_blast_waves
+also_in: []
+fields: [explosion_physics, aerodynamics]
+
+formula: "p_2 / p_1 = (2 * gamma * Ma**2 - (gamma - 1)) / (gamma + 1)"
+unit_check: automatic
+symbols:
+  p_2: {meaning: absolute pressure after the shock, unit: Pa}
+  p_1: {meaning: absolute pressure before the shock, unit: Pa}
+  gamma: {meaning: ratio of specific heats, unit: '1'}
+  Ma: {meaning: 'Mach number of the incoming flow, seen from the shock', unit: '1'}
+constraints: [p_1 > 0, gamma > 1, Ma >= 1]
+assumes: [ideal gas with constant specific heats, thin shock at right angles to the flow, no heat transfer]
+does_not_apply_to: [shocks at an angle, very hot gases whose properties change]
+
+derived_from: []
+same_effect_as: []
+related: [mach_number]
+
+lean_status: stated
+sources:
+  - {supports: 'Normal shock relations, including the pressure ratio', url: 'https://www.grc.nasa.gov/www/k-12/airplane/normal.html'}
+review:
+  physics: pending
+  lean_meaning: pending

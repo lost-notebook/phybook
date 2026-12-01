@@ -29,6 +29,7 @@ tags: [field]
 | [Lift](../physics/fluid_dynamics/lift/lift_force/lift_force.md) | `L = C_L * rho * S * v**2 / 2` | Experimental formula | Stated, not proved |
 | [Lift-to-drag ratio](../physics/fluid_dynamics/lift/lift_to_drag_ratio/lift_to_drag_ratio.md) | `r_LD = L / F_d` | Definition | Stated, not proved |
 | [Mach number](../physics/fluid_dynamics/compressible_flow/mach_number/mach_number.md) | `Ma = v / c` | Definition | Stated, not proved |
+| [Pressure jump across a normal shock](../physics/fluid_dynamics/explosions_and_blast_waves/normal_shock_pressure/normal_shock_pressure.md) | `p_2 / p_1 = (2 * gamma * Ma**2 - (gamma - 1)) / (gamma + 1)` | Law | Stated, not proved |
 | [Propeller thrust](../physics/fluid_dynamics/propellers/propeller_thrust/propeller_thrust.md) | `T = C_T * rho * n**2 * D**4` | Experimental formula | Stated, not proved |
 | [Reynolds number for a pipe](../physics/fluid_dynamics/turbulence/reynolds_number/reynolds_number.md) | `Re = rho * v * D / mu` | Definition | Stated, not proved |
 | [Rotor airflow on the body](../physics/fluid_dynamics/drag/airflow_on_body/airflow_on_body.md) | `F_b = C_b * rho * A_s * v_b**2 / 2` | Experimental formula | Stated, not proved |
