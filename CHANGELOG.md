@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add situation: Ionisation smoke detector, checking for smoke
+
+- **Changed:** `smoke_detector_monitoring`
+- **What:** Added what acts on the object in this situation, and the rules that apply.
+- **Why:** Needed for the Medium-priority fields.
+
 ## 2026-12-01: Add ionisation smoke detector object
 
 - **Changed:** `smoke_detector`

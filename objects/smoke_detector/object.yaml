@@ -13,7 +13,24 @@ properties:
     meaning: decay constant
     unit: 1/s
 rules: []
-situations: []
+situations:
+- id: smoke_detector_monitoring
+  title: Checking for smoke
+  conditions:
+  - working, sealed detector
+  - only activity of the original source is being worked out
+  effects:
+  - name: radioactive decay in the sealed source
+    direction: radiation into the sensing area
+    calculate_with: radioactive_activity
+  other_rules:
+  - radioactive_decay
+  - half_life
+  - electric_current
+  results: []
+  missing_rules:
+  - how smoke changes the current
+  - radiation dose outside the sealed detector
 results: []
 missing_rules:
 - how smoke changes the current

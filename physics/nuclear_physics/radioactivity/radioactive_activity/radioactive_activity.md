@@ -47,6 +47,8 @@ Add the activities of different types of unstable nuclei. Activity alone doesn't
 - **Topic:** [Radioactivity](../radioactivity.md)
 - **Fields:** [Radiation Physics](../../../../fields/field_radiation_physics.md)
 - **Related:** [Radioactive decay](../radioactive_decay/radioactive_decay.md)
+- **Situations:** [Ionisation smoke detector: Checking for smoke](../../../../objects/smoke_detector/situations/smoke_detector_monitoring.md)
+- **Objects:** [Ionisation smoke detector](../../../../objects/smoke_detector/smoke_detector.md)
 
 ## Sources
 
