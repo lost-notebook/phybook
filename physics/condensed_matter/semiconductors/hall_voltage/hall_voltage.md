@@ -51,6 +51,7 @@ Use it when one kind of charge carries almost all the current. If electrons and 
 - **Topic:** [Semiconductors](../semiconductors.md)
 - **Fields:** [Solid-State Physics](../../../../fields/field_solid_state_physics.md), [Electromagnetism](../../../../fields/field_electromagnetism.md)
 - **Builds on:** [Electric field](../../../electromagnetism/electrostatics/electric_field/electric_field.md), [Size of the magnetic force on a charge](../../../electromagnetism/magnetism/magnetic_force_on_charge/magnetic_force_on_charge.md), [Voltage in a uniform electric field](../../../electromagnetism/electrostatics/uniform_field_voltage/uniform_field_voltage.md)
+- **Related:** [Drift across electric and magnetic fields](../../../plasma_physics/charged_particle_motion/exb_drift_speed/exb_drift_speed.md)
 
 ## Sources
 

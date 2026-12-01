@@ -1,0 +1,28 @@
+id: exb_drift_speed
+title: Drift across electric and magnetic fields
+kind: derived
+sector: plasma_physics
+topic: charged_particle_motion
+also_in: []
+fields: [plasma_physics]
+
+formula: "v_E = E / B"
+unit_check: automatic
+symbols:
+  v_E: {meaning: size of the average drift speed, unit: m/s}
+  E: {meaning: size of the electric field, unit: V/m}
+  B: {meaning: size of the magnetic field, unit: T}
+constraints: [E >= 0, B > 0]
+assumes: ['steady, uniform fields at right angles', electric field is weak enough for a low-speed drift, no collisions]
+does_not_apply_to: [frequent collisions, fields that aren't at right angles, drift speeds near the speed of light]
+
+derived_from: [electric_field, magnetic_force_on_charge]
+same_effect_as: []
+related: [cyclotron_motion, hall_voltage]
+
+lean_status: proved
+sources:
+  - {supports: The E cross B drift, url: 'https://descanso.jpl.nasa.gov/SciTechBook/series1/Goebel_03_Chap3_plasphys.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

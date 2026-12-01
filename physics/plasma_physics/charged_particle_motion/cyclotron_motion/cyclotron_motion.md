@@ -52,7 +52,7 @@ Use only the speed at right angles to the field. Positive and negative charges c
 - **Topic:** [Charged-particle motion](../charged_particle_motion.md)
 - **Fields:** [Plasma Physics](../../../../fields/field_plasma_physics.md), [Electromagnetism](../../../../fields/field_electromagnetism.md)
 - **Builds on:** [Size of the magnetic force on a charge](../../../electromagnetism/magnetism/magnetic_force_on_charge/magnetic_force_on_charge.md), [Centripetal force](../../../classical_mechanics/dynamics/centripetal_force/centripetal_force.md), [Speed of a point on a spinning object](../../../classical_mechanics/rotational_motion/tangential_speed/tangential_speed.md)
-- **Related:** [Lorentz force](../../../electromagnetism/magnetism/lorentz_force/lorentz_force.md)
+- **Related:** [Lorentz force](../../../electromagnetism/magnetism/lorentz_force/lorentz_force.md), [Drift across electric and magnetic fields](../exb_drift_speed/exb_drift_speed.md)
 
 ## Sources
 

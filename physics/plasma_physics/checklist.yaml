@@ -5,6 +5,6 @@ rules:
   - {id: plasma_parameter, kind: definition, topic: plasma_properties, status: done}
   - {id: plasma_frequency, kind: derived, topic: plasma_waves, status: done}
   - {id: cyclotron_motion, kind: derived, topic: charged_particle_motion, status: done}
-  - {id: exb_drift_speed, kind: derived, topic: charged_particle_motion, status: planned}
+  - {id: exb_drift_speed, kind: derived, topic: charged_particle_motion, status: done}
   - {id: saha_equation, kind: law, topic: plasma_properties, status: planned}
   - {id: paschen_law, kind: experimental, topic: plasma_properties, status: planned}
