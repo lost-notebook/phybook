@@ -50,7 +50,7 @@ Use it only while acceleration stays constant. It gives the square of the veloci
 - **Fields:** [Kinematics](../../../../fields/field_kinematics.md)
 - **Builds on:** [Velocity with constant acceleration](../constant_acceleration_velocity/constant_acceleration_velocity.md), [Position with constant acceleration](../constant_acceleration_position/constant_acceleration_position.md)
 - **Used to derive:** [Work–energy theorem](../../energy/work_energy_theorem/work_energy_theorem.md)
-- **Used in results:** [Ball: maximum height without air drag](../../../../objects/ball/results/ball_maximum_height/ball_maximum_height.md)
+- **Used in results:** [Ball: bounce height without air drag](../../../../objects/ball/results/ball_bounce_height/ball_bounce_height.md), [Ball: maximum height without air drag](../../../../objects/ball/results/ball_maximum_height/ball_maximum_height.md)
 - **Situations:** [Ball: Thrown, with air drag ignored](../../../../objects/ball/situations/ball_thrown.md), [Ball: Bouncing on a floor, with air drag ignored](../../../../objects/ball/situations/ball_bouncing.md)
 - **Objects:** [Ball](../../../../objects/ball/ball.md)
 

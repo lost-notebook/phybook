@@ -1,0 +1,27 @@
+id: ball_bounce_height
+title: 'Ball: bounce height without air drag'
+kind: derived
+object: ball
+fields: [classical_mechanics]
+
+formula: "h_2 = e**2 * h_1"
+unit_check: automatic
+symbols:
+  h_2: {meaning: height reached after the bounce, unit: m}
+  e: {meaning: coefficient of restitution between the ball and floor, unit: '1'}
+  h_1: {meaning: height it was dropped from, unit: m}
+constraints: [h_1 > 0, e >= 0, e <= 1]
+assumes: ['dropped from rest, straight down', no air drag or spin, the floor doesn't move, e is correct for this impact speed]
+does_not_apply_to: [significant air drag, spinning balls]
+
+derived_from: [constant_acceleration_speed, coefficient_of_restitution, ball_maximum_height]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: 'Section 15.3, equation 15.3.1: the coefficient of restitution', url: 'https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/mit8_01scs22_chapter15.pdf'}
+  - {supports: Speed and height when an object falls freely, url: 'https://openstax.org/books/university-physics-volume-1/pages/3-5-free-fall'}
+review:
+  physics: pending
+  lean_meaning: pending

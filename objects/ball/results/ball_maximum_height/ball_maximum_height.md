@@ -48,6 +48,7 @@ Use it when air drag is very small. It gives the height above the **launch point
 - **Object:** [Ball](../../ball.md)
 - **Fields:** [Kinematics](../../../../fields/field_kinematics.md)
 - **Builds on:** [Velocity and position with constant acceleration](../../../../physics/classical_mechanics/motion/constant_acceleration_speed/constant_acceleration_speed.md)
+- **Used in results:** [Ball: bounce height without air drag](../ball_bounce_height/ball_bounce_height.md)
 - **Situations:** [Ball: Thrown, with air drag ignored](../../situations/ball_thrown.md)
 
 ## Sources

@@ -16,6 +16,8 @@ tags: [situation]
 
 **Other rules:** [Velocity and position with constant acceleration](../../../physics/classical_mechanics/motion/constant_acceleration_speed/constant_acceleration_speed.md), [Gravitational energy near the Earth's surface](../../../physics/classical_mechanics/energy/gravitational_potential_energy/gravitational_potential_energy.md), [Kinetic energy](../../../physics/classical_mechanics/energy/kinetic_energy/kinetic_energy.md), [Conservation of mechanical energy](../../../physics/classical_mechanics/energy/mechanical_energy_conservation/mechanical_energy_conservation.md), [Impulse–momentum theorem](../../../physics/classical_mechanics/momentum/impulse_momentum_theorem/impulse_momentum_theorem.md), [Coefficient of restitution](../../../physics/classical_mechanics/momentum/coefficient_of_restitution/coefficient_of_restitution.md)
 
+**Results:** [Ball: bounce height without air drag](../results/ball_bounce_height/ball_bounce_height.md)
+
 **Missing rules:** how the floor's push changes during a bounce
 <!-- END GENERATED: links -->
 

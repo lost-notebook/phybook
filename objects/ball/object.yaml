@@ -60,9 +60,11 @@ situations:
   - mechanical_energy_conservation
   - impulse_momentum_theorem
   - coefficient_of_restitution
-  results: []
+  results:
+  - ball_bounce_height
   missing_rules:
   - how the floor's push changes during a bounce
 results:
 - ball_maximum_height
+- ball_bounce_height
 missing_rules: []

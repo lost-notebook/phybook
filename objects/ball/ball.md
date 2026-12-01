@@ -32,6 +32,7 @@ A solid ball that doesn't spin. The first situation covers a throw with **no air
 ### Results
 
 - [Ball: maximum height without air drag](results/ball_maximum_height/ball_maximum_height.md) (Proved from its stated assumptions)
+- [Ball: bounce height without air drag](results/ball_bounce_height/ball_bounce_height.md) (Proved from its stated assumptions)
 
 ### Missing rules
 
