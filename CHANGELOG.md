@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add a source for the heat exchanger correction factor
+
+- **Changed:** `heat_exchanger_rate`
+- **What:** A NASA report now supports the flow correction factor and using U with its matching area. The formula, conditions, note and Lean files are unchanged, and the reviews were already pending. The same-direction formula still needs a source.
+- **Why:** The existing source describes crossed flow but doesn't give a correction factor.
+
 ## 2026-12-01: Replace the sources for Griffith fracture
 
 - **Changed:** `griffith_fracture`

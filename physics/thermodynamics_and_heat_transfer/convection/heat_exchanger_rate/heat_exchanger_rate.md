@@ -53,4 +53,5 @@ Use the same area that was used to find `U`. Exchangers with crossed flows usual
 ## Sources
 
 - <https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node131.html>: Heat flow in a heat exchanger, using the log-mean temperature difference
+- <https://ntrs.nasa.gov/api/citations/19700018268/downloads/19700018268.pdf>: The rate formula with a flow correction factor, which is 1 for opposite-direction flow, and matching U to its area (page 10, PDF page 14)
 <!-- END GENERATED: links -->
