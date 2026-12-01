@@ -50,6 +50,7 @@ It works well for air and many other gases at everyday pressures. It's less accu
 
 - **Topic:** [Gases](../gases.md)
 - **Fields:** [Thermodynamics](../../../../fields/field_thermodynamics.md)
+- **Used to derive:** [Work by a gas at constant temperature](../isothermal_work/isothermal_work.md)
 - **Related:** [Celsius to kelvin](../../temperature/celsius_to_kelvin/celsius_to_kelvin.md)
 
 ## Sources

@@ -8,7 +8,7 @@ rules:
   - {id: latent_heat, kind: experimental, topic: phase_changes, status: done}
   - {id: first_law_thermodynamics, kind: law, topic: laws_of_thermodynamics, status: done}
   - {id: constant_pressure_work, kind: derived, topic: gases, status: done}
-  - {id: isothermal_work, kind: derived, topic: gases, status: planned}
+  - {id: isothermal_work, kind: derived, topic: gases, status: done}
   - {id: adiabatic_process, kind: derived, topic: gases, status: planned}
   - {id: entropy_change, kind: definition, topic: entropy, status: planned}
   - {id: second_law_thermodynamics, kind: law, topic: laws_of_thermodynamics, status: planned}

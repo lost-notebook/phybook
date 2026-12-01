@@ -1,0 +1,32 @@
+id: isothermal_work
+title: Work by a gas at constant temperature
+kind: derived
+sector: thermodynamics_and_heat_transfer
+topic: gases
+also_in: []
+fields: [thermodynamics]
+
+formula: "W = n * R * T * log(V_2 / V_1)"
+unit_check: automatic
+symbols:
+  W: {meaning: work done by the gas, unit: J}
+  n: {meaning: amount of gas, unit: mol}
+  R: {meaning: gas constant, unit: J/(mol*K)}
+  T: {meaning: constant absolute temperature, unit: K}
+  V_2: {meaning: final volume, unit: m^3}
+  V_1: {meaning: starting volume, unit: m^3}
+constraints: [n > 0, R > 0, T > 0, V_1 > 0, V_2 > 0]
+assumes: [ideal gas, constant temperature, change slow enough for the gas to stay close to equilibrium, no friction]
+does_not_apply_to: [fast changes, changing temperature]
+
+derived_from: [ideal_gas_law]
+same_effect_as: []
+related: [constant_pressure_work, first_law_thermodynamics]
+
+lean_status: proved
+sources:
+  - {supports: Changes at constant temperature, url: 'https://openstax.org/books/university-physics-volume-2/pages/3-4-thermodynamic-processes'}
+  - {supports: Work as an integral of pressure over volume, url: 'https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy'}
+review:
+  physics: pending
+  lean_meaning: pending

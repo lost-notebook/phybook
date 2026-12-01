@@ -48,6 +48,7 @@ Use it when the pressure stays constant. If pressure changes, use an integral, s
 - **Topic:** [Gases](../gases.md)
 - **Fields:** [Thermodynamics](../../../../fields/field_thermodynamics.md)
 - **Builds on:** [Pressure](../../../fluid_dynamics/pressure/fluid_pressure/fluid_pressure.md), [Work](../../../classical_mechanics/energy/work/work.md)
+- **Related:** [Work by a gas at constant temperature](../isothermal_work/isothermal_work.md)
 
 ## Sources
 

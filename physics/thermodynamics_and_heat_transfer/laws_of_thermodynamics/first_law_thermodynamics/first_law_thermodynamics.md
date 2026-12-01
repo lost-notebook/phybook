@@ -46,6 +46,7 @@ Use it for a system that no material enters or leaves. Here, `Q` is positive whe
 
 - **Topic:** [Laws of thermodynamics](../laws_of_thermodynamics.md)
 - **Fields:** [Thermodynamics](../../../../fields/field_thermodynamics.md)
+- **Related:** [Work by a gas at constant temperature](../../gases/isothermal_work/isothermal_work.md)
 
 ## Sources
 
