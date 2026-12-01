@@ -47,7 +47,7 @@ It works for any electrical part at a given moment. If voltage or current change
 - **Topic:** [Circuits](../circuits.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md), [Electronics](../../../../fields/field_electronics.md)
 - **Used to derive:** [Resistive heating](../resistive_heating/resistive_heating.md)
-- **Related:** [Ohm's law](../ohms_law/ohms_law.md)
+- **Related:** [Ohm's law](../ohms_law/ohms_law.md), [Energy stored in an inductor](../../induction/inductor_energy/inductor_energy.md)
 
 ## Sources
 

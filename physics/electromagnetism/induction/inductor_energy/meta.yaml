@@ -1,0 +1,28 @@
+id: inductor_energy
+title: Energy stored in an inductor
+kind: derived
+sector: electromagnetism
+topic: induction
+also_in: []
+fields: [electromagnetism, electronics]
+
+formula: "U = L * i**2 / 2"
+unit_check: automatic
+symbols:
+  U: {meaning: stored energy, unit: J}
+  L: {meaning: inductance, unit: H}
+  i: {meaning: current, unit: A}
+constraints: [L > 0, i >= 0]
+assumes: [constant inductance, current starts at zero]
+does_not_apply_to: [saturated cores]
+
+derived_from: [inductance]
+same_effect_as: []
+related: [capacitor_energy, electrical_power]
+
+lean_status: proved
+sources:
+  - {supports: Energy stored in an inductor, url: 'https://openstax.org/books/university-physics-volume-2/pages/14-3-energy-in-a-magnetic-field'}
+review:
+  physics: pending
+  lean_meaning: pending

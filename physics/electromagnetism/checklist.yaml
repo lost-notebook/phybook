@@ -23,7 +23,7 @@ rules:
   - {id: faraday_coil, kind: derived, topic: induction, status: done}
   - {id: transformer, kind: derived, topic: induction, status: done}
   - {id: inductance, kind: definition, topic: induction, status: done}
-  - {id: inductor_energy, kind: derived, topic: induction, status: planned}
+  - {id: inductor_energy, kind: derived, topic: induction, status: done}
   - {id: motor_back_emf, kind: derived, topic: electric_motors, status: planned}
   - {id: motor_shaft_torque, kind: experimental, topic: electric_motors, status: planned}
   - {id: kirchhoff_current_law, kind: law, topic: circuits, status: planned}

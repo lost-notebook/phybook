@@ -25,6 +25,7 @@ tags: [field]
 | [Electric current](../physics/electromagnetism/circuits/electric_current/electric_current.md) | `i = dQ / dt` | Definition | Stated, not proved |
 | [Electrical power](../physics/electromagnetism/circuits/electrical_power/electrical_power.md) | `P = V * i` | Definition | Stated, not proved |
 | [Energy stored in a capacitor](../physics/electromagnetism/electrostatics/capacitor_energy/capacitor_energy.md) | `U = C * V**2 / 2` | Derived formula | Proved from its stated assumptions |
+| [Energy stored in an inductor](../physics/electromagnetism/induction/inductor_energy/inductor_energy.md) | `U = L * i**2 / 2` | Derived formula | Proved from its stated assumptions |
 | [Ideal transformer](../physics/electromagnetism/induction/transformer/transformer.md) | `V_s / V_p = N_s / N_p` | Derived formula | Proved from its stated assumptions |
 | [Inductance](../physics/electromagnetism/induction/inductance/inductance.md) | `V = L * di_dt` | Definition | Stated, not proved |
 | [Ohm's law](../physics/electromagnetism/circuits/ohms_law/ohms_law.md) | `V = i * R` | Experimental formula | Stated, not proved |

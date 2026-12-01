@@ -48,6 +48,7 @@ Use it when capacitance stays constant. **A charged capacitor can be dangerous**
 - **Topic:** [Electrostatics](../electrostatics.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md), [Electronics](../../../../fields/field_electronics.md)
 - **Builds on:** [Capacitance](../capacitance/capacitance.md)
+- **Related:** [Energy stored in an inductor](../../induction/inductor_energy/inductor_energy.md)
 
 ## Sources
 
