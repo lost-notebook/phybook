@@ -25,6 +25,7 @@ situations:
   - battery, resistor and LED in series
   - battery voltage is higher than the LED voltage
   - every part is within its limits
+  - current produced by light falling on the LED can be ignored
   effects:
   - name: resistor limiting the current
     direction: voltage drop in the direction of the current

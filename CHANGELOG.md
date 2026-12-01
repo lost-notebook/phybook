@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add the light condition to the LED light
+
+- **Changed:** `led_light_on`
+- **What:** Says current produced by light falling on the LED can be ignored.
+- **Why:** The diode equation needs this condition.
+
 ## 2026-12-01: Add the light condition to the diode equation
 
 - **Changed:** `diode_equation`

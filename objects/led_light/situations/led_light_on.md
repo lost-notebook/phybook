@@ -7,7 +7,7 @@ tags: [situation]
 <!-- BEGIN GENERATED: links -->
 **Object:** [Battery-powered LED light](../led_light.md)
 
-**Conditions:** steady current; battery, resistor and LED in series; battery voltage is higher than the LED voltage; every part is within its limits
+**Conditions:** steady current; battery, resistor and LED in series; battery voltage is higher than the LED voltage; every part is within its limits; current produced by light falling on the LED can be ignored
 
 | Effect | Direction | Calculate with | Also described by (don't add again) |
 |---|---|---|---|
