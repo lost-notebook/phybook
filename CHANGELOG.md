@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Limit how sharply the paper clip can bend
+
+- **Changed:** `paper_clip_surface_strain`
+- **What:** Adds d_w < 2*R_b to the page and Lean. Both reviews stay pending.
+- **Why:** At or beyond this limit, the inside of the bend would have zero or negative length.
+
 ## 2026-12-01: Keep layer lengths above zero in bending strain
 
 - **Changed:** `bending_strain`

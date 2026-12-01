@@ -15,7 +15,7 @@ def formula (ε d_w R_b : ℝ) : Prop :=
 
 /-- Everything the result needs. -/
 def assumptions (ε d_w R_b : ℝ) : Prop :=
-  0 < d_w ∧ 0 < R_b ∧ Phybook.bending_strain.formula ε (d_w / 2) R_b
+  0 < d_w ∧ 0 < R_b ∧ d_w < 2 * R_b ∧ Phybook.bending_strain.formula ε (d_w / 2) R_b
 
 /-- The assumptions lead to the formula. -/
 abbrev statement : Prop :=

@@ -17,7 +17,7 @@ eps = d_w / (2 * R_b)
 | `d_w` | wire diameter | `m` |
 | `R_b` | radius of the bend, measured to the centre of the wire | `m` |
 
-- **Conditions:** `d_w > 0`; `R_b > 0`
+- **Conditions:** `d_w > 0`; `R_b > 0`; `d_w < 2*R_b`
 - **Assumes:** round wire; even bend; centre of the wire keeps its length
 - **Doesn't apply to:** very sharp bends
 - **Lean:** Proved from its stated assumptions ([Formula.lean](Formula.lean), [Proof.lean](Proof.lean))
