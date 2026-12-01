@@ -82,7 +82,7 @@ rules:
   - {id: spring_oscillator_period, kind: derived, topic: oscillations, status: done}
   - {id: pendulum_period, kind: derived, topic: oscillations, status: done}
   - {id: damped_frequency, kind: derived, topic: oscillations, status: done}
-  - {id: critical_damping, kind: derived, topic: oscillations, status: planned}
+  - {id: critical_damping, kind: derived, topic: oscillations, status: done}
   - {id: forced_amplitude, kind: derived, topic: oscillations, status: planned}
   - {id: quality_factor, kind: definition, topic: oscillations, status: planned}
   - {id: coupled_oscillators, kind: derived, topic: oscillations, status: planned}

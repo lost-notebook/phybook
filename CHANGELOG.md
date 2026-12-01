@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add critical damping rule
+
+- **Changed:** `critical_damping`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Statics, Tribology, Vehicle Dynamics and Vibrations.
+
 ## 2026-12-01: Add damped oscillation rule
 
 - **Changed:** `damped_frequency`

@@ -13,6 +13,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Critical damping](../physics/classical_mechanics/oscillations/critical_damping/critical_damping.md) | `b_c = 2 * sqrt(m * k)` | Derived formula | Proved from its stated assumptions |
 | [Damped oscillation](../physics/classical_mechanics/oscillations/damped_frequency/damped_frequency.md) | `gamma = b / (2 * m); omega_d = sqrt(k / m - (b / (2 * m))**2)` | Derived formula | Proved from its stated assumptions |
 | [Energy stored in a spring](../physics/classical_mechanics/energy/spring_potential_energy/spring_potential_energy.md) | `U = k * x**2 / 2` | Definition | Stated, not proved |
 | [Hooke's law for a spring](../physics/classical_mechanics/forces/spring_force/spring_force.md) | `F = -k * x` | Experimental formula | Stated, not proved |

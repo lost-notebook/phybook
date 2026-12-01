@@ -5,7 +5,7 @@ tags: [sector]
 # Classical mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 81 of 85 rules done. **Reviewed by a person:** 0 of 81.
+**Core checklist:** 82 of 85 rules done. **Reviewed by a person:** 0 of 82.
 
 ## Topics
 
@@ -17,7 +17,7 @@ tags: [sector]
 - [Momentum](momentum/momentum.md): 8 rules
 - [Rotational motion](rotational_motion/rotational_motion.md): 15 rules
 - [Friction](friction/friction.md): 5 rules
-- [Oscillations](oscillations/oscillations.md): 5 rules
+- [Oscillations](oscillations/oscillations.md): 6 rules
 - Lagrangian and Hamiltonian mechanics: no rules yet
 - [Statics](statics/statics.md): 8 rules
 - [Vehicle dynamics](vehicle_dynamics/vehicle_dynamics.md): 8 rules
@@ -25,7 +25,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `critical_damping` (planned)
 - `forced_amplitude` (planned)
 - `quality_factor` (planned)
 - `coupled_oscillators` (planned)

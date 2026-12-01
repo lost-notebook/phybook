@@ -50,7 +50,7 @@ Use it for light damping proportional to speed. Dry friction and strong air drag
 
 - **Topic:** [Oscillations](../oscillations.md)
 - **Fields:** [Vibrations and Oscillations](../../../../fields/field_vibrations_and_oscillations.md)
-- **Related:** [Period of a mass on a spring](../spring_oscillator_period/spring_oscillator_period.md)
+- **Related:** [Period of a mass on a spring](../spring_oscillator_period/spring_oscillator_period.md), [Critical damping](../critical_damping/critical_damping.md)
 
 ## Sources
 
