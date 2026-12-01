@@ -5,13 +5,13 @@ tags: [sector]
 # Fluid dynamics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 27 of 36 rules done. **Reviewed by a person:** 0 of 27.
+**Core checklist:** 28 of 36 rules done. **Reviewed by a person:** 0 of 28.
 
 ## Topics
 
 - [Pressure](pressure/pressure.md): 5 rules
 - [Buoyancy](buoyancy/buoyancy.md): 1 rule
-- [Fluid flow](fluid_flow/fluid_flow.md): 5 rules
+- [Fluid flow](fluid_flow/fluid_flow.md): 6 rules
 - [Viscosity](viscosity/viscosity.md): 2 rules
 - [Drag](drag/drag.md): 2 rules
 - Lift: no rules yet
@@ -24,7 +24,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `pipe_pressure_loss` (planned)
 - `dynamic_pressure` (planned)
 - `lift_force` (planned)
 - `lift_to_drag_ratio` (planned)

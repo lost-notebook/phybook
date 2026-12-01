@@ -23,6 +23,7 @@ tags: [field]
 | [Pascal's principle](../physics/fluid_dynamics/pressure/pascals_principle/pascals_principle.md) | `dp_1 = dp_2` | Law | Stated, not proved |
 | [Poiseuille's law](../physics/fluid_dynamics/viscosity/poiseuille_flow/poiseuille_flow.md) | `Q = pi * dp * R**4 / (8 * mu * L)` | Derived formula | Proved from its stated assumptions |
 | [Pressure](../physics/fluid_dynamics/pressure/fluid_pressure/fluid_pressure.md) | `p = F / A` | Definition | Stated, not proved |
+| [Pressure loss in a pipe (Darcy–Weisbach)](../physics/fluid_dynamics/fluid_flow/pipe_pressure_loss/pipe_pressure_loss.md) | `dp = f_D * (L / D) * rho * v**2 / 2` | Experimental formula | Stated, not proved |
 | [Pressure with depth](../physics/fluid_dynamics/pressure/hydrostatic_pressure/hydrostatic_pressure.md) | `p = p_0 + rho * g * h` | Derived formula | Proved from its stated assumptions |
 | [Reynolds number for a pipe](../physics/fluid_dynamics/turbulence/reynolds_number/reynolds_number.md) | `Re = rho * v * D / mu` | Definition | Stated, not proved |
 | [Torricelli's law](../physics/fluid_dynamics/fluid_flow/torricelli_law/torricelli_law.md) | `v = sqrt(2 * g * h)` | Derived formula | Proved from its stated assumptions |

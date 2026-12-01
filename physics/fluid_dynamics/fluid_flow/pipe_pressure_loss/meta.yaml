@@ -1,0 +1,31 @@
+id: pipe_pressure_loss
+title: Pressure loss in a pipe (Darcy–Weisbach)
+kind: experimental
+sector: fluid_dynamics
+topic: fluid_flow
+also_in: []
+fields: [fluid_mechanics]
+
+formula: "dp = f_D * (L / D) * rho * v**2 / 2"
+unit_check: automatic
+symbols:
+  dp: {meaning: pressure lost to friction, unit: Pa}
+  f_D: {meaning: Darcy friction factor, unit: '1'}
+  L: {meaning: pipe length, unit: m}
+  D: {meaning: inside diameter of the pipe, unit: m}
+  rho: {meaning: fluid density, unit: kg/m^3}
+  v: {meaning: average speed, unit: m/s}
+constraints: [f_D >= 0, L >= 0, D > 0, rho > 0]
+assumes: ['steady flow that keeps the same pattern along a full, round pipe', constant density, f_D matches the flow and pipe roughness]
+does_not_apply_to: ['bends, valves and other fittings', the start of a pipe]
+
+derived_from: []
+same_effect_as: []
+related: [reynolds_number, poiseuille_flow, bernoulli_equation]
+
+lean_status: stated
+sources:
+  - {supports: 'Equations 9.140–9.143: pressure drop, the Darcy friction factor and how it differs from the Fanning factor', url: 'https://web.mit.edu/snively/www/2_006%20Coursenotes.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

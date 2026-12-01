@@ -51,7 +51,7 @@ Use it for smooth flow in a long, round pipe. Don't use it for turbulent flow or
 
 - **Topic:** [Viscosity](../viscosity.md)
 - **Fields:** [Fluid Mechanics](../../../../fields/field_fluid_mechanics.md), [Biomechanics](../../../../fields/field_biomechanics.md)
-- **Related:** [Newton's law of viscosity](../newton_viscosity/newton_viscosity.md), [Reynolds number for a pipe](../../turbulence/reynolds_number/reynolds_number.md), [Volume flow rate](../../fluid_flow/volume_flow_rate/volume_flow_rate.md)
+- **Related:** [Newton's law of viscosity](../newton_viscosity/newton_viscosity.md), [Reynolds number for a pipe](../../turbulence/reynolds_number/reynolds_number.md), [Volume flow rate](../../fluid_flow/volume_flow_rate/volume_flow_rate.md), [Pressure loss in a pipe (Darcy–Weisbach)](../../fluid_flow/pipe_pressure_loss/pipe_pressure_loss.md)
 
 ## Sources
 

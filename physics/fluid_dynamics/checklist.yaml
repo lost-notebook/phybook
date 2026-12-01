@@ -28,7 +28,7 @@ rules:
   - {id: newton_viscosity, kind: experimental, topic: viscosity, status: done}
   - {id: reynolds_number, kind: definition, topic: turbulence, status: done}
   - {id: poiseuille_flow, kind: derived, topic: viscosity, status: done}
-  - {id: pipe_pressure_loss, kind: experimental, topic: fluid_flow, status: planned}
+  - {id: pipe_pressure_loss, kind: experimental, topic: fluid_flow, status: done}
   - {id: dynamic_pressure, kind: definition, topic: lift, status: planned}
   - {id: lift_force, kind: experimental, topic: lift, status: planned}
   - {id: lift_to_drag_ratio, kind: definition, topic: lift, status: planned}
