@@ -1,0 +1,28 @@
+id: sound_intensity
+title: Sound intensity
+kind: definition
+sector: waves_and_acoustics
+topic: sound
+also_in: []
+fields: [acoustics]
+
+formula: "I = P / A"
+unit_check: automatic
+symbols:
+  I: {meaning: sound intensity, unit: W/m^2}
+  P: {meaning: sound power passing through the area, unit: W}
+  A: {meaning: area at right angles to the sound's direction, unit: m^2}
+constraints: [A > 0]
+assumes: ['same intensity over the area, or an average']
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Sound intensity as power divided by area, url: 'https://openstax.org/books/university-physics-volume-1/pages/17-3-sound-intensity'}
+review:
+  physics: pending
+  lean_meaning: pending

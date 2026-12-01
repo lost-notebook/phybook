@@ -9,5 +9,6 @@ tags: [topic]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Sound intensity](sound_intensity/sound_intensity.md) | `I = P / A` | Definition | Stated, not proved |
 | [Speed of sound in a gas](gas_sound_speed/gas_sound_speed.md) | `c = sqrt(gamma * R * T / M)` | Derived formula | Proved from its stated assumptions |
 <!-- END GENERATED: links -->
