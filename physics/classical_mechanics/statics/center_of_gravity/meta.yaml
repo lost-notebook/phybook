@@ -1,0 +1,27 @@
+id: center_of_gravity
+title: Centre of gravity
+kind: derived
+sector: classical_mechanics
+topic: statics
+also_in: []
+fields: [statics]
+
+formula: "x_cg = x_cm"
+unit_check: automatic
+symbols:
+  x_cg: {meaning: position of the centre of gravity, unit: m}
+  x_cm: {meaning: position of the centre of mass, unit: m}
+constraints: []
+assumes: [uniform gravity, 'two parts, for this proof']
+does_not_apply_to: [objects large enough for gravity to vary across them]
+
+derived_from: [weight, center_of_mass]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Centre of gravity and centre of mass in uniform gravity, url: 'https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium'}
+review:
+  physics: pending
+  lean_meaning: pending
