@@ -5,7 +5,7 @@ tags: [sector]
 # Particle physics and quantum fields
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 8 of 9 rules done. **Reviewed by a person:** 0 of 8.
+**Core checklist:** 9 of 9 rules done. **Reviewed by a person:** 0 of 9.
 
 ## Topics
 
@@ -15,9 +15,5 @@ tags: [sector]
 - [Quantum electrodynamics](quantum_electrodynamics/quantum_electrodynamics.md): 1 rule
 - [Strong force](strong_force/strong_force.md): 1 rule
 - [Electroweak force](electroweak_force/electroweak_force.md): 1 rule
-- Higgs mechanism: no rules yet
-
-## Not done yet
-
-- `w_boson_mass` (planned)
+- [Higgs mechanism](higgs_mechanism/higgs_mechanism.md): 1 rule
 <!-- END GENERATED: links -->

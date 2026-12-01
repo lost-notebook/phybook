@@ -9,4 +9,4 @@ rules:
   - {id: fine_structure_constant, kind: definition, topic: quantum_electrodynamics, status: done}
   - {id: exchange_force_range, kind: derived, topic: electroweak_force, status: done}
   - {id: strong_coupling, kind: law, topic: strong_force, status: done}
-  - {id: w_boson_mass, kind: law, topic: higgs_mechanism, status: planned}
+  - {id: w_boson_mass, kind: law, topic: higgs_mechanism, status: done}

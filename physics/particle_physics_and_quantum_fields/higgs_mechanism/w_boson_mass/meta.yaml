@@ -1,0 +1,29 @@
+id: w_boson_mass
+title: W boson mass from the Higgs field
+kind: law
+sector: particle_physics_and_quantum_fields
+topic: higgs_mechanism
+also_in: []
+fields: [particle_physics_and_quantum_fields]
+
+formula: "m_W = g_w * v_h / (2 * c_0**2)"
+unit_check: automatic
+symbols:
+  m_W: {meaning: W boson mass, unit: kg}
+  g_w: {meaning: weak SU(2) coupling strength, unit: '1'}
+  v_h: {meaning: 'Higgs vacuum value, about 246 GeV, as an energy', unit: J}
+  c_0: {meaning: speed of light in empty space, unit: m/s}
+constraints: [g_w > 0, v_h > 0, c_0 > 0]
+assumes: [Standard Model with one Higgs doublet, lowest-order formula, vacuum field in the doublet is v_h divided by the square root of 2]
+does_not_apply_to: [accurate work without higher-order corrections, models beyond the Standard Model]
+
+derived_from: []
+same_effect_as: []
+related: [exchange_force_range, relativistic_energy]
+
+lean_status: stated
+sources:
+  - {supports: W and Z boson masses from the Higgs mechanism (slides 9–11), url: 'https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/38973fb7c4c33b3cedf0c67f9430df39_MIT8_701f20_lec7.1.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
