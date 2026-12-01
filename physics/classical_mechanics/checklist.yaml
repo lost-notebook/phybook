@@ -89,5 +89,5 @@ rules:
   - {id: drag_deceleration, kind: derived, topic: ballistics, status: done}
   - {id: drag_speed_loss, kind: derived, topic: ballistics, status: done}
   - {id: spinning_ball_lift, kind: law, topic: ballistics, status: done}
-  - {id: gravitational_potential_energy_general, kind: definition, topic: gravity, status: planned}
+  - {id: gravitational_potential_energy_general, kind: definition, topic: gravity, status: done}
   - {id: lagrangian_particle, kind: derived, topic: lagrangian_and_hamiltonian_mechanics, status: planned}

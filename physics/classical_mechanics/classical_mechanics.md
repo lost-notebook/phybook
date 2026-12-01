@@ -5,14 +5,14 @@ tags: [sector]
 # Classical mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 88 of 90 rules done. **Reviewed by a person:** 0 of 88.
+**Core checklist:** 89 of 90 rules done. **Reviewed by a person:** 0 of 89.
 
 ## Topics
 
 - [Motion](motion/motion.md): 12 rules
 - [Forces](forces/forces.md): 6 rules
 - [Dynamics](dynamics/dynamics.md): 4 rules
-- [Gravity](gravity/gravity.md): 2 rules
+- [Gravity](gravity/gravity.md): 3 rules
 - [Energy](energy/energy.md): 8 rules
 - [Momentum](momentum/momentum.md): 8 rules
 - [Rotational motion](rotational_motion/rotational_motion.md): 15 rules
@@ -25,7 +25,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `gravitational_potential_energy_general` (planned)
 - `lagrangian_particle` (planned)
 
 ## Related rules stored elsewhere

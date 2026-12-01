@@ -1,0 +1,30 @@
+id: gravitational_potential_energy_general
+title: Gravitational energy of two objects
+kind: definition
+sector: classical_mechanics
+topic: gravity
+also_in: []
+fields: [astrophysics_and_cosmology, classical_mechanics]
+
+formula: "U = -G * M * m / r"
+unit_check: automatic
+symbols:
+  U: {meaning: gravitational potential energy, unit: J}
+  G: {meaning: gravitational constant, unit: N*m^2/kg^2}
+  M: {meaning: larger mass, unit: kg}
+  m: {meaning: smaller mass, unit: kg}
+  r: {meaning: distance between their centres, unit: m}
+constraints: [G > 0, M > 0, m > 0, r > 0]
+assumes: [point masses or non-overlapping spheres whose mass is spread evenly around the centre, zero energy when they're infinitely far apart, weak gravity]
+does_not_apply_to: [overlapping objects, very strong gravity]
+
+derived_from: []
+same_effect_as: []
+related: [universal_gravitation, gravitational_potential_energy]
+
+lean_status: stated
+sources:
+  - {supports: Gravitational potential energy, url: 'https://openstax.org/books/university-physics-volume-1/pages/13-3-gravitational-potential-energy-and-total-energy'}
+review:
+  physics: pending
+  lean_meaning: pending

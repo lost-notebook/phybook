@@ -21,6 +21,7 @@ tags: [field]
 | [Elastic collision along a line](../physics/classical_mechanics/momentum/elastic_collision/elastic_collision.md) | `u_1 = ((m_1 - m_2) * v_1 + 2 * m_2 * v_2) / (m_1 + m_2); u_2 = ((m_2 - m_1) * v_2 + 2 * m_1 * v_1) / (m_1 + m_2)` | Derived formula | Proved from its stated assumptions |
 | [Energy stored in a spring](../physics/classical_mechanics/energy/spring_potential_energy/spring_potential_energy.md) | `U = k * x**2 / 2` | Definition | Stated, not proved |
 | [Gravitational energy near the Earth's surface](../physics/classical_mechanics/energy/gravitational_potential_energy/gravitational_potential_energy.md) | `U = m * g * h` | Definition | Stated, not proved |
+| [Gravitational energy of two objects](../physics/classical_mechanics/gravity/gravitational_potential_energy_general/gravitational_potential_energy_general.md) | `U = -G * M * m / r` | Definition | Stated, not proved |
 | [Impulse](../physics/classical_mechanics/momentum/impulse/impulse.md) | `J = F_avg * dt` | Definition | Stated, not proved |
 | [Impulse–momentum theorem](../physics/classical_mechanics/momentum/impulse_momentum_theorem/impulse_momentum_theorem.md) | `J = p_f - p_i` | Derived formula | Proved from its stated assumptions |
 | [Kinetic energy](../physics/classical_mechanics/energy/kinetic_energy/kinetic_energy.md) | `K = m * v**2 / 2` | Definition | Stated, not proved |
