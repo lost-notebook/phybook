@@ -33,6 +33,6 @@ rules:
   - {id: equivalence_ratio, kind: definition, topic: combustion, status: done}
   - {id: hydrocarbon_air_need, kind: derived, topic: combustion, status: done}
   - {id: combustion_heat, kind: experimental, topic: combustion, status: done}
-  - {id: combustion_efficiency, kind: definition, topic: combustion, status: planned}
+  - {id: combustion_efficiency, kind: definition, topic: combustion, status: done}
   - {id: simple_flame_temperature, kind: derived, topic: combustion, status: planned}
   - {id: reaction_rate_constant, kind: experimental, topic: combustion, status: planned}

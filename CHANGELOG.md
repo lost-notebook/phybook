@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add combustion efficiency rule
+
+- **Changed:** `combustion_efficiency`
+- **What:** Added this definition, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for Combustion, Propulsion and Biomechanics.
+
 ## 2026-12-01: Add heat from burning fuel rule
 
 - **Changed:** `combustion_heat`

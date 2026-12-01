@@ -11,6 +11,7 @@ tags: [topic]
 |---|---|---|---|
 | [Air needed to burn a hydrocarbon](hydrocarbon_air_need/hydrocarbon_air_need.md) | `AF_st = (1 + r) * (x + y / 4) * M_a / M_f` | Derived formula | Proved from its stated assumptions |
 | [Air–fuel ratio](air_fuel_ratio/air_fuel_ratio.md) | `AF = m_a / m_f` | Definition | Stated, not proved |
+| [Combustion efficiency](combustion_efficiency/combustion_efficiency.md) | `eta_c = Q_r / Q_max` | Definition | Stated, not proved |
 | [Equivalence ratio](equivalence_ratio/equivalence_ratio.md) | `phi = AF_st / AF` | Definition | Stated, not proved |
 | [Heat from burning fuel](combustion_heat/combustion_heat.md) | `Q = m_f * q_f` | Experimental formula | Stated, not proved |
 <!-- END GENERATED: links -->
