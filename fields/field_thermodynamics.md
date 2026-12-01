@@ -32,6 +32,12 @@ tags: [field]
 | [Work by a gas at constant temperature](../physics/thermodynamics_and_heat_transfer/gases/isothermal_work/isothermal_work.md) | `W = n * R * T * log(V_2 / V_1)` | Derived formula | Proved from its stated assumptions |
 | [Zeroth law of thermodynamics](../physics/thermodynamics_and_heat_transfer/laws_of_thermodynamics/zeroth_law/zeroth_law.md) | `if A and C are in thermal equilibrium, and B and C are too, then A and B are in thermal equilibrium` | Law | Stated, not proved |
 
+### [Earth and environmental physics](../physics/earth_and_environmental_physics/earth_and_environmental_physics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Vapour pressure and temperature (Clausius–Clapeyron)](../physics/earth_and_environmental_physics/weather/clausius_clapeyron/clausius_clapeyron.md) | `e_2 = e_1 * exp((L_m / R) * (1 / T_1 - 1 / T_2))` | Derived formula | Proved from its stated assumptions |
+
 ## Objects
 
 - [Cup of tea](../objects/cup_of_tea/cup_of_tea.md)

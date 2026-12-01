@@ -1,0 +1,31 @@
+id: clausius_clapeyron
+title: Vapour pressure and temperature (Clausius–Clapeyron)
+kind: derived
+sector: earth_and_environmental_physics
+topic: weather
+also_in: [thermodynamics_and_heat_transfer]
+fields: [atmospheric_physics, thermodynamics]
+
+formula: "e_2 = e_1 * exp((L_m / R) * (1 / T_1 - 1 / T_2))"
+unit_check: automatic
+symbols:
+  e_2: {meaning: saturation vapour pressure at T_2, unit: Pa}
+  e_1: {meaning: saturation vapour pressure at T_1, unit: Pa}
+  L_m: {meaning: latent heat for one mole, unit: J/mol}
+  R: {meaning: gas constant, unit: J/(mol*K)}
+  T_1: {meaning: first absolute temperature, unit: K}
+  T_2: {meaning: second absolute temperature, unit: K}
+constraints: [e_1 > 0, L_m > 0, R > 0, T_1 > 0, T_2 > 0]
+assumes: [liquid and vapour are in equilibrium, vapour is an ideal gas, liquid volume is small compared with the vapour, constant latent heat]
+does_not_apply_to: [near the critical point, large temperature ranges]
+
+derived_from: []
+same_effect_as: []
+related: [relative_humidity, latent_heat]
+
+lean_status: proved
+sources:
+  - {supports: The Clausius–Clapeyron equation, url: 'https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node64.html'}
+review:
+  physics: pending
+  lean_meaning: pending

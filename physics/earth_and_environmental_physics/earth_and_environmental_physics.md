@@ -5,12 +5,12 @@ tags: [sector]
 # Earth and environmental physics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 2 of 13 rules done. **Reviewed by a person:** 0 of 2.
+**Core checklist:** 3 of 13 rules done. **Reviewed by a person:** 0 of 3.
 
 ## Topics
 
 - [Atmosphere](atmosphere/atmosphere.md): 1 rule
-- [Weather](weather/weather.md): 1 rule
+- [Weather](weather/weather.md): 2 rules
 - Climate and energy balance: no rules yet
 - Pollution: no rules yet
 - Groundwater: no rules yet
@@ -18,7 +18,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `clausius_clapeyron` (planned)
 - `dry_lapse_rate` (planned)
 - `potential_temperature` (planned)
 - `coriolis_parameter` (planned)
