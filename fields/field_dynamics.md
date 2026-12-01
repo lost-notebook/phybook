@@ -19,6 +19,7 @@ tags: [field]
 | [Newton's second law](../physics/classical_mechanics/dynamics/newton_second_law/newton_second_law.md) | `F_net = m * a` | Law | Stated, not proved |
 | [Newton's third law](../physics/classical_mechanics/dynamics/newton_third_law/newton_third_law.md) | `F_AB = -F_BA` | Law | Stated, not proved |
 | [Weight](../physics/classical_mechanics/forces/weight/weight.md) | `W = m * g` | Definition | Stated, not proved |
+| [Weight on a slope](../physics/classical_mechanics/forces/weight_on_slope/weight_on_slope.md) | `W_par = W * sin(theta); W_perp = W * cos(theta)` | Definition | Stated, not proved |
 
 ## Objects
 

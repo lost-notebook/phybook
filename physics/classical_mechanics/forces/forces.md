@@ -12,4 +12,5 @@ tags: [topic]
 | [Ground support](ground_support/ground_support.md) | `N = W - T` | Derived formula | Proved from its stated assumptions |
 | [Load factor (g-force)](load_factor/load_factor.md) | `n_z = F_up / W` | Definition | Stated, not proved |
 | [Weight](weight/weight.md) | `W = m * g` | Definition | Stated, not proved |
+| [Weight on a slope](weight_on_slope/weight_on_slope.md) | `W_par = W * sin(theta); W_perp = W * cos(theta)` | Definition | Stated, not proved |
 <!-- END GENERATED: links -->

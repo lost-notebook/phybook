@@ -1,0 +1,29 @@
+id: weight_on_slope
+title: Weight on a slope
+kind: definition
+sector: classical_mechanics
+topic: forces
+also_in: []
+fields: [dynamics, statics]
+
+formula: "W_par = W * sin(theta); W_perp = W * cos(theta)"
+unit_check: automatic
+symbols:
+  W_par: {meaning: part of the weight acting down the slope, unit: N}
+  W_perp: {meaning: part of the weight pressing into the slope, unit: N}
+  W: {meaning: size of the weight, unit: N}
+  theta: {meaning: slope angle from horizontal, unit: rad}
+constraints: [W > 0, theta >= 0, theta < pi/2]
+assumes: [flat slope at a constant angle]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [weight]
+
+lean_status: stated
+sources:
+  - {supports: Splitting weight into parts along and into a slope, url: 'https://openstax.org/books/university-physics-volume-1/pages/5-6-common-forces'}
+review:
+  physics: pending
+  lean_meaning: pending
