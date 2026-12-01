@@ -50,7 +50,7 @@ This is only the heat radiated **by** the surface. It also absorbs radiation fro
 - **Topic:** [Thermal radiation](../thermal_radiation.md)
 - **Fields:** [Heat Transfer](../../../../fields/field_heat_transfer.md)
 - **Used to derive:** [Simple planet temperature](../../../earth_and_environmental_physics/climate_and_energy_balance/planet_temperature/planet_temperature.md), [Net heat radiation to the surroundings](../net_radiation/net_radiation.md)
-- **Related:** [Celsius to kelvin](../../temperature/celsius_to_kelvin/celsius_to_kelvin.md)
+- **Related:** [Celsius to kelvin](../../temperature/celsius_to_kelvin/celsius_to_kelvin.md), [One-layer greenhouse model](../../../earth_and_environmental_physics/climate_and_energy_balance/simple_greenhouse/simple_greenhouse.md)
 
 ## Sources
 

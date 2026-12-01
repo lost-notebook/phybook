@@ -1,0 +1,27 @@
+id: simple_greenhouse
+title: One-layer greenhouse model
+kind: derived
+sector: earth_and_environmental_physics
+topic: climate_and_energy_balance
+also_in: []
+fields: [environmental_physics]
+
+formula: "T_s = 2**(1/4) * T_e"
+unit_check: automatic
+symbols:
+  T_s: {meaning: surface temperature in this model, unit: K}
+  T_e: {meaning: effective radiating temperature, unit: K}
+constraints: [T_e > 0]
+assumes: [one thin layer of air lets sunlight through and absorbs all heat radiation, surface and air each have one temperature and radiate ideally, all energy flows balance, air movement and evaporation carry no heat]
+does_not_apply_to: [climate forecasts]
+
+derived_from: []
+same_effect_as: []
+related: [planet_temperature, stefan_boltzmann_law]
+
+lean_status: proved
+sources:
+  - {supports: Energy flows and Earth's greenhouse effect, url: 'https://earthobservatory.nasa.gov/features/EnergyBalance'}
+review:
+  physics: pending
+  lean_meaning: pending

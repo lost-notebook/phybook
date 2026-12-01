@@ -50,6 +50,7 @@ Use it for a simple long-term average. Clouds, air and oceans make the real clim
 - **Also in:** [Astrophysics and cosmology](../../../astrophysics_and_cosmology/astrophysics_and_cosmology.md)
 - **Fields:** [Environmental Physics](../../../../fields/field_environmental_physics.md), [Heat Transfer](../../../../fields/field_heat_transfer.md)
 - **Builds on:** [Stefan–Boltzmann law](../../../thermodynamics_and_heat_transfer/thermal_radiation/stefan_boltzmann_law/stefan_boltzmann_law.md)
+- **Related:** [One-layer greenhouse model](../simple_greenhouse/simple_greenhouse.md)
 
 ## Sources
 
