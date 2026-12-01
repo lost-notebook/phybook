@@ -1,0 +1,28 @@
+id: log_mean_temperature
+title: Log-mean temperature difference
+kind: definition
+sector: thermodynamics_and_heat_transfer
+topic: convection
+also_in: []
+fields: [heat_transfer]
+
+formula: "dT_lm = (dT_1 - dT_2) / log(dT_1 / dT_2)"
+unit_check: automatic
+symbols:
+  dT_lm: {meaning: log-mean temperature difference, unit: K}
+  dT_1: {meaning: temperature difference between the fluids at one end, unit: K}
+  dT_2: {meaning: temperature difference between the fluids at the other end, unit: K}
+constraints: [dT_1 > 0, dT_2 > 0, dT_1 != dT_2]
+assumes: [the two end differences are positive and not equal]
+does_not_apply_to: [equal end differences]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Heat exchangers and the log-mean temperature difference, url: 'https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node131.html'}
+review:
+  physics: pending
+  lean_meaning: pending

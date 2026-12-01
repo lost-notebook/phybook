@@ -27,5 +27,5 @@ rules:
   - {id: net_radiation, kind: derived, topic: thermal_radiation, status: done}
   - {id: biot_number, kind: definition, topic: convection, status: done}
   - {id: newton_cooling, kind: derived, topic: convection, status: done}
-  - {id: log_mean_temperature, kind: definition, topic: convection, status: planned}
+  - {id: log_mean_temperature, kind: definition, topic: convection, status: done}
   - {id: heat_exchanger_rate, kind: experimental, topic: convection, status: planned}
