@@ -5,11 +5,11 @@ tags: [sector]
 # Classical mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 6 of 26 rules done. **Reviewed by a person:** 0 of 6.
+**Core checklist:** 7 of 26 rules done. **Reviewed by a person:** 0 of 7.
 
 ## Topics
 
-- Motion: no rules yet
+- [Motion](motion/motion.md): 1 rule
 - [Forces](forces/forces.md): 3 rules
 - [Dynamics](dynamics/dynamics.md): 2 rules
 - Gravity: no rules yet
@@ -25,7 +25,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `displacement` (planned)
 - `average_velocity` (planned)
 - `instantaneous_velocity` (planned)
 - `average_acceleration` (planned)

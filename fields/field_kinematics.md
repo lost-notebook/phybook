@@ -9,7 +9,11 @@ tags: [field]
 
 ## Rules
 
-No rules yet.
+### [Classical mechanics](../physics/classical_mechanics/classical_mechanics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Displacement](../physics/classical_mechanics/motion/displacement/displacement.md) | `dx = x_f - x_i` | Definition | Stated, not proved |
 
 ## Objects
 

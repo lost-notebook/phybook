@@ -7,7 +7,7 @@ rules:
   - {id: ground_support, kind: derived, topic: forces, status: done}
   - {id: load_factor, kind: definition, topic: forces, status: done}
   - {id: rotational_second_law, kind: law, topic: rotational_motion, status: done}
-  - {id: displacement, kind: definition, topic: motion, status: planned}
+  - {id: displacement, kind: definition, topic: motion, status: done}
   - {id: average_velocity, kind: definition, topic: motion, status: planned}
   - {id: instantaneous_velocity, kind: definition, topic: motion, status: planned}
   - {id: average_acceleration, kind: definition, topic: motion, status: planned}
