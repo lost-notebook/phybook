@@ -1,0 +1,30 @@
+id: plasma_frequency
+title: Electron plasma frequency
+kind: derived
+sector: plasma_physics
+topic: plasma_waves
+also_in: []
+fields: [plasma_physics]
+
+formula: "omega_p = sqrt(n_e * e**2 / (eps_0 * m_e))"
+unit_check: automatic
+symbols:
+  omega_p: {meaning: electron plasma angular frequency, unit: rad/s}
+  n_e: {meaning: electrons in each cubic metre, unit: 1/m^3}
+  e: {meaning: size of an electron's charge, unit: C}
+  eps_0: {meaning: permittivity of empty space, unit: F/m}
+  m_e: {meaning: electron mass, unit: kg}
+constraints: [n_e > 0, e > 0, eps_0 > 0, m_e > 0]
+assumes: [cold electrons move together while ions stay still, small movement, no magnetic field or collisions]
+does_not_apply_to: [large movements, significant magnetic fields or collisions]
+
+derived_from: [newton_second_law, simple_harmonic_motion]
+same_effect_as: []
+related: [debye_length, electric_field]
+
+lean_status: proved
+sources:
+  - {supports: Electron plasma frequency, url: 'https://descanso.jpl.nasa.gov/SciTechBook/series1/Goebel_03_Chap3_plasphys.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
