@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add propeller disk area rule
+
+- **Changed:** `propeller_disk_area`
+- **What:** Added this definition, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for the motor-with-propeller example.
+
 ## 2026-12-01: Add ideal hover power rule
 
 - **Changed:** `ideal_hover_power`

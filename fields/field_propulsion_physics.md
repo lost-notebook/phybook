@@ -19,6 +19,7 @@ tags: [field]
 | [Ideal hover thrust](../physics/fluid_dynamics/rotor_momentum_theory/hover_thrust/hover_thrust.md) | `T = 2 * rho * A * v_i**2` | Derived formula | Proved from its stated assumptions |
 | [Ideal rotor power](../physics/fluid_dynamics/rotor_momentum_theory/rotor_disk_power/rotor_disk_power.md) | `P = T * v_i` | Definition | Stated, not proved |
 | [Mass flow rate](../physics/fluid_dynamics/fluid_flow/mass_flow_rate/mass_flow_rate.md) | `m_dot = rho * A * v` | Definition | Stated, not proved |
+| [Propeller disk area](../physics/fluid_dynamics/propellers/propeller_disk_area/propeller_disk_area.md) | `A = pi * D**2 / 4` | Definition | Stated, not proved |
 | [Rotor energy balance](../physics/fluid_dynamics/rotor_momentum_theory/rotor_energy_balance/rotor_energy_balance.md) | `T * v_i = m_dot * w**2 / 2` | Law | Stated, not proved |
 | [Rotor momentum balance](../physics/fluid_dynamics/rotor_momentum_theory/rotor_momentum_balance/rotor_momentum_balance.md) | `T = m_dot * w` | Law | Stated, not proved |
 

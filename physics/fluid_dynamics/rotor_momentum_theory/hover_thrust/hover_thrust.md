@@ -51,6 +51,7 @@ Use it for an ideal rotor hovering steadily in still air, away from the ground. 
 - **Fields:** [Propulsion Physics](../../../../fields/field_propulsion_physics.md)
 - **Builds on:** [Mass flow rate](../../fluid_flow/mass_flow_rate/mass_flow_rate.md), [Rotor momentum balance](../rotor_momentum_balance/rotor_momentum_balance.md), [Far wake speed in hover](../far_wake_speed/far_wake_speed.md)
 - **Used to derive:** [Ideal hover air speed](../hover_air_speed/hover_air_speed.md)
+- **Related:** [Propeller disk area](../../propellers/propeller_disk_area/propeller_disk_area.md)
 
 ## Sources
 
