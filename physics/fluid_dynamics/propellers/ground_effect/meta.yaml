@@ -1,0 +1,29 @@
+id: ground_effect
+title: Rotor ground effect (Cheeseman–Bennett)
+kind: experimental
+sector: fluid_dynamics
+topic: propellers
+also_in: []
+fields: [aerodynamics, propulsion_physics]
+
+formula: "T_g = T / (1 - (R / (4 * z))**2)"
+unit_check: automatic
+symbols:
+  T_g: {meaning: thrust near the ground, unit: N}
+  T: {meaning: thrust away from the ground at the same power, unit: N}
+  R: {meaning: rotor radius, unit: m}
+  z: {meaning: rotor height above the ground, unit: m}
+constraints: [T > 0, R > 0, z >= 0.6 * R]
+assumes: [single rotor hovering over flat ground, same power near the ground and away from it]
+does_not_apply_to: [forward flight, 'several rotors close together, unless tested', rough or sloping ground]
+
+derived_from: []
+same_effect_as: []
+related: [propeller_thrust, hover_thrust]
+
+lean_status: stated
+sources:
+  - {supports: 'Pages 87–88: the Cheeseman–Bennett model, thrust at constant power, and height limits', url: 'https://rotorcraft.arc.nasa.gov/ndarc/media/Files/reportsAndPapers/NDARC-NASA-TP-2009-215402.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

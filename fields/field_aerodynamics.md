@@ -20,6 +20,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Propeller thrust](../physics/fluid_dynamics/propellers/propeller_thrust/propeller_thrust.md) | `T = C_T * rho * n**2 * D**4` | Experimental formula | Stated, not proved |
+| [Rotor ground effect (Cheeseman–Bennett)](../physics/fluid_dynamics/propellers/ground_effect/ground_effect.md) | `T_g = T / (1 - (R / (4 * z))**2)` | Experimental formula | Stated, not proved |
 
 ## Objects
 

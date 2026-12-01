@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add rotor ground effect (Cheeseman–Bennett) rule
+
+- **Changed:** `ground_effect`
+- **What:** Added this experimental formula, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for the motor-with-propeller example.
+
 ## 2026-12-01: Add propeller torque rule
 
 - **Changed:** `propeller_torque`
