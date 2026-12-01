@@ -1,0 +1,29 @@
+id: parallel_axis_theorem
+title: Parallel-axis theorem
+kind: derived
+sector: classical_mechanics
+topic: rotational_motion
+also_in: []
+fields: [rotational_dynamics]
+
+formula: "I = I_cm + M * d**2"
+unit_check: automatic
+symbols:
+  I: {meaning: moment of inertia about the new axis, unit: kg*m^2}
+  I_cm: {meaning: moment of inertia about a parallel axis through the centre of mass, unit: kg*m^2}
+  M: {meaning: total mass, unit: kg}
+  d: {meaning: distance between the two axes, unit: m}
+constraints: [M > 0]
+assumes: [rigid object made of particles, the two axes are parallel, one axis passes through the centre of mass]
+does_not_apply_to: [axes that aren't parallel]
+
+derived_from: [moment_of_inertia]
+same_effect_as: []
+related: [center_of_mass]
+
+lean_status: proved
+sources:
+  - {supports: The parallel-axis theorem, url: 'https://openstax.org/books/university-physics-volume-1/pages/10-5-calculating-moments-of-inertia'}
+review:
+  physics: pending
+  lean_meaning: pending

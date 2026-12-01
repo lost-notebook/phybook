@@ -48,6 +48,7 @@ Use it for two objects along one direction. Work out other directions separately
 
 - **Topic:** [Momentum](../momentum.md)
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md), [Statics](../../../../fields/field_statics.md)
+- **Related:** [Parallel-axis theorem](../../rotational_motion/parallel_axis_theorem/parallel_axis_theorem.md)
 
 ## Sources
 
