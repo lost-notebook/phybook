@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add magnetic field around a long wire rule
+
+- **Changed:** `wire_magnetic_field`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Electromagnetism and Electronics.
+
 ## 2026-12-01: Add Maxwell's equations (integral form) rule
 
 - **Changed:** `maxwell_equations`

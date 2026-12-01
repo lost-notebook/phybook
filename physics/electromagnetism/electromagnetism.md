@@ -5,13 +5,13 @@ tags: [sector]
 # Electromagnetism
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 17 of 39 rules done. **Reviewed by a person:** 0 of 17.
+**Core checklist:** 18 of 39 rules done. **Reviewed by a person:** 0 of 18.
 
 ## Topics
 
 - [Electrostatics](electrostatics/electrostatics.md): 8 rules
 - [Circuits](circuits/circuits.md): 4 rules
-- [Magnetism](magnetism/magnetism.md): 3 rules
+- [Magnetism](magnetism/magnetism.md): 4 rules
 - Induction: no rules yet
 - [Electric motors](electric_motors/electric_motors.md): 1 rule
 - [Maxwell's equations](maxwells_equations/maxwells_equations.md): 1 rule
@@ -21,7 +21,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `wire_magnetic_field` (planned)
 - `magnetic_flux` (planned)
 - `faraday_coil` (planned)
 - `transformer` (planned)

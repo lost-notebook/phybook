@@ -18,7 +18,7 @@ rules:
   - {id: magnetic_force_on_charge, kind: law, topic: magnetism, status: done}
   - {id: magnetic_force_on_wire, kind: derived, topic: magnetism, status: done}
   - {id: maxwell_equations, kind: law, topic: maxwells_equations, status: done}
-  - {id: wire_magnetic_field, kind: derived, topic: magnetism, status: planned}
+  - {id: wire_magnetic_field, kind: derived, topic: magnetism, status: done}
   - {id: magnetic_flux, kind: definition, topic: induction, status: planned}
   - {id: faraday_coil, kind: derived, topic: induction, status: planned}
   - {id: transformer, kind: derived, topic: induction, status: planned}

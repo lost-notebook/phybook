@@ -65,6 +65,7 @@ They cover electricity, magnetism and light in classical physics. Very small sys
 
 - **Topic:** [Maxwell's equations](../maxwells_equations.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md)
+- **Used to derive:** [Magnetic field around a long wire](../../magnetism/wire_magnetic_field/wire_magnetic_field.md)
 - **Related:** [Parallel-plate capacitor](../../electrostatics/parallel_plate_capacitor/parallel_plate_capacitor.md), [Lorentz force](../../magnetism/lorentz_force/lorentz_force.md)
 
 ## Sources
