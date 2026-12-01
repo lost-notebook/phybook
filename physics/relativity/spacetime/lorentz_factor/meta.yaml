@@ -1,0 +1,28 @@
+id: lorentz_factor
+title: Lorentz factor
+kind: definition
+sector: relativity
+topic: spacetime
+also_in: []
+fields: [relativity]
+
+formula: "gam = 1 / sqrt(1 - v**2 / c_0**2)"
+unit_check: automatic
+symbols:
+  gam: {meaning: Lorentz factor, unit: '1'}
+  v: {meaning: speed between reference frames, unit: m/s}
+  c_0: {meaning: speed of light in empty space, unit: m/s}
+constraints: [c_0 > 0, v >= 0, v < c_0]
+assumes: [both frames move at constant velocity, speed below light speed]
+does_not_apply_to: [strong gravity]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Time dilation and the Lorentz factor, url: 'https://openstax.org/books/university-physics-volume-3/pages/5-3-time-dilation'}
+review:
+  physics: pending
+  lean_meaning: pending
