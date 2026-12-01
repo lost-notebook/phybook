@@ -9,7 +9,11 @@ tags: [field]
 
 ## Rules
 
-No rules yet.
+### [Quantum mechanics](../physics/quantum_mechanics/quantum_mechanics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Electron spin component](../physics/quantum_mechanics/angular_momentum_and_spin/electron_spin/electron_spin.md) | `S_z = m_s * hbar` | Law | Stated, not proved |
 
 ## Objects
 

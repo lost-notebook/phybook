@@ -1,0 +1,28 @@
+id: electron_spin
+title: Electron spin component
+kind: law
+sector: quantum_mechanics
+topic: angular_momentum_and_spin
+also_in: []
+fields: [quantum_mechanics, atomic_and_molecular_physics]
+
+formula: "S_z = m_s * hbar"
+unit_check: automatic
+symbols:
+  S_z: {meaning: spin angular momentum along the chosen direction, unit: J*s}
+  m_s: {meaning: 'spin number, either 1/2 or −1/2', unit: '1'}
+  hbar: {meaning: reduced Planck constant, unit: J*s}
+constraints: [m_s is 1/2 or -1/2, hbar > 0]
+assumes: [measuring an electron's spin along one direction]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Electron spin and allowed values, url: 'https://openstax.org/books/university-physics-volume-3/pages/8-3-electron-spin'}
+review:
+  physics: pending
+  lean_meaning: pending

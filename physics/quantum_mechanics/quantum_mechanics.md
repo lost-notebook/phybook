@@ -5,7 +5,7 @@ tags: [sector]
 # Quantum mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 7 of 8 rules done. **Reviewed by a person:** 0 of 7.
+**Core checklist:** 8 of 8 rules done. **Reviewed by a person:** 0 of 8.
 
 ## Topics
 
@@ -13,13 +13,9 @@ tags: [sector]
 - [Schrödinger equation](schrodinger_equation/schrodinger_equation.md): 1 rule
 - [Operators and measurement](operators_and_measurement/operators_and_measurement.md): 1 rule
 - [Quantum systems](quantum_systems/quantum_systems.md): 2 rules
-- Angular momentum and spin: no rules yet
+- [Angular momentum and spin](angular_momentum_and_spin/angular_momentum_and_spin.md): 1 rule
 - Perturbation theory: no rules yet
 - Entanglement: no rules yet
-
-## Not done yet
-
-- `electron_spin` (planned)
 
 ## Related rules stored elsewhere
 
