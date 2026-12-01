@@ -48,7 +48,7 @@ Use it for complete cycles. All three values are amounts, so none is negative. H
 - **Topic:** [Heat engines](../heat_engines.md)
 - **Fields:** [Thermodynamics](../../../../fields/field_thermodynamics.md)
 - **Builds on:** [First law of thermodynamics](../../laws_of_thermodynamics/first_law_thermodynamics/first_law_thermodynamics.md)
-- **Related:** [Heat engine energy balance](../heat_engine_balance/heat_engine_balance.md)
+- **Related:** [Heat engine energy balance](../heat_engine_balance/heat_engine_balance.md), [Refrigerator performance (COP)](../refrigerator_performance/refrigerator_performance.md)
 
 ## Sources
 

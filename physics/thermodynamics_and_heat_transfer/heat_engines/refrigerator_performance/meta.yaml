@@ -1,0 +1,28 @@
+id: refrigerator_performance
+title: Refrigerator performance (COP)
+kind: definition
+sector: thermodynamics_and_heat_transfer
+topic: heat_engines
+also_in: []
+fields: [thermodynamics]
+
+formula: "COP = Q_c / W"
+unit_check: automatic
+symbols:
+  COP: {meaning: coefficient of performance, unit: '1'}
+  Q_c: {meaning: heat taken from the cold space, unit: J}
+  W: {meaning: work put into the refrigerator, unit: J}
+constraints: [W > 0]
+assumes: [complete cycles]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [refrigerator_balance]
+
+lean_status: stated
+sources:
+  - {supports: Coefficient of performance of a refrigerator, url: 'https://openstax.org/books/university-physics-volume-2/pages/4-3-refrigerators-and-heat-pumps'}
+review:
+  physics: pending
+  lean_meaning: pending

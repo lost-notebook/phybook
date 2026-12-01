@@ -16,7 +16,7 @@ rules:
   - {id: engine_efficiency, kind: definition, topic: heat_engines, status: done}
   - {id: carnot_limit, kind: derived, topic: heat_engines, status: done}
   - {id: refrigerator_balance, kind: derived, topic: heat_engines, status: done}
-  - {id: refrigerator_performance, kind: definition, topic: heat_engines, status: planned}
+  - {id: refrigerator_performance, kind: definition, topic: heat_engines, status: done}
   - {id: refrigerator_limit, kind: derived, topic: heat_engines, status: planned}
   - {id: fourier_conduction, kind: experimental, topic: conduction, status: planned}
   - {id: thermal_resistance, kind: definition, topic: conduction, status: planned}
