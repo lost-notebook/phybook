@@ -1,0 +1,28 @@
+id: latent_heat
+title: Latent heat
+kind: experimental
+sector: thermodynamics_and_heat_transfer
+topic: phase_changes
+also_in: []
+fields: [thermodynamics, heat_transfer]
+
+formula: "Q = m * L"
+unit_check: automatic
+symbols:
+  Q: {meaning: size of the heat added or released, unit: J}
+  m: {meaning: mass that changes state, unit: kg}
+  L: {meaning: measured latent heat, unit: J/kg}
+constraints: [m >= 0, L > 0]
+assumes: [a pure material changing state at constant pressure, 'L matches this change, temperature and pressure']
+does_not_apply_to: [warming or cooling without a change of state]
+
+derived_from: []
+same_effect_as: []
+related: [specific_heat]
+
+lean_status: stated
+sources:
+  - {supports: Latent heat for melting and boiling, url: 'https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes'}
+review:
+  physics: pending
+  lean_meaning: pending

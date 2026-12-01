@@ -5,7 +5,7 @@ rules:
   - {id: zeroth_law, kind: law, topic: laws_of_thermodynamics, status: done}
   - {id: ideal_gas_law, kind: experimental, topic: gases, status: done}
   - {id: specific_heat, kind: experimental, topic: temperature, status: done}
-  - {id: latent_heat, kind: experimental, topic: phase_changes, status: planned}
+  - {id: latent_heat, kind: experimental, topic: phase_changes, status: done}
   - {id: first_law_thermodynamics, kind: law, topic: laws_of_thermodynamics, status: planned}
   - {id: constant_pressure_work, kind: derived, topic: gases, status: planned}
   - {id: isothermal_work, kind: derived, topic: gases, status: planned}

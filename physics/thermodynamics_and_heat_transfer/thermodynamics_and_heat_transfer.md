@@ -5,7 +5,7 @@ tags: [sector]
 # Thermodynamics and heat transfer
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 4 of 28 rules done. **Reviewed by a person:** 0 of 4.
+**Core checklist:** 5 of 28 rules done. **Reviewed by a person:** 0 of 5.
 
 ## Topics
 
@@ -14,7 +14,7 @@ tags: [sector]
 - [Gases](gases/gases.md): 1 rule
 - Entropy: no rules yet
 - Heat engines: no rules yet
-- Phase changes: no rules yet
+- [Phase changes](phase_changes/phase_changes.md): 1 rule
 - Conduction: no rules yet
 - Convection: no rules yet
 - Thermal radiation: no rules yet
@@ -22,7 +22,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `latent_heat` (planned)
 - `first_law_thermodynamics` (planned)
 - `constant_pressure_work` (planned)
 - `isothermal_work` (planned)
