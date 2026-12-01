@@ -21,5 +21,5 @@ tags: [field]
 
 ## Objects
 
-No objects yet.
+- [Motor with propeller](../objects/motor_with_propeller/motor_with_propeller.md)
 <!-- END GENERATED: links -->

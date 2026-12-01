@@ -1,0 +1,37 @@
+id: motor_with_propeller
+title: Motor with propeller
+fields:
+- dynamics
+- aerodynamics
+- propulsion_physics
+- rotational_dynamics
+- electromagnetism
+directions: Up is positive for movement. Weight, thrust and drag are given as sizes, along with the direction
+  each one acts. For spinning, the propeller's direction is positive.
+parts:
+- motor
+- propeller
+properties:
+  m:
+    meaning: mass of everything being lifted
+    unit: kg
+  m_unit:
+    meaning: mass of the unit without extra load
+    unit: kg
+  T_max:
+    meaning: maximum thrust in the actual conditions
+    unit: N
+  D:
+    meaning: propeller diameter
+    unit: m
+  A_b:
+    meaning: body area used to measure air drag
+    unit: m^2
+  A_s:
+    meaning: body area in the propeller's airflow
+    unit: m^2
+rules: []
+situations: []
+results: []
+missing_rules:
+- maximum thrust from the battery and motor

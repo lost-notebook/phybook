@@ -7,7 +7,7 @@ A physics library made of **two connected rule books**:
 | **Physics** | What are the laws and formulas in each sector of physics? |
 | **Objects** | What acts on an object in a given situation, and which formulas describe it? |
 
-For example, the first planned object is a **motor with propeller**. Its page will show what acts on it on the ground, while hovering and while climbing. It will link to the formulas for weight, thrust, air drag and motor torque, and work out how much extra mass it can lift.
+For example, the [**motor with propeller**](objects/motor_with_propeller/motor_with_propeller.md) page is being built to show what acts on it on the ground, while hovering, while climbing and while descending. It links to the formulas that apply and lists any rules that are missing.
 
 > **Status:** Phybook is being built one rule at a time. Open [`home.md`](home.md) for the latest totals, or a sector page to see its progress. Fields and sectors without entries say so.
 >
@@ -24,7 +24,7 @@ For example, the first planned object is a **motor with propeller**. Its page wi
 - **Rules for 18 sectors of physics**, from classical mechanics to cosmology. Each sector has its own checklist of core rules. Some checklists are still empty.
 - **Clear formulas**, with explanations, units, conditions, limits and sources.
 - **Lean 4 formulas** that can be reused in later proofs. Derived formulas are proved from stated assumptions, or clearly marked as not proved yet. Lean can't prove that a formula matches the real world, so each entry also needs human review.
-- **Object pages**, once added, that link each situation to the rules that apply, without copying them.
+- **Object pages** that link each situation to the rules that apply, without copying them.
 - **Obsidian links** from objects to their formulas and sectors, and back again. The notes are also readable without Obsidian.
 
 Phybook is a library, not a simulator. It doesn't contain every physics formula, but its checklists show what's done and what's missing.

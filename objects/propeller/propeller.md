@@ -22,6 +22,7 @@ The ideal hover formulas are another way to describe the **same thrust**. Never 
 <!-- BEGIN GENERATED: links -->
 ## Connections
 
+- **Part of:** [Motor with propeller](../motor_with_propeller/motor_with_propeller.md)
 - **Fields:** [Propulsion Physics](../../fields/field_propulsion_physics.md), [Aerodynamics](../../fields/field_aerodynamics.md), [Rotational Dynamics](../../fields/field_rotational_dynamics.md)
 
 ### Physics by sector

@@ -19,6 +19,7 @@ An electric motor turns electrical power into rotation. This page covers a **sim
 <!-- BEGIN GENERATED: links -->
 ## Connections
 
+- **Part of:** [Motor with propeller](../motor_with_propeller/motor_with_propeller.md)
 - **Fields:** [Electromagnetism](../../fields/field_electromagnetism.md), [Electronics](../../fields/field_electronics.md), [Rotational Dynamics](../../fields/field_rotational_dynamics.md)
 
 ### Physics by sector
