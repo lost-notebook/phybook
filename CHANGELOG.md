@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Remove unsuitable rules from football flight
+
+- **Changed:** `football_in_flight`
+- **What:** Removes the drag-free path and pipe Reynolds number rules. Lists the missing rule for a ball.
+- **Why:** Drag matters here, and the Reynolds number rule is only for pipes.
+
 ## 2026-12-01: Fix pressure in the flowing water tank
 
 - **Changed:** `water_tank_and_tap_flowing`

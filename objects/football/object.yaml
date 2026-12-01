@@ -44,13 +44,13 @@ situations:
   - relative_velocity
   - drag_deceleration
   - drag_speed_loss
-  - reynolds_number
-  - projectile_motion
   results:
   - football_slowing_distance
   missing_rules:
   - full path with changing drag, lift and wind
+  - Reynolds number for a ball
 results:
 - football_slowing_distance
 missing_rules:
 - full path with changing drag, lift and wind
+- Reynolds number for a ball
