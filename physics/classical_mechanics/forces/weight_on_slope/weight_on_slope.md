@@ -48,7 +48,7 @@ Use it for a flat slope, with the angle measured from horizontal. In the formula
 
 - **Topic:** [Forces](../forces.md)
 - **Fields:** [Dynamics](../../../../fields/field_dynamics.md), [Statics](../../../../fields/field_statics.md)
-- **Used to derive:** [Normal force on a slope](../slope_normal_force/slope_normal_force.md)
+- **Used to derive:** [Normal force on a slope](../slope_normal_force/slope_normal_force.md), [Angle where sliding starts](../../friction/sliding_angle/sliding_angle.md)
 - **Related:** [Weight](../weight/weight.md)
 
 ## Sources

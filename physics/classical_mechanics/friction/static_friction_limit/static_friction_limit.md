@@ -48,6 +48,7 @@ Use it for dry surfaces that aren't sliding. It's an approximation based on expe
 - **Topic:** [Friction](../friction.md)
 - **Also in:** [Materials and solid mechanics](../../../materials_and_solid_mechanics/materials_and_solid_mechanics.md)
 - **Fields:** [Dynamics](../../../../fields/field_dynamics.md), [Tribology](../../../../fields/field_tribology.md), [Statics](../../../../fields/field_statics.md)
+- **Used to derive:** [Angle where sliding starts](../sliding_angle/sliding_angle.md)
 - **Related:** [Kinetic friction](../kinetic_friction/kinetic_friction.md)
 
 ## Sources
