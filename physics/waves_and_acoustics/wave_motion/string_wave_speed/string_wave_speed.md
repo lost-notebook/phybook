@@ -49,6 +49,8 @@ Use it for small waves on a thin string. Thick strings, such as piano bass strin
 - **Fields:** [Wave Physics](../../../../fields/field_wave_physics.md), [Acoustics](../../../../fields/field_acoustics.md)
 - **Builds on:** [Centripetal force](../../../classical_mechanics/dynamics/centripetal_force/centripetal_force.md)
 - **Related:** [Power of a wave on a string](../string_wave_power/string_wave_power.md)
+- **Situations:** [Guitar string: After being plucked](../../../../objects/guitar_string/situations/guitar_string_plucked.md)
+- **Objects:** [Guitar string](../../../../objects/guitar_string/guitar_string.md)
 
 ## Sources
 

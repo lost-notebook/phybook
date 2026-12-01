@@ -16,6 +16,25 @@ properties:
     meaning: mass of each metre of string
     unit: kg/m
 rules: []
-situations: []
+situations:
+- id: guitar_string_plucked
+  title: After being plucked
+  conditions:
+  - both ends fixed
+  - small vibrations
+  - string stiffness, air drag and other losses ignored
+  effects:
+  - name: tension
+    direction: along the string
+    calculate_with: string_wave_speed
+  other_rules:
+  - wave_equation
+  - wave_speed
+  - string_standing_wave
+  - wave_superposition
+  - beat_frequency
+  results: []
+  missing_rules:
+  - how the guitar body turns vibrations into sound
 results: []
 missing_rules: []

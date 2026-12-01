@@ -49,6 +49,8 @@ Use it for a wave with one frequency. When the wave enters a still material, its
 - **Builds on:** [Average velocity](../../../classical_mechanics/motion/average_velocity/average_velocity.md)
 - **Used to derive:** [Doppler effect for sound](../../doppler_effect/doppler_shift/doppler_shift.md), [Air column closed at one end](../../standing_waves/closed_pipe_frequency/closed_pipe_frequency.md), [Air column open at both ends](../../standing_waves/open_pipe_frequency/open_pipe_frequency.md), [Standing waves on a string](../../standing_waves/string_standing_wave/string_standing_wave.md)
 - **Related:** [Phase velocity](../phase_velocity/phase_velocity.md)
+- **Situations:** [Guitar string: After being plucked](../../../../objects/guitar_string/situations/guitar_string_plucked.md)
+- **Objects:** [Guitar string](../../../../objects/guitar_string/guitar_string.md)
 
 ## Sources
 

@@ -47,6 +47,8 @@ It's easiest to hear when the frequencies are close. If they're far apart, you u
 - **Topic:** [Interference](../wave_interference.md)
 - **Fields:** [Wave Physics](../../../../fields/field_wave_physics.md), [Acoustics](../../../../fields/field_acoustics.md)
 - **Related:** [Adding waves](../wave_superposition/wave_superposition.md)
+- **Situations:** [Guitar string: After being plucked](../../../../objects/guitar_string/situations/guitar_string_plucked.md)
+- **Objects:** [Guitar string](../../../../objects/guitar_string/guitar_string.md)
 
 ## Sources
 

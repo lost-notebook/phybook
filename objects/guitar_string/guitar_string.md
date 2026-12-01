@@ -20,4 +20,16 @@ A thin string fixed at both ends. This page covers its ideal vibration, not the 
 ## Connections
 
 - **Fields:** [Wave Physics](../../fields/field_wave_physics.md), [Acoustics](../../fields/field_acoustics.md)
+
+### Situations
+
+- [After being plucked](situations/guitar_string_plucked.md): [Wave speed on a string](../../physics/waves_and_acoustics/wave_motion/string_wave_speed/string_wave_speed.md), [Wave equation](../../physics/waves_and_acoustics/wave_motion/wave_equation/wave_equation.md), [Wave speed, frequency and wavelength](../../physics/waves_and_acoustics/wave_motion/wave_speed/wave_speed.md), [Standing waves on a string](../../physics/waves_and_acoustics/standing_waves/string_standing_wave/string_standing_wave.md), [Adding waves](../../physics/waves_and_acoustics/wave_interference/wave_superposition/wave_superposition.md), [Beats](../../physics/waves_and_acoustics/wave_interference/beat_frequency/beat_frequency.md)
+
+### Physics by sector
+
+- **[Waves and acoustics](../../physics/waves_and_acoustics/waves_and_acoustics.md):** [Wave speed on a string](../../physics/waves_and_acoustics/wave_motion/string_wave_speed/string_wave_speed.md), [Wave equation](../../physics/waves_and_acoustics/wave_motion/wave_equation/wave_equation.md), [Wave speed, frequency and wavelength](../../physics/waves_and_acoustics/wave_motion/wave_speed/wave_speed.md), [Standing waves on a string](../../physics/waves_and_acoustics/standing_waves/string_standing_wave/string_standing_wave.md), [Adding waves](../../physics/waves_and_acoustics/wave_interference/wave_superposition/wave_superposition.md), [Beats](../../physics/waves_and_acoustics/wave_interference/beat_frequency/beat_frequency.md)
+
+### Missing rules
+
+- how the guitar body turns vibrations into sound
 <!-- END GENERATED: links -->
