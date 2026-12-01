@@ -49,6 +49,7 @@ Use it when the gap is much smaller than the plates. Fields near the edges make 
 - **Topic:** [Electrostatics](../electrostatics.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md), [Electronics](../../../../fields/field_electronics.md)
 - **Builds on:** [Voltage in a uniform electric field](../uniform_field_voltage/uniform_field_voltage.md), [Capacitance](../capacitance/capacitance.md)
+- **Related:** [Maxwell's equations (integral form)](../../maxwells_equations/maxwell_equations/maxwell_equations.md)
 
 ## Sources
 

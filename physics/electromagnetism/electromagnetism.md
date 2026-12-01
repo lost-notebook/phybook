@@ -5,7 +5,7 @@ tags: [sector]
 # Electromagnetism
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 16 of 39 rules done. **Reviewed by a person:** 0 of 16.
+**Core checklist:** 17 of 39 rules done. **Reviewed by a person:** 0 of 17.
 
 ## Topics
 
@@ -14,14 +14,13 @@ tags: [sector]
 - [Magnetism](magnetism/magnetism.md): 3 rules
 - Induction: no rules yet
 - [Electric motors](electric_motors/electric_motors.md): 1 rule
-- Maxwell's equations: no rules yet
+- [Maxwell's equations](maxwells_equations/maxwells_equations.md): 1 rule
 - Electromagnetic waves: no rules yet
 - Electronics: no rules yet
 - Batteries: no rules yet
 
 ## Not done yet
 
-- `maxwell_equations` (planned)
 - `wire_magnetic_field` (planned)
 - `magnetic_flux` (planned)
 - `faraday_coil` (planned)

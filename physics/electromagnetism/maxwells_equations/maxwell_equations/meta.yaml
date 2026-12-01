@@ -1,0 +1,35 @@
+id: maxwell_equations
+title: Maxwell's equations (integral form)
+kind: law
+sector: electromagnetism
+topic: maxwells_equations
+also_in: []
+fields: [electromagnetism]
+
+formula: "Phi_Es = Q / eps_0; Phi_Bs = 0; circ_E = -dPhi_B; circ_B = mu_0 * (I + eps_0 * dPhi_E)"
+unit_check: automatic
+symbols:
+  Phi_Es: {meaning: electric flux out through a closed surface, unit: V*m}
+  Q: {meaning: total charge inside the closed surface, unit: C}
+  eps_0: {meaning: permittivity of empty space, unit: F/m}
+  Phi_Bs: {meaning: magnetic flux out through the closed surface, unit: Wb}
+  circ_E: {meaning: electric field added up around a closed loop, unit: V}
+  dPhi_B: {meaning: rate of change of magnetic flux through the loop, unit: V}
+  circ_B: {meaning: magnetic field added up around the loop, unit: T*m}
+  mu_0: {meaning: permeability of empty space, unit: T*m/A}
+  I: {meaning: total current through the loop, unit: A}
+  dPhi_E: {meaning: rate of change of electric flux through the loop, unit: V*m/s}
+constraints: [eps_0 > 0, mu_0 > 0]
+assumes: ['all charges and currents are included, even those inside materials', classical physics, fixed surfaces and loops, the loop and the surface across it use the same right-hand rule]
+does_not_apply_to: [quantum effects, 'moving loops, without allowing for their motion']
+
+derived_from: []
+same_effect_as: []
+related: [parallel_plate_capacitor, lorentz_force]
+
+lean_status: stated
+sources:
+  - {supports: Maxwell's equations in integral form, url: 'https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves'}
+review:
+  physics: pending
+  lean_meaning: pending

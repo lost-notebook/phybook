@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add Maxwell's equations (integral form) rule
+
+- **Changed:** `maxwell_equations`
+- **What:** Added this law, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for Electromagnetism and Electronics.
+
 ## 2026-12-01: Add magnetic force on a wire rule
 
 - **Changed:** `magnetic_force_on_wire`

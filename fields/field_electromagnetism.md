@@ -29,6 +29,7 @@ tags: [field]
 | [Energy stored in a capacitor](../physics/electromagnetism/electrostatics/capacitor_energy/capacitor_energy.md) | `U = C * V**2 / 2` | Derived formula | Proved from its stated assumptions |
 | [Lorentz force](../physics/electromagnetism/magnetism/lorentz_force/lorentz_force.md) | `F = q * (E + v x B)` | Law | Stated, not proved |
 | [Magnetic force on a wire](../physics/electromagnetism/magnetism/magnetic_force_on_wire/magnetic_force_on_wire.md) | `F = i * L * B * sin(theta)` | Derived formula | Proved from its stated assumptions |
+| [Maxwell's equations (integral form)](../physics/electromagnetism/maxwells_equations/maxwell_equations/maxwell_equations.md) | `Phi_Es = Q / eps_0; Phi_Bs = 0; circ_E = -dPhi_B; circ_B = mu_0 * (I + eps_0 * dPhi_E)` | Law | Stated, not proved |
 | [Ohm's law](../physics/electromagnetism/circuits/ohms_law/ohms_law.md) | `V = i * R` | Experimental formula | Stated, not proved |
 | [Parallel-plate capacitor](../physics/electromagnetism/electrostatics/parallel_plate_capacitor/parallel_plate_capacitor.md) | `C = eps * A / d` | Derived formula | Proved from its stated assumptions |
 | [Resistive heating](../physics/electromagnetism/circuits/resistive_heating/resistive_heating.md) | `P = i**2 * R` | Derived formula | Proved from its stated assumptions |
