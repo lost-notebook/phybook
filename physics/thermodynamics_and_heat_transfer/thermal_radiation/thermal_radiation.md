@@ -1,0 +1,13 @@
+---
+tags: [topic]
+---
+
+# Thermal radiation
+
+<!-- BEGIN GENERATED: links -->
+**Sector:** [Thermodynamics and heat transfer](../thermodynamics_and_heat_transfer.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Stefan–Boltzmann law](stefan_boltzmann_law/stefan_boltzmann_law.md) | `P = e * sigma * A * T**4` | Law | Stated, not proved |
+<!-- END GENERATED: links -->

@@ -5,7 +5,7 @@ tags: [sector]
 # Thermodynamics and heat transfer
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 22 of 28 rules done. **Reviewed by a person:** 0 of 22.
+**Core checklist:** 23 of 28 rules done. **Reviewed by a person:** 0 of 23.
 
 ## Topics
 
@@ -17,12 +17,11 @@ tags: [sector]
 - [Phase changes](phase_changes/phase_changes.md): 1 rule
 - [Conduction](conduction/conduction.md): 4 rules
 - [Convection](convection/convection.md): 1 rule
-- Thermal radiation: no rules yet
+- [Thermal radiation](thermal_radiation/thermal_radiation.md): 1 rule
 - Combustion: no rules yet
 
 ## Not done yet
 
-- `stefan_boltzmann_law` (planned)
 - `net_radiation` (planned)
 - `biot_number` (planned)
 - `newton_cooling` (planned)
