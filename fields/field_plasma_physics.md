@@ -23,5 +23,5 @@ tags: [field]
 
 ## Objects
 
-No objects yet.
+- [Neon sign](../objects/neon_sign/neon_sign.md)
 <!-- END GENERATED: links -->

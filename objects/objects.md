@@ -27,6 +27,7 @@ This book shows what acts on an object in each situation, and links to the rules
 - [Loudspeaker](loudspeaker/loudspeaker.md)
 - [Motor](motor/motor.md)
 - [Motor with propeller](motor_with_propeller/motor_with_propeller.md)
+- [Neon sign](neon_sign/neon_sign.md)
 - [Paper clip](paper_clip/paper_clip.md)
 - [Paper plane](paper_plane/paper_plane.md)
 - [Playground swing](playground_swing/playground_swing.md)

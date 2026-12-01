@@ -1,0 +1,21 @@
+id: neon_sign
+title: Neon sign
+fields:
+- plasma_physics
+- electromagnetism
+- photonics
+directions: The direction from the positive to the negative electrode is positive for the electric field.
+parts: []
+properties:
+  p:
+    meaning: gas pressure
+    unit: Pa
+  d:
+    meaning: distance between electrodes
+    unit: m
+rules: []
+situations: []
+results: []
+missing_rules:
+- colours of light from each gas
+- brightness and electrical power
