@@ -26,17 +26,14 @@ situations:
   - surface barely moves
   - friction small enough to ignore
   effects:
-  - name: pressure from the water
-    direction: outward at the opening
-    calculate_with: hydrostatic_pressure
-    also_described_by:
-    - bernoulli_equation
+  - name: pressure and gravity acting on the moving water
+    direction: from the surface to the opening
+    calculate_with: bernoulli_equation
   other_rules:
   - torricelli_law
   - volume_flow_rate
   - continuity_equation
-  - reynolds_number
-  - pipe_pressure_loss
+  - hydrostatic_pressure
   results:
   - water_tank_and_tap_flow_rate
   missing_rules:

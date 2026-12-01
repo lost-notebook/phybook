@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Fix pressure in the flowing water tank
+
+- **Changed:** `water_tank_and_tap_flowing`
+- **What:** Uses Bernoulli's equation for moving water and still-water pressure only inside the tank. Removes two pipe rules.
+- **Why:** Still-water pressure doesn't apply at a flowing opening, and this situation has no pipe.
+
 ## 2026-12-01: Add wheel torque to the disc brake
 
 - **Changed:** `disc_brake_braking`
