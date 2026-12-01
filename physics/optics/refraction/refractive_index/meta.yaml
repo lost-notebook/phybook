@@ -1,0 +1,28 @@
+id: refractive_index
+title: Refractive index
+kind: definition
+sector: optics
+topic: refraction
+also_in: []
+fields: [optics]
+
+formula: "n = c_0 / v"
+unit_check: automatic
+symbols:
+  n: {meaning: refractive index, unit: '1'}
+  c_0: {meaning: speed of light in empty space, unit: m/s}
+  v: {meaning: phase speed of light in the material, unit: m/s}
+constraints: [c_0 > 0, v > 0]
+assumes: [one frequency of light]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [phase_velocity]
+
+lean_status: stated
+sources:
+  - {supports: Refractive index and the speed of light in materials, url: 'https://openstax.org/books/university-physics-volume-3/pages/1-3-refraction'}
+review:
+  physics: pending
+  lean_meaning: pending

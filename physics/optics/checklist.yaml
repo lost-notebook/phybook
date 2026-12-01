@@ -2,7 +2,7 @@
 status: agreed
 rules:
   - {id: law_of_reflection, kind: law, topic: reflection, status: done}
-  - {id: refractive_index, kind: definition, topic: refraction, status: planned}
+  - {id: refractive_index, kind: definition, topic: refraction, status: done}
   - {id: snells_law, kind: law, topic: refraction, status: planned}
   - {id: critical_angle, kind: derived, topic: reflection, status: planned}
   - {id: thin_lens_equation, kind: derived, topic: lenses_and_mirrors, status: planned}

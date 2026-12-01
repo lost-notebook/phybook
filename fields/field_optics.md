@@ -24,6 +24,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Law of reflection](../physics/optics/reflection/law_of_reflection/law_of_reflection.md) | `theta_r = theta_i` | Law | Stated, not proved |
+| [Refractive index](../physics/optics/refraction/refractive_index/refractive_index.md) | `n = c_0 / v` | Definition | Stated, not proved |
 
 ## Objects
 
