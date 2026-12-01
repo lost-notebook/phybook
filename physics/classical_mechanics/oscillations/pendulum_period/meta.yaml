@@ -1,0 +1,28 @@
+id: pendulum_period
+title: Period of a simple pendulum (small swings)
+kind: derived
+sector: classical_mechanics
+topic: oscillations
+also_in: []
+fields: [vibrations_and_oscillations]
+
+formula: "T = 2 * pi * sqrt(L / g)"
+unit_check: automatic
+symbols:
+  T: {meaning: period, unit: s}
+  L: {meaning: distance from the pivot to the mass, unit: m}
+  g: {meaning: strength of gravity, unit: m/s^2}
+constraints: [L > 0, g > 0]
+assumes: ['small swings, using sin θ ≈ θ', small mass on a light rod or string that doesn't stretch, no damping]
+does_not_apply_to: [large swings, large or uneven hanging objects]
+
+derived_from: [simple_harmonic_motion, oscillation_period]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Period of a simple pendulum and the small-angle approximation, url: 'https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums'}
+review:
+  physics: pending
+  lean_meaning: pending
