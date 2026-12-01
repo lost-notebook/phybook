@@ -9,22 +9,22 @@ This book holds the laws, definitions and formulas. Each rule is stored once, un
 <!-- BEGIN GENERATED: links -->
 | Sector | Core checklist |
 |---|---|
-| [Classical mechanics](classical_mechanics/classical_mechanics.md) | 85 of 85 done |
+| [Classical mechanics](classical_mechanics/classical_mechanics.md) | 85 of 88 done |
 | [Materials and solid mechanics](materials_and_solid_mechanics/materials_and_solid_mechanics.md) | 28 of 28 done |
-| [Fluid dynamics](fluid_dynamics/fluid_dynamics.md) | 44 of 44 done |
-| [Thermodynamics and heat transfer](thermodynamics_and_heat_transfer/thermodynamics_and_heat_transfer.md) | 35 of 35 done |
+| [Fluid dynamics](fluid_dynamics/fluid_dynamics.md) | 44 of 47 done |
+| [Thermodynamics and heat transfer](thermodynamics_and_heat_transfer/thermodynamics_and_heat_transfer.md) | 35 of 36 done |
 | [Statistical mechanics](statistical_mechanics/statistical_mechanics.md) | not agreed yet |
 | [Waves and acoustics](waves_and_acoustics/waves_and_acoustics.md) | 20 of 20 done |
 | [Electromagnetism](electromagnetism/electromagnetism.md) | 39 of 39 done |
-| [Optics](optics/optics.md) | 13 of 13 done |
+| [Optics](optics/optics.md) | 13 of 19 done |
 | [Relativity](relativity/relativity.md) | not agreed yet |
 | [Quantum mechanics](quantum_mechanics/quantum_mechanics.md) | 1 of 1 done |
 | [Atomic and molecular physics](atomic_and_molecular_physics/atomic_and_molecular_physics.md) | not agreed yet |
 | [Condensed matter](condensed_matter/condensed_matter.md) | 9 of 9 done |
-| [Nuclear physics](nuclear_physics/nuclear_physics.md) | not agreed yet |
+| [Nuclear physics](nuclear_physics/nuclear_physics.md) | 0 of 9 done |
 | [Particle physics and quantum fields](particle_physics_and_quantum_fields/particle_physics_and_quantum_fields.md) | not agreed yet |
-| [Plasma physics](plasma_physics/plasma_physics.md) | not agreed yet |
+| [Plasma physics](plasma_physics/plasma_physics.md) | 0 of 7 done |
 | [Astrophysics and cosmology](astrophysics_and_cosmology/astrophysics_and_cosmology.md) | not agreed yet |
-| [Earth and environmental physics](earth_and_environmental_physics/earth_and_environmental_physics.md) | not agreed yet |
+| [Earth and environmental physics](earth_and_environmental_physics/earth_and_environmental_physics.md) | 0 of 13 done |
 | [Biophysics](biophysics/biophysics.md) | 7 of 7 done |
 <!-- END GENERATED: links -->

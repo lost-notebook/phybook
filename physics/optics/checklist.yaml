@@ -14,3 +14,9 @@ rules:
   - {id: single_slit_minima, kind: derived, topic: diffraction, status: done}
   - {id: rayleigh_criterion, kind: definition, topic: diffraction, status: done}
   - {id: malus_law, kind: derived, topic: polarisation, status: done}
+  - {id: laser_threshold, kind: derived, topic: lasers, status: planned}
+  - {id: fibre_numerical_aperture, kind: derived, topic: optical_fibres, status: planned}
+  - {id: fibre_loss, kind: experimental, topic: optical_fibres, status: planned}
+  - {id: fibre_v_number, kind: definition, topic: optical_fibres, status: planned}
+  - {id: photodiode_response, kind: derived, topic: light_sources_and_detectors, status: planned}
+  - {id: led_wavelength, kind: derived, topic: light_sources_and_detectors, status: planned}

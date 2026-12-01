@@ -1,3 +1,10 @@
 # Core rules for this sector. Status: planned, in_progress or done.
-status: not_agreed_yet
-rules: []
+status: agreed
+rules:
+  - {id: debye_length, kind: definition, topic: plasma_properties, status: planned}
+  - {id: plasma_parameter, kind: definition, topic: plasma_properties, status: planned}
+  - {id: plasma_frequency, kind: derived, topic: plasma_waves, status: planned}
+  - {id: cyclotron_motion, kind: derived, topic: charged_particle_motion, status: planned}
+  - {id: exb_drift_speed, kind: derived, topic: charged_particle_motion, status: planned}
+  - {id: saha_equation, kind: law, topic: plasma_properties, status: planned}
+  - {id: paschen_law, kind: experimental, topic: plasma_properties, status: planned}

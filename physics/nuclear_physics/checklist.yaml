@@ -1,3 +1,12 @@
 # Core rules for this sector. Status: planned, in_progress or done.
-status: not_agreed_yet
-rules: []
+status: agreed
+rules:
+  - {id: radioactive_decay, kind: derived, topic: radioactivity, status: planned}
+  - {id: half_life, kind: derived, topic: radioactivity, status: planned}
+  - {id: radioactive_activity, kind: definition, topic: radioactivity, status: planned}
+  - {id: radiation_attenuation, kind: derived, topic: radiation_and_matter, status: planned}
+  - {id: half_value_layer, kind: derived, topic: radiation_and_matter, status: planned}
+  - {id: compton_shift, kind: derived, topic: radiation_and_matter, status: planned}
+  - {id: absorbed_dose, kind: definition, topic: radiation_dose, status: planned}
+  - {id: equivalent_dose, kind: definition, topic: radiation_dose, status: planned}
+  - {id: effective_dose, kind: definition, topic: radiation_dose, status: planned}

@@ -5,7 +5,7 @@ tags: [sector]
 # Optics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 13 of 13 rules done. **Reviewed by a person:** 0 of 13.
+**Core checklist:** 13 of 19 rules done. **Reviewed by a person:** 0 of 13.
 
 ## Topics
 
@@ -18,6 +18,15 @@ tags: [sector]
 - Lasers: no rules yet
 - Optical fibres: no rules yet
 - Light sources and detectors: no rules yet
+
+## Not done yet
+
+- `laser_threshold` (planned)
+- `fibre_numerical_aperture` (planned)
+- `fibre_loss` (planned)
+- `fibre_v_number` (planned)
+- `photodiode_response` (planned)
+- `led_wavelength` (planned)
 
 ## Related rules stored elsewhere
 
