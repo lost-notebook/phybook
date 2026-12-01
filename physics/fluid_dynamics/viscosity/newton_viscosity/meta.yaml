@@ -1,0 +1,29 @@
+id: newton_viscosity
+title: Newton's law of viscosity
+kind: experimental
+sector: fluid_dynamics
+topic: viscosity
+also_in: []
+fields: [fluid_mechanics, tribology]
+
+formula: "tau = mu * v / L"
+unit_check: automatic
+symbols:
+  tau: {meaning: shear stress on the plates, unit: Pa}
+  mu: {meaning: measured viscosity, unit: Pa*s}
+  v: {meaning: speed of one plate past the other, unit: m/s}
+  L: {meaning: gap between the plates, unit: m}
+constraints: [mu > 0, L > 0]
+assumes: [smooth flow between two parallel plates, fluid speed changes evenly across the gap, the fluid doesn't slip at the plates, viscosity doesn't depend on how fast the fluid is sheared]
+does_not_apply_to: [turbulent flow, fluids whose viscosity depends on how fast they're sheared]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: 'Viscosity, from the force needed to move one plate past another', url: 'https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence'}
+review:
+  physics: pending
+  lean_meaning: pending

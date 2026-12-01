@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add Newton's law of viscosity rule
+
+- **Changed:** `newton_viscosity`
+- **What:** Added this experimental formula, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for Fluid Mechanics and Aerodynamics.
+
 ## 2026-12-01: Add Torricelli's law rule
 
 - **Changed:** `torricelli_law`

@@ -18,6 +18,12 @@ tags: [field]
 | [Maximum static friction](../physics/classical_mechanics/friction/static_friction_limit/static_friction_limit.md) | `f_max = mu_s * N` | Experimental formula | Stated, not proved |
 | [Rolling without slipping](../physics/classical_mechanics/rotational_motion/rolling_without_slipping/rolling_without_slipping.md) | `v = R * omega` | Definition | Stated, not proved |
 
+### [Fluid dynamics](../physics/fluid_dynamics/fluid_dynamics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Newton's law of viscosity](../physics/fluid_dynamics/viscosity/newton_viscosity/newton_viscosity.md) | `tau = mu * v / L` | Experimental formula | Stated, not proved |
+
 ## Objects
 
 - [Box on a ramp](../objects/box_on_ramp/box_on_ramp.md)

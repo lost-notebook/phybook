@@ -19,6 +19,7 @@ tags: [field]
 | [Density](../physics/fluid_dynamics/pressure/mass_density/mass_density.md) | `rho = m / V` | Definition | Stated, not proved |
 | [Hydraulic press](../physics/fluid_dynamics/pressure/hydraulic_press/hydraulic_press.md) | `F_2 = F_1 * A_2 / A_1` | Derived formula | Proved from its stated assumptions |
 | [Mass flow rate](../physics/fluid_dynamics/fluid_flow/mass_flow_rate/mass_flow_rate.md) | `m_dot = rho * A * v` | Definition | Stated, not proved |
+| [Newton's law of viscosity](../physics/fluid_dynamics/viscosity/newton_viscosity/newton_viscosity.md) | `tau = mu * v / L` | Experimental formula | Stated, not proved |
 | [Pascal's principle](../physics/fluid_dynamics/pressure/pascals_principle/pascals_principle.md) | `dp_1 = dp_2` | Law | Stated, not proved |
 | [Pressure](../physics/fluid_dynamics/pressure/fluid_pressure/fluid_pressure.md) | `p = F / A` | Definition | Stated, not proved |
 | [Pressure with depth](../physics/fluid_dynamics/pressure/hydrostatic_pressure/hydrostatic_pressure.md) | `p = p_0 + rho * g * h` | Derived formula | Proved from its stated assumptions |
