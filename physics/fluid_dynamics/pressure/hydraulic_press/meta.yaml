@@ -1,0 +1,29 @@
+id: hydraulic_press
+title: Hydraulic press
+kind: derived
+sector: fluid_dynamics
+topic: pressure
+also_in: []
+fields: [fluid_mechanics]
+
+formula: "F_2 = F_1 * A_2 / A_1"
+unit_check: automatic
+symbols:
+  F_2: {meaning: extra force on piston 2, unit: N}
+  F_1: {meaning: extra force on piston 1, unit: N}
+  A_2: {meaning: area of piston 2, unit: m^2}
+  A_1: {meaning: area of piston 1, unit: m^2}
+constraints: [A_1 > 0, A_2 > 0]
+assumes: ['still, enclosed liquid that can''t be compressed', no friction or leaks]
+does_not_apply_to: [systems with significant friction or leaks]
+
+derived_from: [fluid_pressure, pascals_principle]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Force and area in a hydraulic system, url: 'https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -19,7 +19,7 @@ rules:
   - {id: fluid_pressure, kind: definition, topic: pressure, status: done}
   - {id: hydrostatic_pressure, kind: derived, topic: pressure, status: done}
   - {id: pascals_principle, kind: law, topic: pressure, status: done}
-  - {id: hydraulic_press, kind: derived, topic: pressure, status: planned}
+  - {id: hydraulic_press, kind: derived, topic: pressure, status: done}
   - {id: buoyant_force, kind: derived, topic: buoyancy, status: planned}
   - {id: volume_flow_rate, kind: definition, topic: fluid_flow, status: planned}
   - {id: continuity_equation, kind: derived, topic: fluid_flow, status: planned}

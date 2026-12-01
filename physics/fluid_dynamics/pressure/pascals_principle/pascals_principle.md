@@ -45,6 +45,7 @@ Use it for enclosed liquids once they've settled. The **changes** in pressure ar
 
 - **Topic:** [Pressure](../pressure.md)
 - **Fields:** [Fluid Mechanics](../../../../fields/field_fluid_mechanics.md)
+- **Used to derive:** [Hydraulic press](../hydraulic_press/hydraulic_press.md)
 - **Related:** [Pressure with depth](../hydrostatic_pressure/hydrostatic_pressure.md)
 
 ## Sources
