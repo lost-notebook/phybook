@@ -54,5 +54,6 @@ Use it for very brittle materials, such as glass. In most metals, bending near t
 
 ## Sources
 
-- <https://web.mit.edu/course/3/3.11/www/modules/frac.pdf>: Griffith's energy balance and fracture stress
+- <https://ntrs.nasa.gov/api/citations/19920021173/downloads/19920021173.pdf>: A crack of length 2a inside a large plate, with its energy, two new surfaces, fracture stress and the effect of yielding in metals (pages 2–3, PDF pages 10–11)
+- <https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/e5bca953e1dbd0cd0376f0f77033dc0d_MIT3_11F99_frac.pdf>: The 1.12 edge-crack factor in Table 1 (page 8). Its energy calculation on pages 2–3 is for an edge crack, so it isn't used here
 <!-- END GENERATED: links -->

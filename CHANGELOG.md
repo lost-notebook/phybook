@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Replace the sources for Griffith fracture
+
+- **Changed:** `griffith_fracture`
+- **What:** A NASA report now supports the energy and fracture stress for a crack inside a plate. The MIT OpenCourseWare copy of the old source supports the edge-crack factor. The formula, conditions, note and Lean files are unchanged, and the reviews were already pending.
+- **Why:** The old source gave the same final formula, but used a simplified energy calculation for an edge crack.
+
 ## 2026-12-01: Update .gitignore
 
 - **Changed:** `.gitignore`
