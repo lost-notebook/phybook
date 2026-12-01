@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add approved sources
+
+- **Changed:** `sources.yaml`
+- **What:** Listed the websites that entries may cite.
+- **Why:** So every formula can be traced to a trusted source.
+
 ## 2026-12-01: Add sectors, topics and fields
 
 - **Changed:** `taxonomy.yaml`

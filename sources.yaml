@@ -1,0 +1,13 @@
+# The only websites that entries may cite.
+# Open every page before citing it, and check that it supports the entry.
+# Cite sources, but never copy their text. Ask the owner before adding a site.
+# A URL is allowed if its host is listed here or is a subdomain of a listed host.
+
+sources:
+  - {name: OpenStax, host: openstax.org, use: Textbook physics}
+  - {name: NASA, host: nasa.gov, use: "Aerodynamics, propulsion, atmosphere and space"}
+  - {name: NIST, host: nist.gov, use: "Constants, units and measurement"}
+  - {name: BIPM, host: bipm.org, use: The SI system of units}
+  - {name: The Feynman Lectures on Physics, host: feynmanlectures.caltech.edu, use: Textbook physics}
+  - {name: MIT OpenCourseWare, host: ocw.mit.edu, use: University courses}
+  - {name: MIT course notes, host: web.mit.edu, use: University course notes published by MIT}
