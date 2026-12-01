@@ -47,6 +47,7 @@ Use it when concentration is the only thing driving diffusion. Electric fields, 
 
 - **Topic:** [Diffusion](../diffusion.md)
 - **Fields:** [Materials Physics](../../../../fields/field_materials_physics.md)
+- **Used to derive:** [Fick's second law](../fick_second_law/fick_second_law.md)
 - **Related:** [Fourier's law for a flat wall](../../../thermodynamics_and_heat_transfer/conduction/fourier_conduction/fourier_conduction.md)
 
 ## Sources

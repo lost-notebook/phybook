@@ -22,7 +22,7 @@ rules:
   - {id: linear_thermal_expansion, kind: experimental, topic: thermal_expansion, status: done}
   - {id: thermal_stress, kind: derived, topic: thermal_expansion, status: done}
   - {id: fick_first_law, kind: experimental, topic: diffusion, status: done}
-  - {id: fick_second_law, kind: derived, topic: diffusion, status: planned}
+  - {id: fick_second_law, kind: derived, topic: diffusion, status: done}
   - {id: diffusion_temperature, kind: experimental, topic: diffusion, status: planned}
   - {id: griffith_fracture, kind: derived, topic: fracture, status: planned}
   - {id: basquin_fatigue, kind: experimental, topic: fatigue, status: planned}

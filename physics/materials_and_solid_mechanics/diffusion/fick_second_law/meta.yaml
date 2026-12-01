@@ -1,0 +1,28 @@
+id: fick_second_law
+title: Fick's second law
+kind: derived
+sector: materials_and_solid_mechanics
+topic: diffusion
+also_in: []
+fields: [materials_physics]
+
+formula: "c_t = D * c_xx"
+unit_check: automatic
+symbols:
+  c_t: {meaning: rate of change of concentration over time, unit: mol/(m^3*s)}
+  D: {meaning: constant diffusion coefficient, unit: m^2/s}
+  c_xx: {meaning: second rate of change of concentration with position, unit: mol/m^5}
+constraints: [D > 0]
+assumes: [diffusion in one direction, constant diffusion coefficient, particles aren't created or destroyed]
+does_not_apply_to: [a diffusion coefficient that changes with position, chemical reactions]
+
+derived_from: [fick_first_law]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Fick's second law for diffusion that changes over time, url: 'https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/e984fbef910102c34ac5ef86f1c939c8_MIT3_091SCF09_aln09.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
