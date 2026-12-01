@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add cup of tea object
+
+- **Changed:** `cup_of_tea`
+- **What:** Added its parts, properties, directions and signs, and links to rules.
+- **Why:** Needed for Thermodynamics and Heat Transfer.
+
 ## 2026-12-01: Add refrigerator: heat released to the room result
 
 - **Changed:** `refrigerator_heat_to_room`

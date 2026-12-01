@@ -10,6 +10,7 @@ This book shows what acts on an object in each situation, and links to the rules
 - [Ball](ball/ball.md)
 - [Bicycle wheel](bicycle_wheel/bicycle_wheel.md)
 - [Box on a ramp](box_on_ramp/box_on_ramp.md)
+- [Cup of tea](cup_of_tea/cup_of_tea.md)
 - [Motor](motor/motor.md)
 - [Motor with propeller](motor_with_propeller/motor_with_propeller.md)
 - [Paper plane](paper_plane/paper_plane.md)

@@ -36,5 +36,6 @@ tags: [field]
 
 ## Objects
 
+- [Cup of tea](../objects/cup_of_tea/cup_of_tea.md)
 - [Refrigerator](../objects/refrigerator/refrigerator.md)
 <!-- END GENERATED: links -->
