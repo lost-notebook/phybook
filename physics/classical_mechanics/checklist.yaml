@@ -27,7 +27,7 @@ rules:
   - {id: sliding_angle, kind: derived, topic: friction, status: done}
   - {id: spring_force, kind: experimental, topic: forces, status: done}
   - {id: centripetal_force, kind: derived, topic: dynamics, status: done}
-  - {id: universal_gravitation, kind: law, topic: gravity, status: planned}
+  - {id: universal_gravitation, kind: law, topic: gravity, status: done}
   - {id: surface_gravity, kind: derived, topic: gravity, status: planned}
   - {id: work, kind: definition, topic: energy, status: planned}
   - {id: kinetic_energy, kind: definition, topic: energy, status: planned}

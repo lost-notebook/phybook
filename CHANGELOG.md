@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add Newton's law of gravitation rule
+
+- **Changed:** `universal_gravitation`
+- **What:** Added this law, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for Classical Mechanics and Rotational Dynamics.
+
 ## 2026-12-01: Add Classical Mechanics and Rotational Dynamics rules to the checklists
 
 - **Changed:** `physics/*/checklist.yaml`

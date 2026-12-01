@@ -9,7 +9,11 @@ tags: [field]
 
 ## Rules
 
-No rules yet.
+### [Classical mechanics](../physics/classical_mechanics/classical_mechanics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Newton's law of gravitation](../physics/classical_mechanics/gravity/universal_gravitation/universal_gravitation.md) | `F = G * m_1 * m_2 / r**2` | Law | Stated, not proved |
 
 ## Objects
 

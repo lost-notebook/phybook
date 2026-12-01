@@ -1,0 +1,30 @@
+id: universal_gravitation
+title: Newton's law of gravitation
+kind: law
+sector: classical_mechanics
+topic: gravity
+also_in: []
+fields: [classical_mechanics]
+
+formula: "F = G * m_1 * m_2 / r**2"
+unit_check: automatic
+symbols:
+  F: {meaning: size of the pull between the objects, unit: N}
+  G: {meaning: gravitational constant, unit: N*m^2/kg^2}
+  m_1: {meaning: mass of the first object, unit: kg}
+  m_2: {meaning: mass of the second object, unit: kg}
+  r: {meaning: distance between their centres, unit: m}
+constraints: [G > 0, m_1 > 0, m_2 > 0, r > 0]
+assumes: ['point masses, or spheres whose mass is spread evenly around the centre', weak gravity]
+does_not_apply_to: [very strong gravity, overlapping objects]
+
+derived_from: []
+same_effect_as: []
+related: [newton_third_law]
+
+lean_status: stated
+sources:
+  - {supports: 'The law, and measuring distance between centres', url: 'https://openstax.org/books/university-physics-volume-1/pages/13-1-newtons-law-of-universal-gravitation'}
+review:
+  physics: pending
+  lean_meaning: pending
