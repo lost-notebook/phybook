@@ -33,6 +33,12 @@ tags: [field]
 | [Work by a gas at constant temperature](../physics/thermodynamics_and_heat_transfer/gases/isothermal_work/isothermal_work.md) | `W = n * R * T * log(V_2 / V_1)` | Derived formula | Proved from its stated assumptions |
 | [Zeroth law of thermodynamics](../physics/thermodynamics_and_heat_transfer/laws_of_thermodynamics/zeroth_law/zeroth_law.md) | `if A and C are in thermal equilibrium, and B and C are too, then A and B are in thermal equilibrium` | Law | Stated, not proved |
 
+### [Statistical mechanics](../physics/statistical_mechanics/statistical_mechanics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Boltzmann's entropy formula](../physics/statistical_mechanics/microstates/boltzmann_entropy/boltzmann_entropy.md) | `S = k_B * log(W_m)` | Law | Stated, not proved |
+
 ### [Earth and environmental physics](../physics/earth_and_environmental_physics/earth_and_environmental_physics.md)
 
 | Rule | Formula | Kind | Lean |

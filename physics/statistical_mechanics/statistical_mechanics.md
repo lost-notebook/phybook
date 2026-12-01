@@ -5,11 +5,11 @@ tags: [sector]
 # Statistical mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 0 of 8 rules done. **Reviewed by a person:** 0 of 0.
+**Core checklist:** 1 of 8 rules done. **Reviewed by a person:** 0 of 1.
 
 ## Topics
 
-- Microstates: no rules yet
+- [Microstates](microstates/microstates.md): 1 rule
 - Ensembles: no rules yet
 - Partition functions: no rules yet
 - Kinetic theory: no rules yet
@@ -18,7 +18,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `boltzmann_entropy` (planned)
 - `boltzmann_ratio` (planned)
 - `two_level_energy` (planned)
 - `kinetic_gas_pressure` (planned)

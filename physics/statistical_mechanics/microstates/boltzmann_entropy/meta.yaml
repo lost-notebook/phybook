@@ -1,0 +1,28 @@
+id: boltzmann_entropy
+title: Boltzmann's entropy formula
+kind: law
+sector: statistical_mechanics
+topic: microstates
+also_in: []
+fields: [statistical_mechanics, thermodynamics]
+
+formula: "S = k_B * log(W_m)"
+unit_check: automatic
+symbols:
+  S: {meaning: entropy, unit: J/K}
+  k_B: {meaning: Boltzmann constant, unit: J/K}
+  W_m: {meaning: number of equally likely microscopic arrangements, unit: '1'}
+constraints: [k_B > 0, W_m >= 1]
+assumes: [isolated system in equilibrium, each allowed arrangement is equally likely]
+does_not_apply_to: [arrangements with different probabilities]
+
+derived_from: []
+same_effect_as: []
+related: [entropy_change]
+
+lean_status: stated
+sources:
+  - {supports: Entropy and the number of microstates, url: 'https://openstax.org/books/university-physics-volume-2/pages/4-7-entropy-on-a-microscopic-scale'}
+review:
+  physics: pending
+  lean_meaning: pending
