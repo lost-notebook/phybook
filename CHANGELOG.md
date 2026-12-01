@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add relative velocity rule
+
+- **Changed:** `relative_velocity`
+- **What:** Added this law, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for Kinematics and Dynamics.
+
 ## 2026-12-01: Add velocity and position with constant acceleration rule
 
 - **Changed:** `constant_acceleration_speed`

@@ -1,0 +1,28 @@
+id: relative_velocity
+title: Relative velocity
+kind: law
+sector: classical_mechanics
+topic: motion
+also_in: []
+fields: [kinematics]
+
+formula: "v_AC = v_AB + v_BC"
+unit_check: automatic
+symbols:
+  v_AC: {meaning: velocity of A measured from C, unit: m/s}
+  v_AB: {meaning: velocity of A measured from B, unit: m/s}
+  v_BC: {meaning: velocity of B measured from C, unit: m/s}
+constraints: []
+assumes: [speeds much lower than the speed of light, velocities along the same direction]
+does_not_apply_to: [speeds close to the speed of light]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Adding velocities measured from different reference frames, url: 'https://openstax.org/books/university-physics-volume-1/pages/4-5-relative-motion-in-one-and-two-dimensions'}
+review:
+  physics: pending
+  lean_meaning: pending

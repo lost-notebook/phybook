@@ -15,7 +15,7 @@ rules:
   - {id: constant_acceleration_velocity, kind: derived, topic: motion, status: done}
   - {id: constant_acceleration_position, kind: derived, topic: motion, status: done}
   - {id: constant_acceleration_speed, kind: derived, topic: motion, status: done}
-  - {id: relative_velocity, kind: law, topic: motion, status: planned}
+  - {id: relative_velocity, kind: law, topic: motion, status: done}
   - {id: projectile_motion, kind: derived, topic: motion, status: planned}
   - {id: projectile_range, kind: derived, topic: motion, status: planned}
   - {id: centripetal_acceleration, kind: derived, topic: motion, status: planned}
