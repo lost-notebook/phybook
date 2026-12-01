@@ -5,7 +5,7 @@ tags: [sector]
 # Materials and solid mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 27 of 28 rules done. **Reviewed by a person:** 0 of 27.
+**Core checklist:** 28 of 28 rules done. **Reviewed by a person:** 0 of 28.
 
 ## Topics
 
@@ -19,14 +19,10 @@ tags: [sector]
 - [Fracture](fracture/fracture.md): 1 rule
 - [Contact](contact/contact.md): 1 rule
 - [Wear and lubrication](wear_and_lubrication/wear_and_lubrication.md): 3 rules
-- Material structure: no rules yet
+- [Material structure](material_structure/material_structure.md): 1 rule
 - [Diffusion](diffusion/diffusion.md): 3 rules
 - [Thermal expansion](thermal_expansion/thermal_expansion.md): 2 rules
 - [Creep](creep/creep.md): 1 rule
-
-## Not done yet
-
-- `hall_petch` (planned)
 
 ## Related rules stored elsewhere
 

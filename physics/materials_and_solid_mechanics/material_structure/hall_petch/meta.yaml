@@ -1,0 +1,29 @@
+id: hall_petch
+title: Hall–Petch relation
+kind: experimental
+sector: materials_and_solid_mechanics
+topic: material_structure
+also_in: []
+fields: [materials_physics]
+
+formula: "sigma_y = sigma_0 + k_y / sqrt(d)"
+unit_check: automatic
+symbols:
+  sigma_y: {meaning: yield strength, unit: Pa}
+  sigma_0: {meaning: measured constant, unit: Pa}
+  k_y: {meaning: measured constant, unit: Pa*m^0.5}
+  d: {meaning: average grain diameter, unit: m}
+constraints: [k_y > 0, d > 0]
+assumes: [constants match the material and temperature, grain size is in the tested range]
+does_not_apply_to: [extremely small grains]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: The Hall–Petch relation and the grain sizes it covers, url: 'https://ntrs.nasa.gov/api/citations/20240000329/downloads/20240000329.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
