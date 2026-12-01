@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add Combustion, Propulsion and Biomechanics rules to the checklists
+
+- **Changed:** `physics/*/checklist.yaml`
+- **What:** Listed the core rules for Combustion, Propulsion and Biomechanics as planned, under their main sectors.
+- **Why:** So the list is clear before the rules are added.
+
 ## 2026-12-01: Add solar cell: longest useful wavelength result
 
 - **Changed:** `solar_cell_longest_wavelength`

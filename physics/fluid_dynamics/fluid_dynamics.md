@@ -5,7 +5,7 @@ tags: [sector]
 # Fluid dynamics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 36 of 36 rules done. **Reviewed by a person:** 0 of 36.
+**Core checklist:** 36 of 44 rules done. **Reviewed by a person:** 0 of 36.
 
 ## Topics
 
@@ -21,6 +21,17 @@ tags: [sector]
 - [Compressible flow](compressible_flow/compressible_flow.md): 1 rule
 - Jet and rocket propulsion: no rules yet
 - Explosions and blast waves: no rules yet
+
+## Not done yet
+
+- `general_thrust` (planned)
+- `propulsive_efficiency` (planned)
+- `figure_of_merit` (planned)
+- `advance_ratio` (planned)
+- `propeller_efficiency` (planned)
+- `specific_impulse` (planned)
+- `rocket_equation` (planned)
+- `thrust_specific_fuel` (planned)
 
 ## Related rules stored elsewhere
 
