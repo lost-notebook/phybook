@@ -31,7 +31,39 @@ properties:
     meaning: body area in the propeller's airflow
     unit: m^2
 rules: []
-situations: []
+situations:
+- id: motor_with_propeller_on_ground
+  title: On the ground
+  conditions:
+  - at rest on level ground
+  - propeller still or spinning steadily
+  - thrust no greater than weight
+  - no wind
+  effects:
+  - name: weight
+    direction: down
+    calculate_with: weight
+  - name: thrust
+    direction: up
+    calculate_with: propeller_thrust
+  - name: ground support
+    direction: up
+    calculate_with: ground_support
+  - name: air resistance to the propeller's spin
+    direction: opposite to the propeller's spin
+    calculate_with: propeller_torque
+  - name: guide torque on the motor body
+    direction: same direction as the propeller's spin
+    calculate_with: rotational_second_law
+  other_rules:
+  - newton_second_law
+  - newton_third_law
+  - load_factor
+  - dc_motor_torque
+  - resistive_heating
+  results: []
+  missing_rules:
+  - airflow on the body near the ground
 results: []
 missing_rules:
 - maximum thrust from the battery and motor

@@ -51,7 +51,8 @@ Use it for resistors, wires and motor windings. For windings, use the voltage ac
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md), [Electronics](../../../../fields/field_electronics.md), [Heat Transfer](../../../../fields/field_heat_transfer.md)
 - **Builds on:** [Ohm's law](../ohms_law/ohms_law.md), [Electrical power](../electrical_power/electrical_power.md)
 - **Related:** [DC motor torque](../../electric_motors/dc_motor_torque/dc_motor_torque.md)
-- **Objects:** [Motor](../../../../objects/motor/motor.md)
+- **Situations:** [Motor with propeller: On the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_on_ground.md)
+- **Objects:** [Motor](../../../../objects/motor/motor.md), [Motor with propeller](../../../../objects/motor_with_propeller/motor_with_propeller.md)
 
 ## Sources
 

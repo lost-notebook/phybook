@@ -32,7 +32,18 @@ Here, `m` is the mass of everything being lifted, including any extra load.
 - **Parts:** [Motor](../motor/motor.md), [Propeller](../propeller/propeller.md)
 - **Fields:** [Dynamics](../../fields/field_dynamics.md), [Aerodynamics](../../fields/field_aerodynamics.md), [Propulsion Physics](../../fields/field_propulsion_physics.md), [Rotational Dynamics](../../fields/field_rotational_dynamics.md), [Electromagnetism](../../fields/field_electromagnetism.md)
 
+### Situations
+
+- [On the ground](situations/motor_with_propeller_on_ground.md): [Weight](../../physics/classical_mechanics/forces/weight/weight.md), [Propeller thrust](../../physics/fluid_dynamics/propellers/propeller_thrust/propeller_thrust.md), [Ground support](../../physics/classical_mechanics/forces/ground_support/ground_support.md), [Propeller torque](../../physics/fluid_dynamics/propellers/propeller_torque/propeller_torque.md), [Newton's second law for rotation](../../physics/classical_mechanics/rotational_motion/rotational_second_law/rotational_second_law.md), [Newton's second law](../../physics/classical_mechanics/dynamics/newton_second_law/newton_second_law.md), [Newton's third law](../../physics/classical_mechanics/dynamics/newton_third_law/newton_third_law.md), [Load factor (g-force)](../../physics/classical_mechanics/forces/load_factor/load_factor.md), [DC motor torque](../../physics/electromagnetism/electric_motors/dc_motor_torque/dc_motor_torque.md), [Resistive heating](../../physics/electromagnetism/circuits/resistive_heating/resistive_heating.md)
+
+### Physics by sector
+
+- **[Classical mechanics](../../physics/classical_mechanics/classical_mechanics.md):** [Weight](../../physics/classical_mechanics/forces/weight/weight.md), [Ground support](../../physics/classical_mechanics/forces/ground_support/ground_support.md), [Newton's second law for rotation](../../physics/classical_mechanics/rotational_motion/rotational_second_law/rotational_second_law.md), [Newton's second law](../../physics/classical_mechanics/dynamics/newton_second_law/newton_second_law.md), [Newton's third law](../../physics/classical_mechanics/dynamics/newton_third_law/newton_third_law.md), [Load factor (g-force)](../../physics/classical_mechanics/forces/load_factor/load_factor.md)
+- **[Fluid dynamics](../../physics/fluid_dynamics/fluid_dynamics.md):** [Propeller thrust](../../physics/fluid_dynamics/propellers/propeller_thrust/propeller_thrust.md), [Propeller torque](../../physics/fluid_dynamics/propellers/propeller_torque/propeller_torque.md)
+- **[Electromagnetism](../../physics/electromagnetism/electromagnetism.md):** [DC motor torque](../../physics/electromagnetism/electric_motors/dc_motor_torque/dc_motor_torque.md), [Resistive heating](../../physics/electromagnetism/circuits/resistive_heating/resistive_heating.md)
+
 ### Missing rules
 
 - maximum thrust from the battery and motor
+- airflow on the body near the ground
 <!-- END GENERATED: links -->

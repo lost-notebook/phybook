@@ -48,7 +48,8 @@ It works for contact forces and other everyday forces between two objects. In so
 - **Topic:** [Dynamics](../dynamics.md)
 - **Fields:** [Dynamics](../../../../fields/field_dynamics.md)
 - **Related:** [Newton's second law](../newton_second_law/newton_second_law.md), [Rotor momentum balance](../../../fluid_dynamics/rotor_momentum_theory/rotor_momentum_balance/rotor_momentum_balance.md)
-- **Objects:** [Propeller](../../../../objects/propeller/propeller.md)
+- **Situations:** [Motor with propeller: On the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_on_ground.md)
+- **Objects:** [Motor with propeller](../../../../objects/motor_with_propeller/motor_with_propeller.md), [Propeller](../../../../objects/propeller/propeller.md)
 
 ## Sources
 

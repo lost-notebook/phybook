@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add situation: Motor with propeller, on the ground
+
+- **Changed:** `motor_with_propeller_on_ground`
+- **What:** Added what acts on the object in this situation, and the rules that apply.
+- **Why:** Needed for the motor-with-propeller example.
+
 ## 2026-12-01: Add motor with propeller object
 
 - **Changed:** `motor_with_propeller`

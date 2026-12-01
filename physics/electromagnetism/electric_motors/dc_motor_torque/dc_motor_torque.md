@@ -49,7 +49,8 @@ Use it for a simple DC motor within its normal current range. At high currents, 
 - **Topic:** [Electric motors](../electric_motors.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md), [Electronics](../../../../fields/field_electronics.md)
 - **Related:** [Propeller torque](../../../fluid_dynamics/propellers/propeller_torque/propeller_torque.md), [Resistive heating](../../circuits/resistive_heating/resistive_heating.md)
-- **Objects:** [Motor](../../../../objects/motor/motor.md)
+- **Situations:** [Motor with propeller: On the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_on_ground.md)
+- **Objects:** [Motor](../../../../objects/motor/motor.md), [Motor with propeller](../../../../objects/motor_with_propeller/motor_with_propeller.md)
 
 ## Sources
 
