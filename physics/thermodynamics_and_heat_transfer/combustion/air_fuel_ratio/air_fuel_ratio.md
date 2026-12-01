@@ -46,7 +46,7 @@ Some sources use moles instead of mass, which gives a different number.
 
 - **Topic:** [Combustion](../combustion.md)
 - **Fields:** [Combustion Physics](../../../../fields/field_combustion_physics.md)
-- **Used to derive:** [Air needed to burn a hydrocarbon](../hydrocarbon_air_need/hydrocarbon_air_need.md)
+- **Used to derive:** [Air needed to burn a hydrocarbon](../hydrocarbon_air_need/hydrocarbon_air_need.md), [Simple ideal flame temperature](../simple_flame_temperature/simple_flame_temperature.md)
 - **Related:** [Equivalence ratio](../equivalence_ratio/equivalence_ratio.md)
 
 ## Sources

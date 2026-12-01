@@ -1,0 +1,30 @@
+id: simple_flame_temperature
+title: Simple ideal flame temperature
+kind: derived
+sector: thermodynamics_and_heat_transfer
+topic: combustion
+also_in: []
+fields: [combustion_physics]
+
+formula: "T_ad = T_0 + q_f / ((1 + AF) * c_p)"
+unit_check: automatic
+symbols:
+  T_ad: {meaning: ideal flame temperature, unit: K}
+  T_0: {meaning: starting temperature, unit: K}
+  q_f: {meaning: lower heating value of the fuel, unit: J/kg}
+  AF: {meaning: air–fuel ratio by mass, unit: '1'}
+  c_p: {meaning: average specific heat of the products, unit: J/(kg*K)}
+constraints: [T_0 > 0, q_f > 0, AF > 0, c_p > 0]
+assumes: [constant pressure with no heat lost and no work except expansion, 'exactly enough or extra air, so all the fuel burns', constant average specific heat, hot molecules don't break apart, fuel and air start near the heating value's reference temperature]
+does_not_apply_to: [mixtures with too much fuel, accurate flame temperatures]
+
+derived_from: [air_fuel_ratio, combustion_heat, specific_heat]
+same_effect_as: []
+related: [equivalence_ratio]
+
+lean_status: proved
+sources:
+  - {supports: Adiabatic flame temperature and the energy balance of burning, url: 'https://ocw.mit.edu/courses/2-60j-fundamentals-of-advanced-energy-conversion-spring-2020/14a05eef6de3152e00ec832f9d72e903_MIT2_60s20_lec5.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

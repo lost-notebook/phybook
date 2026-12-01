@@ -20,6 +20,7 @@ tags: [field]
 | [Heat engine efficiency](../physics/thermodynamics_and_heat_transfer/heat_engines/engine_efficiency/engine_efficiency.md) | `e = W / Q_h` | Definition | Stated, not proved |
 | [Heat engine energy balance](../physics/thermodynamics_and_heat_transfer/heat_engines/heat_engine_balance/heat_engine_balance.md) | `W = Q_h - Q_c` | Derived formula | Proved from its stated assumptions |
 | [Heat from burning fuel](../physics/thermodynamics_and_heat_transfer/combustion/combustion_heat/combustion_heat.md) | `Q = m_f * q_f` | Experimental formula | Stated, not proved |
+| [Simple ideal flame temperature](../physics/thermodynamics_and_heat_transfer/combustion/simple_flame_temperature/simple_flame_temperature.md) | `T_ad = T_0 + q_f / ((1 + AF) * c_p)` | Derived formula | Proved from its stated assumptions |
 
 ## Objects
 
