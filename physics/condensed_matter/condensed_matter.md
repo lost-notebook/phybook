@@ -5,20 +5,19 @@ tags: [sector]
 # Condensed matter
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 3 of 9 rules done. **Reviewed by a person:** 0 of 3.
+**Core checklist:** 4 of 9 rules done. **Reviewed by a person:** 0 of 4.
 
 ## Topics
 
 - [Crystals](crystals/crystals.md): 2 rules
 - Lattice vibrations: no rules yet
-- [Electron bands](electron_bands/electron_bands.md): 1 rule
+- [Electron bands](electron_bands/electron_bands.md): 2 rules
 - Semiconductors: no rules yet
 - Magnetic materials: no rules yet
 - Superconductivity: no rules yet
 
 ## Not done yet
 
-- `fermi_energy` (planned)
 - `mass_action` (planned)
 - `intrinsic_concentration` (planned)
 - `doped_carriers` (planned)

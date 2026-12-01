@@ -1,0 +1,29 @@
+id: fermi_energy
+title: Fermi energy of free electrons
+kind: derived
+sector: condensed_matter
+topic: electron_bands
+also_in: [quantum_mechanics, statistical_mechanics]
+fields: [solid_state_physics]
+
+formula: "E_F = hbar**2 * (3 * pi**2 * n)**(2/3) / (2 * m_e)"
+unit_check: automatic
+symbols:
+  E_F: {meaning: 'Fermi energy, measured from the lowest state', unit: J}
+  hbar: {meaning: reduced Planck constant, unit: J*s}
+  n: {meaning: free electrons in each cubic metre, unit: 1/m^3}
+  m_e: {meaning: electron mass, unit: kg}
+constraints: [hbar > 0, n > 0, m_e > 0]
+assumes: [free electrons at absolute zero, three-dimensional material, two spin states, speeds much lower than the speed of light]
+does_not_apply_to: [ordinary undoped semiconductors]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Fermi energy in the free-electron model, url: 'https://openstax.org/books/university-physics-volume-3/pages/9-4-free-electron-model-of-metals'}
+review:
+  physics: pending
+  lean_meaning: pending

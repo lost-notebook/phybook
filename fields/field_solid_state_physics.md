@@ -28,6 +28,7 @@ tags: [field]
 | [Bragg's law](../physics/condensed_matter/crystals/bragg_law/bragg_law.md) | `2 * d * sin(theta) = m * lam` | Derived formula | Proved from its stated assumptions |
 | [Density of a cubic crystal](../physics/condensed_matter/crystals/cubic_crystal_density/cubic_crystal_density.md) | `rho = n * M / (N_A * a**3)` | Derived formula | Proved from its stated assumptions |
 | [Drude conductivity](../physics/condensed_matter/electron_bands/drude_conductivity/drude_conductivity.md) | `sigma = n * e**2 * tau / m_e` | Derived formula | Proved from its stated assumptions |
+| [Fermi energy of free electrons](../physics/condensed_matter/electron_bands/fermi_energy/fermi_energy.md) | `E_F = hbar**2 * (3 * pi**2 * n)**(2/3) / (2 * m_e)` | Derived formula | Proved from its stated assumptions |
 
 ## Objects
 

@@ -16,4 +16,8 @@ tags: [sector]
 - Angular momentum and spin: no rules yet
 - Perturbation theory: no rules yet
 - Entanglement: no rules yet
+
+## Related rules stored elsewhere
+
+- [Fermi energy of free electrons](../condensed_matter/electron_bands/fermi_energy/fermi_energy.md)
 <!-- END GENERATED: links -->

@@ -4,7 +4,7 @@ rules:
   - {id: cubic_crystal_density, kind: derived, topic: crystals, status: done}
   - {id: bragg_law, kind: derived, topic: crystals, status: done}
   - {id: drude_conductivity, kind: derived, topic: electron_bands, status: done}
-  - {id: fermi_energy, kind: derived, topic: electron_bands, status: planned}
+  - {id: fermi_energy, kind: derived, topic: electron_bands, status: done}
   - {id: mass_action, kind: derived, topic: semiconductors, status: planned}
   - {id: intrinsic_concentration, kind: derived, topic: semiconductors, status: planned}
   - {id: doped_carriers, kind: derived, topic: semiconductors, status: planned}
