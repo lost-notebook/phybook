@@ -45,7 +45,7 @@ Use it for rotation about a fixed axis. If the torque acts opposite to the spin,
 
 - **Topic:** [Rotational motion](../rotational_motion.md)
 - **Fields:** [Rotational Dynamics](../../../../fields/field_rotational_dynamics.md), [Electromagnetism](../../../../fields/field_electromagnetism.md), [Vehicle Dynamics](../../../../fields/field_vehicle_dynamics.md), [Propulsion Physics](../../../../fields/field_propulsion_physics.md)
-- **Used to derive:** [Motor back-EMF](../../../electromagnetism/electric_motors/motor_back_emf/motor_back_emf.md)
+- **Used to derive:** [Driving force from engine torque](../../vehicle_dynamics/wheel_drive_force/wheel_drive_force.md), [Motor back-EMF](../../../electromagnetism/electric_motors/motor_back_emf/motor_back_emf.md)
 - **Related:** [Power from a moving force](../../energy/mechanical_power/mechanical_power.md), [Angular speed from turns per second](../spin_rate/spin_rate.md), [Propeller torque](../../../fluid_dynamics/propellers/propeller_torque/propeller_torque.md)
 - **Situations:** [Brake pad and disc: Braking](../../../../objects/disc_brake/situations/disc_brake_braking.md), [Motor: Running at a steady speed](../../../../objects/motor/situations/motor_running_steadily.md)
 - **Objects:** [Brake pad and disc](../../../../objects/disc_brake/disc_brake.md), [Motor](../../../../objects/motor/motor.md)

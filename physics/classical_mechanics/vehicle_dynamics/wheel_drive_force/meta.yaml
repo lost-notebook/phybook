@@ -1,0 +1,31 @@
+id: wheel_drive_force
+title: Driving force from engine torque
+kind: derived
+sector: classical_mechanics
+topic: vehicle_dynamics
+also_in: []
+fields: [vehicle_dynamics]
+
+formula: "F = eta * G * tau_e / R"
+unit_check: automatic
+symbols:
+  F: {meaning: total driving force at the road, unit: N}
+  eta: {meaning: 'drivetrain efficiency, from 0 to 1', unit: '1'}
+  G: {meaning: engine turns for each wheel turn, unit: '1'}
+  tau_e: {meaning: engine torque, unit: N*m}
+  R: {meaning: wheel radius, unit: m}
+constraints: [eta > 0, eta <= 1, G > 0, R > 0]
+assumes: [steady speed, no wheel slip, the efficiency covers all losses between the engine and wheels]
+does_not_apply_to: [slipping wheels, fast acceleration]
+
+derived_from: [rotational_power, rolling_without_slipping, mechanical_power]
+same_effect_as: []
+related: [static_friction_limit]
+
+lean_status: proved
+sources:
+  - {supports: Power as torque times angular speed, url: 'https://openstax.org/books/university-physics-volume-1/pages/10-8-work-and-power-for-rotational-motion'}
+  - {supports: Rolling without slipping, url: 'https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion'}
+review:
+  physics: pending
+  lean_meaning: pending

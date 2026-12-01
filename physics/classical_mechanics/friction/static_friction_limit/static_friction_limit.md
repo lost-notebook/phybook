@@ -49,7 +49,7 @@ Use it for dry surfaces that aren't sliding. It's an approximation based on expe
 - **Also in:** [Materials and solid mechanics](../../../materials_and_solid_mechanics/materials_and_solid_mechanics.md)
 - **Fields:** [Dynamics](../../../../fields/field_dynamics.md), [Tribology](../../../../fields/field_tribology.md), [Statics](../../../../fields/field_statics.md)
 - **Used to derive:** [Angle where sliding starts](../sliding_angle/sliding_angle.md)
-- **Related:** [Rope or belt around a drum](../belt_friction/belt_friction.md), [Kinetic friction](../kinetic_friction/kinetic_friction.md), [Rolling without slipping](../../rotational_motion/rolling_without_slipping/rolling_without_slipping.md)
+- **Related:** [Rope or belt around a drum](../belt_friction/belt_friction.md), [Kinetic friction](../kinetic_friction/kinetic_friction.md), [Rolling without slipping](../../rotational_motion/rolling_without_slipping/rolling_without_slipping.md), [Driving force from engine torque](../../vehicle_dynamics/wheel_drive_force/wheel_drive_force.md)
 - **Situations:** [Box on a ramp: At rest](../../../../objects/box_on_ramp/situations/box_on_ramp_at_rest.md), [Ladder against a wall: At rest](../../../../objects/ladder/situations/ladder_at_rest.md)
 - **Objects:** [Box on a ramp](../../../../objects/box_on_ramp/box_on_ramp.md), [Ladder against a wall](../../../../objects/ladder/ladder.md)
 

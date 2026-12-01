@@ -70,7 +70,7 @@ rules:
   - {id: rolling_resistance, kind: experimental, topic: friction, status: done}
   - {id: belt_friction, kind: derived, topic: friction, status: done}
   - {id: road_load, kind: derived, topic: vehicle_dynamics, status: done}
-  - {id: wheel_drive_force, kind: derived, topic: vehicle_dynamics, status: planned}
+  - {id: wheel_drive_force, kind: derived, topic: vehicle_dynamics, status: done}
   - {id: braking_distance, kind: derived, topic: vehicle_dynamics, status: planned}
   - {id: weight_transfer, kind: derived, topic: vehicle_dynamics, status: planned}
   - {id: cornering_limit, kind: derived, topic: vehicle_dynamics, status: planned}
