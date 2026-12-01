@@ -55,6 +55,7 @@ Use it along one streamline when friction is small and density hardly changes. D
 - **Also in:** [Classical mechanics](../../../classical_mechanics/classical_mechanics.md)
 - **Fields:** [Fluid Mechanics](../../../../fields/field_fluid_mechanics.md), [Aerodynamics](../../../../fields/field_aerodynamics.md)
 - **Builds on:** [Density](../../pressure/mass_density/mass_density.md), [Work–energy theorem](../../../classical_mechanics/energy/work_energy_theorem/work_energy_theorem.md), [Work and potential energy](../../../classical_mechanics/energy/conservative_work/conservative_work.md), [Kinetic energy](../../../classical_mechanics/energy/kinetic_energy/kinetic_energy.md), [Gravitational energy near the Earth's surface](../../../classical_mechanics/energy/gravitational_potential_energy/gravitational_potential_energy.md)
+- **Used to derive:** [Torricelli's law](../torricelli_law/torricelli_law.md)
 
 ## Sources
 

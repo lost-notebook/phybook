@@ -5,13 +5,13 @@ tags: [sector]
 # Fluid dynamics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 23 of 36 rules done. **Reviewed by a person:** 0 of 23.
+**Core checklist:** 24 of 36 rules done. **Reviewed by a person:** 0 of 24.
 
 ## Topics
 
 - [Pressure](pressure/pressure.md): 5 rules
 - [Buoyancy](buoyancy/buoyancy.md): 1 rule
-- [Fluid flow](fluid_flow/fluid_flow.md): 4 rules
+- [Fluid flow](fluid_flow/fluid_flow.md): 5 rules
 - Viscosity: no rules yet
 - [Drag](drag/drag.md): 2 rules
 - Lift: no rules yet
@@ -24,7 +24,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `torricelli_law` (planned)
 - `newton_viscosity` (planned)
 - `reynolds_number` (planned)
 - `poiseuille_flow` (planned)

@@ -1,0 +1,28 @@
+id: torricelli_law
+title: Torricelli's law
+kind: derived
+sector: fluid_dynamics
+topic: fluid_flow
+also_in: []
+fields: [fluid_mechanics]
+
+formula: "v = sqrt(2 * g * h)"
+unit_check: automatic
+symbols:
+  v: {meaning: ideal speed of the fluid leaving the hole, unit: m/s}
+  g: {meaning: strength of gravity, unit: m/s^2}
+  h: {meaning: height of the surface above the hole, unit: m}
+constraints: [g > 0, h >= 0, v >= 0]
+assumes: [same pressure at the surface and where the fluid leaves, surface barely moves, no friction, constant density]
+does_not_apply_to: [sealed tanks under pressure, large holes compared with the tank]
+
+derived_from: [bernoulli_equation]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: 'Bernoulli''s equation, used here for a tank with a small hole', url: 'https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation'}
+review:
+  physics: pending
+  lean_meaning: pending

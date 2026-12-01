@@ -24,7 +24,7 @@ rules:
   - {id: volume_flow_rate, kind: definition, topic: fluid_flow, status: done}
   - {id: continuity_equation, kind: derived, topic: fluid_flow, status: done}
   - {id: bernoulli_equation, kind: derived, topic: fluid_flow, status: done}
-  - {id: torricelli_law, kind: derived, topic: fluid_flow, status: planned}
+  - {id: torricelli_law, kind: derived, topic: fluid_flow, status: done}
   - {id: newton_viscosity, kind: experimental, topic: viscosity, status: planned}
   - {id: reynolds_number, kind: definition, topic: turbulence, status: planned}
   - {id: poiseuille_flow, kind: derived, topic: viscosity, status: planned}
