@@ -10,7 +10,7 @@ rules:
   - {id: string_standing_wave, kind: derived, topic: standing_waves, status: done}
   - {id: string_wave_power, kind: derived, topic: wave_motion, status: done}
   - {id: phase_velocity, kind: definition, topic: wave_motion, status: done}
-  - {id: group_velocity, kind: definition, topic: wave_motion, status: planned}
+  - {id: group_velocity, kind: definition, topic: wave_motion, status: done}
   - {id: gas_sound_speed, kind: derived, topic: sound, status: planned}
   - {id: sound_intensity, kind: definition, topic: sound, status: planned}
   - {id: spherical_spreading, kind: derived, topic: sound, status: planned}

@@ -1,0 +1,28 @@
+id: group_velocity
+title: Group velocity
+kind: definition
+sector: waves_and_acoustics
+topic: wave_motion
+also_in: []
+fields: [wave_physics, optics]
+
+formula: "v_g(k) = d(omega)/dk"
+unit_check: manual
+symbols:
+  v_g: {meaning: group velocity, unit: m/s}
+  omega: {meaning: angular frequency as a function of wave number, unit: rad/s}
+  k: {meaning: wave number, unit: rad/m}
+constraints: []
+assumes: [group of waves with similar wave numbers, frequency changes smoothly with wave number]
+does_not_apply_to: [groups that quickly change shape]
+
+derived_from: []
+same_effect_as: []
+related: [phase_velocity]
+
+lean_status: stated
+sources:
+  - {supports: 'Group velocity, and why it is half the phase velocity in deep water', url: 'https://web.mit.edu/2.016/www/handouts/2005Reading7.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

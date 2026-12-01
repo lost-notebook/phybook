@@ -45,7 +45,7 @@ Use it for a wave with one frequency. Signals and groups of waves can travel at 
 
 - **Topic:** [Wave motion](../wave_motion.md)
 - **Fields:** [Wave Physics](../../../../fields/field_wave_physics.md), [Optics](../../../../fields/field_optics.md)
-- **Related:** [Wave speed, frequency and wavelength](../wave_speed/wave_speed.md)
+- **Related:** [Wave speed, frequency and wavelength](../wave_speed/wave_speed.md), [Group velocity](../group_velocity/group_velocity.md)
 
 ## Sources
 
