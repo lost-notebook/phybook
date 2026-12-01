@@ -48,6 +48,7 @@ tags: [field]
 | [Resistors in parallel](../physics/electromagnetism/circuits/parallel_resistors/parallel_resistors.md) | `1 / R_eq = 1 / R_1 + 1 / R_2` | Derived formula | Proved from its stated assumptions |
 | [Resistors in series](../physics/electromagnetism/circuits/series_resistors/series_resistors.md) | `R_eq = R_1 + R_2` | Derived formula | Proved from its stated assumptions |
 | [RL circuit switching on](../physics/electromagnetism/circuits/rl_current/rl_current.md) | `i = (V_0 / R) * (1 - exp(-t * R / L))` | Derived formula | Proved from its stated assumptions |
+| [RLC resonance](../physics/electromagnetism/circuits/rlc_resonance/rlc_resonance.md) | `omega_0 = 1 / sqrt(L * C)` | Derived formula | Proved from its stated assumptions |
 | [Size of the magnetic force on a charge](../physics/electromagnetism/magnetism/magnetic_force_on_charge/magnetic_force_on_charge.md) | `F = q * v * B * sin(theta)` | Law | Stated, not proved |
 | [Voltage](../physics/electromagnetism/electrostatics/voltage/voltage.md) | `V_ab = W_ab / q` | Definition | Stated, not proved |
 | [Voltage divider](../physics/electromagnetism/circuits/voltage_divider/voltage_divider.md) | `V_out = V_in * R_2 / (R_1 + R_2)` | Derived formula | Proved from its stated assumptions |

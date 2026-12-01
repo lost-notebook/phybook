@@ -34,7 +34,7 @@ rules:
   - {id: rc_charging, kind: derived, topic: circuits, status: done}
   - {id: rl_current, kind: derived, topic: circuits, status: done}
   - {id: rlc_impedance, kind: derived, topic: circuits, status: done}
-  - {id: rlc_resonance, kind: derived, topic: circuits, status: planned}
+  - {id: rlc_resonance, kind: derived, topic: circuits, status: done}
   - {id: battery_terminal_voltage, kind: experimental, topic: batteries, status: planned}
   - {id: diode_equation, kind: experimental, topic: electronics, status: planned}
   - {id: mosfet_saturation, kind: experimental, topic: electronics, status: planned}

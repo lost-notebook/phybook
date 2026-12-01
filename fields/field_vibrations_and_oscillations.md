@@ -16,6 +16,12 @@ tags: [field]
 | [Energy stored in a spring](../physics/classical_mechanics/energy/spring_potential_energy/spring_potential_energy.md) | `U = k * x**2 / 2` | Definition | Stated, not proved |
 | [Hooke's law for a spring](../physics/classical_mechanics/forces/spring_force/spring_force.md) | `F = -k * x` | Experimental formula | Stated, not proved |
 
+### [Electromagnetism](../physics/electromagnetism/electromagnetism.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [RLC resonance](../physics/electromagnetism/circuits/rlc_resonance/rlc_resonance.md) | `omega_0 = 1 / sqrt(L * C)` | Derived formula | Proved from its stated assumptions |
+
 ## Objects
 
 No objects yet.

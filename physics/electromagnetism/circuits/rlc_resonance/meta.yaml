@@ -1,0 +1,28 @@
+id: rlc_resonance
+title: RLC resonance
+kind: derived
+sector: electromagnetism
+topic: circuits
+also_in: []
+fields: [electronics, electromagnetism, vibrations_and_oscillations]
+
+formula: "omega_0 = 1 / sqrt(L * C)"
+unit_check: automatic
+symbols:
+  omega_0: {meaning: resonant angular frequency, unit: rad/s}
+  L: {meaning: inductance, unit: H}
+  C: {meaning: capacitance, unit: F}
+constraints: [L > 0, C > 0]
+assumes: [series RLC circuit, steady sine-wave AC, constant L and C]
+does_not_apply_to: [parallel circuits with significant resistance]
+
+derived_from: []
+same_effect_as: []
+related: [rlc_impedance]
+
+lean_status: proved
+sources:
+  - {supports: Resonance in a series RLC circuit, url: 'https://openstax.org/books/university-physics-volume-2/pages/15-5-resonance-in-an-ac-circuit'}
+review:
+  physics: pending
+  lean_meaning: pending
