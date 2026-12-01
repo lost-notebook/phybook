@@ -30,6 +30,7 @@ Here, `m` is the mass of everything being lifted, including any extra load.
 ## Connections
 
 - **Parts:** [Motor](../motor/motor.md), [Propeller](../propeller/propeller.md)
+- **Part of:** [Drone with four propellers](../drone/drone.md)
 - **Fields:** [Dynamics](../../fields/field_dynamics.md), [Aerodynamics](../../fields/field_aerodynamics.md), [Propulsion Physics](../../fields/field_propulsion_physics.md), [Rotational Dynamics](../../fields/field_rotational_dynamics.md), [Electromagnetism](../../fields/field_electromagnetism.md)
 
 ### Situations

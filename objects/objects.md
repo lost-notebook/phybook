@@ -14,6 +14,7 @@ This book shows what acts on an object in each situation, and links to the rules
 - [Car](car/car.md)
 - [Cup of tea](cup_of_tea/cup_of_tea.md)
 - [Brake pad and disc](disc_brake/disc_brake.md)
+- [Drone with four propellers](drone/drone.md)
 - [Gas stove](gas_stove/gas_stove.md)
 - [Guitar string](guitar_string/guitar_string.md)
 - [Ladder against a wall](ladder/ladder.md)

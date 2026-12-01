@@ -44,6 +44,7 @@ tags: [field]
 
 ## Objects
 
+- [Drone with four propellers](../objects/drone/drone.md)
 - [Motor with propeller](../objects/motor_with_propeller/motor_with_propeller.md)
 - [Propeller](../objects/propeller/propeller.md)
 <!-- END GENERATED: links -->

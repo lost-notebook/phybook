@@ -1,0 +1,26 @@
+id: drone
+title: Drone with four propellers
+fields:
+- propulsion_physics
+- dynamics
+- aerodynamics
+- rotational_dynamics
+directions: Up is positive. Anticlockwise torque, seen from above, is positive.
+parts:
+- motor_with_propeller
+properties:
+  W:
+    meaning: total weight, including the battery and load
+    unit: N
+  A:
+    meaning: disk area of one propeller
+    unit: m^2
+rules: []
+situations: []
+results: []
+missing_rules:
+- flight controller and sensors
+- tilting and moving sideways
+- how propellers affect each other
+- turning left or right
+- battery flight time
