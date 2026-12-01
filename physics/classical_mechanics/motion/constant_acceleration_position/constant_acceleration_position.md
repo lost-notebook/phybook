@@ -50,8 +50,9 @@ Use it only while acceleration stays constant and the motion is along one direct
 - **Fields:** [Kinematics](../../../../fields/field_kinematics.md)
 - **Builds on:** [Instantaneous velocity](../instantaneous_velocity/instantaneous_velocity.md), [Velocity with constant acceleration](../constant_acceleration_velocity/constant_acceleration_velocity.md)
 - **Used to derive:** [Velocity and position with constant acceleration](../constant_acceleration_speed/constant_acceleration_speed.md), [Projectile motion without air drag](../projectile_motion/projectile_motion.md), [Spin with constant angular acceleration](../../rotational_motion/constant_angular_acceleration/constant_angular_acceleration.md)
+- **Used in results:** [Car: total stopping distance](../../../../objects/car/results/car_stopping_distance/car_stopping_distance.md)
 - **Situations:** [Ball: Thrown, with air drag ignored](../../../../objects/ball/situations/ball_thrown.md)
-- **Objects:** [Ball](../../../../objects/ball/ball.md)
+- **Objects:** [Ball](../../../../objects/ball/ball.md), [Car](../../../../objects/car/car.md)
 
 ## Sources
 

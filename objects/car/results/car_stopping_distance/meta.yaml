@@ -1,0 +1,28 @@
+id: car_stopping_distance
+title: 'Car: total stopping distance'
+kind: derived
+object: car
+fields: [vehicle_dynamics]
+
+formula: "d_total = v * t_r + v**2 / (2 * mu * g)"
+unit_check: automatic
+symbols:
+  d_total: {meaning: total stopping distance, unit: m}
+  v: {meaning: starting speed, unit: m/s}
+  t_r: {meaning: time before braking starts, unit: s}
+  mu: {meaning: braking friction coefficient between the tyres and road, unit: '1'}
+  g: {meaning: strength of gravity, unit: m/s^2}
+constraints: [v >= 0, t_r >= 0, mu > 0, g > 0]
+assumes: [constant speed before braking starts, 'straight, level road', 'full, constant braking as soon as braking starts', air drag and rolling resistance ignored]
+does_not_apply_to: [choosing a safe following distance]
+
+derived_from: [constant_acceleration_position, braking_distance]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Reaction distance and stopping distance, url: 'https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration'}
+review:
+  physics: pending
+  lean_meaning: pending

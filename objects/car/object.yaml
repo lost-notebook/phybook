@@ -77,7 +77,8 @@ situations:
   - kinetic_energy
   - static_friction_limit
   - kinetic_friction
-  results: []
+  results:
+  - car_stopping_distance
   missing_rules: []
 - id: car_cornering
   title: Steady cornering
@@ -103,5 +104,6 @@ situations:
   - newton_second_law
   results: []
   missing_rules: []
-results: []
+results:
+- car_stopping_distance
 missing_rules: []

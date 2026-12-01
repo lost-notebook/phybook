@@ -49,6 +49,7 @@ It doesn't include the driver's reaction time. Real braking changes with tyres, 
 - **Topic:** [Vehicle dynamics](../vehicle_dynamics.md)
 - **Fields:** [Vehicle Dynamics](../../../../fields/field_vehicle_dynamics.md), [Kinematics](../../../../fields/field_kinematics.md)
 - **Builds on:** [Weight](../../forces/weight/weight.md), [Newton's second law](../../dynamics/newton_second_law/newton_second_law.md), [Velocity and position with constant acceleration](../../motion/constant_acceleration_speed/constant_acceleration_speed.md)
+- **Used in results:** [Car: total stopping distance](../../../../objects/car/results/car_stopping_distance/car_stopping_distance.md)
 - **Related:** [Kinetic friction](../../friction/kinetic_friction/kinetic_friction.md), [Maximum static friction](../../friction/static_friction_limit/static_friction_limit.md)
 - **Situations:** [Car: Braking](../../../../objects/car/situations/car_braking.md)
 - **Objects:** [Car](../../../../objects/car/car.md)
