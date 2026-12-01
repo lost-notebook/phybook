@@ -1,0 +1,29 @@
+id: biot_number
+title: Biot number
+kind: definition
+sector: thermodynamics_and_heat_transfer
+topic: convection
+also_in: []
+fields: [heat_transfer]
+
+formula: "Bi = h * L_c / k_s"
+unit_check: automatic
+symbols:
+  Bi: {meaning: Biot number, unit: '1'}
+  h: {meaning: convection coefficient, unit: W/(m^2*K)}
+  L_c: {meaning: the object's volume divided by its surface area, unit: m}
+  k_s: {meaning: thermal conductivity of the solid, unit: W/(m*K)}
+constraints: [h > 0, L_c > 0, k_s > 0]
+assumes: [the whole surface used for L_c exchanges heat with the fluid]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [newton_convection, fourier_conduction]
+
+lean_status: stated
+sources:
+  - {supports: 'Biot number, and when an object can be treated as having one temperature', url: 'https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node129.html'}
+review:
+  physics: pending
+  lean_meaning: pending
