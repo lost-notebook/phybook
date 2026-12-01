@@ -5,14 +5,14 @@ tags: [sector]
 # Electromagnetism
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 21 of 39 rules done. **Reviewed by a person:** 0 of 21.
+**Core checklist:** 22 of 39 rules done. **Reviewed by a person:** 0 of 22.
 
 ## Topics
 
 - [Electrostatics](electrostatics/electrostatics.md): 8 rules
 - [Circuits](circuits/circuits.md): 4 rules
 - [Magnetism](magnetism/magnetism.md): 4 rules
-- [Induction](induction/induction.md): 3 rules
+- [Induction](induction/induction.md): 4 rules
 - [Electric motors](electric_motors/electric_motors.md): 1 rule
 - [Maxwell's equations](maxwells_equations/maxwells_equations.md): 1 rule
 - Electromagnetic waves: no rules yet
@@ -21,7 +21,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `inductance` (planned)
 - `inductor_energy` (planned)
 - `motor_back_emf` (planned)
 - `motor_shaft_torque` (planned)

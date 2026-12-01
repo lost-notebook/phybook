@@ -1,0 +1,28 @@
+id: inductance
+title: Inductance
+kind: definition
+sector: electromagnetism
+topic: induction
+also_in: []
+fields: [electromagnetism, electronics]
+
+formula: "V = L * di_dt"
+unit_check: automatic
+symbols:
+  V: {meaning: 'voltage drop across the inductor, in the direction of the current', unit: V}
+  L: {meaning: inductance, unit: H}
+  di_dt: {meaning: rate of change of the current, unit: A/s}
+constraints: [L > 0]
+assumes: [constant inductance, resistance of the inductor is handled separately]
+does_not_apply_to: [saturated cores]
+
+derived_from: []
+same_effect_as: []
+related: [faraday_coil]
+
+lean_status: stated
+sources:
+  - {supports: 'Self-inductance, and the voltage from a changing current', url: 'https://openstax.org/books/university-physics-volume-2/pages/14-2-self-inductance-and-inductors'}
+review:
+  physics: pending
+  lean_meaning: pending
