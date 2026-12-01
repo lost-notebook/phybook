@@ -35,4 +35,5 @@ tags: [field]
 ## Objects
 
 - [Bicycle wheel](../objects/bicycle_wheel/bicycle_wheel.md)
+- [Brake pad and disc](../objects/disc_brake/disc_brake.md)
 <!-- END GENERATED: links -->

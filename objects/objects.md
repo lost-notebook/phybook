@@ -11,6 +11,7 @@ This book shows what acts on an object in each situation, and links to the rules
 - [Bicycle wheel](bicycle_wheel/bicycle_wheel.md)
 - [Box on a ramp](box_on_ramp/box_on_ramp.md)
 - [Cup of tea](cup_of_tea/cup_of_tea.md)
+- [Brake pad and disc](disc_brake/disc_brake.md)
 - [Ladder against a wall](ladder/ladder.md)
 - [Battery-powered LED light](led_light/led_light.md)
 - [Motor](motor/motor.md)

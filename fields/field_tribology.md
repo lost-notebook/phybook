@@ -38,5 +38,6 @@ tags: [field]
 ## Objects
 
 - [Box on a ramp](../objects/box_on_ramp/box_on_ramp.md)
+- [Brake pad and disc](../objects/disc_brake/disc_brake.md)
 - [Ladder against a wall](../objects/ladder/ladder.md)
 <!-- END GENERATED: links -->

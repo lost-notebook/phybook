@@ -1,0 +1,22 @@
+id: disc_brake
+title: Brake pad and disc
+fields:
+- tribology
+- vehicle_dynamics
+directions: The disc's direction of spin is positive. Braking torque is given as a size and acts opposite
+  to the spin.
+parts: []
+properties:
+  N:
+    meaning: force of each pad on the disc
+    unit: N
+  mu_k:
+    meaning: coefficient of kinetic friction
+    unit: '1'
+  r:
+    meaning: effective radius where friction acts
+    unit: m
+rules: []
+situations: []
+results: []
+missing_rules: []
