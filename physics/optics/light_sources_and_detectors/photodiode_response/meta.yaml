@@ -1,0 +1,31 @@
+id: photodiode_response
+title: Photodiode response
+kind: derived
+sector: optics
+topic: light_sources_and_detectors
+also_in: [electromagnetism]
+fields: [photonics, electronics]
+
+formula: "R_p = eta_q * e * lam / (h * c_0)"
+unit_check: automatic
+symbols:
+  R_p: {meaning: current for each watt of light, unit: A/W}
+  eta_q: {meaning: 'quantum efficiency, from 0 to 1', unit: '1'}
+  e: {meaning: size of an electron's charge, unit: C}
+  lam: {meaning: wavelength in empty space, unit: m}
+  h: {meaning: Planck constant, unit: J*s}
+  c_0: {meaning: speed of light in empty space, unit: m/s}
+constraints: [eta_q >= 0, eta_q <= 1, e > 0, lam > 0, h > 0, c_0 > 0]
+assumes: [steady light with one wavelength, each useful photon adds one electron's charge to the current, no built-in current gain, current from no light is handled separately]
+does_not_apply_to: [detectors with built-in gain, detectors overloaded by bright light]
+
+derived_from: [photon_energy, wave_speed]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Photodiode response and quantum efficiency, url: 'https://web.mit.edu/6.101/www/reference/Photodiode_Characteristics.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

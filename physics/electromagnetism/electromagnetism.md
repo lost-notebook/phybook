@@ -18,4 +18,8 @@ tags: [sector]
 - Electromagnetic waves: no rules yet
 - [Electronics](electronics/electronics.md): 3 rules
 - [Batteries](batteries/batteries.md): 1 rule
+
+## Related rules stored elsewhere
+
+- [Photodiode response](../optics/light_sources_and_detectors/photodiode_response/photodiode_response.md)
 <!-- END GENERATED: links -->

@@ -17,6 +17,7 @@ tags: [field]
 | [Fibre V number](../physics/optics/optical_fibres/fibre_v_number/fibre_v_number.md) | `V_f = 2 * pi * a * NA / lam` | Definition | Stated, not proved |
 | [Laser gain needed to start](../physics/optics/lasers/laser_threshold/laser_threshold.md) | `g_th = a_l - log(R_1 * R_2) / (2 * L)` | Derived formula | Proved from its stated assumptions |
 | [Numerical aperture of an optical fibre](../physics/optics/optical_fibres/fibre_numerical_aperture/fibre_numerical_aperture.md) | `NA = sqrt(n_1**2 - n_2**2)` | Derived formula | Proved from its stated assumptions |
+| [Photodiode response](../physics/optics/light_sources_and_detectors/photodiode_response/photodiode_response.md) | `R_p = eta_q * e * lam / (h * c_0)` | Derived formula | Proved from its stated assumptions |
 | [Power loss in an optical fibre](../physics/optics/optical_fibres/fibre_loss/fibre_loss.md) | `P = P_0 * 10**(-a_dB * L / 10)` | Experimental formula | Stated, not proved |
 | [Snell's law](../physics/optics/refraction/snells_law/snells_law.md) | `n_1 * sin(theta_1) = n_2 * sin(theta_2)` | Law | Stated, not proved |
 

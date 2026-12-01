@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add photodiode response rule
+
+- **Changed:** `photodiode_response`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for the Medium-priority fields.
+
 ## 2026-12-01: Add fibre V number rule
 
 - **Changed:** `fibre_v_number`

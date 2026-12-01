@@ -49,6 +49,12 @@ tags: [field]
 | [Voltage](../physics/electromagnetism/electrostatics/voltage/voltage.md) | `V_ab = W_ab / q` | Definition | Stated, not proved |
 | [Voltage divider](../physics/electromagnetism/circuits/voltage_divider/voltage_divider.md) | `V_out = V_in * R_2 / (R_1 + R_2)` | Derived formula | Proved from its stated assumptions |
 
+### [Optics](../physics/optics/optics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Photodiode response](../physics/optics/light_sources_and_detectors/photodiode_response/photodiode_response.md) | `R_p = eta_q * e * lam / (h * c_0)` | Derived formula | Proved from its stated assumptions |
+
 ### [Condensed matter](../physics/condensed_matter/condensed_matter.md)
 
 | Rule | Formula | Kind | Lean |

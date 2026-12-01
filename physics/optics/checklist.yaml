@@ -18,5 +18,5 @@ rules:
   - {id: fibre_numerical_aperture, kind: derived, topic: optical_fibres, status: done}
   - {id: fibre_loss, kind: experimental, topic: optical_fibres, status: done}
   - {id: fibre_v_number, kind: definition, topic: optical_fibres, status: done}
-  - {id: photodiode_response, kind: derived, topic: light_sources_and_detectors, status: planned}
+  - {id: photodiode_response, kind: derived, topic: light_sources_and_detectors, status: done}
   - {id: led_wavelength, kind: derived, topic: light_sources_and_detectors, status: planned}
