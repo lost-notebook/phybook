@@ -10,4 +10,5 @@ tags: [topic]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Air–fuel ratio](air_fuel_ratio/air_fuel_ratio.md) | `AF = m_a / m_f` | Definition | Stated, not proved |
+| [Equivalence ratio](equivalence_ratio/equivalence_ratio.md) | `phi = AF_st / AF` | Definition | Stated, not proved |
 <!-- END GENERATED: links -->

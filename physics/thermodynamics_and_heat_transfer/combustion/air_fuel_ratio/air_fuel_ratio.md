@@ -46,6 +46,7 @@ Some sources use moles instead of mass, which gives a different number.
 
 - **Topic:** [Combustion](../combustion.md)
 - **Fields:** [Combustion Physics](../../../../fields/field_combustion_physics.md)
+- **Related:** [Equivalence ratio](../equivalence_ratio/equivalence_ratio.md)
 
 ## Sources
 

@@ -30,7 +30,7 @@ rules:
   - {id: log_mean_temperature, kind: definition, topic: convection, status: done}
   - {id: heat_exchanger_rate, kind: experimental, topic: convection, status: done}
   - {id: air_fuel_ratio, kind: definition, topic: combustion, status: done}
-  - {id: equivalence_ratio, kind: definition, topic: combustion, status: planned}
+  - {id: equivalence_ratio, kind: definition, topic: combustion, status: done}
   - {id: hydrocarbon_air_need, kind: derived, topic: combustion, status: planned}
   - {id: combustion_heat, kind: experimental, topic: combustion, status: planned}
   - {id: combustion_efficiency, kind: definition, topic: combustion, status: planned}

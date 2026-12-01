@@ -14,6 +14,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Air–fuel ratio](../physics/thermodynamics_and_heat_transfer/combustion/air_fuel_ratio/air_fuel_ratio.md) | `AF = m_a / m_f` | Definition | Stated, not proved |
+| [Equivalence ratio](../physics/thermodynamics_and_heat_transfer/combustion/equivalence_ratio/equivalence_ratio.md) | `phi = AF_st / AF` | Definition | Stated, not proved |
 | [Heat engine efficiency](../physics/thermodynamics_and_heat_transfer/heat_engines/engine_efficiency/engine_efficiency.md) | `e = W / Q_h` | Definition | Stated, not proved |
 | [Heat engine energy balance](../physics/thermodynamics_and_heat_transfer/heat_engines/heat_engine_balance/heat_engine_balance.md) | `W = Q_h - Q_c` | Derived formula | Proved from its stated assumptions |
 

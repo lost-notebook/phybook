@@ -1,0 +1,28 @@
+id: equivalence_ratio
+title: Equivalence ratio
+kind: definition
+sector: thermodynamics_and_heat_transfer
+topic: combustion
+also_in: []
+fields: [combustion_physics]
+
+formula: "phi = AF_st / AF"
+unit_check: automatic
+symbols:
+  phi: {meaning: equivalence ratio, unit: '1'}
+  AF_st: {meaning: air–fuel ratio for exactly enough air, unit: '1'}
+  AF: {meaning: actual air–fuel ratio, unit: '1'}
+constraints: [AF_st > 0, AF > 0]
+assumes: ['both ratios are by mass, or both are by moles']
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [air_fuel_ratio]
+
+lean_status: stated
+sources:
+  - {supports: Equivalence ratio and excess air, url: 'https://ocw.mit.edu/courses/2-60j-fundamentals-of-advanced-energy-conversion-spring-2020/14a05eef6de3152e00ec832f9d72e903_MIT2_60s20_lec5.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
