@@ -11,7 +11,9 @@ tags: [situation]
 
 | Effect | Direction | Calculate with | Also described by (don't add again) |
 |---|---|---|---|
-| wind pushing on the rotor | in the wind direction | [Newton's second law](../../../physics/classical_mechanics/dynamics/newton_second_law/newton_second_law.md) | – |
+| wind pushing on the rotor | in the wind direction | **missing** | – |
+| weight of the rotor | down | [Weight](../../../physics/classical_mechanics/forces/weight/weight.md) | – |
+| support force from the shaft and tower | balances the rotor's weight and the wind's push | [Balanced forces](../../../physics/classical_mechanics/statics/force_equilibrium/force_equilibrium.md) | – |
 | wind torque on the blades | turns the rotor | [Torque](../../../physics/classical_mechanics/rotational_motion/torque/torque.md) | – |
 | generator torque | against the spin | [Newton's second law for rotation](../../../physics/classical_mechanics/rotational_motion/rotational_second_law/rotational_second_law.md) | – |
 | friction in the turbine | against the spin | [Newton's second law for rotation](../../../physics/classical_mechanics/rotational_motion/rotational_second_law/rotational_second_law.md) | – |
@@ -20,7 +22,7 @@ tags: [situation]
 
 **Results:** [Wind turbine: ideal power limit](../results/wind_turbine_power_limit/wind_turbine_power_limit.md)
 
-**Missing rules:** full electrical output; blade strength and fatigue
+**Missing rules:** full electrical output; blade strength and fatigue; wind force on a turbine rotor
 <!-- END GENERATED: links -->
 
 The turbine slows the wind and takes some of its power. **The wind's push and the torque turning the rotor are different effects** of the same airflow, so use one as a force and the other as a torque.

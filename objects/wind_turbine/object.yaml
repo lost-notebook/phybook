@@ -21,7 +21,12 @@ situations:
   effects:
   - name: wind pushing on the rotor
     direction: in the wind direction
-    calculate_with: newton_second_law
+  - name: weight of the rotor
+    direction: down
+    calculate_with: weight
+  - name: support force from the shaft and tower
+    direction: balances the rotor's weight and the wind's push
+    calculate_with: force_equilibrium
   - name: wind torque on the blades
     direction: turns the rotor
     calculate_with: torque
@@ -44,8 +49,10 @@ situations:
   missing_rules:
   - full electrical output
   - blade strength and fatigue
+  - wind force on a turbine rotor
 results:
 - wind_turbine_power_limit
 missing_rules:
 - full electrical output
 - blade strength and fatigue
+- wind force on a turbine rotor

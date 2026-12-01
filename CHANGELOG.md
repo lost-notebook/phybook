@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add missing forces to the wind turbine
+
+- **Changed:** `wind_turbine_running`
+- **What:** Adds the rotor's weight and support force. Lists the wind force rule as missing.
+- **Why:** Newton's second law alone can't give the wind's push.
+
 ## 2026-12-01: Remove pipe rule from paper plane
 
 - **Changed:** `paper_plane_gliding`
