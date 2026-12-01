@@ -29,6 +29,10 @@ A smoke detector that uses a small, sealed radioactive source. Smoke changes the
 - **[Electromagnetism](../../physics/electromagnetism/electromagnetism.md):** [Electric current](../../physics/electromagnetism/circuits/electric_current/electric_current.md)
 - **[Nuclear physics](../../physics/nuclear_physics/nuclear_physics.md):** [Radioactive activity](../../physics/nuclear_physics/radioactivity/radioactive_activity/radioactive_activity.md), [Radioactive decay](../../physics/nuclear_physics/radioactivity/radioactive_decay/radioactive_decay.md), [Half-life](../../physics/nuclear_physics/radioactivity/half_life/half_life.md)
 
+### Results
+
+- [Smoke detector: source activity over time](results/smoke_detector_activity/smoke_detector_activity.md) (Proved from its stated assumptions)
+
 ### Missing rules
 
 - how smoke changes the current

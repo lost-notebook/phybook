@@ -27,11 +27,13 @@ situations:
   - radioactive_decay
   - half_life
   - electric_current
-  results: []
+  results:
+  - smoke_detector_activity
   missing_rules:
   - how smoke changes the current
   - radiation dose outside the sealed detector
-results: []
+results:
+- smoke_detector_activity
 missing_rules:
 - how smoke changes the current
 - radiation dose outside the sealed detector

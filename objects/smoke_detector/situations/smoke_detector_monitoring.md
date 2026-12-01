@@ -15,6 +15,8 @@ tags: [situation]
 
 **Other rules:** [Radioactive decay](../../../physics/nuclear_physics/radioactivity/radioactive_decay/radioactive_decay.md), [Half-life](../../../physics/nuclear_physics/radioactivity/half_life/half_life.md), [Electric current](../../../physics/electromagnetism/circuits/electric_current/electric_current.md)
 
+**Results:** [Smoke detector: source activity over time](../results/smoke_detector_activity/smoke_detector_activity.md)
+
 **Missing rules:** how smoke changes the current; radiation dose outside the sealed detector
 <!-- END GENERATED: links -->
 

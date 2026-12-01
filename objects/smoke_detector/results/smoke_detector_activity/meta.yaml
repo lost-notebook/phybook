@@ -1,0 +1,27 @@
+id: smoke_detector_activity
+title: 'Smoke detector: source activity over time'
+kind: derived
+object: smoke_detector
+fields: [radiation_physics]
+
+formula: "A_c = A_0 * exp(-lam * t)"
+unit_check: automatic
+symbols:
+  A_c: {meaning: activity at time t, unit: Bq}
+  A_0: {meaning: starting activity, unit: Bq}
+  lam: {meaning: decay constant, unit: 1/s}
+  t: {meaning: time, unit: s}
+constraints: [A_0 >= 0, lam > 0, t >= 0]
+assumes: [one type of unstable nucleus, no new nuclei of this type are made, decay products aren't included]
+does_not_apply_to: [deciding when to replace a smoke detector, radiation safety decisions]
+
+derived_from: [radioactive_activity, radioactive_decay]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: 'Radioactive decay, half-life and activity', url: 'https://openstax.org/books/university-physics-volume-3/pages/10-3-radioactive-decay'}
+review:
+  physics: pending
+  lean_meaning: pending
