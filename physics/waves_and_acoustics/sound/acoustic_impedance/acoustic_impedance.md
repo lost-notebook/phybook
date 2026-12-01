@@ -47,6 +47,8 @@ Use it for plane waves in a uniform material. Close to a small source, pressure 
 
 - **Topic:** [Sound](../sound.md)
 - **Fields:** [Acoustics](../../../../fields/field_acoustics.md)
+- **Situations:** [Loudspeaker: Playing in an open space](../../../../objects/loudspeaker/situations/loudspeaker_open_space.md)
+- **Objects:** [Loudspeaker](../../../../objects/loudspeaker/loudspeaker.md)
 
 ## Sources
 

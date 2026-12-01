@@ -47,6 +47,8 @@ Use the area at right angles to the sound's direction.
 - **Fields:** [Acoustics](../../../../fields/field_acoustics.md)
 - **Used to derive:** [Sound spreading with distance](../spherical_spreading/spherical_spreading.md)
 - **Related:** [Sound intensity level](../sound_level/sound_level.md)
+- **Situations:** [Loudspeaker: Playing in an open space](../../../../objects/loudspeaker/situations/loudspeaker_open_space.md)
+- **Objects:** [Loudspeaker](../../../../objects/loudspeaker/loudspeaker.md)
 
 ## Sources
 

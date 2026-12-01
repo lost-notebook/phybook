@@ -47,6 +47,8 @@ Include people and furniture. Measured coefficients can be greater than 1 becaus
 - **Topic:** [Sound](../sound.md)
 - **Fields:** [Acoustics](../../../../fields/field_acoustics.md)
 - **Related:** [Sabine's reverberation formula](../sabine_reverberation/sabine_reverberation.md)
+- **Situations:** [Loudspeaker: Playing in an open space](../../../../objects/loudspeaker/situations/loudspeaker_open_space.md)
+- **Objects:** [Loudspeaker](../../../../objects/loudspeaker/loudspeaker.md)
 
 ## Sources
 

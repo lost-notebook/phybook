@@ -9,6 +9,27 @@ properties:
     meaning: sound power sent out, not electrical power
     unit: W
 rules: []
-situations: []
+situations:
+- id: loudspeaker_open_space
+  title: Playing in an open space
+  conditions:
+  - far enough away for the speaker to act like a point
+  - sound is sent equally in all directions
+  - no reflections
+  - air absorption ignored
+  effects:
+  - name: sound spreading out
+    direction: away from the speaker
+    calculate_with: spherical_spreading
+  other_rules:
+  - sound_intensity
+  - sound_level
+  - gas_sound_speed
+  - absorption_area
+  - sabine_reverberation
+  - acoustic_impedance
+  results: []
+  missing_rules:
+  - sound level in a room with reflections
 results: []
 missing_rules: []
