@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add ball: maximum height without air drag result
+
+- **Changed:** `ball_maximum_height`
+- **What:** Added this object result, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Kinematics and Dynamics.
+
 ## 2026-12-01: Add situation: Ball, thrown, with air drag ignored
 
 - **Changed:** `ball_thrown`

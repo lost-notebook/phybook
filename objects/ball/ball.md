@@ -27,4 +27,8 @@ A solid ball that doesn't spin. The first situation covers a throw with **no air
 ### Physics by sector
 
 - **[Classical mechanics](../../physics/classical_mechanics/classical_mechanics.md):** [Weight](../../physics/classical_mechanics/forces/weight/weight.md), [Newton's first law](../../physics/classical_mechanics/dynamics/newton_first_law/newton_first_law.md), [Newton's second law](../../physics/classical_mechanics/dynamics/newton_second_law/newton_second_law.md), [Projectile motion without air drag](../../physics/classical_mechanics/motion/projectile_motion/projectile_motion.md), [Projectile range on level ground](../../physics/classical_mechanics/motion/projectile_range/projectile_range.md), [Load factor (g-force)](../../physics/classical_mechanics/forces/load_factor/load_factor.md), [Velocity with constant acceleration](../../physics/classical_mechanics/motion/constant_acceleration_velocity/constant_acceleration_velocity.md), [Position with constant acceleration](../../physics/classical_mechanics/motion/constant_acceleration_position/constant_acceleration_position.md), [Velocity and position with constant acceleration](../../physics/classical_mechanics/motion/constant_acceleration_speed/constant_acceleration_speed.md)
+
+### Results
+
+- [Ball: maximum height without air drag](results/ball_maximum_height/ball_maximum_height.md) (Proved from its stated assumptions)
 <!-- END GENERATED: links -->

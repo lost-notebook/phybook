@@ -37,7 +37,9 @@ situations:
   - constant_acceleration_velocity
   - constant_acceleration_position
   - constant_acceleration_speed
-  results: []
+  results:
+  - ball_maximum_height
   missing_rules: []
-results: []
+results:
+- ball_maximum_height
 missing_rules: []
