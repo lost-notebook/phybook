@@ -53,7 +53,7 @@ Add gravity as a vector. The drag coefficient can change a lot with speed, espec
 - **Topic:** [Ballistics](../ballistics.md)
 - **Fields:** [Ballistics](../../../../fields/field_ballistics.md), [Aerodynamics](../../../../fields/field_aerodynamics.md)
 - **Builds on:** [Air drag](../../../fluid_dynamics/drag/air_drag/air_drag.md), [Newton's second law](../../dynamics/newton_second_law/newton_second_law.md)
-- **Related:** [Mach number](../../../fluid_dynamics/compressible_flow/mach_number/mach_number.md)
+- **Related:** [Mach number](../../../fluid_dynamics/compressible_flow/mach_number/mach_number.md), [Speed lost to drag over distance](../drag_speed_loss/drag_speed_loss.md)
 
 ## Sources
 

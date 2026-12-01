@@ -15,6 +15,7 @@ tags: [field]
 |---|---|---|---|
 | [Ballistic coefficient and drag](../physics/classical_mechanics/ballistics/drag_deceleration/drag_deceleration.md) | `B = m / (C_d * A_b); a_d = rho * v**2 / (2 * B)` | Derived formula | Proved from its stated assumptions |
 | [Load factor (g-force)](../physics/classical_mechanics/forces/load_factor/load_factor.md) | `n_z = F_up / W` | Definition | Stated, not proved |
+| [Speed lost to drag over distance](../physics/classical_mechanics/ballistics/drag_speed_loss/drag_speed_loss.md) | `v = v_0 * exp(-rho * x / (2 * B))` | Derived formula | Proved from its stated assumptions |
 
 ### [Fluid dynamics](../physics/fluid_dynamics/fluid_dynamics.md)
 
