@@ -5,7 +5,7 @@ tags: [sector]
 # Classical mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 36 of 58 rules done. **Reviewed by a person:** 0 of 36.
+**Core checklist:** 37 of 58 rules done. **Reviewed by a person:** 0 of 37.
 
 ## Topics
 
@@ -14,7 +14,7 @@ tags: [sector]
 - [Dynamics](dynamics/dynamics.md): 4 rules
 - [Gravity](gravity/gravity.md): 2 rules
 - [Energy](energy/energy.md): 8 rules
-- Momentum: no rules yet
+- [Momentum](momentum/momentum.md): 1 rule
 - [Rotational motion](rotational_motion/rotational_motion.md): 1 rule
 - [Friction](friction/friction.md): 3 rules
 - Oscillations: no rules yet
@@ -25,7 +25,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `linear_momentum` (planned)
 - `impulse` (planned)
 - `impulse_momentum_theorem` (planned)
 - `momentum_conservation` (planned)

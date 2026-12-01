@@ -48,6 +48,7 @@ Use it at everyday speeds. If the object is also spinning, use the speed of its 
 - **Topic:** [Energy](../energy.md)
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
 - **Used to derive:** [Work–energy theorem](../work_energy_theorem/work_energy_theorem.md)
+- **Related:** [Momentum](../../momentum/linear_momentum/linear_momentum.md)
 
 ## Sources
 

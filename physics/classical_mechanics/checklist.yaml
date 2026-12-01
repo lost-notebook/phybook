@@ -37,7 +37,7 @@ rules:
   - {id: conservative_work, kind: definition, topic: energy, status: done}
   - {id: mechanical_energy_conservation, kind: derived, topic: energy, status: done}
   - {id: mechanical_power, kind: definition, topic: energy, status: done}
-  - {id: linear_momentum, kind: definition, topic: momentum, status: planned}
+  - {id: linear_momentum, kind: definition, topic: momentum, status: done}
   - {id: impulse, kind: definition, topic: momentum, status: planned}
   - {id: impulse_momentum_theorem, kind: derived, topic: momentum, status: planned}
   - {id: momentum_conservation, kind: derived, topic: momentum, status: planned}

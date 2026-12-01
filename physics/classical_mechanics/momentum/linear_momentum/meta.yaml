@@ -1,0 +1,28 @@
+id: linear_momentum
+title: Momentum
+kind: definition
+sector: classical_mechanics
+topic: momentum
+also_in: []
+fields: [classical_mechanics]
+
+formula: "p = m * v"
+unit_check: automatic
+symbols:
+  p: {meaning: momentum along one direction, unit: kg*m/s}
+  m: {meaning: mass, unit: kg}
+  v: {meaning: velocity along the same direction, unit: m/s}
+constraints: [m > 0]
+assumes: [speeds much lower than the speed of light]
+does_not_apply_to: [speeds close to the speed of light]
+
+derived_from: []
+same_effect_as: []
+related: [kinetic_energy]
+
+lean_status: stated
+sources:
+  - {supports: Momentum as mass times velocity, url: 'https://openstax.org/books/university-physics-volume-1/pages/9-1-linear-momentum'}
+review:
+  physics: pending
+  lean_meaning: pending
