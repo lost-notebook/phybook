@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add Hooke's law for a spring rule
+
+- **Changed:** `spring_force`
+- **What:** Added this experimental formula, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for Kinematics and Dynamics.
+
 ## 2026-12-01: Add angle where sliding starts rule
 
 - **Changed:** `sliding_angle`

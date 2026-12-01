@@ -25,5 +25,5 @@ rules:
   - {id: static_friction_limit, kind: experimental, topic: friction, status: done}
   - {id: kinetic_friction, kind: experimental, topic: friction, status: done}
   - {id: sliding_angle, kind: derived, topic: friction, status: done}
-  - {id: spring_force, kind: experimental, topic: forces, status: planned}
+  - {id: spring_force, kind: experimental, topic: forces, status: done}
   - {id: centripetal_force, kind: derived, topic: dynamics, status: planned}

@@ -15,6 +15,7 @@ tags: [field]
 |---|---|---|---|
 | [Angle where sliding starts](../physics/classical_mechanics/friction/sliding_angle/sliding_angle.md) | `tan(theta) = mu_s` | Derived formula | Proved from its stated assumptions |
 | [Ground support](../physics/classical_mechanics/forces/ground_support/ground_support.md) | `N = W - T` | Derived formula | Proved from its stated assumptions |
+| [Hooke's law for a spring](../physics/classical_mechanics/forces/spring_force/spring_force.md) | `F = -k * x` | Experimental formula | Stated, not proved |
 | [Kinetic friction](../physics/classical_mechanics/friction/kinetic_friction/kinetic_friction.md) | `f_k = mu_k * N` | Experimental formula | Stated, not proved |
 | [Load factor (g-force)](../physics/classical_mechanics/forces/load_factor/load_factor.md) | `n_z = F_up / W` | Definition | Stated, not proved |
 | [Maximum static friction](../physics/classical_mechanics/friction/static_friction_limit/static_friction_limit.md) | `f_max = mu_s * N` | Experimental formula | Stated, not proved |
