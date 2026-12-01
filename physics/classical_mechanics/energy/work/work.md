@@ -49,6 +49,7 @@ Use it for a constant force and a straight path. If the force changes, add up th
 
 - **Topic:** [Energy](../energy.md)
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
+- **Used to derive:** [Work–energy theorem](../work_energy_theorem/work_energy_theorem.md)
 
 ## Sources
 

@@ -1,0 +1,28 @@
+id: work_energy_theorem
+title: Work–energy theorem
+kind: derived
+sector: classical_mechanics
+topic: energy
+also_in: []
+fields: [classical_mechanics]
+
+formula: "W_net = K_f - K_i"
+unit_check: automatic
+symbols:
+  W_net: {meaning: total work done by all forces, unit: J}
+  K_f: {meaning: final kinetic energy, unit: J}
+  K_i: {meaning: starting kinetic energy, unit: J}
+constraints: []
+assumes: [a single object that doesn't spin or change shape, constant mass, 'constant net force along a straight line, for this proof']
+does_not_apply_to: [objects that change shape, 'spinning, unless rotational energy and work are included']
+
+derived_from: [newton_second_law, constant_acceleration_speed, work, kinetic_energy]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Total work equals the change in kinetic energy, url: 'https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem'}
+review:
+  physics: pending
+  lean_meaning: pending
