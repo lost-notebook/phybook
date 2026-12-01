@@ -55,4 +55,5 @@ Friction can change with speed, temperature and wear. If the motor is speeding u
 ## Sources
 
 - <https://web.mit.edu/drela/Public/web/qprop/motor1_theory.pdf>: A simple motor model that uses the no-load current to represent friction
+- <https://ntrs.nasa.gov/api/citations/19900017265/downloads/19900017265.pdf>: Motor torque split between speeding up, friction and the load, including friction that changes with speed (equations 7–8, page 88, PDF page 96)
 <!-- END GENERATED: links -->

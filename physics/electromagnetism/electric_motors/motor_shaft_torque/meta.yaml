@@ -23,6 +23,7 @@ related: [dc_motor_torque]
 lean_status: stated
 sources:
   - {supports: A simple motor model that uses the no-load current to represent friction, url: 'https://web.mit.edu/drela/Public/web/qprop/motor1_theory.pdf'}
+  - {supports: 'Motor torque split between speeding up, friction and the load, including friction that changes with speed (equations 7–8, page 88, PDF page 96)', url: 'https://ntrs.nasa.gov/api/citations/19900017265/downloads/19900017265.pdf'}
 review:
   physics: pending
   lean_meaning: pending

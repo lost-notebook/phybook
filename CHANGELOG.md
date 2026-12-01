@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add a source for motor shaft torque
+
+- **Changed:** `motor_shaft_torque`
+- **What:** A NASA contractor report now supports the formula. The technical note stays because it supports using the no-load current to estimate friction. The formula, conditions, note and Lean files are unchanged, and the reviews were already pending.
+- **Why:** The report covers the formula, but doesn't include the no-load current estimate.
+
 ## 2026-12-01: Replace a motor source for full-power thrust
 
 - **Changed:** `motor_with_propeller_full_power_thrust`
