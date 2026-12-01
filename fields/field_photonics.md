@@ -34,6 +34,12 @@ tags: [field]
 |---|---|---|---|
 | [Photon energy](../physics/quantum_mechanics/quantum_states/photon_energy/photon_energy.md) | `E = h * f` | Law | Stated, not proved |
 
+### [Atomic and molecular physics](../physics/atomic_and_molecular_physics/atomic_and_molecular_physics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Photon from an atomic energy change](../physics/atomic_and_molecular_physics/transitions/transition_photon/transition_photon.md) | `E_p = E_u - E_d` | Law | Stated, not proved |
+
 ## Objects
 
 - [Fibre-optic cable](../objects/fibre_optic_cable/fibre_optic_cable.md)

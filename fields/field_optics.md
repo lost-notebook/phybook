@@ -49,6 +49,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Hydrogen spectral lines](../physics/atomic_and_molecular_physics/spectra/hydrogen_spectrum/hydrogen_spectrum.md) | `1 / lam = Ry * (1 / n_1**2 - 1 / n_2**2)` | Derived formula | Proved from its stated assumptions |
+| [Photon from an atomic energy change](../physics/atomic_and_molecular_physics/transitions/transition_photon/transition_photon.md) | `E_p = E_u - E_d` | Law | Stated, not proved |
 
 ### [Condensed matter](../physics/condensed_matter/condensed_matter.md)
 

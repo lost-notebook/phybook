@@ -49,7 +49,7 @@ Higher accuracy needs the proton's motion and smaller energy shifts. Other atoms
 - **Topic:** [Spectra](../spectra.md)
 - **Fields:** [Atomic and Molecular Physics](../../../../fields/field_atomic_and_molecular_physics.md), [Optics](../../../../fields/field_optics.md)
 - **Builds on:** [Photon energy](../../../quantum_mechanics/quantum_states/photon_energy/photon_energy.md), [Wave speed, frequency and wavelength](../../../waves_and_acoustics/wave_motion/wave_speed/wave_speed.md)
-- **Related:** [Hydrogen energy levels (Bohr model)](../../hydrogen_atom/bohr_hydrogen_energy/bohr_hydrogen_energy.md)
+- **Related:** [Hydrogen energy levels (Bohr model)](../../hydrogen_atom/bohr_hydrogen_energy/bohr_hydrogen_energy.md), [Photon from an atomic energy change](../../transitions/transition_photon/transition_photon.md)
 
 ## Sources
 

@@ -5,5 +5,5 @@ rules:
   - {id: hydrogen_spectrum, kind: derived, topic: spectra, status: done}
   - {id: molecular_rotation, kind: law, topic: molecular_motion, status: done}
   - {id: subshell_capacity, kind: derived, topic: many_electron_atoms, status: done}
-  - {id: transition_photon, kind: law, topic: transitions, status: planned}
+  - {id: transition_photon, kind: law, topic: transitions, status: done}
   - {id: ionic_attraction, kind: law, topic: molecular_bonds, status: planned}

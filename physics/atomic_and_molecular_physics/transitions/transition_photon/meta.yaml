@@ -1,0 +1,28 @@
+id: transition_photon
+title: Photon from an atomic energy change
+kind: law
+sector: atomic_and_molecular_physics
+topic: transitions
+also_in: []
+fields: [atomic_and_molecular_physics, optics, photonics]
+
+formula: "E_p = E_u - E_d"
+unit_check: automatic
+symbols:
+  E_p: {meaning: photon energy, unit: J}
+  E_u: {meaning: higher energy level, unit: J}
+  E_d: {meaning: lower energy level, unit: J}
+constraints: [E_u > E_d]
+assumes: [one photon is given off or absorbed, atom recoil can be ignored]
+does_not_apply_to: [changes involving several photons, very accurate energies that need recoil]
+
+derived_from: []
+same_effect_as: []
+related: [photon_energy, hydrogen_spectrum]
+
+lean_status: stated
+sources:
+  - {supports: Photon energy and changes between energy levels, url: 'https://openstax.org/books/university-physics-volume-3/pages/6-4-bohrs-model-of-the-hydrogen-atom'}
+review:
+  physics: pending
+  lean_meaning: pending
