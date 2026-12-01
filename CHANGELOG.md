@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add the strong blast wave rules to the checklists
+
+- **Changed:** `physics/*/checklist.yaml`
+- **What:** Listed the core rules for the strong blast wave as planned, under their main sectors.
+- **Why:** So the list is clear before the rules are added.
+
 ## 2026-12-01: Add cooling rate of rising saturated air rule
 
 - **Changed:** `moist_lapse_rate`
