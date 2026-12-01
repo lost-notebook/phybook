@@ -1,0 +1,29 @@
+id: motor_with_propeller_descent_acceleration
+title: 'Motor with propeller: descent acceleration'
+kind: derived
+object: motor_with_propeller
+fields: [dynamics, aerodynamics]
+
+formula: "a = (T - W + F_d) / m"
+unit_check: automatic
+symbols:
+  a: {meaning: 'acceleration, with up as positive', unit: m/s^2}
+  T: {meaning: thrust, unit: N}
+  W: {meaning: weight of everything being lifted, unit: N}
+  F_d: {meaning: size of the air drag, unit: N}
+  m: {meaning: mass of everything being lifted, unit: kg}
+constraints: [m > 0, F_d >= 0, W > 0]
+assumes: [moving down through still air, frictionless guide, 'weight, thrust and air drag are the only vertical forces', airflow on the body is very small or already included in the thrust]
+does_not_apply_to: [hovering near the ground, moving up]
+
+derived_from: [newton_second_law]
+same_effect_as: []
+related: [air_drag, weight]
+
+lean_status: proved
+sources:
+  - {supports: Finding acceleration from the net outside force, url: 'https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law'}
+  - {supports: Air drag, url: 'https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/'}
+review:
+  physics: pending
+  lean_meaning: pending
