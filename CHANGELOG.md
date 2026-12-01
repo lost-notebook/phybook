@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add Kirchhoff's voltage law rule
+
+- **Changed:** `kirchhoff_voltage_law`
+- **What:** Added this law, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for Electromagnetism and Electronics.
+
 ## 2026-12-01: Add Kirchhoff's current law rule
 
 - **Changed:** `kirchhoff_current_law`

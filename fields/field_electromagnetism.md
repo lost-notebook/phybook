@@ -32,6 +32,7 @@ tags: [field]
 | [Ideal transformer](../physics/electromagnetism/induction/transformer/transformer.md) | `V_s / V_p = N_s / N_p` | Derived formula | Proved from its stated assumptions |
 | [Inductance](../physics/electromagnetism/induction/inductance/inductance.md) | `V = L * di_dt` | Definition | Stated, not proved |
 | [Kirchhoff's current law](../physics/electromagnetism/circuits/kirchhoff_current_law/kirchhoff_current_law.md) | `sum of all currents into a junction = 0` | Law | Stated, not proved |
+| [Kirchhoff's voltage law](../physics/electromagnetism/circuits/kirchhoff_voltage_law/kirchhoff_voltage_law.md) | `sum of all voltage rises around a loop = 0` | Law | Stated, not proved |
 | [Lorentz force](../physics/electromagnetism/magnetism/lorentz_force/lorentz_force.md) | `F = q * (E + v x B)` | Law | Stated, not proved |
 | [Magnetic field around a long wire](../physics/electromagnetism/magnetism/wire_magnetic_field/wire_magnetic_field.md) | `B = mu_0 * I / (2 * pi * r)` | Derived formula | Proved from its stated assumptions |
 | [Magnetic flux](../physics/electromagnetism/induction/magnetic_flux/magnetic_flux.md) | `Phi = B * A * cos(theta)` | Definition | Stated, not proved |

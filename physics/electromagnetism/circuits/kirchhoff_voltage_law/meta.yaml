@@ -1,0 +1,26 @@
+id: kirchhoff_voltage_law
+title: Kirchhoff's voltage law
+kind: law
+sector: electromagnetism
+topic: circuits
+also_in: []
+fields: [electromagnetism, electronics]
+
+formula: "sum of all voltage rises around a loop = 0"
+unit_check: manual
+symbols:
+  v_j: {meaning: 'voltage rise across part j, negative if it''s a drop', unit: V}
+constraints: []
+assumes: ['no changing magnetic flux through the loop, except inside parts that already include its effect']
+does_not_apply_to: [loops with changing magnetic flux]
+
+derived_from: []
+same_effect_as: []
+related: [voltage]
+
+lean_status: stated
+sources:
+  - {supports: Kirchhoff's loop rule, url: 'https://openstax.org/books/university-physics-volume-2/pages/10-3-kirchhoffs-rules'}
+review:
+  physics: pending
+  lean_meaning: pending

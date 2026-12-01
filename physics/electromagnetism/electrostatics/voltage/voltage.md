@@ -48,7 +48,7 @@ Use it when the work doesn't depend on the path. Changing magnetic fields can ma
 - **Topic:** [Electrostatics](../electrostatics.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md), [Electronics](../../../../fields/field_electronics.md)
 - **Used to derive:** [Voltage in a uniform electric field](../uniform_field_voltage/uniform_field_voltage.md)
-- **Related:** [Work](../../../classical_mechanics/energy/work/work.md)
+- **Related:** [Work](../../../classical_mechanics/energy/work/work.md), [Kirchhoff's voltage law](../../circuits/kirchhoff_voltage_law/kirchhoff_voltage_law.md)
 
 ## Sources
 
