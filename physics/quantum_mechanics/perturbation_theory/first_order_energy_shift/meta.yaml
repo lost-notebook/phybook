@@ -1,0 +1,28 @@
+id: first_order_energy_shift
+title: First-order quantum energy change
+kind: law
+sector: quantum_mechanics
+topic: perturbation_theory
+also_in: []
+fields: [quantum_mechanics]
+
+formula: "E_1 = sum of conj(psi_i) * V_ij * psi_j over i and j"
+unit_check: manual
+symbols:
+  E_1: {meaning: first-order energy change, unit: J}
+  psi_i: {meaning: 'part i of the unchanged, normalised state', unit: '1'}
+  V_ij: {meaning: 'part ij of the added energy matrix, including its strength', unit: J}
+constraints: [sum of abs(psi_i)**2 = 1, V is Hermitian]
+assumes: ['small, unchanging added energy', starting energy isn't shared by another state, state is normalised]
+does_not_apply_to: [states that share the same starting energy, large changes]
+
+derived_from: []
+same_effect_as: []
+related: [schrodinger_time_independent]
+
+lean_status: stated
+sources:
+  - {supports: First-order perturbation theory for a state with its own energy, url: 'https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/a0889c5ca8a479c3e56c544d646fb770_MIT8_06S18ch1.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

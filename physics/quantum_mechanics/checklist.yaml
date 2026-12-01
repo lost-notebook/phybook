@@ -9,5 +9,5 @@ rules:
   - {id: particle_in_box, kind: derived, topic: quantum_systems, status: done}
   - {id: quantum_oscillator, kind: law, topic: quantum_systems, status: done}
   - {id: electron_spin, kind: law, topic: angular_momentum_and_spin, status: done}
-  - {id: first_order_energy_shift, kind: law, topic: perturbation_theory, status: planned}
+  - {id: first_order_energy_shift, kind: law, topic: perturbation_theory, status: done}
   - {id: chsh_limit, kind: derived, topic: entanglement, status: planned}
