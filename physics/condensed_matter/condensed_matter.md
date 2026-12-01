@@ -15,4 +15,8 @@ tags: [sector]
 - Semiconductors: no rules yet
 - Magnetic materials: no rules yet
 - Superconductivity: no rules yet
+
+## Related rules stored elsewhere
+
+- [Ideal diode equation](../electromagnetism/electronics/diode_equation/diode_equation.md)
 <!-- END GENERATED: links -->

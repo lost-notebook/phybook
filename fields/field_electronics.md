@@ -28,6 +28,7 @@ tags: [field]
 | [Electrical power](../physics/electromagnetism/circuits/electrical_power/electrical_power.md) | `P = V * i` | Definition | Stated, not proved |
 | [Energy stored in a capacitor](../physics/electromagnetism/electrostatics/capacitor_energy/capacitor_energy.md) | `U = C * V**2 / 2` | Derived formula | Proved from its stated assumptions |
 | [Energy stored in an inductor](../physics/electromagnetism/induction/inductor_energy/inductor_energy.md) | `U = L * i**2 / 2` | Derived formula | Proved from its stated assumptions |
+| [Ideal diode equation](../physics/electromagnetism/electronics/diode_equation/diode_equation.md) | `I = I_0 * (exp(e_q * V / (k_B * T)) - 1)` | Experimental formula | Stated, not proved |
 | [Ideal transformer](../physics/electromagnetism/induction/transformer/transformer.md) | `V_s / V_p = N_s / N_p` | Derived formula | Proved from its stated assumptions |
 | [Inductance](../physics/electromagnetism/induction/inductance/inductance.md) | `V = L * di_dt` | Definition | Stated, not proved |
 | [Kirchhoff's current law](../physics/electromagnetism/circuits/kirchhoff_current_law/kirchhoff_current_law.md) | `sum of all currents into a junction = 0` | Law | Stated, not proved |
