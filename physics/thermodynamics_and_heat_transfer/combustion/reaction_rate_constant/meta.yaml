@@ -1,0 +1,30 @@
+id: reaction_rate_constant
+title: Reaction speed and temperature (Arrhenius)
+kind: experimental
+sector: thermodynamics_and_heat_transfer
+topic: combustion
+also_in: []
+fields: [combustion_physics]
+
+formula: "k_r = A_r * exp(-E_a / (R * T))"
+unit_check: manual
+symbols:
+  k_r: {meaning: rate constant; its units depend on the reaction, unit: varies}
+  A_r: {meaning: 'measured constant, in the same units as k_r', unit: varies}
+  E_a: {meaning: measured activation energy, unit: J/mol}
+  R: {meaning: gas constant, unit: J/(mol*K)}
+  T: {meaning: absolute temperature, unit: K}
+constraints: [A_r > 0, E_a >= 0, R > 0, T > 0]
+assumes: [the same reaction steps control the speed, A_r and E_a are constant over this temperature range]
+does_not_apply_to: [predicting flame speed or safety by itself]
+
+derived_from: []
+same_effect_as: []
+related: [diffusion_temperature]
+
+lean_status: stated
+sources:
+  - {supports: Arrhenius behaviour of rates that depend on temperature, url: 'https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/e984fbef910102c34ac5ef86f1c939c8_MIT3_091SCF09_aln09.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

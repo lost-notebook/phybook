@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add reaction speed and temperature (Arrhenius) rule
+
+- **Changed:** `reaction_rate_constant`
+- **What:** Added this experimental formula, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for Combustion, Propulsion and Biomechanics.
+
 ## 2026-12-01: Add simple ideal flame temperature rule
 
 - **Changed:** `simple_flame_temperature`
