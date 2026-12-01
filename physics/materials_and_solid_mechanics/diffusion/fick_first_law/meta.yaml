@@ -1,0 +1,28 @@
+id: fick_first_law
+title: Fick's first law
+kind: experimental
+sector: materials_and_solid_mechanics
+topic: diffusion
+also_in: []
+fields: [materials_physics]
+
+formula: "J = -D * dc_dx"
+unit_check: automatic
+symbols:
+  J: {meaning: amount crossing each square metre every second, unit: mol/(m^2*s)}
+  D: {meaning: measured diffusion coefficient, unit: m^2/s}
+  dc_dx: {meaning: rate of change of concentration with position, unit: mol/m^4}
+constraints: [D > 0]
+assumes: [diffusion in one direction, diffusion depends only on the concentration difference, nothing is carried along by flow]
+does_not_apply_to: [particles also carried by flow or an electric field]
+
+derived_from: []
+same_effect_as: []
+related: [fourier_conduction]
+
+lean_status: stated
+sources:
+  - {supports: Fick's first law, url: 'https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/e984fbef910102c34ac5ef86f1c939c8_MIT3_091SCF09_aln09.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

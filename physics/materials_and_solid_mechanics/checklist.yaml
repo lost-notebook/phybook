@@ -21,7 +21,7 @@ rules:
   - {id: von_mises_stress, kind: definition, topic: stress, status: done}
   - {id: linear_thermal_expansion, kind: experimental, topic: thermal_expansion, status: done}
   - {id: thermal_stress, kind: derived, topic: thermal_expansion, status: done}
-  - {id: fick_first_law, kind: experimental, topic: diffusion, status: planned}
+  - {id: fick_first_law, kind: experimental, topic: diffusion, status: done}
   - {id: fick_second_law, kind: derived, topic: diffusion, status: planned}
   - {id: diffusion_temperature, kind: experimental, topic: diffusion, status: planned}
   - {id: griffith_fracture, kind: derived, topic: fracture, status: planned}

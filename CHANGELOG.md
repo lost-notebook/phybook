@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add Fick's first law rule
+
+- **Changed:** `fick_first_law`
+- **What:** Added this experimental formula, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for Mechanics of Materials, Materials Physics and Solid-State Physics.
+
 ## 2026-12-01: Add thermal stress in a fixed bar rule
 
 - **Changed:** `thermal_stress`
