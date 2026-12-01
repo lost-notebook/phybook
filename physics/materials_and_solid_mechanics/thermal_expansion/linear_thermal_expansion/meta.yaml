@@ -1,0 +1,29 @@
+id: linear_thermal_expansion
+title: Thermal expansion
+kind: experimental
+sector: materials_and_solid_mechanics
+topic: thermal_expansion
+also_in: [thermodynamics_and_heat_transfer]
+fields: [materials_physics, heat_transfer]
+
+formula: "dL = alpha * L_0 * dT"
+unit_check: automatic
+symbols:
+  dL: {meaning: change in length, unit: m}
+  alpha: {meaning: measured expansion coefficient, unit: 1/K}
+  L_0: {meaning: original length, unit: m}
+  dT: {meaning: change in temperature, unit: K}
+constraints: [L_0 > 0]
+assumes: [free to expand, alpha stays almost constant over this temperature range]
+does_not_apply_to: [parts that can't expand freely]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Linear thermal expansion, url: 'https://openstax.org/books/university-physics-volume-2/pages/1-3-thermal-expansion'}
+review:
+  physics: pending
+  lean_meaning: pending

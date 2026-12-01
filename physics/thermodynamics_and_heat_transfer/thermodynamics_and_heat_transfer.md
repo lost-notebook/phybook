@@ -24,4 +24,5 @@ tags: [sector]
 
 - [Resistive heating](../electromagnetism/circuits/resistive_heating/resistive_heating.md)
 - [Speed of sound in a gas](../waves_and_acoustics/sound/gas_sound_speed/gas_sound_speed.md)
+- [Thermal expansion](../materials_and_solid_mechanics/thermal_expansion/linear_thermal_expansion/linear_thermal_expansion.md)
 <!-- END GENERATED: links -->

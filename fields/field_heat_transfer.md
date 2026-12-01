@@ -9,6 +9,12 @@ tags: [field]
 
 ## Rules
 
+### [Materials and solid mechanics](../physics/materials_and_solid_mechanics/materials_and_solid_mechanics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Thermal expansion](../physics/materials_and_solid_mechanics/thermal_expansion/linear_thermal_expansion/linear_thermal_expansion.md) | `dL = alpha * L_0 * dT` | Experimental formula | Stated, not proved |
+
 ### [Thermodynamics and heat transfer](../physics/thermodynamics_and_heat_transfer/thermodynamics_and_heat_transfer.md)
 
 | Rule | Formula | Kind | Lean |

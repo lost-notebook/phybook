@@ -19,7 +19,7 @@ rules:
   - {id: beam_sag_uniform_load, kind: derived, topic: bending, status: done}
   - {id: euler_buckling, kind: derived, topic: buckling, status: done}
   - {id: von_mises_stress, kind: definition, topic: stress, status: done}
-  - {id: linear_thermal_expansion, kind: experimental, topic: thermal_expansion, status: planned}
+  - {id: linear_thermal_expansion, kind: experimental, topic: thermal_expansion, status: done}
   - {id: thermal_stress, kind: derived, topic: thermal_expansion, status: planned}
   - {id: fick_first_law, kind: experimental, topic: diffusion, status: planned}
   - {id: fick_second_law, kind: derived, topic: diffusion, status: planned}
