@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add motor with propeller: hover condition result
+
+- **Changed:** `motor_with_propeller_hover_condition`
+- **What:** Added this object result, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for the motor-with-propeller example.
+
 ## 2026-12-01: Add situation: Motor with propeller, descending
 
 - **Changed:** `motor_with_propeller_descending`

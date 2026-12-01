@@ -1,0 +1,25 @@
+id: motor_with_propeller_hover_condition
+title: 'Motor with propeller: hover condition'
+kind: derived
+object: motor_with_propeller
+fields: [dynamics, propulsion_physics]
+
+formula: "T = W"
+unit_check: automatic
+symbols:
+  T: {meaning: thrust, unit: N}
+  W: {meaning: weight of everything being lifted, unit: N}
+constraints: [T > 0, W > 0]
+assumes: [steady hover, weight and thrust are the only vertical forces, airflow on the body is very small or already included in the thrust]
+does_not_apply_to: [speeding up or slowing down, moving when there is air drag]
+
+derived_from: [newton_second_law]
+same_effect_as: []
+related: [weight]
+
+lean_status: proved
+sources:
+  - {supports: Balancing the forces on an object that isn't accelerating, url: 'https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law'}
+review:
+  physics: pending
+  lean_meaning: pending

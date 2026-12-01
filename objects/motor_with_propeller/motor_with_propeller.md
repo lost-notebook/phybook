@@ -46,6 +46,10 @@ Here, `m` is the mass of everything being lifted, including any extra load.
 - **[Fluid dynamics](../../physics/fluid_dynamics/fluid_dynamics.md):** [Propeller thrust](../../physics/fluid_dynamics/propellers/propeller_thrust/propeller_thrust.md), [Propeller torque](../../physics/fluid_dynamics/propellers/propeller_torque/propeller_torque.md), [Ideal hover thrust](../../physics/fluid_dynamics/rotor_momentum_theory/hover_thrust/hover_thrust.md), [Rotor airflow on the body](../../physics/fluid_dynamics/drag/airflow_on_body/airflow_on_body.md), [Propeller disk area](../../physics/fluid_dynamics/propellers/propeller_disk_area/propeller_disk_area.md), [Mass flow rate](../../physics/fluid_dynamics/fluid_flow/mass_flow_rate/mass_flow_rate.md), [Far wake speed in hover](../../physics/fluid_dynamics/rotor_momentum_theory/far_wake_speed/far_wake_speed.md), [Ideal hover air speed](../../physics/fluid_dynamics/rotor_momentum_theory/hover_air_speed/hover_air_speed.md), [Ideal rotor power](../../physics/fluid_dynamics/rotor_momentum_theory/rotor_disk_power/rotor_disk_power.md), [Ideal hover power](../../physics/fluid_dynamics/rotor_momentum_theory/ideal_hover_power/ideal_hover_power.md), [Rotor ground effect (Cheeseman–Bennett)](../../physics/fluid_dynamics/propellers/ground_effect/ground_effect.md), [Air drag](../../physics/fluid_dynamics/drag/air_drag/air_drag.md)
 - **[Electromagnetism](../../physics/electromagnetism/electromagnetism.md):** [DC motor torque](../../physics/electromagnetism/electric_motors/dc_motor_torque/dc_motor_torque.md), [Resistive heating](../../physics/electromagnetism/circuits/resistive_heating/resistive_heating.md)
 
+### Results
+
+- [Motor with propeller: hover condition](results/motor_with_propeller_hover_condition/motor_with_propeller_hover_condition.md) (Proved from its stated assumptions)
+
 ### Missing rules
 
 - maximum thrust from the battery and motor

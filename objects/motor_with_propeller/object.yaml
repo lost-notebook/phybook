@@ -100,7 +100,8 @@ situations:
   - hover_air_speed
   - rotor_disk_power
   - ideal_hover_power
-  results: []
+  results:
+  - motor_with_propeller_hover_condition
   missing_rules: []
 - id: motor_with_propeller_hovering_near_ground
   title: Hovering near the ground
@@ -132,7 +133,8 @@ situations:
   - load_factor
   - dc_motor_torque
   - resistive_heating
-  results: []
+  results:
+  - motor_with_propeller_hover_condition
   missing_rules:
   - airflow on the body near the ground
 - id: motor_with_propeller_climbing
@@ -205,6 +207,7 @@ situations:
   missing_rules:
   - airflow on the body while descending
   - propeller in vortex ring state
-results: []
+results:
+- motor_with_propeller_hover_condition
 missing_rules:
 - maximum thrust from the battery and motor
