@@ -29,7 +29,7 @@ rules:
   - {id: centripetal_force, kind: derived, topic: dynamics, status: done}
   - {id: universal_gravitation, kind: law, topic: gravity, status: done}
   - {id: surface_gravity, kind: derived, topic: gravity, status: done}
-  - {id: work, kind: definition, topic: energy, status: planned}
+  - {id: work, kind: definition, topic: energy, status: done}
   - {id: kinetic_energy, kind: definition, topic: energy, status: planned}
   - {id: work_energy_theorem, kind: derived, topic: energy, status: planned}
   - {id: gravitational_potential_energy, kind: definition, topic: energy, status: planned}
