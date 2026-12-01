@@ -47,6 +47,7 @@ Use it for an ideal rotor hovering away from the ground, with more than zero thr
 - **Topic:** [Rotor momentum theory](../rotor_momentum_theory.md)
 - **Fields:** [Propulsion Physics](../../../../fields/field_propulsion_physics.md)
 - **Builds on:** [Rotor momentum balance](../rotor_momentum_balance/rotor_momentum_balance.md), [Rotor energy balance](../rotor_energy_balance/rotor_energy_balance.md)
+- **Used to derive:** [Ideal hover thrust](../hover_thrust/hover_thrust.md)
 
 ## Sources
 

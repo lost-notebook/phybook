@@ -48,6 +48,7 @@ Use it when the density and speed are the same across the area, and the fluid fl
 
 - **Topic:** [Fluid flow](../fluid_flow.md)
 - **Fields:** [Fluid Mechanics](../../../../fields/field_fluid_mechanics.md), [Propulsion Physics](../../../../fields/field_propulsion_physics.md)
+- **Used to derive:** [Ideal hover thrust](../../rotor_momentum_theory/hover_thrust/hover_thrust.md)
 - **Related:** [Rotor momentum balance](../../rotor_momentum_theory/rotor_momentum_balance/rotor_momentum_balance.md)
 
 ## Sources

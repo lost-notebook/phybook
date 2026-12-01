@@ -6,7 +6,7 @@ rules:
   - {id: rotor_energy_balance, kind: law, topic: rotor_momentum_theory, status: done}
   - {id: rotor_disk_power, kind: definition, topic: rotor_momentum_theory, status: done}
   - {id: far_wake_speed, kind: derived, topic: rotor_momentum_theory, status: done}
-  - {id: hover_thrust, kind: derived, topic: rotor_momentum_theory, status: planned}
+  - {id: hover_thrust, kind: derived, topic: rotor_momentum_theory, status: done}
   - {id: hover_air_speed, kind: derived, topic: rotor_momentum_theory, status: planned}
   - {id: ideal_hover_power, kind: derived, topic: rotor_momentum_theory, status: planned}
   - {id: propeller_disk_area, kind: definition, topic: propellers, status: planned}

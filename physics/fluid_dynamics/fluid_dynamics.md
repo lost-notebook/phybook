@@ -5,7 +5,7 @@ tags: [sector]
 # Fluid dynamics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 5 of 14 rules done. **Reviewed by a person:** 0 of 5.
+**Core checklist:** 6 of 14 rules done. **Reviewed by a person:** 0 of 6.
 
 ## Topics
 
@@ -16,7 +16,7 @@ tags: [sector]
 - Drag: no rules yet
 - Lift: no rules yet
 - Propellers: no rules yet
-- [Rotor momentum theory](rotor_momentum_theory/rotor_momentum_theory.md): 4 rules
+- [Rotor momentum theory](rotor_momentum_theory/rotor_momentum_theory.md): 5 rules
 - Turbulence: no rules yet
 - Compressible flow: no rules yet
 - Jet and rocket propulsion: no rules yet
@@ -24,7 +24,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `hover_thrust` (planned)
 - `hover_air_speed` (planned)
 - `ideal_hover_power` (planned)
 - `propeller_disk_area` (planned)
