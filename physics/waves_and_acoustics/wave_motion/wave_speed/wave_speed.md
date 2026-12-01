@@ -47,7 +47,7 @@ Use it for a wave with one frequency. When the wave enters a still material, its
 - **Topic:** [Wave motion](../wave_motion.md)
 - **Fields:** [Wave Physics](../../../../fields/field_wave_physics.md), [Acoustics](../../../../fields/field_acoustics.md), [Optics](../../../../fields/field_optics.md)
 - **Builds on:** [Average velocity](../../../classical_mechanics/motion/average_velocity/average_velocity.md)
-- **Used to derive:** [Standing waves on a string](../../standing_waves/string_standing_wave/string_standing_wave.md)
+- **Used to derive:** [Air column open at both ends](../../standing_waves/open_pipe_frequency/open_pipe_frequency.md), [Standing waves on a string](../../standing_waves/string_standing_wave/string_standing_wave.md)
 - **Related:** [Phase velocity](../phase_velocity/phase_velocity.md)
 
 ## Sources

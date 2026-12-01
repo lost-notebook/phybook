@@ -49,6 +49,7 @@ Use a whole number for `n`. On a real string, stiffness makes the higher frequen
 - **Topic:** [Standing waves](../standing_waves.md)
 - **Fields:** [Wave Physics](../../../../fields/field_wave_physics.md), [Acoustics](../../../../fields/field_acoustics.md)
 - **Builds on:** [Wave speed, frequency and wavelength](../../wave_motion/wave_speed/wave_speed.md)
+- **Related:** [Air column open at both ends](../open_pipe_frequency/open_pipe_frequency.md)
 
 ## Sources
 

@@ -1,0 +1,29 @@
+id: open_pipe_frequency
+title: Air column open at both ends
+kind: derived
+sector: waves_and_acoustics
+topic: standing_waves
+also_in: []
+fields: [acoustics]
+
+formula: "f_n = n * c / (2 * L)"
+unit_check: automatic
+symbols:
+  f_n: {meaning: resonant frequency, unit: Hz}
+  n: {meaning: 'harmonic number: 1, 2, 3, ...', unit: '1'}
+  c: {meaning: speed of sound in the tube, unit: m/s}
+  L: {meaning: effective length of the air column, unit: m}
+constraints: [n >= 1, n is a whole number, c > 0, L > 0]
+assumes: [narrow tube, small sound waves, both ends open]
+does_not_apply_to: [wide tubes]
+
+derived_from: [wave_speed]
+same_effect_as: []
+related: [string_standing_wave]
+
+lean_status: proved
+sources:
+  - {supports: Resonance in tubes with open and closed ends, url: 'https://openstax.org/books/university-physics-volume-1/pages/17-4-normal-modes-of-a-standing-sound-wave'}
+review:
+  physics: pending
+  lean_meaning: pending
