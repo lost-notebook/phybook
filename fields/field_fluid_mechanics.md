@@ -31,5 +31,5 @@ tags: [field]
 
 ## Objects
 
-No objects yet.
+- [Water tank and tap](../objects/water_tank_and_tap/water_tank_and_tap.md)
 <!-- END GENERATED: links -->

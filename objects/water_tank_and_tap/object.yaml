@@ -1,0 +1,21 @@
+id: water_tank_and_tap
+title: Water tank and tap
+fields:
+- fluid_mechanics
+directions: Height is positive upward. Depth `h` is measured down from the water's surface to the middle
+  of the opening. Flow out of the tap is positive.
+parts: []
+properties:
+  h:
+    meaning: height of the surface above the opening
+    unit: m
+  A_j:
+    meaning: area of the stream where it's narrowest
+    unit: m^2
+  rho:
+    meaning: water density
+    unit: kg/m^3
+rules: []
+situations: []
+results: []
+missing_rules: []
