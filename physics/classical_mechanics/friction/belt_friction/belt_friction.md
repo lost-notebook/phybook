@@ -53,5 +53,5 @@ It gives the **greatest** tension before slipping, so the actual tension can be 
 
 ## Sources
 
-- <https://web.mit.edu/sp255/www/reference_vault/Friction%20Large%20Format.pdf>: The capstan friction formula, its assumptions and that the angle must be in radians
+- <https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/mit8_01scs22_chapter8.pdf>: The full calculation for a rope about to slip on a fixed drum, with the angle in radians (Example 8.11, pages 46–49). T_A is the larger tension and T_B is the smaller one
 <!-- END GENERATED: links -->

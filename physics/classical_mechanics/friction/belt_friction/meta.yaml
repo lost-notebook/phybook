@@ -23,7 +23,7 @@ related: [static_friction_limit]
 
 lean_status: proved
 sources:
-  - {supports: 'The capstan friction formula, its assumptions and that the angle must be in radians', url: 'https://web.mit.edu/sp255/www/reference_vault/Friction%20Large%20Format.pdf'}
+  - {supports: 'The full calculation for a rope about to slip on a fixed drum, with the angle in radians (Example 8.11, pages 46–49). T_A is the larger tension and T_B is the smaller one', url: 'https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/mit8_01scs22_chapter8.pdf'}
 review:
   physics: pending
   lean_meaning: pending

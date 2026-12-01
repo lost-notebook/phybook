@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Replace the source for belt friction
+
+- **Changed:** `belt_friction`
+- **What:** An MIT OpenCourseWare chapter replaces a rope rescue paper. Its labels are different: T_A is our T_2, and T_B is our T_1. The formula, conditions, note and Lean files are unchanged, and the reviews were already pending.
+- **Why:** The chapter works out the same formula and balance for a small part of the rope, and is course material.
+
 ## 2026-12-01: Replace the source for the walking Froude number
 
 - **Changed:** `walking_froude_number`
