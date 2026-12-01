@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add fibre-optic cable: length set by power loss result
+
+- **Changed:** `fibre_optic_cable_length`
+- **What:** Added this object result, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for the Medium-priority fields.
+
 ## 2026-12-01: Add situation: Fibre-optic cable, sending light
 
 - **Changed:** `fibre_optic_cable_sending`

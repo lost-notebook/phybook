@@ -1,0 +1,27 @@
+id: fibre_optic_cable_length
+title: 'Fibre-optic cable: length set by power loss'
+kind: derived
+object: fibre_optic_cable
+fields: [photonics]
+
+formula: "L = (10 / a_dB) * log10(P_0 / P_min)"
+unit_check: manual
+symbols:
+  L: {meaning: length where power falls to P_min, unit: m}
+  a_dB: {meaning: loss in decibels for each metre, unit: dB/m}
+  P_0: {meaning: power entering the fibre, unit: W}
+  P_min: {meaning: chosen power at the far end, unit: W}
+constraints: [a_dB > 0, P_0 >= P_min, P_min > 0]
+assumes: [same loss throughout, no amplifiers or other losses]
+does_not_apply_to: [designing a real network without other losses and a margin]
+
+derived_from: [fibre_loss]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Measuring power loss in optical fibres, url: 'https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nbsspecialpublication637v2.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

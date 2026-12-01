@@ -16,6 +16,8 @@ tags: [situation]
 
 **Other rules:** [Snell's law](../../../physics/optics/refraction/snells_law/snells_law.md), [Fibre V number](../../../physics/optics/optical_fibres/fibre_v_number/fibre_v_number.md), [Laser gain needed to start](../../../physics/optics/lasers/laser_threshold/laser_threshold.md), [Approximate LED wavelength](../../../physics/optics/light_sources_and_detectors/led_wavelength/led_wavelength.md), [Photodiode response](../../../physics/optics/light_sources_and_detectors/photodiode_response/photodiode_response.md)
 
+**Results:** [Fibre-optic cable: length set by power loss](../results/fibre_optic_cable_length/fibre_optic_cable_length.md)
+
 **Missing rules:** signal spreading; losses at connectors, joins and bends
 <!-- END GENERATED: links -->
 

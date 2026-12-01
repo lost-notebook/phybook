@@ -48,6 +48,7 @@ Add losses from connections, joins and bends separately. Use the right wavelengt
 
 - **Topic:** [Optical fibres](../optical_fibres.md)
 - **Fields:** [Photonics](../../../../fields/field_photonics.md)
+- **Used in results:** [Fibre-optic cable: length set by power loss](../../../../objects/fibre_optic_cable/results/fibre_optic_cable_length/fibre_optic_cable_length.md)
 - **Related:** [Sound intensity level](../../../waves_and_acoustics/sound/sound_level/sound_level.md)
 - **Situations:** [Fibre-optic cable: Sending light](../../../../objects/fibre_optic_cable/situations/fibre_optic_cable_sending.md)
 - **Objects:** [Fibre-optic cable](../../../../objects/fibre_optic_cable/fibre_optic_cable.md)

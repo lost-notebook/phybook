@@ -36,11 +36,13 @@ situations:
   - laser_threshold
   - led_wavelength
   - photodiode_response
-  results: []
+  results:
+  - fibre_optic_cable_length
   missing_rules:
   - signal spreading
   - losses at connectors, joins and bends
-results: []
+results:
+- fibre_optic_cable_length
 missing_rules:
 - signal spreading
 - losses at connectors, joins and bends
