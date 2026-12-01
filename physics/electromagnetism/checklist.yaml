@@ -2,6 +2,6 @@
 status: agreed
 rules:
   - {id: ohms_law, kind: experimental, topic: circuits, status: done}
-  - {id: electrical_power, kind: definition, topic: circuits, status: planned}
+  - {id: electrical_power, kind: definition, topic: circuits, status: done}
   - {id: resistive_heating, kind: derived, topic: circuits, status: planned}
   - {id: dc_motor_torque, kind: experimental, topic: electric_motors, status: planned}

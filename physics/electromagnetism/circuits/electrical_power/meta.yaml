@@ -1,0 +1,28 @@
+id: electrical_power
+title: Electrical power
+kind: definition
+sector: electromagnetism
+topic: circuits
+also_in: []
+fields: [electromagnetism, electronics]
+
+formula: "P = V * i"
+unit_check: automatic
+symbols:
+  P: {meaning: electrical power, unit: W}
+  V: {meaning: voltage across the part, unit: V}
+  i: {meaning: current through the part, unit: A}
+constraints: []
+assumes: [voltage and current are measured on the same part at the same moment]
+does_not_apply_to: ['average AC power, if you only multiply the RMS values']
+
+derived_from: []
+same_effect_as: []
+related: [ohms_law]
+
+lean_status: stated
+sources:
+  - {supports: Electrical power as current times voltage, url: 'https://openstax.org/books/university-physics-volume-2/pages/9-5-electrical-energy-and-power'}
+review:
+  physics: pending
+  lean_meaning: pending
