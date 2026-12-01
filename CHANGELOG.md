@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add Pascal's principle rule
+
+- **Changed:** `pascals_principle`
+- **What:** Added this law, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for Fluid Mechanics and Aerodynamics.
+
 ## 2026-12-01: Add pressure with depth rule
 
 - **Changed:** `hydrostatic_pressure`

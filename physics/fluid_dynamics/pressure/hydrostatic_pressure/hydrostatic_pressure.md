@@ -50,6 +50,7 @@ Use it for a still liquid. For air, density changes with height, so use it only 
 - **Topic:** [Pressure](../pressure.md)
 - **Fields:** [Fluid Mechanics](../../../../fields/field_fluid_mechanics.md)
 - **Builds on:** [Density](../mass_density/mass_density.md), [Weight](../../../classical_mechanics/forces/weight/weight.md), [Pressure](../fluid_pressure/fluid_pressure.md), [Newton's second law](../../../classical_mechanics/dynamics/newton_second_law/newton_second_law.md)
+- **Related:** [Pascal's principle](../pascals_principle/pascals_principle.md)
 
 ## Sources
 

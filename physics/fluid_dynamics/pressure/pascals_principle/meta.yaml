@@ -1,0 +1,27 @@
+id: pascals_principle
+title: Pascal's principle
+kind: law
+sector: fluid_dynamics
+topic: pressure
+also_in: []
+fields: [fluid_mechanics]
+
+formula: "dp_1 = dp_2"
+unit_check: automatic
+symbols:
+  dp_1: {meaning: change in pressure at one point, unit: Pa}
+  dp_2: {meaning: change in pressure at another point, unit: Pa}
+constraints: []
+assumes: ['still, enclosed fluid that can''t be compressed', the fluid has settled after the change]
+does_not_apply_to: [moving fluids]
+
+derived_from: []
+same_effect_as: []
+related: [hydrostatic_pressure]
+
+lean_status: stated
+sources:
+  - {supports: Pascal's principle for an enclosed fluid, url: 'https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics'}
+review:
+  physics: pending
+  lean_meaning: pending

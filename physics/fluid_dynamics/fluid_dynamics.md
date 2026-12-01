@@ -5,11 +5,11 @@ tags: [sector]
 # Fluid dynamics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 17 of 36 rules done. **Reviewed by a person:** 0 of 17.
+**Core checklist:** 18 of 36 rules done. **Reviewed by a person:** 0 of 18.
 
 ## Topics
 
-- [Pressure](pressure/pressure.md): 3 rules
+- [Pressure](pressure/pressure.md): 4 rules
 - Buoyancy: no rules yet
 - [Fluid flow](fluid_flow/fluid_flow.md): 1 rule
 - Viscosity: no rules yet
@@ -24,7 +24,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `pascals_principle` (planned)
 - `hydraulic_press` (planned)
 - `buoyant_force` (planned)
 - `volume_flow_rate` (planned)
