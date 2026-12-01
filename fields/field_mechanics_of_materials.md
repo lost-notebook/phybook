@@ -26,6 +26,7 @@ tags: [field]
 | [Normal strain](../physics/materials_and_solid_mechanics/strain/normal_strain/normal_strain.md) | `eps = dL / L_0` | Definition | Stated, not proved |
 | [Normal stress](../physics/materials_and_solid_mechanics/stress/normal_stress/normal_stress.md) | `sigma = F / A` | Definition | Stated, not proved |
 | [Poisson's ratio](../physics/materials_and_solid_mechanics/elasticity/poisson_ratio/poisson_ratio.md) | `nu = -eps_t / eps_l` | Definition | Stated, not proved |
+| [Sag of a beam with a central load](../physics/materials_and_solid_mechanics/bending/beam_sag_point_load/beam_sag_point_load.md) | `d = F * L**3 / (48 * E * I)` | Derived formula | Proved from its stated assumptions |
 | [Second moment of area of a rectangle](../physics/materials_and_solid_mechanics/bending/rectangle_second_moment/rectangle_second_moment.md) | `I = b * h**3 / 12` | Derived formula | Proved from its stated assumptions |
 | [Stretch of a rod](../physics/materials_and_solid_mechanics/elasticity/rod_extension/rod_extension.md) | `dL = F * L_0 / (A * E)` | Derived formula | Proved from its stated assumptions |
 | [Twisting a round shaft](../physics/materials_and_solid_mechanics/torsion/shaft_torsion/shaft_torsion.md) | `J = pi * R**4 / 2; phi = T * L / (G * J); tau_max = T * R / J` | Derived formula | Proved from its stated assumptions |

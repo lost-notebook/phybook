@@ -1,0 +1,30 @@
+id: beam_sag_point_load
+title: Sag of a beam with a central load
+kind: derived
+sector: materials_and_solid_mechanics
+topic: bending
+also_in: []
+fields: [mechanics_of_materials]
+
+formula: "d = F * L**3 / (48 * E * I)"
+unit_check: automatic
+symbols:
+  d: {meaning: sag at the middle, unit: m}
+  F: {meaning: load at the middle, unit: N}
+  L: {meaning: distance between the supports, unit: m}
+  E: {meaning: Young's modulus, unit: Pa}
+  I: {meaning: second moment of area, unit: m^4}
+constraints: [L > 0, E > 0, I > 0]
+assumes: ['small strains, within the elastic range', uniform material with the same properties in every direction, 'long, slender, straight beam', flat cross-sections stay flat and at right angles to the beam, both ends are supported but free to turn, one load at the middle, 'small sag, with shear ignored']
+does_not_apply_to: [fixed ends or a beam supported at only one end, 'short, deep beams']
+
+derived_from: []
+same_effect_as: []
+related: [bending_stress, rectangle_second_moment]
+
+lean_status: proved
+sources:
+  - {supports: Finding how far beams bend, url: 'https://web.mit.edu/course/3/3.11/www/modules/bdisp.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

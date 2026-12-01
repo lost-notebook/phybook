@@ -46,7 +46,7 @@ Use it only about an axis through the rectangle's centre. Hollow shapes and I-be
 
 - **Topic:** [Bending](../bending.md)
 - **Fields:** [Mechanics of Materials](../../../../fields/field_mechanics_of_materials.md)
-- **Related:** [Bending stress](../bending_stress/bending_stress.md)
+- **Related:** [Sag of a beam with a central load](../beam_sag_point_load/beam_sag_point_load.md), [Bending stress](../bending_stress/bending_stress.md)
 
 ## Sources
 
