@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add car object
+
+- **Changed:** `car`
+- **What:** Added its parts, properties, directions and signs, and links to rules.
+- **Why:** Needed for Statics, Tribology, Vehicle Dynamics and Vibrations.
+
 ## 2026-12-01: Add tyre slip while braking rule
 
 - **Changed:** `tyre_slip`

@@ -1,0 +1,31 @@
+id: car
+title: Car
+fields:
+- vehicle_dynamics
+- dynamics
+- aerodynamics
+directions: Forward, up and toward the centre of a turn are positive. Braking and resisting forces are
+  given as sizes.
+parts: []
+properties:
+  m:
+    meaning: mass
+    unit: kg
+  h:
+    meaning: height of the centre of mass
+    unit: m
+  L:
+    meaning: distance between the front and rear axles
+    unit: m
+  t:
+    meaning: distance between the left and right wheels
+    unit: m
+  C_rr:
+    meaning: rolling resistance coefficient
+    unit: '1'
+rules:
+- tyre_slip
+- wheel_drive_force
+situations: []
+results: []
+missing_rules: []

@@ -49,6 +49,7 @@ Use it while braking. Slip while speeding up is often defined differently. At ve
 - **Topic:** [Vehicle dynamics](../vehicle_dynamics.md)
 - **Fields:** [Vehicle Dynamics](../../../../fields/field_vehicle_dynamics.md), [Tribology](../../../../fields/field_tribology.md)
 - **Related:** [Rolling without slipping](../../rotational_motion/rolling_without_slipping/rolling_without_slipping.md)
+- **Objects:** [Car](../../../../objects/car/car.md)
 
 ## Sources
 

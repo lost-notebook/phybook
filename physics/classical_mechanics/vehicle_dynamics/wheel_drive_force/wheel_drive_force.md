@@ -51,6 +51,7 @@ The tyres can't push harder than their grip allows. When the car speeds up, some
 - **Fields:** [Vehicle Dynamics](../../../../fields/field_vehicle_dynamics.md)
 - **Builds on:** [Rotational power](../../rotational_motion/rotational_power/rotational_power.md), [Rolling without slipping](../../rotational_motion/rolling_without_slipping/rolling_without_slipping.md), [Power from a moving force](../../energy/mechanical_power/mechanical_power.md)
 - **Related:** [Maximum static friction](../../friction/static_friction_limit/static_friction_limit.md)
+- **Objects:** [Car](../../../../objects/car/car.md)
 
 ## Sources
 
