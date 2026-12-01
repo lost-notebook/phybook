@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Define group velocity at one wave number
+
+- **Changed:** `group_velocity`
+- **What:** Defines group velocity at one chosen wave number. Both reviews stay pending.
+- **Why:** The old definition needed a slope at every wave number, but its deep-water example has no slope at 0. No other Lean file imports it.
+
 ## 2026-12-01: Update library status in the README
 
 - **Changed:** `README.md`

@@ -8,16 +8,16 @@ tags: [rule, definition]
 **Definition**
 
 ```text
-v_g(k) = d(omega)/dk
+v_g = d(omega)/dk at k
 ```
 
 | Symbol | Meaning | Unit |
 |---|---|---|
-| `v_g` | group velocity | `m/s` |
+| `v_g` | group velocity at k | `m/s` |
 | `omega` | angular frequency as a function of wave number | `rad/s` |
-| `k` | wave number | `rad/m` |
+| `k` | chosen wave number | `rad/m` |
 
-- **Assumes:** group of waves with similar wave numbers; frequency changes smoothly with wave number
+- **Assumes:** group of waves with similar wave numbers; frequency changes smoothly with wave number near k
 - **Doesn't apply to:** groups that quickly change shape
 - **Lean:** Stated, not proved ([Formula.lean](Formula.lean))
 - **Units:** need checking by a person
@@ -30,7 +30,7 @@ Group velocity is how fast the overall shape of a group of waves moves. If every
 
 ## Worked example
 
-If `ω = 300k`, both speeds are 300 m/s. For deep-water waves, where gravity matters most, group velocity is **half** the phase velocity.
+If `ω = 300k`, both speeds are 300 m/s. For deep-water waves, where gravity matters most, `ω = √(gk)`, so group velocity is **half** the phase velocity. This example needs `g > 0` and `k > 0`.
 
 ## When it works
 
@@ -39,6 +39,7 @@ Use it when the group keeps its shape for a while. In materials that absorb stro
 ## Common mistakes
 
 - Assuming it always equals phase velocity.
+- Using `√(gk)` in Lean when `k` is negative. Lean's square root gives 0 there, so the answer would be wrong.
 - Using it for a group that quickly changes shape.
 
 <!-- BEGIN GENERATED: links -->

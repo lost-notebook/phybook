@@ -6,14 +6,14 @@ topic: wave_motion
 also_in: []
 fields: [wave_physics, optics]
 
-formula: "v_g(k) = d(omega)/dk"
+formula: "v_g = d(omega)/dk at k"
 unit_check: manual
 symbols:
-  v_g: {meaning: group velocity, unit: m/s}
+  v_g: {meaning: group velocity at k, unit: m/s}
   omega: {meaning: angular frequency as a function of wave number, unit: rad/s}
-  k: {meaning: wave number, unit: rad/m}
+  k: {meaning: chosen wave number, unit: rad/m}
 constraints: []
-assumes: [group of waves with similar wave numbers, frequency changes smoothly with wave number]
+assumes: [group of waves with similar wave numbers, frequency changes smoothly with wave number near k]
 does_not_apply_to: [groups that quickly change shape]
 
 derived_from: []

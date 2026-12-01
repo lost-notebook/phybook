@@ -9,7 +9,7 @@ tags: [topic]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
-| [Group velocity](group_velocity/group_velocity.md) | `v_g(k) = d(omega)/dk` | Definition | Stated, not proved |
+| [Group velocity](group_velocity/group_velocity.md) | `v_g = d(omega)/dk at k` | Definition | Stated, not proved |
 | [Phase velocity](phase_velocity/phase_velocity.md) | `v_p = omega / k` | Definition | Stated, not proved |
 | [Power of a wave on a string](string_wave_power/string_wave_power.md) | `P = mu * omega**2 * A**2 * v / 2` | Derived formula | Proved from its stated assumptions |
 | [Wave equation](wave_equation/wave_equation.md) | `y_tt = v**2 * y_xx` | Derived formula | Proved from its stated assumptions |

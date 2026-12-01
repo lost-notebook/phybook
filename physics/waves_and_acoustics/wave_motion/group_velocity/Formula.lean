@@ -7,8 +7,8 @@ public import Mathlib
 namespace Phybook.group_velocity
 
 /-- Group velocity `v_g` (m/s) is the derivative of angular frequency `ω` (rad/s) with respect to
-wave number (rad/m). -/
-def formula (v_g ω : ℝ → ℝ) : Prop :=
-  ∀ k : ℝ, HasDerivAt ω (v_g k) k
+wave number, at a chosen wave number `k` (rad/m). -/
+def formula (v_g : ℝ) (ω : ℝ → ℝ) (k : ℝ) : Prop :=
+  HasDerivAt ω v_g k
 
 end Phybook.group_velocity

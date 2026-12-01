@@ -23,7 +23,7 @@ tags: [field]
 | [Beats](../physics/waves_and_acoustics/wave_interference/beat_frequency/beat_frequency.md) | `f_b = abs(f_1 - f_2)` | Derived formula | Proved from its stated assumptions |
 | [Doppler effect for sound](../physics/waves_and_acoustics/doppler_effect/doppler_shift/doppler_shift.md) | `f_o = f_s * (c + v_o) / (c - v_s)` | Derived formula | Proved from its stated assumptions |
 | [Energy of a mass vibrating on a spring](../physics/waves_and_acoustics/vibration/vibration_energy/vibration_energy.md) | `E = k * A**2 / 2` | Derived formula | Proved from its stated assumptions |
-| [Group velocity](../physics/waves_and_acoustics/wave_motion/group_velocity/group_velocity.md) | `v_g(k) = d(omega)/dk` | Definition | Stated, not proved |
+| [Group velocity](../physics/waves_and_acoustics/wave_motion/group_velocity/group_velocity.md) | `v_g = d(omega)/dk at k` | Definition | Stated, not proved |
 | [Interference of two equal waves](../physics/waves_and_acoustics/wave_interference/two_wave_interference/two_wave_interference.md) | `A_r = 2 * A * cos(phi / 2)` | Derived formula | Proved from its stated assumptions |
 | [Phase velocity](../physics/waves_and_acoustics/wave_motion/phase_velocity/phase_velocity.md) | `v_p = omega / k` | Definition | Stated, not proved |
 | [Power of a wave on a string](../physics/waves_and_acoustics/wave_motion/string_wave_power/string_wave_power.md) | `P = mu * omega**2 * A**2 * v / 2` | Derived formula | Proved from its stated assumptions |
