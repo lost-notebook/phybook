@@ -16,6 +16,8 @@ tags: [situation]
 
 **Other rules:** [Cooling of rising dry air](../../../physics/earth_and_environmental_physics/atmosphere/dry_lapse_rate/dry_lapse_rate.md), [Potential temperature](../../../physics/earth_and_environmental_physics/atmosphere/potential_temperature/potential_temperature.md), [Relative humidity](../../../physics/earth_and_environmental_physics/weather/relative_humidity/relative_humidity.md), [Vapour pressure and temperature (Clausius–Clapeyron)](../../../physics/earth_and_environmental_physics/weather/clausius_clapeyron/clausius_clapeyron.md), [Latent heat](../../../physics/thermodynamics_and_heat_transfer/phase_changes/latent_heat/latent_heat.md), [Air pressure with height (constant temperature)](../../../physics/earth_and_environmental_physics/atmosphere/barometric_formula/barometric_formula.md)
 
+**Results:** [Rain cloud: height of the cloud base](../results/rain_cloud_base_height/rain_cloud_base_height.md)
+
 **Missing rules:** moist-air lapse rate; how raindrops grow
 <!-- END GENERATED: links -->
 

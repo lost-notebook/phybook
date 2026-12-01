@@ -1,0 +1,27 @@
+id: rain_cloud_base_height
+title: 'Rain cloud: height of the cloud base'
+kind: derived
+object: rain_cloud
+fields: [atmospheric_physics]
+
+formula: "h = (T_0 - T_b) / Gam"
+unit_check: automatic
+symbols:
+  h: {meaning: height from the starting point to the cloud base, unit: m}
+  T_0: {meaning: starting air temperature, unit: K}
+  T_b: {meaning: temperature when the rising air reaches saturation, unit: K}
+  Gam: {meaning: temperature drop for each metre the air rises, unit: K/m}
+constraints: [T_0 >= T_b, T_b > 0, Gam > 0]
+assumes: [air stays unsaturated until it reaches the cloud base, constant dry lapse rate, no mixing or heat transfer]
+does_not_apply_to: [weather or flight forecasts, air above the cloud base]
+
+derived_from: [dry_lapse_rate]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Cooling when a gas expands without heat transfer, url: 'https://openstax.org/books/university-physics-volume-2/pages/3-6-adiabatic-processes-for-an-ideal-gas'}
+review:
+  physics: pending
+  lean_meaning: pending

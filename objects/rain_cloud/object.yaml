@@ -34,11 +34,13 @@ situations:
   - clausius_clapeyron
   - latent_heat
   - barometric_formula
-  results: []
+  results:
+  - rain_cloud_base_height
   missing_rules:
   - moist-air lapse rate
   - how raindrops grow
-results: []
+results:
+- rain_cloud_base_height
 missing_rules:
 - moist-air lapse rate
 - how raindrops grow
