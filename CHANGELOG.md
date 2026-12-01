@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add loaded shelf object
+
+- **Changed:** `loaded_shelf`
+- **What:** Added its parts, properties, directions and signs, and links to rules.
+- **Why:** Needed for Mechanics of Materials, Materials Physics and Solid-State Physics.
+
 ## 2026-12-01: Add Hall–Petch relation rule
 
 - **Changed:** `hall_petch`

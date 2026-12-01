@@ -33,4 +33,5 @@ tags: [field]
 
 - [Box on a ramp](../objects/box_on_ramp/box_on_ramp.md)
 - [Ladder against a wall](../objects/ladder/ladder.md)
+- [Loaded shelf](../objects/loaded_shelf/loaded_shelf.md)
 <!-- END GENERATED: links -->

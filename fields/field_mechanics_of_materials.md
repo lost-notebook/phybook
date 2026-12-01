@@ -40,5 +40,5 @@ tags: [field]
 
 ## Objects
 
-No objects yet.
+- [Loaded shelf](../objects/loaded_shelf/loaded_shelf.md)
 <!-- END GENERATED: links -->

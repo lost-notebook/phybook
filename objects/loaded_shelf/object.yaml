@@ -1,0 +1,27 @@
+id: loaded_shelf
+title: Loaded shelf
+fields:
+- mechanics_of_materials
+- statics
+directions: Down is positive for loads and sag.
+parts: []
+properties:
+  L:
+    meaning: distance between the supports
+    unit: m
+  b:
+    meaning: depth from front to back
+    unit: m
+  h:
+    meaning: thickness
+    unit: m
+  E:
+    meaning: Young's modulus
+    unit: Pa
+  W:
+    meaning: total load
+    unit: N
+rules: []
+situations: []
+results: []
+missing_rules: []

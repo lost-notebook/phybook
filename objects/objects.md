@@ -17,6 +17,7 @@ This book shows what acts on an object in each situation, and links to the rules
 - [Guitar string](guitar_string/guitar_string.md)
 - [Ladder against a wall](ladder/ladder.md)
 - [Battery-powered LED light](led_light/led_light.md)
+- [Loaded shelf](loaded_shelf/loaded_shelf.md)
 - [Loudspeaker](loudspeaker/loudspeaker.md)
 - [Motor](motor/motor.md)
 - [Motor with propeller](motor_with_propeller/motor_with_propeller.md)
