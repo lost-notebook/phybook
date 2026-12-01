@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add blast impulse on each square metre rule
+
+- **Changed:** `blast_impulse`
+- **What:** Added this definition, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for the Medium-priority fields.
+
 ## 2026-12-01: Add scaled distance for blast safety rule
 
 - **Changed:** `blast_scaled_distance`

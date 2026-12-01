@@ -1,0 +1,29 @@
+id: blast_impulse
+title: Blast impulse on each square metre
+kind: definition
+sector: fluid_dynamics
+topic: explosions_and_blast_waves
+also_in: []
+fields: [explosion_physics]
+
+formula: "i_s = integral of excess pressure over the positive phase"
+unit_check: manual
+symbols:
+  i_s: {meaning: positive impulse on each square metre, unit: Pa*s}
+  p_ex: {meaning: pressure above the surrounding pressure, unit: Pa}
+  t: {meaning: time since the blast arrived, unit: s}
+  t_p: {meaning: length of the positive phase, unit: s}
+constraints: [t_p > 0]
+assumes: [pressure is measured throughout the positive phase]
+does_not_apply_to: [safety decisions by itself]
+
+derived_from: []
+same_effect_as: []
+related: [impulse]
+
+lean_status: stated
+sources:
+  - {supports: 'Positive impulse, peak pressure and blast effects', url: 'https://ntrs.nasa.gov/api/citations/19750024118/downloads/19750024118.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
