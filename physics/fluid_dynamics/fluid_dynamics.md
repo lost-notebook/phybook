@@ -5,7 +5,7 @@ tags: [sector]
 # Fluid dynamics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 38 of 44 rules done. **Reviewed by a person:** 0 of 38.
+**Core checklist:** 39 of 44 rules done. **Reviewed by a person:** 0 of 39.
 
 ## Topics
 
@@ -16,7 +16,7 @@ tags: [sector]
 - [Drag](drag/drag.md): 4 rules
 - [Lift](lift/lift.md): 5 rules
 - [Propellers](propellers/propellers.md): 4 rules
-- [Rotor momentum theory](rotor_momentum_theory/rotor_momentum_theory.md): 7 rules
+- [Rotor momentum theory](rotor_momentum_theory/rotor_momentum_theory.md): 8 rules
 - [Turbulence](turbulence/turbulence.md): 1 rule
 - [Compressible flow](compressible_flow/compressible_flow.md): 1 rule
 - [Jet and rocket propulsion](jet_and_rocket_propulsion/jet_and_rocket_propulsion.md): 2 rules
@@ -24,7 +24,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `figure_of_merit` (planned)
 - `advance_ratio` (planned)
 - `propeller_efficiency` (planned)
 - `specific_impulse` (planned)

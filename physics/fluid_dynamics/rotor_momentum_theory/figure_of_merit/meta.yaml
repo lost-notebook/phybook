@@ -1,0 +1,28 @@
+id: figure_of_merit
+title: Rotor figure of merit
+kind: definition
+sector: fluid_dynamics
+topic: rotor_momentum_theory
+also_in: []
+fields: [propulsion_physics, aerodynamics]
+
+formula: "FM = P_i / P_s"
+unit_check: automatic
+symbols:
+  FM: {meaning: figure of merit, unit: '1'}
+  P_i: {meaning: 'ideal hover power for the same thrust, air density and rotor disk area', unit: W}
+  P_s: {meaning: measured rotor shaft power, unit: W}
+constraints: [P_i > 0, P_s > 0]
+assumes: [steady hover away from the ground, 'both powers are for the same thrust, air density and rotor disk area']
+does_not_apply_to: [forward flight]
+
+derived_from: []
+same_effect_as: []
+related: [ideal_hover_power]
+
+lean_status: stated
+sources:
+  - {supports: The figure of merit for a hovering rotor, url: 'https://rotorcraft.arc.nasa.gov/ndarc/media/Files/reportsAndPapers/NDARC-NASA-TP-2009-215402.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

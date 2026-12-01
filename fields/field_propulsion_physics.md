@@ -33,6 +33,7 @@ tags: [field]
 | [Propulsive efficiency](../physics/fluid_dynamics/jet_and_rocket_propulsion/propulsive_efficiency/propulsive_efficiency.md) | `eta_p = 2 / (1 + v_e / v_0)` | Derived formula | Proved from its stated assumptions |
 | [Rotor airflow on the body](../physics/fluid_dynamics/drag/airflow_on_body/airflow_on_body.md) | `F_b = C_b * rho * A_s * v_b**2 / 2` | Experimental formula | Stated, not proved |
 | [Rotor energy balance](../physics/fluid_dynamics/rotor_momentum_theory/rotor_energy_balance/rotor_energy_balance.md) | `T * v_i = m_dot * w**2 / 2` | Law | Stated, not proved |
+| [Rotor figure of merit](../physics/fluid_dynamics/rotor_momentum_theory/figure_of_merit/figure_of_merit.md) | `FM = P_i / P_s` | Definition | Stated, not proved |
 | [Rotor ground effect (Cheeseman–Bennett)](../physics/fluid_dynamics/propellers/ground_effect/ground_effect.md) | `T_g = T / (1 - (R / (4 * z))**2)` | Experimental formula | Stated, not proved |
 | [Rotor momentum balance](../physics/fluid_dynamics/rotor_momentum_theory/rotor_momentum_balance/rotor_momentum_balance.md) | `T = m_dot * w` | Law | Stated, not proved |
 
