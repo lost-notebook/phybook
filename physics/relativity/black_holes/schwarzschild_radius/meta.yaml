@@ -1,0 +1,29 @@
+id: schwarzschild_radius
+title: Schwarzschild radius
+kind: definition
+sector: relativity
+topic: black_holes
+also_in: [astrophysics_and_cosmology]
+fields: [relativity, astrophysics_and_cosmology]
+
+formula: "R_s = 2 * G * M / c_0**2"
+unit_check: automatic
+symbols:
+  R_s: {meaning: Schwarzschild radius, unit: m}
+  G: {meaning: gravitational constant, unit: N*m^2/kg^2}
+  M: {meaning: mass, unit: kg}
+  c_0: {meaning: speed of light in empty space, unit: m/s}
+constraints: [G > 0, M > 0, c_0 > 0]
+assumes: [mass has no spin or electric charge, space outside is otherwise empty]
+does_not_apply_to: [spinning or charged black holes]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Black holes and the Schwarzschild radius, url: 'https://openstax.org/books/university-physics-volume-1/pages/13-7-einsteins-theory-of-gravity'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -29,5 +29,6 @@ tags: [sector]
 ## Related rules stored elsewhere
 
 - [Saha equation](../plasma_physics/plasma_properties/saha_equation/saha_equation.md)
+- [Schwarzschild radius](../relativity/black_holes/schwarzschild_radius/schwarzschild_radius.md)
 - [Simple planet temperature](../earth_and_environmental_physics/climate_and_energy_balance/planet_temperature/planet_temperature.md)
 <!-- END GENERATED: links -->

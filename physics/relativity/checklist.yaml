@@ -10,4 +10,4 @@ rules:
   - {id: relativistic_momentum, kind: definition, topic: relativistic_energy_and_momentum, status: done}
   - {id: relativistic_energy, kind: definition, topic: relativistic_energy_and_momentum, status: done}
   - {id: energy_momentum_relation, kind: derived, topic: relativistic_energy_and_momentum, status: done}
-  - {id: schwarzschild_radius, kind: definition, topic: black_holes, status: planned}
+  - {id: schwarzschild_radius, kind: definition, topic: black_holes, status: done}

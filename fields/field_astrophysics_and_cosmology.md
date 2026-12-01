@@ -9,7 +9,11 @@ tags: [field]
 
 ## Rules
 
-No rules yet.
+### [Relativity](../physics/relativity/relativity.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Schwarzschild radius](../physics/relativity/black_holes/schwarzschild_radius/schwarzschild_radius.md) | `R_s = 2 * G * M / c_0**2` | Definition | Stated, not proved |
 
 ## Objects
 

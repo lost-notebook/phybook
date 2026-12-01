@@ -20,6 +20,7 @@ tags: [field]
 | [Relativistic energy](../physics/relativity/relativistic_energy_and_momentum/relativistic_energy/relativistic_energy.md) | `E = gam * m * c_0**2` | Definition | Stated, not proved |
 | [Relativistic momentum](../physics/relativity/relativistic_energy_and_momentum/relativistic_momentum/relativistic_momentum.md) | `p = gam * m * v` | Definition | Stated, not proved |
 | [Relativistic velocity addition](../physics/relativity/spacetime/relativistic_velocity_addition/relativistic_velocity_addition.md) | `u = (u_p + v) / (1 + u_p * v / c_0**2)` | Derived formula | Proved from its stated assumptions |
+| [Schwarzschild radius](../physics/relativity/black_holes/schwarzschild_radius/schwarzschild_radius.md) | `R_s = 2 * G * M / c_0**2` | Definition | Stated, not proved |
 | [Spacetime interval](../physics/relativity/spacetime/spacetime_interval/spacetime_interval.md) | `c_0**2 * t**2 - x**2 = c_0**2 * t_p**2 - x_p**2` | Derived formula | Proved from its stated assumptions |
 | [Time dilation](../physics/relativity/time_dilation_and_length_contraction/time_dilation/time_dilation.md) | `dt = gam * dtau` | Derived formula | Proved from its stated assumptions |
 

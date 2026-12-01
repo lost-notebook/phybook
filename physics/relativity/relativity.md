@@ -5,7 +5,7 @@ tags: [sector]
 # Relativity
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 9 of 10 rules done. **Reviewed by a person:** 0 of 9.
+**Core checklist:** 10 of 10 rules done. **Reviewed by a person:** 0 of 10.
 
 ## Topics
 
@@ -14,9 +14,5 @@ tags: [sector]
 - [Relativistic energy and momentum](relativistic_energy_and_momentum/relativistic_energy_and_momentum.md): 3 rules
 - Curved spacetime: no rules yet
 - Gravity: no rules yet
-- Black holes: no rules yet
-
-## Not done yet
-
-- `schwarzschild_radius` (planned)
+- [Black holes](black_holes/black_holes.md): 1 rule
 <!-- END GENERATED: links -->
