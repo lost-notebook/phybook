@@ -48,6 +48,7 @@ It works well between wide, parallel plates that are close together, away from t
 - **Topic:** [Electrostatics](../electrostatics.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md)
 - **Builds on:** [Electric field](../electric_field/electric_field.md), [Work](../../../classical_mechanics/energy/work/work.md), [Voltage](../voltage/voltage.md)
+- **Used to derive:** [Parallel-plate capacitor](../parallel_plate_capacitor/parallel_plate_capacitor.md)
 
 ## Sources
 

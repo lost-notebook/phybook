@@ -11,7 +11,7 @@ rules:
   - {id: voltage, kind: definition, topic: electrostatics, status: done}
   - {id: uniform_field_voltage, kind: derived, topic: electrostatics, status: done}
   - {id: capacitance, kind: definition, topic: electrostatics, status: done}
-  - {id: parallel_plate_capacitor, kind: derived, topic: electrostatics, status: planned}
+  - {id: parallel_plate_capacitor, kind: derived, topic: electrostatics, status: done}
   - {id: capacitor_energy, kind: derived, topic: electrostatics, status: planned}
   - {id: electric_current, kind: definition, topic: circuits, status: planned}
   - {id: lorentz_force, kind: law, topic: magnetism, status: planned}

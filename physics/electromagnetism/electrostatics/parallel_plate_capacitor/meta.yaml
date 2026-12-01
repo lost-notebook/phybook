@@ -1,0 +1,30 @@
+id: parallel_plate_capacitor
+title: Parallel-plate capacitor
+kind: derived
+sector: electromagnetism
+topic: electrostatics
+also_in: []
+fields: [electromagnetism, electronics]
+
+formula: "C = eps * A / d"
+unit_check: automatic
+symbols:
+  C: {meaning: capacitance, unit: F}
+  eps: {meaning: permittivity of the material between the plates, unit: F/m}
+  A: {meaning: area of one plate, unit: m^2}
+  d: {meaning: distance between the plates, unit: m}
+constraints: [eps > 0, A > 0, d > 0]
+assumes: ['wide, parallel plates close together', edge effects can be ignored, one uniform material between the plates]
+does_not_apply_to: [plates far apart compared with their size]
+
+derived_from: [uniform_field_voltage, capacitance]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Capacitance of parallel plates, url: 'https://openstax.org/books/university-physics-volume-2/pages/8-1-capacitors-and-capacitance'}
+  - {supports: Effect of a material between the plates, url: 'https://openstax.org/books/university-physics-volume-2/pages/8-4-capacitor-with-a-dielectric'}
+review:
+  physics: pending
+  lean_meaning: pending

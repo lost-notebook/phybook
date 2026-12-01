@@ -46,6 +46,7 @@ Use it when charge is proportional to voltage. The capacitance of some real capa
 
 - **Topic:** [Electrostatics](../electrostatics.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md), [Electronics](../../../../fields/field_electronics.md)
+- **Used to derive:** [Parallel-plate capacitor](../parallel_plate_capacitor/parallel_plate_capacitor.md)
 
 ## Sources
 
