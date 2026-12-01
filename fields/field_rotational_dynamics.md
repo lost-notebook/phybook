@@ -13,6 +13,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Angular velocity](../physics/classical_mechanics/rotational_motion/angular_velocity/angular_velocity.md) | `omega(t) = d(theta)/dt` | Definition | Stated, not proved |
 | [Centripetal acceleration](../physics/classical_mechanics/motion/centripetal_acceleration/centripetal_acceleration.md) | `a_c = v**2 / r` | Derived formula | Proved from its stated assumptions |
 | [Centripetal force](../physics/classical_mechanics/dynamics/centripetal_force/centripetal_force.md) | `F_c = m * v**2 / r` | Derived formula | Proved from its stated assumptions |
 | [Newton's second law for rotation](../physics/classical_mechanics/rotational_motion/rotational_second_law/rotational_second_law.md) | `tau_net = I * alpha` | Law | Stated, not proved |

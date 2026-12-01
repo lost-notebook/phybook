@@ -1,0 +1,28 @@
+id: angular_velocity
+title: Angular velocity
+kind: definition
+sector: classical_mechanics
+topic: rotational_motion
+also_in: []
+fields: [rotational_dynamics, kinematics]
+
+formula: "omega(t) = d(theta)/dt"
+unit_check: manual
+symbols:
+  omega: {meaning: angular velocity at time t, unit: rad/s}
+  theta: {meaning: angle at time t, unit: rad}
+  t: {meaning: time, unit: s}
+constraints: []
+assumes: [turning about a fixed axis, the angle changes smoothly]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [instantaneous_velocity]
+
+lean_status: stated
+sources:
+  - {supports: Angular velocity as the derivative of angle, url: 'https://openstax.org/books/university-physics-volume-1/pages/10-1-rotational-variables'}
+review:
+  physics: pending
+  lean_meaning: pending
