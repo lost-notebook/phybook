@@ -5,7 +5,7 @@ tags: [sector]
 # Fluid dynamics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 25 of 36 rules done. **Reviewed by a person:** 0 of 25.
+**Core checklist:** 26 of 36 rules done. **Reviewed by a person:** 0 of 26.
 
 ## Topics
 
@@ -17,14 +17,13 @@ tags: [sector]
 - Lift: no rules yet
 - [Propellers](propellers/propellers.md): 4 rules
 - [Rotor momentum theory](rotor_momentum_theory/rotor_momentum_theory.md): 7 rules
-- Turbulence: no rules yet
+- [Turbulence](turbulence/turbulence.md): 1 rule
 - Compressible flow: no rules yet
 - Jet and rocket propulsion: no rules yet
 - Explosions and blast waves: no rules yet
 
 ## Not done yet
 
-- `reynolds_number` (planned)
 - `poiseuille_flow` (planned)
 - `pipe_pressure_loss` (planned)
 - `dynamic_pressure` (planned)

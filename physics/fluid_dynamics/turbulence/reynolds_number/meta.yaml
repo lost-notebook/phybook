@@ -1,0 +1,31 @@
+id: reynolds_number
+title: Reynolds number for a pipe
+kind: definition
+sector: fluid_dynamics
+topic: turbulence
+also_in: []
+fields: [fluid_mechanics, aerodynamics]
+
+formula: "Re = rho * v * D / mu"
+unit_check: automatic
+symbols:
+  Re: {meaning: Reynolds number, unit: '1'}
+  rho: {meaning: fluid density, unit: kg/m^3}
+  v: {meaning: average speed, unit: m/s}
+  D: {meaning: inside diameter of the pipe, unit: m}
+  mu: {meaning: dynamic viscosity, unit: Pa*s}
+constraints: [rho > 0, D > 0, mu > 0]
+assumes: ['full, round pipe', fluid whose viscosity doesn't depend on how fast it's sheared]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [newton_viscosity]
+
+lean_status: stated
+sources:
+  - {supports: 'Reynolds number, and when pipe flow is smooth or turbulent', url: 'https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence'}
+  - {supports: Reynolds number as a comparison of inertial and viscous forces, url: 'https://www.grc.nasa.gov/www/k-12/airplane/reynolds.html'}
+review:
+  physics: pending
+  lean_meaning: pending
