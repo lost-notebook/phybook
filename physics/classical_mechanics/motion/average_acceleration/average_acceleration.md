@@ -46,6 +46,7 @@ Use it over any time interval longer than zero, with velocity measured along one
 
 - **Topic:** [Motion](../motion.md)
 - **Fields:** [Kinematics](../../../../fields/field_kinematics.md)
+- **Used to derive:** [Impulse–momentum theorem](../../momentum/impulse_momentum_theorem/impulse_momentum_theorem.md)
 - **Related:** [Average velocity](../average_velocity/average_velocity.md), [Instantaneous acceleration](../instantaneous_acceleration/instantaneous_acceleration.md)
 
 ## Sources
