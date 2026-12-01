@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add critical angle rule
+
+- **Changed:** `critical_angle`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Wave Physics, Acoustics and Optics.
+
 ## 2026-12-01: Add Snell's law rule
 
 - **Changed:** `snells_law`

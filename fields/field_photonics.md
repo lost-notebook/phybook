@@ -13,6 +13,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Critical angle](../physics/optics/reflection/critical_angle/critical_angle.md) | `sin(theta_c) = n_2 / n_1` | Derived formula | Proved from its stated assumptions |
 | [Snell's law](../physics/optics/refraction/snells_law/snells_law.md) | `n_1 * sin(theta_1) = n_2 * sin(theta_2)` | Law | Stated, not proved |
 
 ## Objects

@@ -5,11 +5,11 @@ tags: [sector]
 # Optics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 3 of 13 rules done. **Reviewed by a person:** 0 of 3.
+**Core checklist:** 4 of 13 rules done. **Reviewed by a person:** 0 of 4.
 
 ## Topics
 
-- [Reflection](reflection/reflection.md): 1 rule
+- [Reflection](reflection/reflection.md): 2 rules
 - [Refraction](refraction/refraction.md): 2 rules
 - Lenses and mirrors: no rules yet
 - Interference: no rules yet
@@ -21,7 +21,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `critical_angle` (planned)
 - `thin_lens_equation` (planned)
 - `mirror_equation` (planned)
 - `image_magnification` (planned)

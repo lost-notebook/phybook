@@ -4,7 +4,7 @@ rules:
   - {id: law_of_reflection, kind: law, topic: reflection, status: done}
   - {id: refractive_index, kind: definition, topic: refraction, status: done}
   - {id: snells_law, kind: law, topic: refraction, status: done}
-  - {id: critical_angle, kind: derived, topic: reflection, status: planned}
+  - {id: critical_angle, kind: derived, topic: reflection, status: done}
   - {id: thin_lens_equation, kind: derived, topic: lenses_and_mirrors, status: planned}
   - {id: mirror_equation, kind: derived, topic: lenses_and_mirrors, status: planned}
   - {id: image_magnification, kind: definition, topic: lenses_and_mirrors, status: planned}
