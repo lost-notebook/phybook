@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add moment of inertia rule
+
+- **Changed:** `moment_of_inertia`
+- **What:** Added this definition, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for Classical Mechanics and Rotational Dynamics.
+
 ## 2026-12-01: Add torque rule
 
 - **Changed:** `torque`

@@ -1,0 +1,28 @@
+id: moment_of_inertia
+title: Moment of inertia
+kind: definition
+sector: classical_mechanics
+topic: rotational_motion
+also_in: []
+fields: [rotational_dynamics]
+
+formula: "I = sum of m_j * r_j**2 over all particles j"
+unit_check: manual
+symbols:
+  I: {meaning: moment of inertia about the axis, unit: kg*m^2}
+  m_j: {meaning: mass of particle j, unit: kg}
+  r_j: {meaning: distance of particle j from the axis, unit: m}
+constraints: [m_j > 0, r_j >= 0]
+assumes: [rigid object made of particles, fixed axis]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Moment of inertia as a sum over particles, url: 'https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy'}
+review:
+  physics: pending
+  lean_meaning: pending
