@@ -30,6 +30,8 @@ d * sin(theta) = m * lam
 
 A grating has many evenly spaced slits. Its bright lines are at the same angles as a double slit with the same spacing, but they're **much sharper**. This makes gratings useful for separating colours.
 
+Lean starts with the path difference between neighbouring slits, `Δ = d sin θ`, and the bright-line condition, `Δ = mλ`.
+
 ## Worked example
 
 A grating has 500 000 lines per metre, so its slits are 2.0 × 10⁻⁶ m apart. For 500 nm light and `m = 1`, `sin θ = 5.0 × 10⁻⁷ / (2.0 × 10⁻⁶) = 0.25`, so the angle is about 14° (made-up values).
