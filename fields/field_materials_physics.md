@@ -14,6 +14,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Bending strain](../physics/materials_and_solid_mechanics/bending/bending_strain/bending_strain.md) | `eps = y / R_b` | Derived formula | Proved from its stated assumptions |
+| [Diffusion and temperature](../physics/materials_and_solid_mechanics/diffusion/diffusion_temperature/diffusion_temperature.md) | `D = D_0 * exp(-Q / (R * T))` | Experimental formula | Stated, not proved |
 | [Fick's first law](../physics/materials_and_solid_mechanics/diffusion/fick_first_law/fick_first_law.md) | `J = -D * dc_dx` | Experimental formula | Stated, not proved |
 | [Fick's second law](../physics/materials_and_solid_mechanics/diffusion/fick_second_law/fick_second_law.md) | `c_t = D * c_xx` | Derived formula | Proved from its stated assumptions |
 | [Thermal expansion](../physics/materials_and_solid_mechanics/thermal_expansion/linear_thermal_expansion/linear_thermal_expansion.md) | `dL = alpha * L_0 * dT` | Experimental formula | Stated, not proved |
