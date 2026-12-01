@@ -15,6 +15,7 @@ tags: [field]
 |---|---|---|---|
 | [Einstein field equations](../physics/relativity/curved_spacetime/einstein_field_equations/einstein_field_equations.md) | `G_ab = (8 * pi * G / c_0**4) * T_ab for every pair of spacetime directions a, b` | Law | Stated, not proved |
 | [Energy–momentum relation](../physics/relativity/relativistic_energy_and_momentum/energy_momentum_relation/energy_momentum_relation.md) | `E**2 = (p * c_0)**2 + (m * c_0**2)**2` | Derived formula | Proved from its stated assumptions |
+| [Gravitational time dilation](../physics/relativity/relativistic_gravity/gravitational_time_dilation/gravitational_time_dilation.md) | `dtau = dt * sqrt(1 - R_s / r)` | Derived formula | Proved from its stated assumptions |
 | [Length contraction](../physics/relativity/time_dilation_and_length_contraction/length_contraction/length_contraction.md) | `L = L_0 / gam` | Derived formula | Proved from its stated assumptions |
 | [Lorentz factor](../physics/relativity/spacetime/lorentz_factor/lorentz_factor.md) | `gam = 1 / sqrt(1 - v**2 / c_0**2)` | Definition | Stated, not proved |
 | [Lorentz transformation](../physics/relativity/spacetime/lorentz_transformation/lorentz_transformation.md) | `x = gam * (x_p + v * t_p); t = gam * (t_p + v * x_p / c_0**2)` | Law | Stated, not proved |

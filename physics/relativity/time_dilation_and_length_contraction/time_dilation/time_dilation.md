@@ -49,6 +49,7 @@ At `0.60c_0`, 10 s on the moving clock takes `1.25 × 10 = 12.5 s` in the other 
 - **Fields:** [Relativity](../../../../fields/field_relativity.md)
 - **Builds on:** [Lorentz factor](../../spacetime/lorentz_factor/lorentz_factor.md)
 - **Used to derive:** [Length contraction](../length_contraction/length_contraction.md)
+- **Related:** [Gravitational time dilation](../../relativistic_gravity/gravitational_time_dilation/gravitational_time_dilation.md)
 
 ## Sources
 

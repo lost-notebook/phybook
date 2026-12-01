@@ -1,0 +1,29 @@
+id: gravitational_time_dilation
+title: Gravitational time dilation
+kind: derived
+sector: relativity
+topic: relativistic_gravity
+also_in: []
+fields: [relativity, astrophysics_and_cosmology]
+
+formula: "dtau = dt * sqrt(1 - R_s / r)"
+unit_check: automatic
+symbols:
+  dtau: {meaning: time on a still clock at distance r, unit: s}
+  dt: {meaning: time on a still clock far away, unit: s}
+  R_s: {meaning: Schwarzschild radius, unit: m}
+  r: {meaning: Schwarzschild radial coordinate, unit: m}
+constraints: [dt >= 0, R_s >= 0, r > R_s]
+assumes: ['still clock outside a round, non-spinning, uncharged mass', no other strong gravity]
+does_not_apply_to: [moving clocks, at or inside an event horizon, spinning masses when their spin matters]
+
+derived_from: [schwarzschild_radius]
+same_effect_as: []
+related: [time_dilation]
+
+lean_status: proved
+sources:
+  - {supports: Schwarzschild spacetime and clocks in gravity, url: 'https://ocw.mit.edu/courses/8-033-introduction-to-relativity-and-spacetime-physics-fall-2024/mit8_033_f24_lec19.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

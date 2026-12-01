@@ -26,6 +26,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Einstein field equations](../physics/relativity/curved_spacetime/einstein_field_equations/einstein_field_equations.md) | `G_ab = (8 * pi * G / c_0**4) * T_ab for every pair of spacetime directions a, b` | Law | Stated, not proved |
+| [Gravitational time dilation](../physics/relativity/relativistic_gravity/gravitational_time_dilation/gravitational_time_dilation.md) | `dtau = dt * sqrt(1 - R_s / r)` | Derived formula | Proved from its stated assumptions |
 | [Schwarzschild radius](../physics/relativity/black_holes/schwarzschild_radius/schwarzschild_radius.md) | `R_s = 2 * G * M / c_0**2` | Definition | Stated, not proved |
 
 ### [Astrophysics and cosmology](../physics/astrophysics_and_cosmology/astrophysics_and_cosmology.md)
