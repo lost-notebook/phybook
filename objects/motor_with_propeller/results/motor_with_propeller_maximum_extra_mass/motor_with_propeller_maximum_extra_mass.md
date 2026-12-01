@@ -52,6 +52,7 @@ Use the maximum thrust for the actual propeller, motor, battery and air. A load 
 - **Object:** [Motor with propeller](../../motor_with_propeller.md)
 - **Fields:** [Dynamics](../../../../fields/field_dynamics.md), [Propulsion Physics](../../../../fields/field_propulsion_physics.md)
 - **Builds on:** [Weight](../../../../physics/classical_mechanics/forces/weight/weight.md), [Motor with propeller: hover condition](../motor_with_propeller_hover_condition/motor_with_propeller_hover_condition.md)
+- **Related:** [Motor with propeller: full-power thrust](../motor_with_propeller_full_power_thrust/motor_with_propeller_full_power_thrust.md)
 - **Situations:** [Motor with propeller: Hovering away from the ground](../../situations/motor_with_propeller_hovering.md)
 
 ## Sources

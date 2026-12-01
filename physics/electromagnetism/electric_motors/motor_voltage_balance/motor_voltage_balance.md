@@ -49,10 +49,10 @@ Use it when current is steady. If current is changing, include the winding's ind
 - **Topic:** [Electric motors](../electric_motors.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md), [Electronics](../../../../fields/field_electronics.md)
 - **Builds on:** [Ohm's law](../../circuits/ohms_law/ohms_law.md), [Kirchhoff's voltage law](../../circuits/kirchhoff_voltage_law/kirchhoff_voltage_law.md)
-- **Used in results:** [Motor: steady current](../../../../objects/motor/results/motor_steady_current/motor_steady_current.md)
+- **Used in results:** [Motor: steady current](../../../../objects/motor/results/motor_steady_current/motor_steady_current.md), [Motor with propeller: full-power thrust](../../../../objects/motor_with_propeller/results/motor_with_propeller_full_power_thrust/motor_with_propeller_full_power_thrust.md)
 - **Related:** [Motor back-EMF](../motor_back_emf/motor_back_emf.md)
 - **Situations:** [Motor: Running at a steady speed](../../../../objects/motor/situations/motor_running_steadily.md)
-- **Objects:** [Motor](../../../../objects/motor/motor.md)
+- **Objects:** [Motor](../../../../objects/motor/motor.md), [Motor with propeller](../../../../objects/motor_with_propeller/motor_with_propeller.md)
 
 ## Sources
 
