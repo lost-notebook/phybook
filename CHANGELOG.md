@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add radius of a strong blast wave (Sedov–Taylor) rule
+
+- **Changed:** `strong_blast_radius`
+- **What:** Added this law, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for the strong blast wave.
+
 ## 2026-12-01: Add the strong blast wave rules to the checklists
 
 - **Changed:** `physics/*/checklist.yaml`

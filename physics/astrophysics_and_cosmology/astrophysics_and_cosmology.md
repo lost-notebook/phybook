@@ -19,6 +19,7 @@ tags: [sector]
 
 ## Related rules stored elsewhere
 
+- [Radius of a strong blast wave (Sedov–Taylor)](../fluid_dynamics/explosions_and_blast_waves/strong_blast_radius/strong_blast_radius.md)
 - [Saha equation](../plasma_physics/plasma_properties/saha_equation/saha_equation.md)
 - [Schwarzschild radius](../relativity/black_holes/schwarzschild_radius/schwarzschild_radius.md)
 - [Simple planet temperature](../earth_and_environmental_physics/climate_and_energy_balance/planet_temperature/planet_temperature.md)

@@ -15,6 +15,12 @@ tags: [field]
 |---|---|---|---|
 | [Gravitational energy of two objects](../physics/classical_mechanics/gravity/gravitational_potential_energy_general/gravitational_potential_energy_general.md) | `U = -G * M * m / r` | Definition | Stated, not proved |
 
+### [Fluid dynamics](../physics/fluid_dynamics/fluid_dynamics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Radius of a strong blast wave (Sedov–Taylor)](../physics/fluid_dynamics/explosions_and_blast_waves/strong_blast_radius/strong_blast_radius.md) | `R = S * (E * t**2 / rho_0)**(1/5)` | Law | Stated, not proved |
+
 ### [Thermodynamics and heat transfer](../physics/thermodynamics_and_heat_transfer/thermodynamics_and_heat_transfer.md)
 
 | Rule | Formula | Kind | Lean |

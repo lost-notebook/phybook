@@ -48,7 +48,7 @@ Measure the incoming flow relative to the **shock**. For a blast moving through 
 
 - **Topic:** [Explosions and blast waves](../explosions_and_blast_waves.md)
 - **Fields:** [Explosion Physics](../../../../fields/field_explosion_physics.md), [Aerodynamics](../../../../fields/field_aerodynamics.md)
-- **Related:** [Mach number](../../compressible_flow/mach_number/mach_number.md)
+- **Related:** [Mach number](../../compressible_flow/mach_number/mach_number.md), [Radius of a strong blast wave (Sedov–Taylor)](../strong_blast_radius/strong_blast_radius.md)
 
 ## Sources
 

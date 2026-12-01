@@ -47,6 +47,7 @@ Compare only similar situations. Walls and the ground can reflect and strengthen
 
 - **Topic:** [Explosions and blast waves](../explosions_and_blast_waves.md)
 - **Fields:** [Explosion Physics](../../../../fields/field_explosion_physics.md)
+- **Related:** [Radius of a strong blast wave (Sedov–Taylor)](../strong_blast_radius/strong_blast_radius.md)
 
 ## Sources
 
