@@ -48,10 +48,10 @@ Use it at everyday speeds. If the object is also spinning, use the speed of its 
 - **Topic:** [Energy](../energy.md)
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
 - **Used to derive:** [Work–energy theorem](../work_energy_theorem/work_energy_theorem.md), [Elastic collision along a line](../../momentum/elastic_collision/elastic_collision.md), [Rotational kinetic energy](../../rotational_motion/rotational_kinetic_energy/rotational_kinetic_energy.md), [Bernoulli's equation](../../../fluid_dynamics/fluid_flow/bernoulli_equation/bernoulli_equation.md)
-- **Used in results:** [Bicycle wheel: total rolling energy](../../../../objects/bicycle_wheel/results/bicycle_wheel_rolling_energy/bicycle_wheel_rolling_energy.md)
+- **Used in results:** [Bicycle wheel: total rolling energy](../../../../objects/bicycle_wheel/results/bicycle_wheel_rolling_energy/bicycle_wheel_rolling_energy.md), [Swing: speed at the lowest point](../../../../objects/playground_swing/results/playground_swing_speed/playground_swing_speed.md)
 - **Related:** [Momentum](../../momentum/linear_momentum/linear_momentum.md)
 - **Situations:** [Ball: Bouncing on a floor, with air drag ignored](../../../../objects/ball/situations/ball_bouncing.md), [Bicycle wheel: Rolling at a steady speed](../../../../objects/bicycle_wheel/situations/bicycle_wheel_rolling.md), [Car: Braking](../../../../objects/car/situations/car_braking.md)
-- **Objects:** [Ball](../../../../objects/ball/ball.md), [Bicycle wheel](../../../../objects/bicycle_wheel/bicycle_wheel.md), [Car](../../../../objects/car/car.md)
+- **Objects:** [Ball](../../../../objects/ball/ball.md), [Bicycle wheel](../../../../objects/bicycle_wheel/bicycle_wheel.md), [Car](../../../../objects/car/car.md), [Playground swing](../../../../objects/playground_swing/playground_swing.md)
 
 ## Sources
 

@@ -49,9 +49,10 @@ Use it for changes in height that are small compared with the Earth's radius. Fo
 - **Topic:** [Energy](../energy.md)
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
 - **Used to derive:** [Bernoulli's equation](../../../fluid_dynamics/fluid_flow/bernoulli_equation/bernoulli_equation.md)
+- **Used in results:** [Swing: speed at the lowest point](../../../../objects/playground_swing/results/playground_swing_speed/playground_swing_speed.md)
 - **Related:** [Weight](../../forces/weight/weight.md), [Work and potential energy](../conservative_work/conservative_work.md)
 - **Situations:** [Ball: Bouncing on a floor, with air drag ignored](../../../../objects/ball/situations/ball_bouncing.md)
-- **Objects:** [Ball](../../../../objects/ball/ball.md)
+- **Objects:** [Ball](../../../../objects/ball/ball.md), [Playground swing](../../../../objects/playground_swing/playground_swing.md)
 
 ## Sources
 

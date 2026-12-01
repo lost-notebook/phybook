@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add swing: speed at the lowest point result
+
+- **Changed:** `playground_swing_speed`
+- **What:** Added this object result, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Statics, Tribology, Vehicle Dynamics and Vibrations.
+
 ## 2026-12-01: Add situation: Playground swing, swinging freely
 
 - **Changed:** `playground_swing_swinging`

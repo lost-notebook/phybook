@@ -36,8 +36,10 @@ situations:
   - mechanical_energy_conservation
   - centripetal_force
   - load_factor
-  results: []
+  results:
+  - playground_swing_speed
   missing_rules:
   - how a rider makes a swing go higher
-results: []
+results:
+- playground_swing_speed
 missing_rules: []
