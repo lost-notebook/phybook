@@ -52,7 +52,7 @@ Positions at right angles to the motion stay the same. Use small or constant-vel
 
 - **Topic:** [Spacetime](../spacetime.md)
 - **Fields:** [Relativity](../../../../fields/field_relativity.md)
-- **Used to derive:** [Relativistic velocity addition](../relativistic_velocity_addition/relativistic_velocity_addition.md)
+- **Used to derive:** [Relativistic velocity addition](../relativistic_velocity_addition/relativistic_velocity_addition.md), [Spacetime interval](../spacetime_interval/spacetime_interval.md)
 - **Related:** [Lorentz factor](../lorentz_factor/lorentz_factor.md), [Relative velocity](../../../classical_mechanics/motion/relative_velocity/relative_velocity.md)
 
 ## Sources

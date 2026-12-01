@@ -1,0 +1,30 @@
+id: spacetime_interval
+title: Spacetime interval
+kind: derived
+sector: relativity
+topic: spacetime
+also_in: []
+fields: [relativity]
+
+formula: "c_0**2 * t**2 - x**2 = c_0**2 * t_p**2 - x_p**2"
+unit_check: automatic
+symbols:
+  c_0: {meaning: speed of light in empty space, unit: m/s}
+  t: {meaning: time in frame S, unit: s}
+  x: {meaning: position in frame S, unit: m}
+  t_p: {meaning: time in frame S', unit: s}
+  x_p: {meaning: position in frame S', unit: m}
+constraints: [c_0 > 0]
+assumes: [Lorentz transformation applies, the other event is at both frames' zero position and time, motion in one direction]
+does_not_apply_to: [strongly curved spacetime]
+
+derived_from: [lorentz_factor, lorentz_transformation]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Spacetime and the Lorentz transformation, url: 'https://openstax.org/books/university-physics-volume-3/pages/5-5-the-lorentz-transformation'}
+review:
+  physics: pending
+  lean_meaning: pending

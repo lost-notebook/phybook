@@ -17,6 +17,7 @@ tags: [field]
 | [Lorentz factor](../physics/relativity/spacetime/lorentz_factor/lorentz_factor.md) | `gam = 1 / sqrt(1 - v**2 / c_0**2)` | Definition | Stated, not proved |
 | [Lorentz transformation](../physics/relativity/spacetime/lorentz_transformation/lorentz_transformation.md) | `x = gam * (x_p + v * t_p); t = gam * (t_p + v * x_p / c_0**2)` | Law | Stated, not proved |
 | [Relativistic velocity addition](../physics/relativity/spacetime/relativistic_velocity_addition/relativistic_velocity_addition.md) | `u = (u_p + v) / (1 + u_p * v / c_0**2)` | Derived formula | Proved from its stated assumptions |
+| [Spacetime interval](../physics/relativity/spacetime/spacetime_interval/spacetime_interval.md) | `c_0**2 * t**2 - x**2 = c_0**2 * t_p**2 - x_p**2` | Derived formula | Proved from its stated assumptions |
 | [Time dilation](../physics/relativity/time_dilation_and_length_contraction/time_dilation/time_dilation.md) | `dt = gam * dtau` | Derived formula | Proved from its stated assumptions |
 
 ## Objects
