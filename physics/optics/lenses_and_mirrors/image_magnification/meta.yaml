@@ -1,0 +1,28 @@
+id: image_magnification
+title: Image magnification
+kind: definition
+sector: optics
+topic: lenses_and_mirrors
+also_in: []
+fields: [optics]
+
+formula: "M = -d_i / d_o"
+unit_check: automatic
+symbols:
+  M: {meaning: magnification, unit: '1'}
+  d_i: {meaning: 'image distance, with its sign', unit: m}
+  d_o: {meaning: object distance, unit: m}
+constraints: [d_o > 0]
+assumes: [thin lens or curved mirror, rays stay close to its axis]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [thin_lens_equation, mirror_equation]
+
+lean_status: stated
+sources:
+  - {supports: Magnification and what its sign means, url: 'https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses'}
+review:
+  physics: pending
+  lean_meaning: pending

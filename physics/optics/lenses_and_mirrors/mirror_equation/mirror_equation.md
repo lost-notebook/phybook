@@ -47,7 +47,7 @@ Use a negative `R` for convex mirrors and a negative `d_i` for virtual images. R
 
 - **Topic:** [Lenses and mirrors](../lenses_and_mirrors.md)
 - **Fields:** [Optics](../../../../fields/field_optics.md)
-- **Related:** [Law of reflection](../../reflection/law_of_reflection/law_of_reflection.md), [Thin lens equation](../thin_lens_equation/thin_lens_equation.md)
+- **Related:** [Law of reflection](../../reflection/law_of_reflection/law_of_reflection.md), [Thin lens equation](../thin_lens_equation/thin_lens_equation.md), [Image magnification](../image_magnification/image_magnification.md)
 
 ## Sources
 
