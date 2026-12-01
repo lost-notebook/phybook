@@ -5,11 +5,11 @@ tags: [sector]
 # Condensed matter
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 0 of 9 rules done. **Reviewed by a person:** 0 of 0.
+**Core checklist:** 1 of 9 rules done. **Reviewed by a person:** 0 of 1.
 
 ## Topics
 
-- Crystals: no rules yet
+- [Crystals](crystals/crystals.md): 1 rule
 - Lattice vibrations: no rules yet
 - Electron bands: no rules yet
 - Semiconductors: no rules yet
@@ -18,7 +18,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `cubic_crystal_density` (planned)
 - `bragg_law` (planned)
 - `drude_conductivity` (planned)
 - `fermi_energy` (planned)

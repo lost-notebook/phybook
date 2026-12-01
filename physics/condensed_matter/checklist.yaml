@@ -1,7 +1,7 @@
 # Core rules for this sector. Status: planned, in_progress or done.
 status: agreed
 rules:
-  - {id: cubic_crystal_density, kind: derived, topic: crystals, status: planned}
+  - {id: cubic_crystal_density, kind: derived, topic: crystals, status: done}
   - {id: bragg_law, kind: derived, topic: crystals, status: planned}
   - {id: drude_conductivity, kind: derived, topic: electron_bands, status: planned}
   - {id: fermi_energy, kind: derived, topic: electron_bands, status: planned}

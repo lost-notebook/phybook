@@ -1,0 +1,30 @@
+id: cubic_crystal_density
+title: Density of a cubic crystal
+kind: derived
+sector: condensed_matter
+topic: crystals
+also_in: []
+fields: [solid_state_physics]
+
+formula: "rho = n * M / (N_A * a**3)"
+unit_check: automatic
+symbols:
+  rho: {meaning: density, unit: kg/m^3}
+  n: {meaning: atoms in each repeating cube, unit: '1'}
+  M: {meaning: mass of one mole of atoms, unit: kg/mol}
+  N_A: {meaning: Avogadro constant, unit: 1/mol}
+  a: {meaning: side length of the repeating cube, unit: m}
+constraints: [n > 0, M > 0, N_A > 0, a > 0]
+assumes: [perfect cubic crystal of one element]
+does_not_apply_to: []
+
+derived_from: [mass_density]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Crystal structure and unit cells, url: 'https://openstax.org/books/university-physics-volume-3/pages/9-3-bonding-in-crystalline-solids'}
+review:
+  physics: pending
+  lean_meaning: pending

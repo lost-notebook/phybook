@@ -21,6 +21,12 @@ tags: [field]
 |---|---|---|---|
 | [Photon energy](../physics/quantum_mechanics/quantum_states/photon_energy/photon_energy.md) | `E = h * f` | Law | Stated, not proved |
 
+### [Condensed matter](../physics/condensed_matter/condensed_matter.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Density of a cubic crystal](../physics/condensed_matter/crystals/cubic_crystal_density/cubic_crystal_density.md) | `rho = n * M / (N_A * a**3)` | Derived formula | Proved from its stated assumptions |
+
 ## Objects
 
 No objects yet.
