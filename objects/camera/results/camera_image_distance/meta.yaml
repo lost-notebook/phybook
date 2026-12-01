@@ -1,0 +1,26 @@
+id: camera_image_distance
+title: 'Camera: distance from lens to sensor'
+kind: derived
+object: camera
+fields: [optics]
+
+formula: "d_i = f * d_o / (d_o - f)"
+unit_check: automatic
+symbols:
+  d_i: {meaning: distance from the lens to the sensor for a sharp image, unit: m}
+  f: {meaning: focal length, unit: m}
+  d_o: {meaning: distance from the object to the lens, unit: m}
+constraints: [f > 0, d_o > f]
+assumes: [thin converging lens, object is farther away than the focal length]
+does_not_apply_to: [objects at or inside the focal length]
+
+derived_from: [thin_lens_equation]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: The thin lens equation, url: 'https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses'}
+review:
+  physics: pending
+  lean_meaning: pending

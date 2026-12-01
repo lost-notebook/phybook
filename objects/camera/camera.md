@@ -28,6 +28,10 @@ A camera with one thin converging lens. Real camera lenses use several pieces of
 
 - **[Optics](../../physics/optics/optics.md):** [Thin lens equation](../../physics/optics/lenses_and_mirrors/thin_lens_equation/thin_lens_equation.md), [Snell's law](../../physics/optics/refraction/snells_law/snells_law.md), [Lensmaker's equation](../../physics/optics/lenses_and_mirrors/lensmaker_equation/lensmaker_equation.md), [Image magnification](../../physics/optics/lenses_and_mirrors/image_magnification/image_magnification.md), [Rayleigh's resolution limit](../../physics/optics/diffraction/rayleigh_criterion/rayleigh_criterion.md)
 
+### Results
+
+- [Camera: distance from lens to sensor](results/camera_image_distance/camera_image_distance.md) (Proved from its stated assumptions)
+
 ### Missing rules
 
 - depth of field

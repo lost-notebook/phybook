@@ -28,9 +28,11 @@ situations:
   - lensmaker_equation
   - image_magnification
   - rayleigh_criterion
-  results: []
+  results:
+  - camera_image_distance
   missing_rules:
   - depth of field
   - brightness at the sensor
-results: []
+results:
+- camera_image_distance
 missing_rules: []
