@@ -50,7 +50,7 @@ Use it for an ideal rotor hovering steadily, away from the ground. If the air is
 - **Topic:** [Rotor momentum theory](../rotor_momentum_theory.md)
 - **Fields:** [Propulsion Physics](../../../../fields/field_propulsion_physics.md)
 - **Used to derive:** [Far wake speed in hover](../far_wake_speed/far_wake_speed.md), [Ideal hover thrust](../hover_thrust/hover_thrust.md)
-- **Related:** [Mass flow rate](../../fluid_flow/mass_flow_rate/mass_flow_rate.md), [Newton's third law](../../../classical_mechanics/dynamics/newton_third_law/newton_third_law.md), [Rotor energy balance](../rotor_energy_balance/rotor_energy_balance.md)
+- **Related:** [Mass flow rate](../../fluid_flow/mass_flow_rate/mass_flow_rate.md), [Newton's third law](../../../classical_mechanics/dynamics/newton_third_law/newton_third_law.md), [General thrust equation](../../jet_and_rocket_propulsion/general_thrust/general_thrust.md), [Rotor energy balance](../rotor_energy_balance/rotor_energy_balance.md)
 
 ## Sources
 

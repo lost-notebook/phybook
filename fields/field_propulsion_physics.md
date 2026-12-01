@@ -21,6 +21,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Far wake speed in hover](../physics/fluid_dynamics/rotor_momentum_theory/far_wake_speed/far_wake_speed.md) | `w = 2 * v_i` | Derived formula | Proved from its stated assumptions |
+| [General thrust equation](../physics/fluid_dynamics/jet_and_rocket_propulsion/general_thrust/general_thrust.md) | `F = m_e * v_e - m_i * v_0 + (p_e - p_0) * A_e` | Law | Stated, not proved |
 | [Ideal hover air speed](../physics/fluid_dynamics/rotor_momentum_theory/hover_air_speed/hover_air_speed.md) | `v_i = sqrt(T / (2 * rho * A))` | Derived formula | Proved from its stated assumptions |
 | [Ideal hover power](../physics/fluid_dynamics/rotor_momentum_theory/ideal_hover_power/ideal_hover_power.md) | `P = T * sqrt(T / (2 * rho * A))` | Derived formula | Proved from its stated assumptions |
 | [Ideal hover thrust](../physics/fluid_dynamics/rotor_momentum_theory/hover_thrust/hover_thrust.md) | `T = 2 * rho * A * v_i**2` | Derived formula | Proved from its stated assumptions |

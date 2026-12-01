@@ -37,7 +37,7 @@ rules:
   - {id: stall_speed, kind: derived, topic: lift, status: done}
   - {id: induced_drag, kind: experimental, topic: drag, status: done}
   - {id: mach_number, kind: definition, topic: compressible_flow, status: done}
-  - {id: general_thrust, kind: law, topic: jet_and_rocket_propulsion, status: planned}
+  - {id: general_thrust, kind: law, topic: jet_and_rocket_propulsion, status: done}
   - {id: propulsive_efficiency, kind: derived, topic: jet_and_rocket_propulsion, status: planned}
   - {id: figure_of_merit, kind: definition, topic: rotor_momentum_theory, status: planned}
   - {id: advance_ratio, kind: definition, topic: propellers, status: planned}

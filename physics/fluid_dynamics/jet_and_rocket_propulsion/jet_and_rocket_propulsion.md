@@ -1,0 +1,13 @@
+---
+tags: [topic]
+---
+
+# Jet and rocket propulsion
+
+<!-- BEGIN GENERATED: links -->
+**Sector:** [Fluid dynamics](../fluid_dynamics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [General thrust equation](general_thrust/general_thrust.md) | `F = m_e * v_e - m_i * v_0 + (p_e - p_0) * A_e` | Law | Stated, not proved |
+<!-- END GENERATED: links -->
