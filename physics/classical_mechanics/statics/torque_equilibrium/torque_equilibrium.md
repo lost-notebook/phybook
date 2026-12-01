@@ -48,8 +48,8 @@ Measure every torque about the same axis. The proof is for a fixed axis. Use any
 - **Used to derive:** [Muscle force at a joint](../../../biophysics/body_mechanics/muscle_force_at_joint/muscle_force_at_joint.md), [Ideal lever](../lever/lever.md), [Angle where an object tips](../tipping_angle/tipping_angle.md), [Rollover limit on a flat turn](../../vehicle_dynamics/rollover_limit/rollover_limit.md), [Weight transfer while braking](../../vehicle_dynamics/weight_transfer/weight_transfer.md)
 - **Used in results:** [Ladder: friction needed](../../../../objects/ladder/results/ladder_friction/ladder_friction.md)
 - **Related:** [Torque](../../rotational_motion/torque/torque.md), [Balanced forces](../force_equilibrium/force_equilibrium.md)
-- **Situations:** [Drone with four propellers: Hovering away from the ground](../../../../objects/drone/situations/drone_hovering.md), [Ladder against a wall: At rest](../../../../objects/ladder/situations/ladder_at_rest.md), [Loaded shelf: Carrying an even load](../../../../objects/loaded_shelf/situations/loaded_shelf_even_load.md)
-- **Objects:** [Drone with four propellers](../../../../objects/drone/drone.md), [Ladder against a wall](../../../../objects/ladder/ladder.md), [Loaded shelf](../../../../objects/loaded_shelf/loaded_shelf.md)
+- **Situations:** [Drone with four propellers: Hovering away from the ground](../../../../objects/drone/situations/drone_hovering.md), [Human arm holding a weight: Holding a weight still](../../../../objects/human_arm/situations/human_arm_holding.md), [Ladder against a wall: At rest](../../../../objects/ladder/situations/ladder_at_rest.md), [Loaded shelf: Carrying an even load](../../../../objects/loaded_shelf/situations/loaded_shelf_even_load.md)
+- **Objects:** [Drone with four propellers](../../../../objects/drone/drone.md), [Human arm holding a weight](../../../../objects/human_arm/human_arm.md), [Ladder against a wall](../../../../objects/ladder/ladder.md), [Loaded shelf](../../../../objects/loaded_shelf/loaded_shelf.md)
 
 ## Sources
 

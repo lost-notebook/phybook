@@ -49,6 +49,8 @@ Measure both distances at right angles to the line of each force. If the lever i
 - **Fields:** [Statics](../../../../fields/field_statics.md), [Biomechanics](../../../../fields/field_biomechanics.md)
 - **Builds on:** [Balanced torques](../torque_equilibrium/torque_equilibrium.md)
 - **Related:** [Muscle force at a joint](../../../biophysics/body_mechanics/muscle_force_at_joint/muscle_force_at_joint.md)
+- **Situations:** [Human arm holding a weight: Holding a weight still](../../../../objects/human_arm/situations/human_arm_holding.md)
+- **Objects:** [Human arm holding a weight](../../../../objects/human_arm/human_arm.md)
 
 ## Sources
 

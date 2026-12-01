@@ -48,6 +48,8 @@ Use it away from places where the load is applied, and away from holes and sharp
 - **Fields:** [Mechanics of Materials](../../../../fields/field_mechanics_of_materials.md)
 - **Used to derive:** [Stretch of a rod](../../elasticity/rod_extension/rod_extension.md)
 - **Related:** [Pressure](../../../fluid_dynamics/pressure/fluid_pressure/fluid_pressure.md), [Tension in a blood vessel wall (Laplace)](../../../biophysics/blood_flow/vessel_wall_tension/vessel_wall_tension.md), [Von Mises stress](../von_mises_stress/von_mises_stress.md)
+- **Situations:** [Human arm holding a weight: Holding a weight still](../../../../objects/human_arm/situations/human_arm_holding.md)
+- **Objects:** [Human arm holding a weight](../../../../objects/human_arm/human_arm.md)
 
 ## Sources
 

@@ -49,6 +49,8 @@ Use it only while an active muscle **gets shorter**. A muscle being stretched fo
 
 - **Topic:** [Muscles](../muscles.md)
 - **Fields:** [Biomechanics](../../../../fields/field_biomechanics.md)
+- **Situations:** [Human arm holding a weight: Holding a weight still](../../../../objects/human_arm/situations/human_arm_holding.md)
+- **Objects:** [Human arm holding a weight](../../../../objects/human_arm/human_arm.md)
 
 ## Sources
 

@@ -47,6 +47,8 @@ Say whether you include the energy the body uses at rest. Leaving it out gives a
 - **Topic:** [Body mechanics](../body_mechanics.md)
 - **Fields:** [Biomechanics](../../../../fields/field_biomechanics.md)
 - **Related:** [Work](../../../classical_mechanics/energy/work/work.md), [Heat engine efficiency](../../../thermodynamics_and_heat_transfer/heat_engines/engine_efficiency/engine_efficiency.md)
+- **Situations:** [Human arm holding a weight: Holding a weight still](../../../../objects/human_arm/situations/human_arm_holding.md)
+- **Objects:** [Human arm holding a weight](../../../../objects/human_arm/human_arm.md)
 
 ## Sources
 

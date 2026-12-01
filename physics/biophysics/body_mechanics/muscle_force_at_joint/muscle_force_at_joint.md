@@ -52,6 +52,8 @@ Real joints often use several muscles, including ones that pull against each oth
 - **Fields:** [Biomechanics](../../../../fields/field_biomechanics.md), [Statics](../../../../fields/field_statics.md)
 - **Builds on:** [Balanced torques](../../../classical_mechanics/statics/torque_equilibrium/torque_equilibrium.md)
 - **Related:** [Ideal lever](../../../classical_mechanics/statics/lever/lever.md), [Torque](../../../classical_mechanics/rotational_motion/torque/torque.md)
+- **Situations:** [Human arm holding a weight: Holding a weight still](../../../../objects/human_arm/situations/human_arm_holding.md)
+- **Objects:** [Human arm holding a weight](../../../../objects/human_arm/human_arm.md)
 
 ## Sources
 

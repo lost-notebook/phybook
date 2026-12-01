@@ -22,4 +22,18 @@ A level forearm holding a weight with a bent elbow. One upward muscle force repr
 ## Connections
 
 - **Fields:** [Biomechanics](../../fields/field_biomechanics.md), [Statics](../../fields/field_statics.md)
+
+### Situations
+
+- [Holding a weight still](situations/human_arm_holding.md): [Weight](../../physics/classical_mechanics/forces/weight/weight.md), [Muscle force at a joint](../../physics/biophysics/body_mechanics/muscle_force_at_joint/muscle_force_at_joint.md), [Balanced forces](../../physics/classical_mechanics/statics/force_equilibrium/force_equilibrium.md), [Balanced torques](../../physics/classical_mechanics/statics/torque_equilibrium/torque_equilibrium.md), [Ideal lever](../../physics/classical_mechanics/statics/lever/lever.md), [Muscle speed and force (Hill)](../../physics/biophysics/muscles/hill_muscle/hill_muscle.md), [Body's mechanical efficiency](../../physics/biophysics/body_mechanics/body_efficiency/body_efficiency.md), [Normal stress](../../physics/materials_and_solid_mechanics/stress/normal_stress/normal_stress.md)
+
+### Physics by sector
+
+- **[Classical mechanics](../../physics/classical_mechanics/classical_mechanics.md):** [Weight](../../physics/classical_mechanics/forces/weight/weight.md), [Balanced forces](../../physics/classical_mechanics/statics/force_equilibrium/force_equilibrium.md), [Balanced torques](../../physics/classical_mechanics/statics/torque_equilibrium/torque_equilibrium.md), [Ideal lever](../../physics/classical_mechanics/statics/lever/lever.md)
+- **[Materials and solid mechanics](../../physics/materials_and_solid_mechanics/materials_and_solid_mechanics.md):** [Normal stress](../../physics/materials_and_solid_mechanics/stress/normal_stress/normal_stress.md)
+- **[Biophysics](../../physics/biophysics/biophysics.md):** [Muscle force at a joint](../../physics/biophysics/body_mechanics/muscle_force_at_joint/muscle_force_at_joint.md), [Muscle speed and force (Hill)](../../physics/biophysics/muscles/hill_muscle/hill_muscle.md), [Body's mechanical efficiency](../../physics/biophysics/body_mechanics/body_efficiency/body_efficiency.md)
+
+### Missing rules
+
+- how several muscles share a load
 <!-- END GENERATED: links -->

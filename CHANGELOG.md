@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add situation: Human arm holding a weight, holding a weight still
+
+- **Changed:** `human_arm_holding`
+- **What:** Added what acts on the object in this situation, and the rules that apply.
+- **Why:** Needed for Combustion, Propulsion and Biomechanics.
+
 ## 2026-12-01: Add human arm holding a weight object
 
 - **Changed:** `human_arm`

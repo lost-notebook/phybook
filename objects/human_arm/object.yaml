@@ -22,6 +22,34 @@ properties:
     meaning: distance from the elbow to the muscle's line of force
     unit: m
 rules: []
-situations: []
+situations:
+- id: human_arm_holding
+  title: Holding a weight still
+  conditions:
+  - forearm is level and still
+  - one upward muscle force
+  - other muscles and ligaments have no effect
+  effects:
+  - name: load in the hand
+    direction: down
+    calculate_with: weight
+  - name: weight of the forearm and hand
+    direction: down
+    calculate_with: weight
+  - name: muscle force
+    direction: up
+    calculate_with: muscle_force_at_joint
+  - name: push from the upper arm at the elbow
+    direction: down
+    calculate_with: force_equilibrium
+  other_rules:
+  - torque_equilibrium
+  - lever
+  - hill_muscle
+  - body_efficiency
+  - normal_stress
+  results: []
+  missing_rules:
+  - how several muscles share a load
 results: []
 missing_rules: []
