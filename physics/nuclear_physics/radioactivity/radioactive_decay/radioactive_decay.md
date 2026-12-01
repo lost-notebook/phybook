@@ -48,6 +48,7 @@ Use it for averages. You can't know exactly when one nucleus will decay. If deca
 
 - **Topic:** [Radioactivity](../radioactivity.md)
 - **Fields:** [Radiation Physics](../../../../fields/field_radiation_physics.md)
+- **Used to derive:** [Half-life](../half_life/half_life.md)
 
 ## Sources
 

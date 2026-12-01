@@ -21,7 +21,7 @@ This book holds the laws, definitions and formulas. Each rule is stored once, un
 | [Quantum mechanics](quantum_mechanics/quantum_mechanics.md) | 1 of 1 done |
 | [Atomic and molecular physics](atomic_and_molecular_physics/atomic_and_molecular_physics.md) | not agreed yet |
 | [Condensed matter](condensed_matter/condensed_matter.md) | 9 of 9 done |
-| [Nuclear physics](nuclear_physics/nuclear_physics.md) | 1 of 9 done |
+| [Nuclear physics](nuclear_physics/nuclear_physics.md) | 2 of 9 done |
 | [Particle physics and quantum fields](particle_physics_and_quantum_fields/particle_physics_and_quantum_fields.md) | not agreed yet |
 | [Plasma physics](plasma_physics/plasma_physics.md) | 0 of 7 done |
 | [Astrophysics and cosmology](astrophysics_and_cosmology/astrophysics_and_cosmology.md) | not agreed yet |

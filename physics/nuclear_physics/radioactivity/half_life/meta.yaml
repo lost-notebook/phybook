@@ -1,0 +1,27 @@
+id: half_life
+title: Half-life
+kind: derived
+sector: nuclear_physics
+topic: radioactivity
+also_in: []
+fields: [radiation_physics]
+
+formula: "t_h = log(2) / lam"
+unit_check: automatic
+symbols:
+  t_h: {meaning: half-life, unit: s}
+  lam: {meaning: decay constant, unit: 1/s}
+constraints: [lam > 0]
+assumes: [constant decay constant]
+does_not_apply_to: []
+
+derived_from: [radioactive_decay]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: 'Radioactive decay, half-life and activity', url: 'https://openstax.org/books/university-physics-volume-3/pages/10-3-radioactive-decay'}
+review:
+  physics: pending
+  lean_meaning: pending

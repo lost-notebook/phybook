@@ -5,13 +5,13 @@ tags: [sector]
 # Nuclear physics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 1 of 9 rules done. **Reviewed by a person:** 0 of 1.
+**Core checklist:** 2 of 9 rules done. **Reviewed by a person:** 0 of 2.
 
 ## Topics
 
 - Nuclear structure: no rules yet
 - Binding energy: no rules yet
-- [Radioactivity](radioactivity/radioactivity.md): 1 rule
+- [Radioactivity](radioactivity/radioactivity.md): 2 rules
 - Nuclear reactions: no rules yet
 - Fission: no rules yet
 - Fusion: no rules yet
@@ -20,7 +20,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `half_life` (planned)
 - `radioactive_activity` (planned)
 - `radiation_attenuation` (planned)
 - `half_value_layer` (planned)
