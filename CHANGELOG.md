@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add situation: Cup of tea, cooling in a covered cup
+
+- **Changed:** `cup_of_tea_cooling`
+- **What:** Added what acts on the object in this situation, and the rules that apply.
+- **Why:** Needed for Thermodynamics and Heat Transfer.
+
 ## 2026-12-01: Add cup of tea object
 
 - **Changed:** `cup_of_tea`

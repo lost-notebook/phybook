@@ -52,6 +52,8 @@ Use it for a small object in large surroundings, such as a room. Two surfaces cl
 - **Topic:** [Thermal radiation](../thermal_radiation.md)
 - **Fields:** [Heat Transfer](../../../../fields/field_heat_transfer.md)
 - **Builds on:** [Stefan–Boltzmann law](../stefan_boltzmann_law/stefan_boltzmann_law.md)
+- **Situations:** [Cup of tea: Cooling in a covered cup](../../../../objects/cup_of_tea/situations/cup_of_tea_cooling.md)
+- **Objects:** [Cup of tea](../../../../objects/cup_of_tea/cup_of_tea.md)
 
 ## Sources
 

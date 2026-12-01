@@ -19,6 +19,30 @@ properties:
     meaning: measured overall heat-loss coefficient
     unit: W/(m^2*K)
 rules: []
-situations: []
+situations:
+- id: cup_of_tea_cooling
+  title: Cooling in a covered cup
+  conditions:
+  - stirred, so the tea is at one temperature
+  - covered, so evaporation can be ignored
+  - steady room temperature
+  - heat stored in the cup can be ignored
+  - constant overall heat-loss coefficient
+  effects:
+  - name: total heat loss
+    direction: from the tea to the room
+    calculate_with: newton_convection
+    also_described_by:
+    - net_radiation
+    - series_thermal_resistance
+  other_rules:
+  - specific_heat
+  - newton_cooling
+  - thermal_resistance
+  - biot_number
+  results: []
+  missing_rules:
+  - evaporation from an open cup
+  - heat stored in the cup
 results: []
 missing_rules: []

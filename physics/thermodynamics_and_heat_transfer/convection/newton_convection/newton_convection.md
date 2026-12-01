@@ -51,8 +51,8 @@ The hard part is choosing `h`. It depends on the fluid, flow speed, shape and so
 - **Fields:** [Heat Transfer](../../../../fields/field_heat_transfer.md)
 - **Used to derive:** [Cooling over time](../newton_cooling/newton_cooling.md)
 - **Related:** [Biot number](../biot_number/biot_number.md)
-- **Situations:** [Refrigerator: Running steadily](../../../../objects/refrigerator/situations/refrigerator_running.md)
-- **Objects:** [Refrigerator](../../../../objects/refrigerator/refrigerator.md)
+- **Situations:** [Cup of tea: Cooling in a covered cup](../../../../objects/cup_of_tea/situations/cup_of_tea_cooling.md), [Refrigerator: Running steadily](../../../../objects/refrigerator/situations/refrigerator_running.md)
+- **Objects:** [Cup of tea](../../../../objects/cup_of_tea/cup_of_tea.md), [Refrigerator](../../../../objects/refrigerator/refrigerator.md)
 
 ## Sources
 
