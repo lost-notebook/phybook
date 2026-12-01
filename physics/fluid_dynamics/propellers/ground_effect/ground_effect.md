@@ -55,6 +55,8 @@ The data comes mainly from helicopters. Test small propellers and drones with se
 - **Topic:** [Propellers](../propellers.md)
 - **Fields:** [Aerodynamics](../../../../fields/field_aerodynamics.md), [Propulsion Physics](../../../../fields/field_propulsion_physics.md)
 - **Related:** [Propeller thrust](../propeller_thrust/propeller_thrust.md), [Ideal hover thrust](../../rotor_momentum_theory/hover_thrust/hover_thrust.md)
+- **Situations:** [Motor with propeller: Hovering near the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_hovering_near_ground.md)
+- **Objects:** [Motor with propeller](../../../../objects/motor_with_propeller/motor_with_propeller.md)
 
 ## Sources
 

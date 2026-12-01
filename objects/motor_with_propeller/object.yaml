@@ -102,6 +102,39 @@ situations:
   - ideal_hover_power
   results: []
   missing_rules: []
+- id: motor_with_propeller_hovering_near_ground
+  title: Hovering near the ground
+  conditions:
+  - still air
+  - steady height and spin
+  - flat ground
+  - rotor height from 0.6 to 3 times its radius
+  effects:
+  - name: weight
+    direction: down
+    calculate_with: weight
+  - name: thrust
+    direction: up
+    calculate_with: ground_effect
+    also_described_by:
+    - propeller_thrust
+  - name: airflow on the body
+    direction: down or up
+  - name: air resistance to the propeller's spin
+    direction: opposite to the propeller's spin
+    calculate_with: propeller_torque
+  - name: guide torque on the motor body
+    direction: same direction as the propeller's spin
+    calculate_with: rotational_second_law
+  other_rules:
+  - newton_second_law
+  - newton_third_law
+  - load_factor
+  - dc_motor_torque
+  - resistive_heating
+  results: []
+  missing_rules:
+  - airflow on the body near the ground
 results: []
 missing_rules:
 - maximum thrust from the battery and motor

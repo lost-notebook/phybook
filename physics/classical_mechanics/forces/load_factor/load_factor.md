@@ -51,7 +51,7 @@ Use it for forces in the vertical direction. Add thrust, ground support and lift
 - **Also in:** [Fluid dynamics](../../../fluid_dynamics/fluid_dynamics.md)
 - **Fields:** [Dynamics](../../../../fields/field_dynamics.md), [Aerodynamics](../../../../fields/field_aerodynamics.md)
 - **Related:** [Weight](../weight/weight.md)
-- **Situations:** [Motor with propeller: On the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_on_ground.md), [Motor with propeller: Hovering away from the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_hovering.md)
+- **Situations:** [Motor with propeller: On the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_on_ground.md), [Motor with propeller: Hovering away from the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_hovering.md), [Motor with propeller: Hovering near the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_hovering_near_ground.md)
 - **Objects:** [Motor with propeller](../../../../objects/motor_with_propeller/motor_with_propeller.md)
 
 ## Sources
