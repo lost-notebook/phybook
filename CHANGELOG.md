@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add situation: Bicycle wheel, rolling at a steady speed
+
+- **Changed:** `bicycle_wheel_rolling`
+- **What:** Added what acts on the object in this situation, and the rules that apply.
+- **Why:** Needed for Classical Mechanics and Rotational Dynamics.
+
 ## 2026-12-01: Add bicycle wheel object
 
 - **Changed:** `bicycle_wheel`

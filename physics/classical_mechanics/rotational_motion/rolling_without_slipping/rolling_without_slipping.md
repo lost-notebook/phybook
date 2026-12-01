@@ -48,6 +48,8 @@ Use it when there is no slipping. A tyre that is braking, accelerating or turnin
 - **Topic:** [Rotational motion](../rotational_motion.md)
 - **Fields:** [Rotational Dynamics](../../../../fields/field_rotational_dynamics.md), [Vehicle Dynamics](../../../../fields/field_vehicle_dynamics.md), [Tribology](../../../../fields/field_tribology.md)
 - **Related:** [Speed of a point on a spinning object](../tangential_speed/tangential_speed.md), [Maximum static friction](../../friction/static_friction_limit/static_friction_limit.md)
+- **Situations:** [Bicycle wheel: Rolling at a steady speed](../../../../objects/bicycle_wheel/situations/bicycle_wheel_rolling.md)
+- **Objects:** [Bicycle wheel](../../../../objects/bicycle_wheel/bicycle_wheel.md)
 
 ## Sources
 

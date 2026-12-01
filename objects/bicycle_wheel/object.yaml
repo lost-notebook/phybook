@@ -17,6 +17,29 @@ properties:
     unit: kg*m^2
 rules:
 - moment_of_inertia
-situations: []
+situations:
+- id: bicycle_wheel_rolling
+  title: Rolling at a steady speed
+  conditions:
+  - level ground
+  - no slipping
+  - steady speed
+  - air drag and rolling resistance small enough to ignore
+  effects:
+  - name: weight
+    direction: down
+    calculate_with: weight
+  - name: ground support
+    direction: up
+    calculate_with: newton_second_law
+  other_rules:
+  - rolling_without_slipping
+  - tangential_speed
+  - kinetic_energy
+  - rotational_kinetic_energy
+  - angular_momentum
+  - newton_first_law
+  results: []
+  missing_rules: []
 results: []
 missing_rules: []

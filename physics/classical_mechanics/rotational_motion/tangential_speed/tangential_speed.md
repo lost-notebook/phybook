@@ -49,6 +49,8 @@ Use it for a point at a fixed distance from a fixed axis. If the axis is also mo
 - **Builds on:** [Angular velocity](../angular_velocity/angular_velocity.md), [Instantaneous velocity](../../motion/instantaneous_velocity/instantaneous_velocity.md)
 - **Used to derive:** [Rotational kinetic energy](../rotational_kinetic_energy/rotational_kinetic_energy.md)
 - **Related:** [Angular speed from turns per second](../spin_rate/spin_rate.md), [Centripetal acceleration](../../motion/centripetal_acceleration/centripetal_acceleration.md), [Rolling without slipping](../rolling_without_slipping/rolling_without_slipping.md)
+- **Situations:** [Bicycle wheel: Rolling at a steady speed](../../../../objects/bicycle_wheel/situations/bicycle_wheel_rolling.md)
+- **Objects:** [Bicycle wheel](../../../../objects/bicycle_wheel/bicycle_wheel.md)
 
 ## Sources
 
