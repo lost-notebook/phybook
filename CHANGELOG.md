@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add ionisation smoke detector object
+
+- **Changed:** `smoke_detector`
+- **What:** Added its parts, properties, directions and signs, and links to rules.
+- **Why:** Needed for the Medium-priority fields.
+
 ## 2026-12-01: Add effective dose rule
 
 - **Changed:** `effective_dose`

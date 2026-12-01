@@ -37,5 +37,5 @@ tags: [field]
 
 ## Objects
 
-No objects yet.
+- [Ionisation smoke detector](../objects/smoke_detector/smoke_detector.md)
 <!-- END GENERATED: links -->

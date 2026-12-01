@@ -60,5 +60,6 @@ tags: [field]
 
 - [Battery-powered LED light](../objects/led_light/led_light.md)
 - [Motor](../objects/motor/motor.md)
+- [Ionisation smoke detector](../objects/smoke_detector/smoke_detector.md)
 - [Silicon solar cell](../objects/solar_cell/solar_cell.md)
 <!-- END GENERATED: links -->
