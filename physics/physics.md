@@ -12,7 +12,7 @@ This book holds the laws, definitions and formulas. Each rule is stored once, un
 | [Classical mechanics](classical_mechanics/classical_mechanics.md) | 88 of 88 done |
 | [Materials and solid mechanics](materials_and_solid_mechanics/materials_and_solid_mechanics.md) | 28 of 28 done |
 | [Fluid dynamics](fluid_dynamics/fluid_dynamics.md) | 47 of 47 done |
-| [Thermodynamics and heat transfer](thermodynamics_and_heat_transfer/thermodynamics_and_heat_transfer.md) | 35 of 36 done |
+| [Thermodynamics and heat transfer](thermodynamics_and_heat_transfer/thermodynamics_and_heat_transfer.md) | 36 of 36 done |
 | [Statistical mechanics](statistical_mechanics/statistical_mechanics.md) | not agreed yet |
 | [Waves and acoustics](waves_and_acoustics/waves_and_acoustics.md) | 20 of 20 done |
 | [Electromagnetism](electromagnetism/electromagnetism.md) | 39 of 39 done |

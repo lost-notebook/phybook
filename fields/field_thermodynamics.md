@@ -17,6 +17,7 @@ tags: [field]
 | [Carnot limit on efficiency](../physics/thermodynamics_and_heat_transfer/heat_engines/carnot_limit/carnot_limit.md) | `e <= 1 - T_c / T_h` | Derived formula | Proved from its stated assumptions |
 | [Celsius to kelvin](../physics/thermodynamics_and_heat_transfer/temperature/celsius_to_kelvin/celsius_to_kelvin.md) | `T_K = T_C + 273.15` | Definition | Stated, not proved |
 | [Entropy change at constant temperature](../physics/thermodynamics_and_heat_transfer/entropy/entropy_change/entropy_change.md) | `dS = Q / T` | Definition | Stated, not proved |
+| [Extra internal energy in compressed gas](../physics/thermodynamics_and_heat_transfer/gases/compressed_gas_energy/compressed_gas_energy.md) | `E_x = (p_1 - p_0) * V / (gamma - 1)` | Derived formula | Proved from its stated assumptions |
 | [First law of thermodynamics](../physics/thermodynamics_and_heat_transfer/laws_of_thermodynamics/first_law_thermodynamics/first_law_thermodynamics.md) | `dU = Q - W` | Law | Stated, not proved |
 | [Heat engine efficiency](../physics/thermodynamics_and_heat_transfer/heat_engines/engine_efficiency/engine_efficiency.md) | `e = W / Q_h` | Definition | Stated, not proved |
 | [Heat engine energy balance](../physics/thermodynamics_and_heat_transfer/heat_engines/heat_engine_balance/heat_engine_balance.md) | `W = Q_h - Q_c` | Derived formula | Proved from its stated assumptions |

@@ -36,4 +36,4 @@ rules:
   - {id: combustion_efficiency, kind: definition, topic: combustion, status: done}
   - {id: simple_flame_temperature, kind: derived, topic: combustion, status: done}
   - {id: reaction_rate_constant, kind: experimental, topic: combustion, status: done}
-  - {id: compressed_gas_energy, kind: derived, topic: gases, status: planned}
+  - {id: compressed_gas_energy, kind: derived, topic: gases, status: done}

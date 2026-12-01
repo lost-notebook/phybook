@@ -1,0 +1,30 @@
+id: compressed_gas_energy
+title: Extra internal energy in compressed gas
+kind: derived
+sector: thermodynamics_and_heat_transfer
+topic: gases
+also_in: []
+fields: [explosion_physics, thermodynamics]
+
+formula: "E_x = (p_1 - p_0) * V / (gamma - 1)"
+unit_check: automatic
+symbols:
+  E_x: {meaning: extra internal energy compared with gas at pressure p_0, unit: J}
+  p_1: {meaning: starting absolute pressure, unit: Pa}
+  p_0: {meaning: surrounding absolute pressure, unit: Pa}
+  V: {meaning: container volume, unit: m^3}
+  gamma: {meaning: ratio of specific heats, unit: '1'}
+constraints: [p_1 >= p_0, p_0 > 0, V > 0, gamma > 1]
+assumes: [ideal gas with constant specific heats, both states have the same volume]
+does_not_apply_to: [actual blast energy, checking whether a pressure vessel is safe]
+
+derived_from: [ideal_gas_law]
+same_effect_as: []
+related: [adiabatic_process]
+
+lean_status: proved
+sources:
+  - {supports: Specific heats and internal energy of ideal gases, url: 'https://openstax.org/books/university-physics-volume-2/pages/3-5-heat-capacities-of-an-ideal-gas'}
+review:
+  physics: pending
+  lean_meaning: pending
