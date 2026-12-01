@@ -48,6 +48,8 @@ Friction can change with speed, temperature and wear. If the motor is speeding u
 - **Topic:** [Electric motors](../electric_motors.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md), [Electronics](../../../../fields/field_electronics.md), [Rotational Dynamics](../../../../fields/field_rotational_dynamics.md)
 - **Related:** [DC motor torque](../dc_motor_torque/dc_motor_torque.md)
+- **Situations:** [Motor: Running at a steady speed](../../../../objects/motor/situations/motor_running_steadily.md)
+- **Objects:** [Motor](../../../../objects/motor/motor.md)
 
 ## Sources
 

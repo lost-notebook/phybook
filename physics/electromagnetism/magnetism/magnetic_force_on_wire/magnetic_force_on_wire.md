@@ -51,6 +51,8 @@ Use only the length of wire **inside the field**. If the field changes or the wi
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md)
 - **Builds on:** [Electric current](../../circuits/electric_current/electric_current.md), [Size of the magnetic force on a charge](../magnetic_force_on_charge/magnetic_force_on_charge.md)
 - **Related:** [DC motor torque](../../electric_motors/dc_motor_torque/dc_motor_torque.md)
+- **Situations:** [Motor: Running at a steady speed](../../../../objects/motor/situations/motor_running_steadily.md)
+- **Objects:** [Motor](../../../../objects/motor/motor.md)
 
 ## Sources
 

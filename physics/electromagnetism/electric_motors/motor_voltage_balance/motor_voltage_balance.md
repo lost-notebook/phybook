@@ -50,6 +50,8 @@ Use it when current is steady. If current is changing, include the winding's ind
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md), [Electronics](../../../../fields/field_electronics.md)
 - **Builds on:** [Ohm's law](../../circuits/ohms_law/ohms_law.md), [Kirchhoff's voltage law](../../circuits/kirchhoff_voltage_law/kirchhoff_voltage_law.md)
 - **Related:** [Motor back-EMF](../motor_back_emf/motor_back_emf.md)
+- **Situations:** [Motor: Running at a steady speed](../../../../objects/motor/situations/motor_running_steadily.md)
+- **Objects:** [Motor](../../../../objects/motor/motor.md)
 
 ## Sources
 

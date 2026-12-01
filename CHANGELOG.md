@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add situation: Motor, running at a steady speed
+
+- **Changed:** `motor_running_steadily`
+- **What:** Added what acts on the object in this situation, and the rules that apply.
+- **Why:** Needed for Electromagnetism and Electronics.
+
 ## 2026-12-01: Add DC motor voltage at steady current rule
 
 - **Changed:** `motor_voltage_balance`

@@ -20,7 +20,34 @@ rules:
 - dc_motor_torque
 - resistive_heating
 - rotational_second_law
-situations: []
+situations:
+- id: motor_running_steadily
+  title: Running at a steady speed
+  conditions:
+  - steady voltage, current and speed
+  - simple DC motor
+  - within its current and temperature limits
+  effects:
+  - name: torque made by the current
+    direction: in the direction of spin
+    calculate_with: dc_motor_torque
+  - name: friction torque
+    direction: opposite to the spin
+    calculate_with: motor_shaft_torque
+  - name: torque from whatever the motor is turning
+    direction: opposite to the spin
+    calculate_with: rotational_second_law
+  other_rules:
+  - motor_voltage_balance
+  - motor_back_emf
+  - resistive_heating
+  - electrical_power
+  - rotational_power
+  - magnetic_force_on_wire
+  - spin_rate
+  results: []
+  missing_rules:
+  - how hot the motor gets
 results: []
 missing_rules:
 - motor back-EMF
