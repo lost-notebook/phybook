@@ -15,6 +15,7 @@ tags: [field]
 |---|---|---|---|
 | [Centripetal force](../physics/classical_mechanics/dynamics/centripetal_force/centripetal_force.md) | `F_c = m * v**2 / r` | Derived formula | Proved from its stated assumptions |
 | [Power from a moving force](../physics/classical_mechanics/energy/mechanical_power/mechanical_power.md) | `P = F * v` | Definition | Stated, not proved |
+| [Rotational power](../physics/classical_mechanics/rotational_motion/rotational_power/rotational_power.md) | `P = tau * omega` | Definition | Stated, not proved |
 
 ### [Fluid dynamics](../physics/fluid_dynamics/fluid_dynamics.md)
 

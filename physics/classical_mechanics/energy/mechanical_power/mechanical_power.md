@@ -45,7 +45,7 @@ It gives the power at one moment. If the force is at an angle, use only the part
 
 - **Topic:** [Energy](../energy.md)
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md), [Vehicle Dynamics](../../../../fields/field_vehicle_dynamics.md)
-- **Related:** [Work](../work/work.md)
+- **Related:** [Work](../work/work.md), [Rotational power](../../rotational_motion/rotational_power/rotational_power.md)
 
 ## Sources
 

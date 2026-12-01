@@ -44,7 +44,7 @@ It always works. For RPM, divide by 60 first to get turns per second.
 
 - **Topic:** [Rotational motion](../rotational_motion.md)
 - **Fields:** [Rotational Dynamics](../../../../fields/field_rotational_dynamics.md), [Propulsion Physics](../../../../fields/field_propulsion_physics.md)
-- **Related:** [Angular velocity](../angular_velocity/angular_velocity.md), [Propeller thrust](../../../fluid_dynamics/propellers/propeller_thrust/propeller_thrust.md), [Speed of a point on a spinning object](../tangential_speed/tangential_speed.md)
+- **Related:** [Angular velocity](../angular_velocity/angular_velocity.md), [Propeller thrust](../../../fluid_dynamics/propellers/propeller_thrust/propeller_thrust.md), [Rotational power](../rotational_power/rotational_power.md), [Speed of a point on a spinning object](../tangential_speed/tangential_speed.md)
 
 ## Sources
 

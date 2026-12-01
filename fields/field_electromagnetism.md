@@ -9,6 +9,12 @@ tags: [field]
 
 ## Rules
 
+### [Classical mechanics](../physics/classical_mechanics/classical_mechanics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Rotational power](../physics/classical_mechanics/rotational_motion/rotational_power/rotational_power.md) | `P = tau * omega` | Definition | Stated, not proved |
+
 ### [Electromagnetism](../physics/electromagnetism/electromagnetism.md)
 
 | Rule | Formula | Kind | Lean |
