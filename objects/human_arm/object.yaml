@@ -48,8 +48,10 @@ situations:
   - hill_muscle
   - body_efficiency
   - normal_stress
-  results: []
+  results:
+  - human_arm_elbow_force
   missing_rules:
   - how several muscles share a load
-results: []
+results:
+- human_arm_elbow_force
 missing_rules: []

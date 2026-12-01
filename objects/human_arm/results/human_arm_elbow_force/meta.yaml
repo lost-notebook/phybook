@@ -1,0 +1,29 @@
+id: human_arm_elbow_force
+title: 'Human arm: downward force at the elbow'
+kind: derived
+object: human_arm
+fields: [biomechanics]
+
+formula: "R_e = (W_l * d_l + W_b * d_b) / d_m - W_l - W_b"
+unit_check: automatic
+symbols:
+  R_e: {meaning: downward push from the upper arm, unit: N}
+  W_l: {meaning: load in the hand, unit: N}
+  d_l: {meaning: distance from the elbow to the load's line of force, unit: m}
+  W_b: {meaning: weight of the forearm and hand, unit: N}
+  d_b: {meaning: distance from the elbow to that weight's line of force, unit: m}
+  d_m: {meaning: distance from the elbow to the muscle's line of force, unit: m}
+constraints: [W_l >= 0, W_b >= 0, d_l >= 0, d_b >= 0, d_m > 0]
+assumes: [forearm is level and still, one upward muscle force, all forces are vertical]
+does_not_apply_to: [medical or training decisions, a moving arm]
+
+derived_from: [muscle_force_at_joint, force_equilibrium]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: A forearm held by a muscle, url: 'https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add human arm: downward force at the elbow result
+
+- **Changed:** `human_arm_elbow_force`
+- **What:** Added this object result, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Combustion, Propulsion and Biomechanics.
+
 ## 2026-12-01: Add situation: Human arm holding a weight, holding a weight still
 
 - **Changed:** `human_arm_holding`

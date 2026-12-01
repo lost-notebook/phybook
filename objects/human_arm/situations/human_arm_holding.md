@@ -18,6 +18,8 @@ tags: [situation]
 
 **Other rules:** [Balanced torques](../../../physics/classical_mechanics/statics/torque_equilibrium/torque_equilibrium.md), [Ideal lever](../../../physics/classical_mechanics/statics/lever/lever.md), [Muscle speed and force (Hill)](../../../physics/biophysics/muscles/hill_muscle/hill_muscle.md), [Body's mechanical efficiency](../../../physics/biophysics/body_mechanics/body_efficiency/body_efficiency.md), [Normal stress](../../../physics/materials_and_solid_mechanics/stress/normal_stress/normal_stress.md)
 
+**Results:** [Human arm: downward force at the elbow](../results/human_arm_elbow_force/human_arm_elbow_force.md)
+
 **Missing rules:** how several muscles share a load
 <!-- END GENERATED: links -->
 

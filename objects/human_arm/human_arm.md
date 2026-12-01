@@ -33,6 +33,10 @@ A level forearm holding a weight with a bent elbow. One upward muscle force repr
 - **[Materials and solid mechanics](../../physics/materials_and_solid_mechanics/materials_and_solid_mechanics.md):** [Normal stress](../../physics/materials_and_solid_mechanics/stress/normal_stress/normal_stress.md)
 - **[Biophysics](../../physics/biophysics/biophysics.md):** [Muscle force at a joint](../../physics/biophysics/body_mechanics/muscle_force_at_joint/muscle_force_at_joint.md), [Muscle speed and force (Hill)](../../physics/biophysics/muscles/hill_muscle/hill_muscle.md), [Body's mechanical efficiency](../../physics/biophysics/body_mechanics/body_efficiency/body_efficiency.md)
 
+### Results
+
+- [Human arm: downward force at the elbow](results/human_arm_elbow_force/human_arm_elbow_force.md) (Proved from its stated assumptions)
+
 ### Missing rules
 
 - how several muscles share a load
