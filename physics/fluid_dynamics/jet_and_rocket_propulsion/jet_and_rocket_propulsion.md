@@ -13,4 +13,5 @@ tags: [topic]
 | [Ideal rocket equation](rocket_equation/rocket_equation.md) | `dv = v_eq * log(m_0 / m_1)` | Derived formula | Proved from its stated assumptions |
 | [Propulsive efficiency](propulsive_efficiency/propulsive_efficiency.md) | `eta_p = 2 / (1 + v_e / v_0)` | Derived formula | Proved from its stated assumptions |
 | [Specific impulse](specific_impulse/specific_impulse.md) | `I_sp = F / (m_p * g_0)` | Definition | Stated, not proved |
+| [Thrust-specific fuel consumption](thrust_specific_fuel/thrust_specific_fuel.md) | `TSFC = m_f / F` | Definition | Stated, not proved |
 <!-- END GENERATED: links -->

@@ -1,0 +1,28 @@
+id: thrust_specific_fuel
+title: Thrust-specific fuel consumption
+kind: definition
+sector: fluid_dynamics
+topic: jet_and_rocket_propulsion
+also_in: []
+fields: [propulsion_physics]
+
+formula: "TSFC = m_f / F"
+unit_check: automatic
+symbols:
+  TSFC: {meaning: 'fuel used for each newton of thrust, every second', unit: kg/(N*s)}
+  m_f: {meaning: mass flow rate of fuel, unit: kg/s}
+  F: {meaning: thrust, unit: N}
+constraints: [m_f > 0, F > 0]
+assumes: [steady engine operation]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [specific_impulse]
+
+lean_status: stated
+sources:
+  - {supports: Specific fuel consumption, url: 'https://www.grc.nasa.gov/www/k-12/airplane/sfc.html'}
+review:
+  physics: pending
+  lean_meaning: pending

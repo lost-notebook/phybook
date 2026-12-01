@@ -40,6 +40,7 @@ tags: [field]
 | [Rotor ground effect (Cheeseman–Bennett)](../physics/fluid_dynamics/propellers/ground_effect/ground_effect.md) | `T_g = T / (1 - (R / (4 * z))**2)` | Experimental formula | Stated, not proved |
 | [Rotor momentum balance](../physics/fluid_dynamics/rotor_momentum_theory/rotor_momentum_balance/rotor_momentum_balance.md) | `T = m_dot * w` | Law | Stated, not proved |
 | [Specific impulse](../physics/fluid_dynamics/jet_and_rocket_propulsion/specific_impulse/specific_impulse.md) | `I_sp = F / (m_p * g_0)` | Definition | Stated, not proved |
+| [Thrust-specific fuel consumption](../physics/fluid_dynamics/jet_and_rocket_propulsion/thrust_specific_fuel/thrust_specific_fuel.md) | `TSFC = m_f / F` | Definition | Stated, not proved |
 
 ## Objects
 

@@ -47,7 +47,7 @@ For a rocket, count all the propellant. For a jet, sources usually count only th
 
 - **Topic:** [Jet and rocket propulsion](../jet_and_rocket_propulsion.md)
 - **Fields:** [Propulsion Physics](../../../../fields/field_propulsion_physics.md)
-- **Related:** [General thrust equation](../general_thrust/general_thrust.md), [Ideal rocket equation](../rocket_equation/rocket_equation.md)
+- **Related:** [General thrust equation](../general_thrust/general_thrust.md), [Ideal rocket equation](../rocket_equation/rocket_equation.md), [Thrust-specific fuel consumption](../thrust_specific_fuel/thrust_specific_fuel.md)
 
 ## Sources
 
