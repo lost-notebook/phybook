@@ -1,0 +1,31 @@
+id: debye_length
+title: Electron Debye length
+kind: definition
+sector: plasma_physics
+topic: plasma_properties
+also_in: []
+fields: [plasma_physics]
+
+formula: "lam_D = sqrt(eps_0 * k_B * T_e / (n_e * e**2))"
+unit_check: automatic
+symbols:
+  lam_D: {meaning: electron Debye length, unit: m}
+  eps_0: {meaning: permittivity of empty space, unit: F/m}
+  k_B: {meaning: Boltzmann constant, unit: J/K}
+  T_e: {meaning: electron temperature, unit: K}
+  n_e: {meaning: electrons in each cubic metre, unit: 1/m^3}
+  e: {meaning: size of an electron's charge, unit: C}
+constraints: [eps_0 > 0, k_B > 0, T_e > 0, n_e > 0, e > 0]
+assumes: [only electrons move to shield the charge, small voltage changes, many electrons within one Debye length]
+does_not_apply_to: [plasmas with too few electrons within one Debye length]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Debye shielding and the Debye length, url: 'https://ocw.mit.edu/courses/22-611j-introduction-to-plasma-physics-i-fall-2003/0d55dc0f7c1c80046ebc862df0e8b314_chap1.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

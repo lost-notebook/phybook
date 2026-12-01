@@ -5,11 +5,11 @@ tags: [sector]
 # Plasma physics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 0 of 7 rules done. **Reviewed by a person:** 0 of 0.
+**Core checklist:** 1 of 7 rules done. **Reviewed by a person:** 0 of 1.
 
 ## Topics
 
-- Plasma properties: no rules yet
+- [Plasma properties](plasma_properties/plasma_properties.md): 1 rule
 - Charged-particle motion: no rules yet
 - Plasma waves: no rules yet
 - Magnetohydrodynamics: no rules yet
@@ -17,7 +17,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `debye_length` (planned)
 - `plasma_parameter` (planned)
 - `plasma_frequency` (planned)
 - `cyclotron_motion` (planned)

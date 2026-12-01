@@ -9,7 +9,11 @@ tags: [field]
 
 ## Rules
 
-No rules yet.
+### [Plasma physics](../physics/plasma_physics/plasma_physics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Electron Debye length](../physics/plasma_physics/plasma_properties/debye_length/debye_length.md) | `lam_D = sqrt(eps_0 * k_B * T_e / (n_e * e**2))` | Definition | Stated, not proved |
 
 ## Objects
 

@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add electron Debye length rule
+
+- **Changed:** `debye_length`
+- **What:** Added this definition, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for the Medium-priority fields.
+
 ## 2026-12-01: Add fibre-optic cable: length set by power loss result
 
 - **Changed:** `fibre_optic_cable_length`
