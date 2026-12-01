@@ -1,0 +1,30 @@
+id: coriolis_parameter
+title: Coriolis acceleration
+kind: law
+sector: earth_and_environmental_physics
+topic: weather
+also_in: []
+fields: [atmospheric_physics]
+
+formula: "f_c = 2 * Omega * sin(phi); a_c = f_c * v"
+unit_check: automatic
+symbols:
+  f_c: {meaning: Coriolis parameter, unit: rad/s}
+  Omega: {meaning: 'Earth''s spin rate, about 7.292 × 10⁻⁵ rad/s', unit: rad/s}
+  phi: {meaning: 'latitude, positive in the north', unit: rad}
+  a_c: {meaning: sideways horizontal acceleration; its sign shows the side, unit: m/s^2}
+  v: {meaning: horizontal speed relative to the ground, unit: m/s}
+constraints: [v >= 0]
+assumes: [observed from the rotating Earth, only the effect of horizontal motion on horizontal acceleration is included]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: The Coriolis parameter and force balances, url: 'https://ocw.mit.edu/courses/12-800-fluid-dynamics-of-the-atmosphere-and-ocean-fall-2004/63da77dcb61a8b0ece8f3d028f81bc53_lecture16.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

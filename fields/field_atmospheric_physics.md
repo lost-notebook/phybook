@@ -21,6 +21,7 @@ tags: [field]
 |---|---|---|---|
 | [Air pressure with height (constant temperature)](../physics/earth_and_environmental_physics/atmosphere/barometric_formula/barometric_formula.md) | `p = p_0 * exp(-M * g * h / (R * T))` | Derived formula | Proved from its stated assumptions |
 | [Cooling of rising dry air](../physics/earth_and_environmental_physics/atmosphere/dry_lapse_rate/dry_lapse_rate.md) | `Gam = g / c_p` | Derived formula | Proved from its stated assumptions |
+| [Coriolis acceleration](../physics/earth_and_environmental_physics/weather/coriolis_parameter/coriolis_parameter.md) | `f_c = 2 * Omega * sin(phi); a_c = f_c * v` | Law | Stated, not proved |
 | [Potential temperature](../physics/earth_and_environmental_physics/atmosphere/potential_temperature/potential_temperature.md) | `theta = T * (p_0 / p)**kap` | Definition | Stated, not proved |
 | [Relative humidity](../physics/earth_and_environmental_physics/weather/relative_humidity/relative_humidity.md) | `RH = e / e_s` | Definition | Stated, not proved |
 | [Vapour pressure and temperature (Clausius–Clapeyron)](../physics/earth_and_environmental_physics/weather/clausius_clapeyron/clausius_clapeyron.md) | `e_2 = e_1 * exp((L_m / R) * (1 / T_1 - 1 / T_2))` | Derived formula | Proved from its stated assumptions |

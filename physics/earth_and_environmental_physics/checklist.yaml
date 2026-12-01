@@ -6,7 +6,7 @@ rules:
   - {id: clausius_clapeyron, kind: derived, topic: weather, status: done}
   - {id: dry_lapse_rate, kind: derived, topic: atmosphere, status: done}
   - {id: potential_temperature, kind: definition, topic: atmosphere, status: done}
-  - {id: coriolis_parameter, kind: law, topic: weather, status: planned}
+  - {id: coriolis_parameter, kind: law, topic: weather, status: done}
   - {id: geostrophic_wind, kind: derived, topic: weather, status: planned}
   - {id: planet_temperature, kind: derived, topic: climate_and_energy_balance, status: planned}
   - {id: simple_greenhouse, kind: derived, topic: climate_and_energy_balance, status: planned}
