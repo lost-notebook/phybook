@@ -44,7 +44,7 @@ Use one direction around the whole loop. A changing magnetic field through the l
 
 - **Topic:** [Circuits](../circuits.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md), [Electronics](../../../../fields/field_electronics.md)
-- **Used to derive:** [Resistors in series](../series_resistors/series_resistors.md)
+- **Used to derive:** [RC circuit charging](../rc_charging/rc_charging.md), [Resistors in series](../series_resistors/series_resistors.md)
 - **Related:** [Voltage](../../electrostatics/voltage/voltage.md)
 
 ## Sources

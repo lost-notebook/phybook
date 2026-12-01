@@ -1,0 +1,30 @@
+id: rc_charging
+title: RC circuit charging
+kind: derived
+sector: electromagnetism
+topic: circuits
+also_in: []
+fields: [electronics, electromagnetism]
+
+formula: "v = V_0 * (1 - exp(-t / (R * C)))"
+unit_check: automatic
+symbols:
+  v: {meaning: capacitor voltage at time t, unit: V}
+  V_0: {meaning: constant supply voltage, unit: V}
+  t: {meaning: time since the supply was connected, unit: s}
+  R: {meaning: resistance, unit: ohm}
+  C: {meaning: capacitance, unit: F}
+constraints: [t >= 0, R > 0, C > 0]
+assumes: [capacitor starts at zero volts, 'constant supply voltage, resistance and capacitance', resistor and capacitor are in series]
+does_not_apply_to: [a capacitor that starts charged]
+
+derived_from: [ohms_law, kirchhoff_voltage_law]
+same_effect_as: []
+related: [capacitance, newton_cooling]
+
+lean_status: proved
+sources:
+  - {supports: Voltage of a charging capacitor, url: 'https://openstax.org/books/university-physics-volume-2/pages/10-5-rc-circuits'}
+review:
+  physics: pending
+  lean_meaning: pending

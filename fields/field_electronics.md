@@ -34,6 +34,7 @@ tags: [field]
 | [Motor shaft torque](../physics/electromagnetism/electric_motors/motor_shaft_torque/motor_shaft_torque.md) | `tau_s = tau - tau_f` | Experimental formula | Stated, not proved |
 | [Ohm's law](../physics/electromagnetism/circuits/ohms_law/ohms_law.md) | `V = i * R` | Experimental formula | Stated, not proved |
 | [Parallel-plate capacitor](../physics/electromagnetism/electrostatics/parallel_plate_capacitor/parallel_plate_capacitor.md) | `C = eps * A / d` | Derived formula | Proved from its stated assumptions |
+| [RC circuit charging](../physics/electromagnetism/circuits/rc_charging/rc_charging.md) | `v = V_0 * (1 - exp(-t / (R * C)))` | Derived formula | Proved from its stated assumptions |
 | [Resistive heating](../physics/electromagnetism/circuits/resistive_heating/resistive_heating.md) | `P = i**2 * R` | Derived formula | Proved from its stated assumptions |
 | [Resistors in parallel](../physics/electromagnetism/circuits/parallel_resistors/parallel_resistors.md) | `1 / R_eq = 1 / R_1 + 1 / R_2` | Derived formula | Proved from its stated assumptions |
 | [Resistors in series](../physics/electromagnetism/circuits/series_resistors/series_resistors.md) | `R_eq = R_1 + R_2` | Derived formula | Proved from its stated assumptions |
