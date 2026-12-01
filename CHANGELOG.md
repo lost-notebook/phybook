@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Keep AI agent instructions private
+
+- **Changed:** `.gitignore`
+- **What:** Git now ignores the local instruction files for AI agents.
+- **Why:** To keep them out of the public repository.
+
 ## 2026-12-01: Describe the project in the README
 
 - **Changed:** `README.md`

@@ -12,5 +12,7 @@ __pycache__/
 .idea/
 .DS_Store
 
-# Private planning notes
+# Private plan and AI agent instructions
 /PLAN.md
+/AGENTS.md
+/CLAUDE.md
