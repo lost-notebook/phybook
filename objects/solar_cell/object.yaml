@@ -1,0 +1,17 @@
+id: solar_cell
+title: Silicon solar cell
+fields:
+- solid_state_physics
+- electronics
+- photonics
+directions: Light energy coming in and electrical power going out are positive.
+parts: []
+properties:
+  E_g:
+    meaning: band gap of silicon
+    unit: J
+rules: []
+situations: []
+results: []
+missing_rules:
+- current, power and efficiency in sunlight

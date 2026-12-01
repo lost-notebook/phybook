@@ -60,4 +60,5 @@ tags: [field]
 
 - [Battery-powered LED light](../objects/led_light/led_light.md)
 - [Motor](../objects/motor/motor.md)
+- [Silicon solar cell](../objects/solar_cell/solar_cell.md)
 <!-- END GENERATED: links -->

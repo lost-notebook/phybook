@@ -37,5 +37,5 @@ tags: [field]
 
 ## Objects
 
-No objects yet.
+- [Silicon solar cell](../objects/solar_cell/solar_cell.md)
 <!-- END GENERATED: links -->

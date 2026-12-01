@@ -26,5 +26,6 @@ This book shows what acts on an object in each situation, and links to the rules
 - [Playground swing](playground_swing/playground_swing.md)
 - [Propeller](propeller/propeller.md)
 - [Refrigerator](refrigerator/refrigerator.md)
+- [Silicon solar cell](solar_cell/solar_cell.md)
 - [Water tank and tap](water_tank_and_tap/water_tank_and_tap.md)
 <!-- END GENERATED: links -->
