@@ -48,6 +48,7 @@ Use it only for ideal hover. Real rotors also lose energy to blade drag, swirl a
 
 - **Topic:** [Rotor momentum theory](../rotor_momentum_theory.md)
 - **Fields:** [Propulsion Physics](../../../../fields/field_propulsion_physics.md)
+- **Used to derive:** [Far wake speed in hover](../far_wake_speed/far_wake_speed.md)
 - **Related:** [Rotor momentum balance](../rotor_momentum_balance/rotor_momentum_balance.md), [Ideal rotor power](../rotor_disk_power/rotor_disk_power.md)
 
 ## Sources
