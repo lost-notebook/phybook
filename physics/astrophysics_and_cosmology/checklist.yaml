@@ -3,7 +3,7 @@ status: agreed
 rules:
   - {id: circular_orbit_speed, kind: derived, topic: orbits, status: done}
   - {id: kepler_third_law, kind: derived, topic: orbits, status: done}
-  - {id: escape_speed, kind: derived, topic: orbits, status: planned}
+  - {id: escape_speed, kind: derived, topic: orbits, status: done}
   - {id: star_luminosity, kind: derived, topic: stars, status: planned}
   - {id: hubble_law, kind: experimental, topic: expansion_of_the_universe, status: planned}
   - {id: cosmological_redshift, kind: definition, topic: expansion_of_the_universe, status: planned}

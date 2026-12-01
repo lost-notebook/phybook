@@ -48,6 +48,7 @@ Use it when friction, air drag, motors and other non-conservative forces do no w
 - **Topic:** [Energy](../energy.md)
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
 - **Builds on:** [Work–energy theorem](../work_energy_theorem/work_energy_theorem.md), [Work and potential energy](../conservative_work/conservative_work.md)
+- **Used to derive:** [Escape speed](../../../astrophysics_and_cosmology/orbits/escape_speed/escape_speed.md)
 - **Used in results:** [Swing: speed at the lowest point](../../../../objects/playground_swing/results/playground_swing_speed/playground_swing_speed.md)
 - **Situations:** [Ball: Bouncing on a floor, with air drag ignored](../../../../objects/ball/situations/ball_bouncing.md), [Playground swing: Swinging freely](../../../../objects/playground_swing/situations/playground_swing_swinging.md)
 - **Objects:** [Ball](../../../../objects/ball/ball.md), [Playground swing](../../../../objects/playground_swing/playground_swing.md)

@@ -1,0 +1,29 @@
+id: escape_speed
+title: Escape speed
+kind: derived
+sector: astrophysics_and_cosmology
+topic: orbits
+also_in: []
+fields: [astrophysics_and_cosmology, classical_mechanics]
+
+formula: "v_e = sqrt(2 * G * M / r)"
+unit_check: automatic
+symbols:
+  v_e: {meaning: lowest ideal escape speed, unit: m/s}
+  G: {meaning: gravitational constant, unit: N*m^2/kg^2}
+  M: {meaning: mass being escaped, unit: kg}
+  r: {meaning: starting distance from its centre, unit: m}
+constraints: [G > 0, M > 0, r > 0]
+assumes: [launch with no thrust or drag afterward, larger mass stays almost still, only its gravity matters, 'outside an evenly balanced, non-spinning sphere']
+does_not_apply_to: [rockets that continue using thrust, air drag, launch planning]
+
+derived_from: [kinetic_energy, gravitational_potential_energy_general, mechanical_energy_conservation]
+same_effect_as: []
+related: [circular_orbit_speed]
+
+lean_status: proved
+sources:
+  - {supports: Escape velocity and total energy, url: 'https://openstax.org/books/university-physics-volume-1/pages/13-3-gravitational-potential-energy-and-total-energy'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -49,6 +49,7 @@ Use it outside spheres or between small masses. Near Earth's surface, changes ar
 
 - **Topic:** [Gravity](../gravity.md)
 - **Fields:** [Astrophysics and Cosmology](../../../../fields/field_astrophysics_and_cosmology.md), [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
+- **Used to derive:** [Escape speed](../../../astrophysics_and_cosmology/orbits/escape_speed/escape_speed.md)
 - **Related:** [Newton's law of gravitation](../universal_gravitation/universal_gravitation.md), [Gravitational energy near the Earth's surface](../../energy/gravitational_potential_energy/gravitational_potential_energy.md)
 
 ## Sources
