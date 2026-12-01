@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add sectors, topics and fields
+
+- **Changed:** `taxonomy.yaml`
+- **What:** Listed the 18 sectors and their topics, the 30 everyday fields with their priorities, and the allowed kinds and statuses.
+- **Why:** So every entry uses the same names, and checks can catch ones that aren't allowed.
+
 ## 2026-12-01: Keep AI agent instructions private
 
 - **Changed:** `.gitignore`

@@ -1,0 +1,238 @@
+# The only allowed sectors, topics, fields, kinds and statuses.
+# Sectors and topics are where rules are stored. Fields are pages for browsing.
+# Ids are permanent.
+
+sectors:
+  classical_mechanics:
+    name: Classical mechanics
+    topics:
+      motion: Motion
+      forces: Forces
+      dynamics: Dynamics
+      gravity: Gravity
+      energy: Energy
+      momentum: Momentum
+      rotational_motion: Rotational motion
+      friction: Friction
+      oscillations: Oscillations
+      lagrangian_and_hamiltonian_mechanics: Lagrangian and Hamiltonian mechanics
+      statics: Statics
+      vehicle_dynamics: Vehicle dynamics
+      ballistics: Ballistics
+  materials_and_solid_mechanics:
+    name: Materials and solid mechanics
+    topics:
+      stress: Stress
+      strain: Strain
+      elasticity: Elasticity
+      bending: Bending
+      torsion: Torsion
+      buckling: Buckling
+      fatigue: Fatigue
+      fracture: Fracture
+      contact: Contact
+      wear_and_lubrication: Wear and lubrication
+      material_structure: Material structure
+      diffusion: Diffusion
+      thermal_expansion: Thermal expansion
+      creep: Creep
+  fluid_dynamics:
+    name: Fluid dynamics
+    topics:
+      pressure: Pressure
+      buoyancy: Buoyancy
+      fluid_flow: Fluid flow
+      viscosity: Viscosity
+      drag: Drag
+      lift: Lift
+      propellers: Propellers
+      rotor_momentum_theory: Rotor momentum theory
+      turbulence: Turbulence
+      compressible_flow: Compressible flow
+      jet_and_rocket_propulsion: Jet and rocket propulsion
+      explosions_and_blast_waves: Explosions and blast waves
+  thermodynamics_and_heat_transfer:
+    name: Thermodynamics and heat transfer
+    topics:
+      temperature: Temperature
+      laws_of_thermodynamics: Laws of thermodynamics
+      gases: Gases
+      entropy: Entropy
+      heat_engines: Heat engines
+      phase_changes: Phase changes
+      conduction: Conduction
+      convection: Convection
+      thermal_radiation: Thermal radiation
+      combustion: Combustion
+  statistical_mechanics:
+    name: Statistical mechanics
+    topics:
+      microstates: Microstates
+      ensembles: Ensembles
+      partition_functions: Partition functions
+      kinetic_theory: Kinetic theory
+      quantum_statistics: Quantum statistics
+      phase_transitions: Phase transitions
+  waves_and_acoustics:
+    name: Waves and acoustics
+    topics:
+      wave_motion: Wave motion
+      vibration: Vibration
+      wave_interference: Interference
+      standing_waves: Standing waves
+      resonance: Resonance
+      sound: Sound
+      doppler_effect: Doppler effect
+  electromagnetism:
+    name: Electromagnetism
+    topics:
+      electrostatics: Electrostatics
+      circuits: Circuits
+      magnetism: Magnetism
+      induction: Induction
+      electric_motors: Electric motors
+      maxwells_equations: Maxwell's equations
+      electromagnetic_waves: Electromagnetic waves
+      electronics: Electronics
+      batteries: Batteries
+  optics:
+    name: Optics
+    topics:
+      reflection: Reflection
+      refraction: Refraction
+      lenses_and_mirrors: Lenses and mirrors
+      optical_interference: Interference
+      diffraction: Diffraction
+      polarisation: Polarisation
+      lasers: Lasers
+      optical_fibres: Optical fibres
+      light_sources_and_detectors: Light sources and detectors
+  relativity:
+    name: Relativity
+    topics:
+      spacetime: Spacetime
+      time_dilation_and_length_contraction: Time dilation and length contraction
+      relativistic_energy_and_momentum: Relativistic energy and momentum
+      curved_spacetime: Curved spacetime
+      relativistic_gravity: Gravity
+      black_holes: Black holes
+  quantum_mechanics:
+    name: Quantum mechanics
+    topics:
+      quantum_states: Quantum states
+      schrodinger_equation: Schrödinger equation
+      operators_and_measurement: Operators and measurement
+      quantum_systems: Quantum systems
+      angular_momentum_and_spin: Angular momentum and spin
+      perturbation_theory: Perturbation theory
+      entanglement: Entanglement
+  atomic_and_molecular_physics:
+    name: Atomic and molecular physics
+    topics:
+      hydrogen_atom: Hydrogen atom
+      many_electron_atoms: Many-electron atoms
+      spectra: Spectra
+      transitions: Transitions
+      molecular_bonds: Molecular bonds
+      molecular_motion: Molecular motion
+  condensed_matter:
+    name: Condensed matter
+    topics:
+      crystals: Crystals
+      lattice_vibrations: Lattice vibrations
+      electron_bands: Electron bands
+      semiconductors: Semiconductors
+      magnetic_materials: Magnetic materials
+      superconductivity: Superconductivity
+  nuclear_physics:
+    name: Nuclear physics
+    topics:
+      nuclear_structure: Nuclear structure
+      binding_energy: Binding energy
+      radioactivity: Radioactivity
+      nuclear_reactions: Nuclear reactions
+      fission: Fission
+      fusion: Fusion
+      radiation_and_matter: Radiation and matter
+      radiation_dose: Radiation dose
+  particle_physics_and_quantum_fields:
+    name: Particle physics and quantum fields
+    topics:
+      particles_and_conservation_laws: Particles and conservation laws
+      symmetries: Symmetries
+      quantum_fields: Quantum fields
+      quantum_electrodynamics: Quantum electrodynamics
+      strong_force: Strong force
+      electroweak_force: Electroweak force
+      higgs_mechanism: Higgs mechanism
+  plasma_physics:
+    name: Plasma physics
+    topics:
+      plasma_properties: Plasma properties
+      charged_particle_motion: Charged-particle motion
+      plasma_waves: Plasma waves
+      magnetohydrodynamics: Magnetohydrodynamics
+      confinement: Confinement
+  astrophysics_and_cosmology:
+    name: Astrophysics and cosmology
+    topics:
+      orbits: Orbits
+      stars: Stars
+      stellar_evolution: Stellar evolution
+      compact_objects: Compact objects
+      galaxies: Galaxies
+      expansion_of_the_universe: Expansion of the universe
+      early_universe: Early universe
+  earth_and_environmental_physics:
+    name: Earth and environmental physics
+    topics:
+      atmosphere: Atmosphere
+      weather: Weather
+      climate_and_energy_balance: Climate and energy balance
+      pollution: Pollution
+      groundwater: Groundwater
+      renewable_energy: Renewable energy
+  biophysics:
+    name: Biophysics
+    topics:
+      body_mechanics: Body mechanics
+      muscles: Muscles
+      blood_flow: Blood flow
+
+fields:
+  kinematics: {name: Kinematics, priority: essential, order: 1}
+  dynamics: {name: Dynamics, priority: essential, order: 2}
+  classical_mechanics: {name: Classical Mechanics, priority: essential, order: 3}
+  rotational_dynamics: {name: Rotational Dynamics, priority: essential, order: 4}
+  fluid_mechanics: {name: Fluid Mechanics, priority: essential, order: 5}
+  aerodynamics: {name: Aerodynamics, priority: essential, order: 6}
+  thermodynamics: {name: Thermodynamics, priority: essential, order: 7}
+  heat_transfer: {name: Heat Transfer, priority: essential, order: 8}
+  electromagnetism: {name: Electromagnetism, priority: essential, order: 9}
+  electronics: {name: Electronics, priority: essential, order: 10}
+  statics: {name: Statics, priority: high, order: 11}
+  tribology: {name: Tribology, priority: high, order: 12}
+  vehicle_dynamics: {name: Vehicle Dynamics, priority: high, order: 13}
+  vibrations_and_oscillations: {name: Vibrations and Oscillations, priority: high, order: 14}
+  wave_physics: {name: Wave Physics, priority: high, order: 15}
+  acoustics: {name: Acoustics, priority: high, order: 16}
+  optics: {name: Optics, priority: high, order: 17}
+  mechanics_of_materials: {name: Mechanics of Materials, priority: high, order: 18}
+  materials_physics: {name: Materials Physics, priority: high, order: 19}
+  solid_state_physics: {name: Solid-State Physics, priority: high, order: 20}
+  combustion_physics: {name: Combustion Physics, priority: high, order: 21}
+  propulsion_physics: {name: Propulsion Physics, priority: high, order: 22}
+  biomechanics: {name: Biomechanics, priority: high, order: 23}
+  ballistics: {name: Ballistics, priority: medium, order: 24}
+  atmospheric_physics: {name: Atmospheric Physics, priority: medium, order: 25}
+  explosion_physics: {name: Explosion Physics, priority: medium, order: 26}
+  radiation_physics: {name: Radiation Physics, priority: medium, order: 27}
+  environmental_physics: {name: Environmental Physics, priority: medium, order: 28}
+  photonics: {name: Photonics, priority: medium, order: 29}
+  plasma_physics: {name: Plasma Physics, priority: medium, order: 30}
+
+kinds: [law, definition, derived, experimental]
+lean_statuses: [stated, proved, not_proved_yet]
+review_statuses: [pending, approved, changes_requested]
+checklist_statuses: [planned, in_progress, done]
+unit_checks: [automatic, manual]
