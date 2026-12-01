@@ -1,0 +1,29 @@
+id: magnetic_flux
+title: Magnetic flux
+kind: definition
+sector: electromagnetism
+topic: induction
+also_in: []
+fields: [electromagnetism]
+
+formula: "Phi = B * A * cos(theta)"
+unit_check: automatic
+symbols:
+  Phi: {meaning: magnetic flux, unit: Wb}
+  B: {meaning: size of the magnetic field, unit: T}
+  A: {meaning: flat area, unit: m^2}
+  theta: {meaning: angle between the field and a line straight out of the area, unit: rad}
+constraints: [B >= 0, A > 0]
+assumes: [uniform field across a flat area]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Magnetic flux through an area, url: 'https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law'}
+review:
+  physics: pending
+  lean_meaning: pending

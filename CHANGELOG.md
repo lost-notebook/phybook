@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add magnetic flux rule
+
+- **Changed:** `magnetic_flux`
+- **What:** Added this definition, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for Electromagnetism and Electronics.
+
 ## 2026-12-01: Add magnetic field around a long wire rule
 
 - **Changed:** `wire_magnetic_field`
