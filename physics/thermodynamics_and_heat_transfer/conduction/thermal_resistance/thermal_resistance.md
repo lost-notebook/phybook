@@ -48,6 +48,8 @@ Use it for steady heat flow. Thermal resistance may change with temperature, esp
 - **Fields:** [Heat Transfer](../../../../fields/field_heat_transfer.md), [Electronics](../../../../fields/field_electronics.md)
 - **Used to derive:** [Thermal resistances in series](../series_thermal_resistance/series_thermal_resistance.md), [Thermal resistance of a flat wall](../wall_thermal_resistance/wall_thermal_resistance.md)
 - **Related:** [Ohm's law](../../../electromagnetism/circuits/ohms_law/ohms_law.md)
+- **Situations:** [Refrigerator: Running steadily](../../../../objects/refrigerator/situations/refrigerator_running.md)
+- **Objects:** [Refrigerator](../../../../objects/refrigerator/refrigerator.md)
 
 ## Sources
 

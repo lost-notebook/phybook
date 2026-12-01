@@ -48,6 +48,8 @@ Real refrigerators have a much lower COP. For the limit on the whole refrigerato
 - **Fields:** [Thermodynamics](../../../../fields/field_thermodynamics.md)
 - **Builds on:** [Refrigerator performance (COP)](../refrigerator_performance/refrigerator_performance.md), [Refrigerator energy balance](../refrigerator_balance/refrigerator_balance.md), [Entropy change at constant temperature](../../entropy/entropy_change/entropy_change.md), [Second law of thermodynamics](../../laws_of_thermodynamics/second_law_thermodynamics/second_law_thermodynamics.md)
 - **Related:** [Carnot limit on efficiency](../carnot_limit/carnot_limit.md)
+- **Situations:** [Refrigerator: Running steadily](../../../../objects/refrigerator/situations/refrigerator_running.md)
+- **Objects:** [Refrigerator](../../../../objects/refrigerator/refrigerator.md)
 
 ## Sources
 

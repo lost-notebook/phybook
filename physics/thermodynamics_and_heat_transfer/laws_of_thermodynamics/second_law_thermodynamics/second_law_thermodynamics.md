@@ -46,6 +46,8 @@ Include **everything** that changes. One object's entropy can go down if another
 - **Fields:** [Thermodynamics](../../../../fields/field_thermodynamics.md)
 - **Used to derive:** [Carnot limit on efficiency](../../heat_engines/carnot_limit/carnot_limit.md), [Carnot limit for a refrigerator](../../heat_engines/refrigerator_limit/refrigerator_limit.md)
 - **Related:** [Entropy change at constant temperature](../../entropy/entropy_change/entropy_change.md)
+- **Situations:** [Refrigerator: Running steadily](../../../../objects/refrigerator/situations/refrigerator_running.md)
+- **Objects:** [Refrigerator](../../../../objects/refrigerator/refrigerator.md)
 
 ## Sources
 

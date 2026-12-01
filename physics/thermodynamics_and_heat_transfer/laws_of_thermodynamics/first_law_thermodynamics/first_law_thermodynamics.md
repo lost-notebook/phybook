@@ -48,6 +48,8 @@ Use it for a system that no material enters or leaves. Here, `Q` is positive whe
 - **Fields:** [Thermodynamics](../../../../fields/field_thermodynamics.md)
 - **Used to derive:** [Heat engine energy balance](../../heat_engines/heat_engine_balance/heat_engine_balance.md), [Refrigerator energy balance](../../heat_engines/refrigerator_balance/refrigerator_balance.md)
 - **Related:** [Ideal gas with no heat transfer](../../gases/adiabatic_process/adiabatic_process.md), [Work by a gas at constant temperature](../../gases/isothermal_work/isothermal_work.md)
+- **Situations:** [Refrigerator: Running steadily](../../../../objects/refrigerator/situations/refrigerator_running.md)
+- **Objects:** [Refrigerator](../../../../objects/refrigerator/refrigerator.md)
 
 ## Sources
 

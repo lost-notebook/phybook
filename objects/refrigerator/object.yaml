@@ -20,6 +20,36 @@ properties:
     meaning: absolute temperature of the room
     unit: K
 rules: []
-situations: []
+situations:
+- id: refrigerator_running
+  title: Running steadily
+  conditions:
+  - complete cycles
+  - steady cold-space and room temperatures
+  - door closed
+  effects:
+  - name: heat taken from the cold space
+    direction: from the cold space into the refrigerant
+    calculate_with: refrigerator_performance
+  - name: heat released to the room
+    direction: from the refrigerant into the room
+    calculate_with: refrigerator_balance
+  - name: heat leaking in through the walls
+    direction: from the room into the cold space
+    calculate_with: series_thermal_resistance
+  other_rules:
+  - first_law_thermodynamics
+  - second_law_thermodynamics
+  - refrigerator_limit
+  - entropy_change
+  - celsius_to_kelvin
+  - latent_heat
+  - specific_heat
+  - thermal_resistance
+  - fourier_conduction
+  - newton_convection
+  results: []
+  missing_rules:
+  - how the refrigerant changes through each part of the cycle
 results: []
 missing_rules: []

@@ -49,6 +49,8 @@ Use it for a large heat source or a reversible change at constant temperature. I
 - **Fields:** [Thermodynamics](../../../../fields/field_thermodynamics.md)
 - **Used to derive:** [Carnot limit on efficiency](../../heat_engines/carnot_limit/carnot_limit.md), [Carnot limit for a refrigerator](../../heat_engines/refrigerator_limit/refrigerator_limit.md)
 - **Related:** [Celsius to kelvin](../../temperature/celsius_to_kelvin/celsius_to_kelvin.md), [Second law of thermodynamics](../../laws_of_thermodynamics/second_law_thermodynamics/second_law_thermodynamics.md)
+- **Situations:** [Refrigerator: Running steadily](../../../../objects/refrigerator/situations/refrigerator_running.md)
+- **Objects:** [Refrigerator](../../../../objects/refrigerator/refrigerator.md)
 
 ## Sources
 

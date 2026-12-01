@@ -52,6 +52,8 @@ Use it after temperatures stop changing, and when little heat flows out through 
 - **Fields:** [Heat Transfer](../../../../fields/field_heat_transfer.md)
 - **Used to derive:** [Thermal resistance of a flat wall](../wall_thermal_resistance/wall_thermal_resistance.md)
 - **Related:** [Biot number](../../convection/biot_number/biot_number.md)
+- **Situations:** [Refrigerator: Running steadily](../../../../objects/refrigerator/situations/refrigerator_running.md)
+- **Objects:** [Refrigerator](../../../../objects/refrigerator/refrigerator.md)
 
 ## Sources
 
