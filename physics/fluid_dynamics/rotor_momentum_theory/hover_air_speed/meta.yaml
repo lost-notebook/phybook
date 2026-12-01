@@ -1,0 +1,30 @@
+id: hover_air_speed
+title: Ideal hover air speed
+kind: derived
+sector: fluid_dynamics
+topic: rotor_momentum_theory
+also_in: []
+fields: [propulsion_physics]
+
+formula: "v_i = sqrt(T / (2 * rho * A))"
+unit_check: automatic
+symbols:
+  v_i: {meaning: air speed through the rotor disk, unit: m/s}
+  T: {meaning: thrust, unit: N}
+  rho: {meaning: air density, unit: kg/m^3}
+  A: {meaning: rotor disk area, unit: m^2}
+constraints: [T > 0, rho > 0, A > 0, v_i >= 0]
+assumes: [steady hover in still air, ideal uniform airflow without swirl, constant air density, away from the ground, no energy losses]
+does_not_apply_to: [climbing, descending, forward flight, close to the ground]
+
+derived_from: [hover_thrust]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: 'Equation 2.9 on page 38, rearranged to find the air speed', url: 'https://ntrs.nasa.gov/api/citations/19790009640/downloads/19790009640.pdf'}
+  - {supports: The ideal rotor model and its assumptions, url: 'https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node86.html'}
+review:
+  physics: pending
+  lean_meaning: pending
