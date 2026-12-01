@@ -5,11 +5,11 @@ tags: [sector]
 # Electromagnetism
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 4 of 39 rules done. **Reviewed by a person:** 0 of 4.
+**Core checklist:** 5 of 39 rules done. **Reviewed by a person:** 0 of 5.
 
 ## Topics
 
-- Electrostatics: no rules yet
+- [Electrostatics](electrostatics/electrostatics.md): 1 rule
 - [Circuits](circuits/circuits.md): 3 rules
 - Magnetism: no rules yet
 - Induction: no rules yet
@@ -21,7 +21,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `coulombs_law` (planned)
 - `electric_field` (planned)
 - `point_charge_field` (planned)
 - `voltage` (planned)

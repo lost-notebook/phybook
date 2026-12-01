@@ -1,0 +1,30 @@
+id: coulombs_law
+title: Coulomb's law
+kind: law
+sector: electromagnetism
+topic: electrostatics
+also_in: []
+fields: [electromagnetism]
+
+formula: "F = k * q_1 * q_2 / r**2"
+unit_check: automatic
+symbols:
+  F: {meaning: 'force between the charges, positive when they push apart', unit: N}
+  k: {meaning: Coulomb constant, unit: N*m^2/C^2}
+  q_1: {meaning: first charge, unit: C}
+  q_2: {meaning: second charge, unit: C}
+  r: {meaning: distance between the charges, unit: m}
+constraints: [k > 0, r > 0]
+assumes: [point charges at rest, 'in a vacuum, or approximately in air']
+does_not_apply_to: [moving charges, 'charges inside other materials, unless k is adjusted']
+
+derived_from: []
+same_effect_as: []
+related: [universal_gravitation]
+
+lean_status: stated
+sources:
+  - {supports: Coulomb's law for two point charges, url: 'https://openstax.org/books/university-physics-volume-2/pages/5-3-coulombs-law'}
+review:
+  physics: pending
+  lean_meaning: pending

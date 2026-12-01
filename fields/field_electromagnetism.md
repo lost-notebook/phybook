@@ -19,6 +19,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Coulomb's law](../physics/electromagnetism/electrostatics/coulombs_law/coulombs_law.md) | `F = k * q_1 * q_2 / r**2` | Law | Stated, not proved |
 | [DC motor torque](../physics/electromagnetism/electric_motors/dc_motor_torque/dc_motor_torque.md) | `tau = K_t * i` | Experimental formula | Stated, not proved |
 | [Electrical power](../physics/electromagnetism/circuits/electrical_power/electrical_power.md) | `P = V * i` | Definition | Stated, not proved |
 | [Ohm's law](../physics/electromagnetism/circuits/ohms_law/ohms_law.md) | `V = i * R` | Experimental formula | Stated, not proved |
