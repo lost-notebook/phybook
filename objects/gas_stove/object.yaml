@@ -1,0 +1,24 @@
+id: gas_stove
+title: Gas stove
+fields:
+- combustion_physics
+- heat_transfer
+directions: Heat released by the flame and heat added to the water are positive.
+parts: []
+properties:
+  m_w:
+    meaning: mass of the water
+    unit: kg
+  P_f:
+    meaning: fuel's heating power, using its heating value
+    unit: W
+  eta_s:
+    meaning: fraction of that heat that reaches the water
+    unit: '1'
+rules: []
+situations: []
+results: []
+missing_rules:
+- flame speed
+- flammability limits of mixed fuels
+- how much carbon monoxide is produced

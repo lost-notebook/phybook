@@ -25,5 +25,5 @@ tags: [field]
 
 ## Objects
 
-No objects yet.
+- [Gas stove](../objects/gas_stove/gas_stove.md)
 <!-- END GENERATED: links -->

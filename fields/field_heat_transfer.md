@@ -43,5 +43,6 @@ tags: [field]
 ## Objects
 
 - [Cup of tea](../objects/cup_of_tea/cup_of_tea.md)
+- [Gas stove](../objects/gas_stove/gas_stove.md)
 - [Refrigerator](../objects/refrigerator/refrigerator.md)
 <!-- END GENERATED: links -->
