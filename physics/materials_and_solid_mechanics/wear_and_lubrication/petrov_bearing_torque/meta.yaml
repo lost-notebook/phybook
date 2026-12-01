@@ -1,0 +1,31 @@
+id: petrov_bearing_torque
+title: Bearing friction (Petrov)
+kind: derived
+sector: materials_and_solid_mechanics
+topic: wear_and_lubrication
+also_in: []
+fields: [tribology, rotational_dynamics]
+
+formula: "tau_b = 2 * pi * mu * r**3 * b * omega / c"
+unit_check: automatic
+symbols:
+  tau_b: {meaning: friction torque, unit: N*m}
+  mu: {meaning: dynamic viscosity of the oil, unit: Pa*s}
+  r: {meaning: shaft radius, unit: m}
+  b: {meaning: bearing width, unit: m}
+  omega: {meaning: angular speed, unit: rad/s}
+  c: {meaning: 'gap between the shaft and bearing, measured outward from the shaft', unit: m}
+constraints: [mu > 0, r > 0, b > 0, c > 0]
+assumes: [lightly loaded shaft that stays centred, gap much smaller than the shaft radius, smooth flow with constant viscosity, 'gap full of oil, which doesn''t slip at the surfaces']
+does_not_apply_to: [heavily loaded bearings, turbulent flow]
+
+derived_from: [tangential_speed, newton_viscosity, torque]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: 'Equations 6-1 to 6-3: Petrov''s equation and its assumptions', url: 'https://ntrs.nasa.gov/api/citations/19910021217/downloads/19910021217.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

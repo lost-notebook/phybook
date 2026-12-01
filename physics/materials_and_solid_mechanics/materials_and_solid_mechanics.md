@@ -5,7 +5,7 @@ tags: [sector]
 # Materials and solid mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 2 of 4 rules done. **Reviewed by a person:** 0 of 2.
+**Core checklist:** 3 of 4 rules done. **Reviewed by a person:** 0 of 3.
 
 ## Topics
 
@@ -18,7 +18,7 @@ tags: [sector]
 - Fatigue: no rules yet
 - Fracture: no rules yet
 - [Contact](contact/contact.md): 1 rule
-- [Wear and lubrication](wear_and_lubrication/wear_and_lubrication.md): 1 rule
+- [Wear and lubrication](wear_and_lubrication/wear_and_lubrication.md): 2 rules
 - Material structure: no rules yet
 - Diffusion: no rules yet
 - Thermal expansion: no rules yet
@@ -26,7 +26,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `petrov_bearing_torque` (planned)
 - `film_parameter` (planned)
 
 ## Related rules stored elsewhere
