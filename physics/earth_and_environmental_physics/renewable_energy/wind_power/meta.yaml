@@ -1,0 +1,30 @@
+id: wind_power
+title: Power carried by wind
+kind: derived
+sector: earth_and_environmental_physics
+topic: renewable_energy
+also_in: []
+fields: [environmental_physics, aerodynamics]
+
+formula: "P_w = rho * A * v**3 / 2"
+unit_check: automatic
+symbols:
+  P_w: {meaning: power carried through the area, unit: W}
+  rho: {meaning: air density, unit: kg/m^3}
+  A: {meaning: area at right angles to the wind, unit: m^2}
+  v: {meaning: wind speed, unit: m/s}
+constraints: [rho > 0, A > 0, v >= 0]
+assumes: [uniform wind straight through the area, kinetic energy only]
+does_not_apply_to: [a turbine's electrical output]
+
+derived_from: [mass_flow_rate, kinetic_energy]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Mass flow rate, url: 'https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/mass-flow-rate/'}
+  - {supports: Kinetic energy, url: 'https://openstax.org/books/university-physics-volume-1/pages/7-2-kinetic-energy'}
+review:
+  physics: pending
+  lean_meaning: pending

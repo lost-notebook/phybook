@@ -45,6 +45,12 @@ tags: [field]
 |---|---|---|---|
 | [Speed of sound in a gas](../physics/waves_and_acoustics/sound/gas_sound_speed/gas_sound_speed.md) | `c = sqrt(gamma * R * T / M)` | Derived formula | Proved from its stated assumptions |
 
+### [Earth and environmental physics](../physics/earth_and_environmental_physics/earth_and_environmental_physics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Power carried by wind](../physics/earth_and_environmental_physics/renewable_energy/wind_power/wind_power.md) | `P_w = rho * A * v**3 / 2` | Derived formula | Proved from its stated assumptions |
+
 ## Objects
 
 - [Ball](../objects/ball/ball.md)
