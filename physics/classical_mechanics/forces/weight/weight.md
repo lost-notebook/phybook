@@ -1,0 +1,55 @@
+---
+tags: [rule, definition]
+---
+
+# Weight
+
+<!-- BEGIN GENERATED: facts -->
+**Definition**
+
+```text
+W = m * g
+```
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| `W` | size of the weight | `N` |
+| `m` | mass | `kg` |
+| `g` | strength of gravity where the object is | `m/s^2` |
+
+- **Conditions:** `m > 0`; `g > 0`
+- **Assumes:** uniform gravity across the object
+- **Doesn't apply to:** large changes in height if g is kept constant
+- **Lean:** Stated, not proved ([Formula.lean](Formula.lean))
+- **Units:** checked automatically
+- **Human review:** physics pending, Lean meaning pending
+<!-- END GENERATED: facts -->
+
+## What it means
+
+Weight is the pull of gravity on an object. It acts downward **all the time**, whether the object is on the ground, hovering or falling.
+
+## Worked example
+
+A 1.2 kg unit (made-up value), where `g = 9.81 m/s²`, weighs `W = 1.2 × 9.81 ≈ 11.8 N`.
+
+## When it works
+
+It works well near the Earth's surface, or anywhere else if you use the local value of `g`. Over large changes in height, `g` changes too.
+
+## Common mistakes
+
+- Giving weight in kilograms. Kilograms measure mass.
+- Thinking weight disappears in the air or in free fall.
+- Mixing up weight and g-force. See the load factor rule.
+
+<!-- BEGIN GENERATED: links -->
+## Connections
+
+- **Topic:** [Forces](../forces.md)
+- **Fields:** [Dynamics](../../../../fields/field_dynamics.md)
+
+## Sources
+
+- <https://openstax.org/books/university-physics-volume-1/pages/5-4-mass-and-weight>: Weight as mass times the acceleration due to gravity
+<!-- END GENERATED: links -->

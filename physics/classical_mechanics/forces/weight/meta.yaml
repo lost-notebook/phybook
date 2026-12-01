@@ -1,0 +1,28 @@
+id: weight
+title: Weight
+kind: definition
+sector: classical_mechanics
+topic: forces
+also_in: []
+fields: [dynamics]
+
+formula: "W = m * g"
+unit_check: automatic
+symbols:
+  W: {meaning: size of the weight, unit: N}
+  m: {meaning: mass, unit: kg}
+  g: {meaning: strength of gravity where the object is, unit: m/s^2}
+constraints: [m > 0, g > 0]
+assumes: [uniform gravity across the object]
+does_not_apply_to: [large changes in height if g is kept constant]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Weight as mass times the acceleration due to gravity, url: 'https://openstax.org/books/university-physics-volume-1/pages/5-4-mass-and-weight'}
+review:
+  physics: pending
+  lean_meaning: pending

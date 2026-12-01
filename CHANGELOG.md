@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add weight rule
+
+- **Changed:** `weight`
+- **What:** Added this definition, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for the motor-with-propeller example.
+
 ## 2026-12-01: Add Newton's third law rule
 
 - **Changed:** `newton_third_law`

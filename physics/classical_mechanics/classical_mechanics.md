@@ -5,12 +5,12 @@ tags: [sector]
 # Classical mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 2 of 6 rules done. **Reviewed by a person:** 0 of 2.
+**Core checklist:** 3 of 6 rules done. **Reviewed by a person:** 0 of 3.
 
 ## Topics
 
 - Motion: no rules yet
-- Forces: no rules yet
+- [Forces](forces/forces.md): 1 rule
 - [Dynamics](dynamics/dynamics.md): 2 rules
 - Gravity: no rules yet
 - Energy: no rules yet
@@ -25,7 +25,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `weight` (planned)
 - `ground_support` (planned)
 - `load_factor` (planned)
 - `rotational_second_law` (planned)
