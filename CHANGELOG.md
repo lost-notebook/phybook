@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Remove unsuitable rules from forming rain cloud
+
+- **Changed:** `rain_cloud_forming`
+- **What:** Removes the latent heat and constant-temperature pressure rules. Lists the missing pressure rule.
+- **Why:** This rising air cools, but water hasn't started to condense.
+
 ## 2026-12-01: Remove room rules from outdoor loudspeaker
 
 - **Changed:** `loudspeaker_open_space`

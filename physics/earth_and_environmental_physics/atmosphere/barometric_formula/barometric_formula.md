@@ -53,8 +53,6 @@ Use it as an estimate over a limited height. Real air temperature changes with h
 - **Topic:** [Atmosphere](../atmosphere.md)
 - **Fields:** [Atmospheric Physics](../../../../fields/field_atmospheric_physics.md), [Fluid Mechanics](../../../../fields/field_fluid_mechanics.md)
 - **Related:** [Pressure with depth](../../../fluid_dynamics/pressure/hydrostatic_pressure/hydrostatic_pressure.md), [Ideal gas law](../../../thermodynamics_and_heat_transfer/gases/ideal_gas_law/ideal_gas_law.md), [Cooling of rising dry air](../dry_lapse_rate/dry_lapse_rate.md)
-- **Situations:** [Rain cloud: Forming in rising air](../../../../objects/rain_cloud/situations/rain_cloud_forming.md)
-- **Objects:** [Rain cloud](../../../../objects/rain_cloud/rain_cloud.md)
 
 ## Sources
 

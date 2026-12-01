@@ -32,16 +32,16 @@ situations:
   - potential_temperature
   - relative_humidity
   - clausius_clapeyron
-  - latent_heat
-  - barometric_formula
   results:
   - rain_cloud_base_height
   missing_rules:
   - moist-air lapse rate
   - how raindrops grow
+  - pressure with height when temperature changes
 results:
 - rain_cloud_base_height
 missing_rules:
 - moist-air lapse rate
 - how raindrops grow
 - full forecast of cloud height
+- pressure with height when temperature changes

@@ -14,11 +14,11 @@ tags: [situation]
 | weight | down | [Weight](../../../physics/classical_mechanics/forces/weight/weight.md) | – |
 | pressure from the surrounding air | net force up | [Archimedes' principle](../../../physics/fluid_dynamics/buoyancy/buoyant_force/buoyant_force.md) | – |
 
-**Other rules:** [Cooling of rising dry air](../../../physics/earth_and_environmental_physics/atmosphere/dry_lapse_rate/dry_lapse_rate.md), [Potential temperature](../../../physics/earth_and_environmental_physics/atmosphere/potential_temperature/potential_temperature.md), [Relative humidity](../../../physics/earth_and_environmental_physics/weather/relative_humidity/relative_humidity.md), [Vapour pressure and temperature (Clausius–Clapeyron)](../../../physics/earth_and_environmental_physics/weather/clausius_clapeyron/clausius_clapeyron.md), [Latent heat](../../../physics/thermodynamics_and_heat_transfer/phase_changes/latent_heat/latent_heat.md), [Air pressure with height (constant temperature)](../../../physics/earth_and_environmental_physics/atmosphere/barometric_formula/barometric_formula.md)
+**Other rules:** [Cooling of rising dry air](../../../physics/earth_and_environmental_physics/atmosphere/dry_lapse_rate/dry_lapse_rate.md), [Potential temperature](../../../physics/earth_and_environmental_physics/atmosphere/potential_temperature/potential_temperature.md), [Relative humidity](../../../physics/earth_and_environmental_physics/weather/relative_humidity/relative_humidity.md), [Vapour pressure and temperature (Clausius–Clapeyron)](../../../physics/earth_and_environmental_physics/weather/clausius_clapeyron/clausius_clapeyron.md)
 
 **Results:** [Rain cloud: height of the cloud base](../results/rain_cloud_base_height/rain_cloud_base_height.md)
 
-**Missing rules:** moist-air lapse rate; how raindrops grow
+**Missing rules:** moist-air lapse rate; how raindrops grow; pressure with height when temperature changes
 <!-- END GENERATED: links -->
 
 Rising air expands and cools. When it becomes saturated, water can start to condense on tiny particles, and a cloud forms. **Above the cloud base, condensation releases heat**, so the dry lapse rate no longer applies.
