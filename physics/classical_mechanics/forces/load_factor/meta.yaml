@@ -1,0 +1,28 @@
+id: load_factor
+title: Load factor (g-force)
+kind: definition
+sector: classical_mechanics
+topic: forces
+also_in: [fluid_dynamics]
+fields: [dynamics, aerodynamics]
+
+formula: "n_z = F_up / W"
+unit_check: automatic
+symbols:
+  n_z: {meaning: 'vertical load factor, in multiples of g', unit: '1'}
+  F_up: {meaning: 'total upward force, not counting gravity', unit: N}
+  W: {meaning: size of the weight, unit: N}
+constraints: [W > 0]
+assumes: ['forces along the vertical direction, with up as positive']
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [weight]
+
+lean_status: stated
+sources:
+  - {supports: 'Load factor as lift divided by weight, given in multiples of g', url: 'https://www.nasa.gov/wp-content/uploads/2014/10/563411main_ftnl_student_manual.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

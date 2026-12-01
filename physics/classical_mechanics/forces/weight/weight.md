@@ -48,6 +48,7 @@ It works well near the Earth's surface, or anywhere else if you use the local va
 
 - **Topic:** [Forces](../forces.md)
 - **Fields:** [Dynamics](../../../../fields/field_dynamics.md)
+- **Related:** [Load factor (g-force)](../load_factor/load_factor.md)
 
 ## Sources
 

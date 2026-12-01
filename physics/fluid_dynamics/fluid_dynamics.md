@@ -38,4 +38,8 @@ tags: [sector]
 - `ground_effect` (planned)
 - `air_drag` (planned)
 - `airflow_on_body` (planned)
+
+## Related rules stored elsewhere
+
+- [Load factor (g-force)](../classical_mechanics/forces/load_factor/load_factor.md)
 <!-- END GENERATED: links -->
