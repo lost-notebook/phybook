@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add pages for seven low-priority fields
+
+- **Changed:** `taxonomy.yaml`, `fields/`, `home.md`, `README.md`
+- **What:** Added pages for statistical mechanics, relativity, quantum mechanics, atomic and molecular physics, nuclear physics, particle physics and quantum fields, and astrophysics and cosmology. The existing 30 everyday fields keep their order and priorities. Because every field page shows the total, they now say 37 instead of 30.
+- **Why:** So people can browse the rules that aren't part of the everyday fields.
+
 ## 2026-12-01: Add situation: Neon sign, starting to glow
 
 - **Changed:** `neon_sign_starting`

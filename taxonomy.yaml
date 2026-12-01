@@ -230,6 +230,13 @@ fields:
   environmental_physics: {name: Environmental Physics, priority: medium, order: 28}
   photonics: {name: Photonics, priority: medium, order: 29}
   plasma_physics: {name: Plasma Physics, priority: medium, order: 30}
+  statistical_mechanics: {name: Statistical Mechanics, priority: low, order: 31}
+  relativity: {name: Relativity, priority: low, order: 32}
+  quantum_mechanics: {name: Quantum Mechanics, priority: low, order: 33}
+  atomic_and_molecular_physics: {name: Atomic and Molecular Physics, priority: low, order: 34}
+  nuclear_physics: {name: Nuclear Physics, priority: low, order: 35}
+  particle_physics_and_quantum_fields: {name: Particle Physics and Quantum Fields, priority: low, order: 36}
+  astrophysics_and_cosmology: {name: Astrophysics and Cosmology, priority: low, order: 37}
 
 kinds: [law, definition, derived, experimental]
 lean_statuses: [stated, proved, not_proved_yet]

@@ -5,7 +5,7 @@ tags: [field]
 # Electromagnetism
 
 <!-- BEGIN GENERATED: links -->
-**Priority:** essential · **Order:** 9 of 30
+**Priority:** essential · **Order:** 9 of 37
 
 ## Rules
 

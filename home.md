@@ -54,4 +54,14 @@ Nothing here is a simulator. Each formula says when it works and when it doesn't
 5. [Environmental Physics](fields/field_environmental_physics.md)
 6. [Photonics](fields/field_photonics.md)
 7. [Plasma Physics](fields/field_plasma_physics.md)
+
+### Low
+
+1. [Statistical Mechanics](fields/field_statistical_mechanics.md)
+2. [Relativity](fields/field_relativity.md)
+3. [Quantum Mechanics](fields/field_quantum_mechanics.md)
+4. [Atomic and Molecular Physics](fields/field_atomic_and_molecular_physics.md)
+5. [Nuclear Physics](fields/field_nuclear_physics.md)
+6. [Particle Physics and Quantum Fields](fields/field_particle_physics_and_quantum_fields.md)
+7. [Astrophysics and Cosmology](fields/field_astrophysics_and_cosmology.md)
 <!-- END GENERATED: links -->

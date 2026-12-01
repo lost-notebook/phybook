@@ -16,7 +16,7 @@ For example, the [**motor with propeller**](objects/motor_with_propeller/motor_w
 ## How it's organised
 
 - **Sectors and topics** are where rules are stored, such as Fluid dynamics → Drag. Each rule is stored once.
-- **Fields** are 30 pages for browsing everyday physics, such as Aerodynamics. One rule can appear on several field pages without being copied.
+- **Fields** are pages for browsing: 30 cover everyday physics, such as Aerodynamics, and 7 cover other physics, such as Relativity. One rule can appear on several field pages without being copied.
 - **Objects** link each situation to the rules that apply.
 
 ## What each part contains
@@ -53,7 +53,7 @@ Connections between notes are written in YAML files. After changing one, run `py
 | [`home.md`](home.md) | Start here |
 | [`physics/`](physics/physics.md) | Book 1: rules by sector and topic |
 | [`objects/`](objects/objects.md) | Book 2: objects and their situations |
-| `fields/` | Pages for the 30 everyday fields |
+| `fields/` | Pages for 30 everyday fields and 7 other fields |
 | [`taxonomy.yaml`](taxonomy.yaml) | Allowed sectors, topics, fields, kinds and statuses |
 | [`sources.yaml`](sources.yaml) | Websites that entries may cite |
 | `templates/` | Starting files for new entries |
