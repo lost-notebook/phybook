@@ -16,6 +16,7 @@ tags: [topic]
 | [Moment of inertia of a solid disk](disk_moment_of_inertia/disk_moment_of_inertia.md) | `I = M * R**2 / 2` | Derived formula | Proved from its stated assumptions |
 | [Newton's second law for rotation](rotational_second_law/rotational_second_law.md) | `tau_net = I * alpha` | Law | Stated, not proved |
 | [Parallel-axis theorem](parallel_axis_theorem/parallel_axis_theorem.md) | `I = I_cm + M * d**2` | Derived formula | Proved from its stated assumptions |
+| [Rotational kinetic energy](rotational_kinetic_energy/rotational_kinetic_energy.md) | `K = I * omega**2 / 2` | Derived formula | Proved from its stated assumptions |
 | [Speed of a point on a spinning object](tangential_speed/tangential_speed.md) | `v = r * omega` | Derived formula | Proved from its stated assumptions |
 | [Spin with constant angular acceleration](constant_angular_acceleration/constant_angular_acceleration.md) | `omega = omega_0 + alpha * t; theta = theta_0 + omega_0 * t + alpha * t**2 / 2` | Derived formula | Proved from its stated assumptions |
 | [Torque](torque/torque.md) | `tau = r * F * sin(theta)` | Definition | Stated, not proved |

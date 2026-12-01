@@ -1,0 +1,28 @@
+id: rotational_kinetic_energy
+title: Rotational kinetic energy
+kind: derived
+sector: classical_mechanics
+topic: rotational_motion
+also_in: []
+fields: [rotational_dynamics, classical_mechanics]
+
+formula: "K = I * omega**2 / 2"
+unit_check: automatic
+symbols:
+  K: {meaning: rotational kinetic energy, unit: J}
+  I: {meaning: moment of inertia about the axis, unit: kg*m^2}
+  omega: {meaning: angular speed, unit: rad/s}
+constraints: [I > 0]
+assumes: [rigid object turning about a fixed axis]
+does_not_apply_to: []
+
+derived_from: [kinetic_energy, tangential_speed, moment_of_inertia]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Rotational kinetic energy, url: 'https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy'}
+review:
+  physics: pending
+  lean_meaning: pending
