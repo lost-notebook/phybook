@@ -18,5 +18,6 @@ tags: [sector]
 
 ## Related rules stored elsewhere
 
+- [Electrons and holes in a semiconductor](../condensed_matter/semiconductors/mass_action/mass_action.md)
 - [Fermi energy of free electrons](../condensed_matter/electron_bands/fermi_energy/fermi_energy.md)
 <!-- END GENERATED: links -->
