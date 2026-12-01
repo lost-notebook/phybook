@@ -10,5 +10,6 @@ tags: [topic]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Faraday's law for a coil](faraday_coil/faraday_coil.md) | `emf = -N * dPhi` | Derived formula | Proved from its stated assumptions |
+| [Ideal transformer](transformer/transformer.md) | `V_s / V_p = N_s / N_p` | Derived formula | Proved from its stated assumptions |
 | [Magnetic flux](magnetic_flux/magnetic_flux.md) | `Phi = B * A * cos(theta)` | Definition | Stated, not proved |
 <!-- END GENERATED: links -->

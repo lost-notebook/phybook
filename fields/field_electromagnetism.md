@@ -28,6 +28,7 @@ tags: [field]
 | [Electrical power](../physics/electromagnetism/circuits/electrical_power/electrical_power.md) | `P = V * i` | Definition | Stated, not proved |
 | [Energy stored in a capacitor](../physics/electromagnetism/electrostatics/capacitor_energy/capacitor_energy.md) | `U = C * V**2 / 2` | Derived formula | Proved from its stated assumptions |
 | [Faraday's law for a coil](../physics/electromagnetism/induction/faraday_coil/faraday_coil.md) | `emf = -N * dPhi` | Derived formula | Proved from its stated assumptions |
+| [Ideal transformer](../physics/electromagnetism/induction/transformer/transformer.md) | `V_s / V_p = N_s / N_p` | Derived formula | Proved from its stated assumptions |
 | [Lorentz force](../physics/electromagnetism/magnetism/lorentz_force/lorentz_force.md) | `F = q * (E + v x B)` | Law | Stated, not proved |
 | [Magnetic field around a long wire](../physics/electromagnetism/magnetism/wire_magnetic_field/wire_magnetic_field.md) | `B = mu_0 * I / (2 * pi * r)` | Derived formula | Proved from its stated assumptions |
 | [Magnetic flux](../physics/electromagnetism/induction/magnetic_flux/magnetic_flux.md) | `Phi = B * A * cos(theta)` | Definition | Stated, not proved |

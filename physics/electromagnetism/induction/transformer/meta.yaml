@@ -1,0 +1,29 @@
+id: transformer
+title: Ideal transformer
+kind: derived
+sector: electromagnetism
+topic: induction
+also_in: []
+fields: [electromagnetism, electronics]
+
+formula: "V_s / V_p = N_s / N_p"
+unit_check: automatic
+symbols:
+  V_s: {meaning: voltage across the secondary coil, unit: V}
+  V_p: {meaning: voltage across the primary coil, unit: V}
+  N_s: {meaning: number of turns in the secondary coil, unit: '1'}
+  N_p: {meaning: number of turns in the primary coil, unit: '1'}
+constraints: [V_p != 0, N_s > 0, N_p > 0]
+assumes: [the same changing flux passes through every turn in both coils, no resistance in the coils, 'both voltages are measured at the same moment, or both are RMS values']
+does_not_apply_to: [steady DC]
+
+derived_from: [faraday_coil]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: How voltage depends on the number of turns, url: 'https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers'}
+review:
+  physics: pending
+  lean_meaning: pending
