@@ -1,0 +1,30 @@
+id: mass_flow_rate
+title: Mass flow rate
+kind: definition
+sector: fluid_dynamics
+topic: fluid_flow
+also_in: []
+fields: [fluid_mechanics, propulsion_physics]
+
+formula: "m_dot = rho * A * v"
+unit_check: automatic
+symbols:
+  m_dot: {meaning: mass passing each second, unit: kg/s}
+  rho: {meaning: fluid density, unit: kg/m^3}
+  A: {meaning: area the fluid passes through, unit: m^2}
+  v: {meaning: fluid speed straight through the area, unit: m/s}
+constraints: [rho > 0, A > 0, v >= 0]
+assumes: [same density and speed across the whole area, flow straight through the area]
+does_not_apply_to: ['uneven flow, unless you use average values that give the right total']
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: 'Mass flow rate from density, area and speed', url: 'https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/mass-flow-rate/'}
+  - {supports: Mass flow rate as the mass passing a point over time, url: 'https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -5,13 +5,13 @@ tags: [sector]
 # Fluid dynamics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 0 of 14 rules done. **Reviewed by a person:** 0 of 0.
+**Core checklist:** 1 of 14 rules done. **Reviewed by a person:** 0 of 1.
 
 ## Topics
 
 - Pressure: no rules yet
 - Buoyancy: no rules yet
-- Fluid flow: no rules yet
+- [Fluid flow](fluid_flow/fluid_flow.md): 1 rule
 - Viscosity: no rules yet
 - Drag: no rules yet
 - Lift: no rules yet
@@ -24,7 +24,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `mass_flow_rate` (planned)
 - `rotor_momentum_balance` (planned)
 - `rotor_energy_balance` (planned)
 - `rotor_disk_power` (planned)

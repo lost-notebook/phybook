@@ -1,7 +1,7 @@
 # Core rules for this sector. Status: planned, in_progress or done.
 status: agreed
 rules:
-  - {id: mass_flow_rate, kind: definition, topic: fluid_flow, status: planned}
+  - {id: mass_flow_rate, kind: definition, topic: fluid_flow, status: done}
   - {id: rotor_momentum_balance, kind: law, topic: rotor_momentum_theory, status: planned}
   - {id: rotor_energy_balance, kind: law, topic: rotor_momentum_theory, status: planned}
   - {id: rotor_disk_power, kind: definition, topic: rotor_momentum_theory, status: planned}
