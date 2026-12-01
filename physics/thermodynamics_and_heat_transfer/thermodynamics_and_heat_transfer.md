@@ -5,7 +5,7 @@ tags: [sector]
 # Thermodynamics and heat transfer
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 27 of 28 rules done. **Reviewed by a person:** 0 of 27.
+**Core checklist:** 28 of 28 rules done. **Reviewed by a person:** 0 of 28.
 
 ## Topics
 
@@ -16,13 +16,9 @@ tags: [sector]
 - [Heat engines](heat_engines/heat_engines.md): 6 rules
 - [Phase changes](phase_changes/phase_changes.md): 1 rule
 - [Conduction](conduction/conduction.md): 4 rules
-- [Convection](convection/convection.md): 4 rules
+- [Convection](convection/convection.md): 5 rules
 - [Thermal radiation](thermal_radiation/thermal_radiation.md): 2 rules
 - Combustion: no rules yet
-
-## Not done yet
-
-- `heat_exchanger_rate` (planned)
 
 ## Related rules stored elsewhere
 

@@ -18,6 +18,7 @@ tags: [field]
 | [Convection (Newton's law of cooling)](../physics/thermodynamics_and_heat_transfer/convection/newton_convection/newton_convection.md) | `q = h * A * (T_s - T_f)` | Experimental formula | Stated, not proved |
 | [Cooling over time](../physics/thermodynamics_and_heat_transfer/convection/newton_cooling/newton_cooling.md) | `T = T_f + (T_0 - T_f) * exp(-t * h * A / (m * c))` | Derived formula | Proved from its stated assumptions |
 | [Fourier's law for a flat wall](../physics/thermodynamics_and_heat_transfer/conduction/fourier_conduction/fourier_conduction.md) | `q = k * A * (T_1 - T_2) / L` | Experimental formula | Stated, not proved |
+| [Heat exchanger](../physics/thermodynamics_and_heat_transfer/convection/heat_exchanger_rate/heat_exchanger_rate.md) | `q = U * A * dT_lm` | Experimental formula | Stated, not proved |
 | [Heat needed to change temperature](../physics/thermodynamics_and_heat_transfer/temperature/specific_heat/specific_heat.md) | `Q = m * c * dT` | Experimental formula | Stated, not proved |
 | [Latent heat](../physics/thermodynamics_and_heat_transfer/phase_changes/latent_heat/latent_heat.md) | `Q = m * L` | Experimental formula | Stated, not proved |
 | [Log-mean temperature difference](../physics/thermodynamics_and_heat_transfer/convection/log_mean_temperature/log_mean_temperature.md) | `dT_lm = (dT_1 - dT_2) / log(dT_1 / dT_2)` | Definition | Stated, not proved |

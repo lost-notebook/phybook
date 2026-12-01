@@ -47,6 +47,7 @@ Both differences must be positive. If they're equal, just use that value, becaus
 
 - **Topic:** [Convection](../convection.md)
 - **Fields:** [Heat Transfer](../../../../fields/field_heat_transfer.md)
+- **Related:** [Heat exchanger](../heat_exchanger_rate/heat_exchanger_rate.md)
 
 ## Sources
 

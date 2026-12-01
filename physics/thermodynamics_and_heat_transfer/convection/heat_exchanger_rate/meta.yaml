@@ -1,0 +1,29 @@
+id: heat_exchanger_rate
+title: Heat exchanger
+kind: experimental
+sector: thermodynamics_and_heat_transfer
+topic: convection
+also_in: []
+fields: [heat_transfer]
+
+formula: "q = U * A * dT_lm"
+unit_check: automatic
+symbols:
+  q: {meaning: heat flow between the fluids, unit: W}
+  U: {meaning: measured overall heat transfer coefficient, unit: W/(m^2*K)}
+  A: {meaning: area used to find U, unit: m^2}
+  dT_lm: {meaning: log-mean temperature difference, unit: K}
+constraints: [U > 0, A > 0]
+assumes: [steady flow, constant U and specific heats, fluids flow in the same or exactly opposite directions, no heat is lost to the surroundings]
+does_not_apply_to: [crossed flows without a correction factor]
+
+derived_from: []
+same_effect_as: []
+related: [log_mean_temperature, series_thermal_resistance]
+
+lean_status: stated
+sources:
+  - {supports: 'Heat flow in a heat exchanger, using the log-mean temperature difference', url: 'https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node131.html'}
+review:
+  physics: pending
+  lean_meaning: pending
