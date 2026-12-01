@@ -39,11 +39,13 @@ situations:
   - reaction_rate_constant
   - latent_heat
   - newton_convection
-  results: []
+  results:
+  - gas_stove_heating_time
   missing_rules:
   - flame speed
   - how much carbon monoxide is produced
-results: []
+results:
+- gas_stove_heating_time
 missing_rules:
 - flame speed
 - flammability limits of mixed fuels

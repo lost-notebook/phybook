@@ -1,0 +1,29 @@
+id: gas_stove_heating_time
+title: 'Gas stove: time to heat water'
+kind: derived
+object: gas_stove
+fields: [combustion_physics, heat_transfer]
+
+formula: "t = m_w * c * dT / (eta_s * P_f)"
+unit_check: automatic
+symbols:
+  t: {meaning: heating time, unit: s}
+  m_w: {meaning: mass of the water, unit: kg}
+  c: {meaning: specific heat of the water, unit: J/(kg*K)}
+  dT: {meaning: temperature rise, unit: K}
+  eta_s: {meaning: fraction of the fuel's heat that reaches the water, unit: '1'}
+  P_f: {meaning: 'fuel''s heating power, using its heating value', unit: W}
+constraints: [m_w > 0, c > 0, dT >= 0, eta_s > 0, eta_s <= 1, P_f > 0]
+assumes: [constant burner power and heating efficiency, water doesn't boil, efficiency and power use the same kind of heating value]
+does_not_apply_to: [boiling water]
+
+derived_from: [specific_heat]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Heat needed to change temperature, url: 'https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry'}
+review:
+  physics: pending
+  lean_meaning: pending

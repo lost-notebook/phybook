@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add gas stove: time to heat water result
+
+- **Changed:** `gas_stove_heating_time`
+- **What:** Added this object result, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Combustion, Propulsion and Biomechanics.
+
 ## 2026-12-01: Add situation: Gas stove, heating water
 
 - **Changed:** `gas_stove_heating_water`
