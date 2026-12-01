@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add two equal masses joined by springs rule
+
+- **Changed:** `coupled_oscillators`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Statics, Tribology, Vehicle Dynamics and Vibrations.
+
 ## 2026-12-01: Add quality factor rule
 
 - **Changed:** `quality_factor`

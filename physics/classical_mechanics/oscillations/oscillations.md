@@ -17,4 +17,5 @@ tags: [topic]
 | [Period of a simple pendulum (small swings)](pendulum_period/pendulum_period.md) | `T = 2 * pi * sqrt(L / g)` | Derived formula | Proved from its stated assumptions |
 | [Quality factor](quality_factor/quality_factor.md) | `Q = m * omega_0 / b` | Definition | Stated, not proved |
 | [Simple harmonic motion](simple_harmonic_motion/simple_harmonic_motion.md) | `a(t) = -omega**2 * x(t)` | Derived formula | Proved from its stated assumptions |
+| [Two equal masses joined by springs](coupled_oscillators/coupled_oscillators.md) | `omega_1 = sqrt(k / m); omega_2 = sqrt((k + 2 * k_c) / m)` | Derived formula | Proved from its stated assumptions |
 <!-- END GENERATED: links -->

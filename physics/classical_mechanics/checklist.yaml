@@ -85,4 +85,4 @@ rules:
   - {id: critical_damping, kind: derived, topic: oscillations, status: done}
   - {id: forced_amplitude, kind: derived, topic: oscillations, status: done}
   - {id: quality_factor, kind: definition, topic: oscillations, status: done}
-  - {id: coupled_oscillators, kind: derived, topic: oscillations, status: planned}
+  - {id: coupled_oscillators, kind: derived, topic: oscillations, status: done}

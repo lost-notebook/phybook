@@ -48,6 +48,7 @@ Use it when the restoring force is proportional to the distance from the balance
 - **Fields:** [Vibrations and Oscillations](../../../../fields/field_vibrations_and_oscillations.md)
 - **Builds on:** [Instantaneous velocity](../../motion/instantaneous_velocity/instantaneous_velocity.md), [Instantaneous acceleration](../../motion/instantaneous_acceleration/instantaneous_acceleration.md)
 - **Used to derive:** [Period of a simple pendulum (small swings)](../pendulum_period/pendulum_period.md), [Period of a mass on a spring](../spring_oscillator_period/spring_oscillator_period.md)
+- **Related:** [Two equal masses joined by springs](../coupled_oscillators/coupled_oscillators.md)
 
 ## Sources
 

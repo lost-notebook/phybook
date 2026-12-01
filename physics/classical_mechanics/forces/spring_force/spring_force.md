@@ -49,7 +49,7 @@ Use it while force is proportional to stretch. A spring stretched too far may st
 - **Also in:** [Materials and solid mechanics](../../../materials_and_solid_mechanics/materials_and_solid_mechanics.md)
 - **Fields:** [Dynamics](../../../../fields/field_dynamics.md), [Vibrations and Oscillations](../../../../fields/field_vibrations_and_oscillations.md)
 - **Used to derive:** [Period of a mass on a spring](../../oscillations/spring_oscillator_period/spring_oscillator_period.md)
-- **Related:** [Energy stored in a spring](../../energy/spring_potential_energy/spring_potential_energy.md)
+- **Related:** [Energy stored in a spring](../../energy/spring_potential_energy/spring_potential_energy.md), [Two equal masses joined by springs](../../oscillations/coupled_oscillators/coupled_oscillators.md)
 
 ## Sources
 
