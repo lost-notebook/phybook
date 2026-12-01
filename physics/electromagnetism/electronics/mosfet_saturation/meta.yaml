@@ -1,0 +1,29 @@
+id: mosfet_saturation
+title: MOSFET current in saturation
+kind: experimental
+sector: electromagnetism
+topic: electronics
+also_in: []
+fields: [electronics]
+
+formula: "i_D = K * (v_GS - V_T)**2 / 2"
+unit_check: automatic
+symbols:
+  i_D: {meaning: current from drain to source, unit: A}
+  K: {meaning: measured transistor constant, unit: A/V^2}
+  v_GS: {meaning: voltage from gate to source, unit: V}
+  V_T: {meaning: measured threshold voltage, unit: V}
+constraints: [K > 0, v_GS >= V_T]
+assumes: [n-channel MOSFET that is normally off, 'in saturation: v_GS ≥ V_T and v_DS ≥ v_GS − V_T', K and V_T match the transistor and its temperature, 'simple model, where v_DS doesn''t change the current']
+does_not_apply_to: [a MOSFET used as a fully-on switch, 'cutoff, where v_GS is below V_T', very small modern transistors]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: The saturation region of a MOSFET and the conditions for using this model, url: 'https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/5d9288b54aceb1737d8f831d3c66739b_6002_l9.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
