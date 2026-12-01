@@ -37,6 +37,12 @@ tags: [field]
 | [Snell's law](../physics/optics/refraction/snells_law/snells_law.md) | `n_1 * sin(theta_1) = n_2 * sin(theta_2)` | Law | Stated, not proved |
 | [Thin lens equation](../physics/optics/lenses_and_mirrors/thin_lens_equation/thin_lens_equation.md) | `1 / f = 1 / d_o + 1 / d_i` | Derived formula | Proved from its stated assumptions |
 
+### [Condensed matter](../physics/condensed_matter/condensed_matter.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Bragg's law](../physics/condensed_matter/crystals/bragg_law/bragg_law.md) | `2 * d * sin(theta) = m * lam` | Derived formula | Proved from its stated assumptions |
+
 ## Objects
 
 - [Camera](../objects/camera/camera.md)

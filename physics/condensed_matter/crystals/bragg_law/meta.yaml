@@ -1,0 +1,29 @@
+id: bragg_law
+title: Bragg's law
+kind: derived
+sector: condensed_matter
+topic: crystals
+also_in: [optics]
+fields: [solid_state_physics, optics]
+
+formula: "2 * d * sin(theta) = m * lam"
+unit_check: automatic
+symbols:
+  d: {meaning: distance between layers of atoms, unit: m}
+  theta: {meaning: angle between the beam and the layers, unit: rad}
+  m: {meaning: 'whole number: 1, 2, 3, ...', unit: '1'}
+  lam: {meaning: wavelength, unit: m}
+constraints: [d > 0, lam > 0, m is a whole number]
+assumes: [regular layers of atoms, incoming and outgoing beams make the same angle with the layers, wavelength doesn't change]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [diffraction_grating_maxima]
+
+lean_status: proved
+sources:
+  - {supports: Bragg's law for X-rays and crystals, url: 'https://openstax.org/books/university-physics-volume-3/pages/4-6-x-ray-diffraction'}
+review:
+  physics: pending
+  lean_meaning: pending

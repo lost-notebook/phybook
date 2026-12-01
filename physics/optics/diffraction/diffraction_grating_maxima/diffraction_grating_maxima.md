@@ -48,7 +48,7 @@ Use it for light that hits the grating straight on and is viewed far away. `|mλ
 
 - **Topic:** [Diffraction](../diffraction.md)
 - **Fields:** [Optics](../../../../fields/field_optics.md)
-- **Related:** [Bright lines from a double slit](../../optical_interference/double_slit_maxima/double_slit_maxima.md)
+- **Related:** [Bright lines from a double slit](../../optical_interference/double_slit_maxima/double_slit_maxima.md), [Bragg's law](../../../condensed_matter/crystals/bragg_law/bragg_law.md)
 
 ## Sources
 

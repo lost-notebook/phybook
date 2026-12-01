@@ -21,5 +21,6 @@ tags: [sector]
 
 ## Related rules stored elsewhere
 
+- [Bragg's law](../condensed_matter/crystals/bragg_law/bragg_law.md)
 - [Photon energy](../quantum_mechanics/quantum_states/photon_energy/photon_energy.md)
 <!-- END GENERATED: links -->

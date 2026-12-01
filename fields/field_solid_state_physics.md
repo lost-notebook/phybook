@@ -25,6 +25,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Bragg's law](../physics/condensed_matter/crystals/bragg_law/bragg_law.md) | `2 * d * sin(theta) = m * lam` | Derived formula | Proved from its stated assumptions |
 | [Density of a cubic crystal](../physics/condensed_matter/crystals/cubic_crystal_density/cubic_crystal_density.md) | `rho = n * M / (N_A * a**3)` | Derived formula | Proved from its stated assumptions |
 
 ## Objects
