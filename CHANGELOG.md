@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add electric field rule
+
+- **Changed:** `electric_field`
+- **What:** Added this definition, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for Electromagnetism and Electronics.
+
 ## 2026-12-01: Add Coulomb's law rule
 
 - **Changed:** `coulombs_law`

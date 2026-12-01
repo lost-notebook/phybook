@@ -1,0 +1,28 @@
+id: electric_field
+title: Electric field
+kind: definition
+sector: electromagnetism
+topic: electrostatics
+also_in: []
+fields: [electromagnetism]
+
+formula: "E = F / q"
+unit_check: automatic
+symbols:
+  E: {meaning: electric field along one direction, unit: N/C}
+  F: {meaning: electric force on the test charge along that direction, unit: N}
+  q: {meaning: test charge, unit: C}
+constraints: [q != 0]
+assumes: [the test charge is small enough not to disturb the other charges]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Electric field as force per unit of charge, url: 'https://openstax.org/books/university-physics-volume-2/pages/5-4-electric-field'}
+review:
+  physics: pending
+  lean_meaning: pending

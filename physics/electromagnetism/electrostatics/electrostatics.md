@@ -10,4 +10,5 @@ tags: [topic]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Coulomb's law](coulombs_law/coulombs_law.md) | `F = k * q_1 * q_2 / r**2` | Law | Stated, not proved |
+| [Electric field](electric_field/electric_field.md) | `E = F / q` | Definition | Stated, not proved |
 <!-- END GENERATED: links -->

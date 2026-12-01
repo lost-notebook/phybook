@@ -6,7 +6,7 @@ rules:
   - {id: resistive_heating, kind: derived, topic: circuits, status: done}
   - {id: dc_motor_torque, kind: experimental, topic: electric_motors, status: done}
   - {id: coulombs_law, kind: law, topic: electrostatics, status: done}
-  - {id: electric_field, kind: definition, topic: electrostatics, status: planned}
+  - {id: electric_field, kind: definition, topic: electrostatics, status: done}
   - {id: point_charge_field, kind: derived, topic: electrostatics, status: planned}
   - {id: voltage, kind: definition, topic: electrostatics, status: planned}
   - {id: uniform_field_voltage, kind: derived, topic: electrostatics, status: planned}
