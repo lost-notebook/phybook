@@ -9,7 +9,11 @@ tags: [field]
 
 ## Rules
 
-No rules yet.
+### [Classical mechanics](../physics/classical_mechanics/classical_mechanics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Newton's second law](../physics/classical_mechanics/dynamics/newton_second_law/newton_second_law.md) | `F_net = m * a` | Law | Stated, not proved |
 
 ## Objects
 

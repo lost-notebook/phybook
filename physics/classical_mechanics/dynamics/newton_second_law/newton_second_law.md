@@ -1,0 +1,55 @@
+---
+tags: [rule, law]
+---
+
+# Newton's second law
+
+<!-- BEGIN GENERATED: facts -->
+**Law**
+
+```text
+F_net = m * a
+```
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| `F_net` | net outside force along one direction | `N` |
+| `m` | mass | `kg` |
+| `a` | acceleration along the same direction | `m/s^2` |
+
+- **Conditions:** `m > 0`
+- **Assumes:** constant mass; non-accelerating reference frame; speeds much lower than the speed of light
+- **Doesn't apply to:** changing mass; speeds close to the speed of light
+- **Lean:** Stated, not proved ([Formula.lean](Formula.lean))
+- **Units:** checked automatically
+- **Human review:** physics pending, Lean meaning pending
+<!-- END GENERATED: facts -->
+
+## What it means
+
+The net force on an object sets its acceleration. A larger net force gives a larger acceleration, and a larger mass gives a smaller one. Use the formula separately for each direction.
+
+## Worked example
+
+A net force of 6 N acts on a 2 kg box (made-up values). Its acceleration is `a = 6 / 2 = 3 m/s²`, in the direction of the net force.
+
+## When it works
+
+It works for everyday objects with constant mass. Add up **every** outside force first, using one sign convention. Don't use this form for a rocket that is losing mass, or at speeds close to the speed of light.
+
+## Common mistakes
+
+- Using one force instead of the net force.
+- Including forces that parts of the object exert on each other.
+- Mixing up mass (kg) and weight (N).
+
+<!-- BEGIN GENERATED: links -->
+## Connections
+
+- **Topic:** [Dynamics](../dynamics.md)
+- **Fields:** [Dynamics](../../../../fields/field_dynamics.md)
+
+## Sources
+
+- <https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law>: The vector and one-direction forms, constant mass, and using only outside forces
+<!-- END GENERATED: links -->

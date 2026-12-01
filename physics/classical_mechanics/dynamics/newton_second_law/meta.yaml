@@ -1,0 +1,28 @@
+id: newton_second_law
+title: Newton's second law
+kind: law
+sector: classical_mechanics
+topic: dynamics
+also_in: []
+fields: [dynamics]
+
+formula: "F_net = m * a"
+unit_check: automatic
+symbols:
+  F_net: {meaning: net outside force along one direction, unit: N}
+  m: {meaning: mass, unit: kg}
+  a: {meaning: acceleration along the same direction, unit: m/s^2}
+constraints: [m > 0]
+assumes: [constant mass, non-accelerating reference frame, speeds much lower than the speed of light]
+does_not_apply_to: [changing mass, speeds close to the speed of light]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: 'The vector and one-direction forms, constant mass, and using only outside forces', url: 'https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law'}
+review:
+  physics: pending
+  lean_meaning: pending
