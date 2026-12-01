@@ -48,7 +48,7 @@ It works well near the Earth's surface, or anywhere else if you use the local va
 
 - **Topic:** [Forces](../forces.md)
 - **Fields:** [Dynamics](../../../../fields/field_dynamics.md)
-- **Related:** [Ground support](../ground_support/ground_support.md), [Load factor (g-force)](../load_factor/load_factor.md), [Motor with propeller: hover condition](../../../../objects/motor_with_propeller/results/motor_with_propeller_hover_condition/motor_with_propeller_hover_condition.md)
+- **Related:** [Ground support](../ground_support/ground_support.md), [Load factor (g-force)](../load_factor/load_factor.md), [Motor with propeller: climb acceleration](../../../../objects/motor_with_propeller/results/motor_with_propeller_climb_acceleration/motor_with_propeller_climb_acceleration.md), [Motor with propeller: hover condition](../../../../objects/motor_with_propeller/results/motor_with_propeller_hover_condition/motor_with_propeller_hover_condition.md)
 - **Situations:** [Motor with propeller: On the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_on_ground.md), [Motor with propeller: Hovering away from the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_hovering.md), [Motor with propeller: Hovering near the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_hovering_near_ground.md), [Motor with propeller: Climbing](../../../../objects/motor_with_propeller/situations/motor_with_propeller_climbing.md), [Motor with propeller: Descending](../../../../objects/motor_with_propeller/situations/motor_with_propeller_descending.md)
 - **Objects:** [Motor with propeller](../../../../objects/motor_with_propeller/motor_with_propeller.md)
 

@@ -49,6 +49,7 @@ Here, `m` is the mass of everything being lifted, including any extra load.
 ### Results
 
 - [Motor with propeller: hover condition](results/motor_with_propeller_hover_condition/motor_with_propeller_hover_condition.md) (Proved from its stated assumptions)
+- [Motor with propeller: climb acceleration](results/motor_with_propeller_climb_acceleration/motor_with_propeller_climb_acceleration.md) (Proved from its stated assumptions)
 
 ### Missing rules
 

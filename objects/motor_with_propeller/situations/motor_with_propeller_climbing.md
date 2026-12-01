@@ -20,6 +20,8 @@ tags: [situation]
 
 **Other rules:** [Newton's second law](../../../physics/classical_mechanics/dynamics/newton_second_law/newton_second_law.md), [Newton's third law](../../../physics/classical_mechanics/dynamics/newton_third_law/newton_third_law.md), [Load factor (g-force)](../../../physics/classical_mechanics/forces/load_factor/load_factor.md), [DC motor torque](../../../physics/electromagnetism/electric_motors/dc_motor_torque/dc_motor_torque.md), [Resistive heating](../../../physics/electromagnetism/circuits/resistive_heating/resistive_heating.md)
 
+**Results:** [Motor with propeller: climb acceleration](../results/motor_with_propeller_climb_acceleration/motor_with_propeller_climb_acceleration.md)
+
 **Missing rules:** airflow on the body while climbing
 <!-- END GENERATED: links -->
 

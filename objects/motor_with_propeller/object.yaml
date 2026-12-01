@@ -168,7 +168,8 @@ situations:
   - load_factor
   - dc_motor_torque
   - resistive_heating
-  results: []
+  results:
+  - motor_with_propeller_climb_acceleration
   missing_rules:
   - airflow on the body while climbing
 - id: motor_with_propeller_descending
@@ -209,5 +210,6 @@ situations:
   - propeller in vortex ring state
 results:
 - motor_with_propeller_hover_condition
+- motor_with_propeller_climb_acceleration
 missing_rules:
 - maximum thrust from the battery and motor
