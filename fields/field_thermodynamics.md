@@ -14,6 +14,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Celsius to kelvin](../physics/thermodynamics_and_heat_transfer/temperature/celsius_to_kelvin/celsius_to_kelvin.md) | `T_K = T_C + 273.15` | Definition | Stated, not proved |
+| [First law of thermodynamics](../physics/thermodynamics_and_heat_transfer/laws_of_thermodynamics/first_law_thermodynamics/first_law_thermodynamics.md) | `dU = Q - W` | Law | Stated, not proved |
 | [Heat needed to change temperature](../physics/thermodynamics_and_heat_transfer/temperature/specific_heat/specific_heat.md) | `Q = m * c * dT` | Experimental formula | Stated, not proved |
 | [Ideal gas law](../physics/thermodynamics_and_heat_transfer/gases/ideal_gas_law/ideal_gas_law.md) | `p * V = n * R * T` | Experimental formula | Stated, not proved |
 | [Latent heat](../physics/thermodynamics_and_heat_transfer/phase_changes/latent_heat/latent_heat.md) | `Q = m * L` | Experimental formula | Stated, not proved |

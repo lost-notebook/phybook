@@ -1,0 +1,28 @@
+id: first_law_thermodynamics
+title: First law of thermodynamics
+kind: law
+sector: thermodynamics_and_heat_transfer
+topic: laws_of_thermodynamics
+also_in: []
+fields: [thermodynamics]
+
+formula: "dU = Q - W"
+unit_check: automatic
+symbols:
+  dU: {meaning: change in internal energy, unit: J}
+  Q: {meaning: heat added to the system, unit: J}
+  W: {meaning: work done by the system, unit: J}
+constraints: []
+assumes: [no material enters or leaves, changes in the system's overall movement and height can be ignored]
+does_not_apply_to: [systems that material enters or leaves]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: 'The first law, and its sign conventions', url: 'https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics'}
+review:
+  physics: pending
+  lean_meaning: pending

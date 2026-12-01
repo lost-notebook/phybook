@@ -9,5 +9,6 @@ tags: [topic]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [First law of thermodynamics](first_law_thermodynamics/first_law_thermodynamics.md) | `dU = Q - W` | Law | Stated, not proved |
 | [Zeroth law of thermodynamics](zeroth_law/zeroth_law.md) | `if A and C are in thermal equilibrium, and B and C are too, then A and B are in thermal equilibrium` | Law | Stated, not proved |
 <!-- END GENERATED: links -->

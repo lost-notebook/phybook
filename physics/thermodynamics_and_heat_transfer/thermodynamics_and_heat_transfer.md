@@ -5,12 +5,12 @@ tags: [sector]
 # Thermodynamics and heat transfer
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 5 of 28 rules done. **Reviewed by a person:** 0 of 5.
+**Core checklist:** 6 of 28 rules done. **Reviewed by a person:** 0 of 6.
 
 ## Topics
 
 - [Temperature](temperature/temperature.md): 2 rules
-- [Laws of thermodynamics](laws_of_thermodynamics/laws_of_thermodynamics.md): 1 rule
+- [Laws of thermodynamics](laws_of_thermodynamics/laws_of_thermodynamics.md): 2 rules
 - [Gases](gases/gases.md): 1 rule
 - Entropy: no rules yet
 - Heat engines: no rules yet
@@ -22,7 +22,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `first_law_thermodynamics` (planned)
 - `constant_pressure_work` (planned)
 - `isothermal_work` (planned)
 - `adiabatic_process` (planned)
