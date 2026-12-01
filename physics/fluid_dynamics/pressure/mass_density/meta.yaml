@@ -1,0 +1,28 @@
+id: mass_density
+title: Density
+kind: definition
+sector: fluid_dynamics
+topic: pressure
+also_in: []
+fields: [fluid_mechanics]
+
+formula: "rho = m / V"
+unit_check: automatic
+symbols:
+  rho: {meaning: density, unit: kg/m^3}
+  m: {meaning: mass, unit: kg}
+  V: {meaning: volume, unit: m^3}
+constraints: [m > 0, V > 0]
+assumes: ['the same density throughout, or an average over the volume']
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Density as mass divided by volume, url: 'https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure'}
+review:
+  physics: pending
+  lean_meaning: pending
