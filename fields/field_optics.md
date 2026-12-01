@@ -15,6 +15,7 @@ tags: [field]
 |---|---|---|---|
 | [Adding waves](../physics/waves_and_acoustics/wave_interference/wave_superposition/wave_superposition.md) | `y = y_1 + y_2` | Law | Stated, not proved |
 | [Interference of two equal waves](../physics/waves_and_acoustics/wave_interference/two_wave_interference/two_wave_interference.md) | `A_r = 2 * A * cos(phi / 2)` | Derived formula | Proved from its stated assumptions |
+| [Phase velocity](../physics/waves_and_acoustics/wave_motion/phase_velocity/phase_velocity.md) | `v_p = omega / k` | Definition | Stated, not proved |
 | [Wave speed, frequency and wavelength](../physics/waves_and_acoustics/wave_motion/wave_speed/wave_speed.md) | `v = f * lam` | Derived formula | Proved from its stated assumptions |
 
 ## Objects

@@ -22,6 +22,7 @@ tags: [field]
 | [Adding waves](../physics/waves_and_acoustics/wave_interference/wave_superposition/wave_superposition.md) | `y = y_1 + y_2` | Law | Stated, not proved |
 | [Beats](../physics/waves_and_acoustics/wave_interference/beat_frequency/beat_frequency.md) | `f_b = abs(f_1 - f_2)` | Derived formula | Proved from its stated assumptions |
 | [Interference of two equal waves](../physics/waves_and_acoustics/wave_interference/two_wave_interference/two_wave_interference.md) | `A_r = 2 * A * cos(phi / 2)` | Derived formula | Proved from its stated assumptions |
+| [Phase velocity](../physics/waves_and_acoustics/wave_motion/phase_velocity/phase_velocity.md) | `v_p = omega / k` | Definition | Stated, not proved |
 | [Power of a wave on a string](../physics/waves_and_acoustics/wave_motion/string_wave_power/string_wave_power.md) | `P = mu * omega**2 * A**2 * v / 2` | Derived formula | Proved from its stated assumptions |
 | [Standing waves on a string](../physics/waves_and_acoustics/standing_waves/string_standing_wave/string_standing_wave.md) | `f_n = n * v / (2 * L)` | Derived formula | Proved from its stated assumptions |
 | [Wave equation](../physics/waves_and_acoustics/wave_motion/wave_equation/wave_equation.md) | `y_tt = v**2 * y_xx` | Derived formula | Proved from its stated assumptions |

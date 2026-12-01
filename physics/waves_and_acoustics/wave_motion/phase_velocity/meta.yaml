@@ -1,0 +1,28 @@
+id: phase_velocity
+title: Phase velocity
+kind: definition
+sector: waves_and_acoustics
+topic: wave_motion
+also_in: []
+fields: [wave_physics, optics]
+
+formula: "v_p = omega / k"
+unit_check: automatic
+symbols:
+  v_p: {meaning: phase velocity, unit: m/s}
+  omega: {meaning: angular frequency, unit: rad/s}
+  k: {meaning: 'wave number, 2π divided by the wavelength', unit: rad/m}
+constraints: [k != 0]
+assumes: [steady wave with one frequency]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [wave_speed]
+
+lean_status: stated
+sources:
+  - {supports: Phase velocity of water waves, url: 'https://web.mit.edu/2.016/www/handouts/2005Reading7.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
