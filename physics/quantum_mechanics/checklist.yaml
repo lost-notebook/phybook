@@ -2,3 +2,10 @@
 status: agreed
 rules:
   - {id: photon_energy, kind: law, topic: quantum_states, status: done}
+  - {id: de_broglie_wavelength, kind: law, topic: quantum_states, status: planned}
+  - {id: uncertainty_principle, kind: law, topic: operators_and_measurement, status: planned}
+  - {id: position_probability, kind: definition, topic: quantum_states, status: planned}
+  - {id: schrodinger_time_independent, kind: law, topic: schrodinger_equation, status: planned}
+  - {id: particle_in_box, kind: derived, topic: quantum_systems, status: planned}
+  - {id: quantum_oscillator, kind: law, topic: quantum_systems, status: planned}
+  - {id: electron_spin, kind: law, topic: angular_momentum_and_spin, status: planned}

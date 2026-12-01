@@ -1,3 +1,6 @@
 # Core rules for this sector. Status: planned, in_progress or done.
-status: not_agreed_yet
-rules: []
+status: agreed
+rules:
+  - {id: electric_charge_conservation, kind: law, topic: particles_and_conservation_laws, status: planned}
+  - {id: baryon_number_conservation, kind: law, topic: particles_and_conservation_laws, status: planned}
+  - {id: invariant_mass, kind: definition, topic: particles_and_conservation_laws, status: planned}

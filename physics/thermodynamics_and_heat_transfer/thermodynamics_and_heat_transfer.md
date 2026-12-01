@@ -5,7 +5,7 @@ tags: [sector]
 # Thermodynamics and heat transfer
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 36 of 36 rules done. **Reviewed by a person:** 0 of 36.
+**Core checklist:** 36 of 37 rules done. **Reviewed by a person:** 0 of 36.
 
 ## Topics
 
@@ -19,6 +19,10 @@ tags: [sector]
 - [Convection](convection/convection.md): 5 rules
 - [Thermal radiation](thermal_radiation/thermal_radiation.md): 2 rules
 - [Combustion](combustion/combustion.md): 7 rules
+
+## Not done yet
+
+- `wien_law` (planned)
 
 ## Related rules stored elsewhere
 

@@ -5,7 +5,7 @@ tags: [sector]
 # Quantum mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 1 of 1 rules done. **Reviewed by a person:** 0 of 1.
+**Core checklist:** 1 of 8 rules done. **Reviewed by a person:** 0 of 1.
 
 ## Topics
 
@@ -16,6 +16,16 @@ tags: [sector]
 - Angular momentum and spin: no rules yet
 - Perturbation theory: no rules yet
 - Entanglement: no rules yet
+
+## Not done yet
+
+- `de_broglie_wavelength` (planned)
+- `uncertainty_principle` (planned)
+- `position_probability` (planned)
+- `schrodinger_time_independent` (planned)
+- `particle_in_box` (planned)
+- `quantum_oscillator` (planned)
+- `electron_spin` (planned)
 
 ## Related rules stored elsewhere
 

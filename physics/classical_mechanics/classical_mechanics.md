@@ -5,7 +5,7 @@ tags: [sector]
 # Classical mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 88 of 88 rules done. **Reviewed by a person:** 0 of 88.
+**Core checklist:** 88 of 90 rules done. **Reviewed by a person:** 0 of 88.
 
 ## Topics
 
@@ -22,6 +22,11 @@ tags: [sector]
 - [Statics](statics/statics.md): 8 rules
 - [Vehicle dynamics](vehicle_dynamics/vehicle_dynamics.md): 8 rules
 - [Ballistics](ballistics/ballistics.md): 3 rules
+
+## Not done yet
+
+- `gravitational_potential_energy_general` (planned)
+- `lagrangian_particle` (planned)
 
 ## Related rules stored elsewhere
 

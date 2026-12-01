@@ -1,3 +1,11 @@
 # Core rules for this sector. Status: planned, in_progress or done.
-status: not_agreed_yet
-rules: []
+status: agreed
+rules:
+  - {id: boltzmann_entropy, kind: law, topic: microstates, status: planned}
+  - {id: boltzmann_ratio, kind: law, topic: ensembles, status: planned}
+  - {id: two_level_energy, kind: derived, topic: partition_functions, status: planned}
+  - {id: kinetic_gas_pressure, kind: derived, topic: kinetic_theory, status: planned}
+  - {id: molecular_energy, kind: derived, topic: kinetic_theory, status: planned}
+  - {id: rms_molecular_speed, kind: derived, topic: kinetic_theory, status: planned}
+  - {id: fermi_dirac_distribution, kind: law, topic: quantum_statistics, status: planned}
+  - {id: bose_einstein_distribution, kind: law, topic: quantum_statistics, status: planned}

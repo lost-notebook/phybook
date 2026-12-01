@@ -5,7 +5,7 @@ tags: [sector]
 # Statistical mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** not agreed yet.
+**Core checklist:** 0 of 8 rules done. **Reviewed by a person:** 0 of 0.
 
 ## Topics
 
@@ -15,6 +15,17 @@ tags: [sector]
 - Kinetic theory: no rules yet
 - Quantum statistics: no rules yet
 - Phase transitions: no rules yet
+
+## Not done yet
+
+- `boltzmann_entropy` (planned)
+- `boltzmann_ratio` (planned)
+- `two_level_energy` (planned)
+- `kinetic_gas_pressure` (planned)
+- `molecular_energy` (planned)
+- `rms_molecular_speed` (planned)
+- `fermi_dirac_distribution` (planned)
+- `bose_einstein_distribution` (planned)
 
 ## Related rules stored elsewhere
 

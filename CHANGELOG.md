@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add the Low-priority areas rules to the checklists
+
+- **Changed:** `physics/*/checklist.yaml`
+- **What:** Listed the core rules for the Low-priority areas as planned, under their main sectors.
+- **Why:** So the list is clear before the rules are added.
+
 ## 2026-12-01: Add pages for seven low-priority fields
 
 - **Changed:** `taxonomy.yaml`, `fields/`, `home.md`, `README.md`

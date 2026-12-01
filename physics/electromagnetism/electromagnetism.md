@@ -5,7 +5,7 @@ tags: [sector]
 # Electromagnetism
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 39 of 39 rules done. **Reviewed by a person:** 0 of 39.
+**Core checklist:** 39 of 40 rules done. **Reviewed by a person:** 0 of 39.
 
 ## Topics
 
@@ -18,6 +18,10 @@ tags: [sector]
 - Electromagnetic waves: no rules yet
 - [Electronics](electronics/electronics.md): 3 rules
 - [Batteries](batteries/batteries.md): 1 rule
+
+## Not done yet
+
+- `electromagnetic_wave_speed` (planned)
 
 ## Related rules stored elsewhere
 

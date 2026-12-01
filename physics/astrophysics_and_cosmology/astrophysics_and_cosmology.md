@@ -5,7 +5,7 @@ tags: [sector]
 # Astrophysics and cosmology
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** not agreed yet.
+**Core checklist:** 0 of 6 rules done. **Reviewed by a person:** 0 of 0.
 
 ## Topics
 
@@ -16,6 +16,15 @@ tags: [sector]
 - Galaxies: no rules yet
 - Expansion of the universe: no rules yet
 - Early universe: no rules yet
+
+## Not done yet
+
+- `circular_orbit_speed` (planned)
+- `kepler_third_law` (planned)
+- `escape_speed` (planned)
+- `star_luminosity` (planned)
+- `hubble_law` (planned)
+- `cosmological_redshift` (planned)
 
 ## Related rules stored elsewhere
 
