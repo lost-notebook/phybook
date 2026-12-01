@@ -46,7 +46,7 @@ Use it when position changes smoothly. In the Lean formula, position must have t
 
 - **Topic:** [Motion](../motion.md)
 - **Fields:** [Kinematics](../../../../fields/field_kinematics.md)
-- **Related:** [Average velocity](../average_velocity/average_velocity.md)
+- **Related:** [Average velocity](../average_velocity/average_velocity.md), [Instantaneous acceleration](../instantaneous_acceleration/instantaneous_acceleration.md)
 
 ## Sources
 

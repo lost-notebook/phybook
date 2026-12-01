@@ -1,0 +1,28 @@
+id: instantaneous_acceleration
+title: Instantaneous acceleration
+kind: definition
+sector: classical_mechanics
+topic: motion
+also_in: []
+fields: [kinematics]
+
+formula: "a(t) = dv/dt"
+unit_check: manual
+symbols:
+  a: {meaning: acceleration at time t, unit: m/s^2}
+  v: {meaning: velocity at time t, unit: m/s}
+  t: {meaning: time, unit: s}
+constraints: []
+assumes: [velocity changes smoothly enough to have an acceleration at every moment]
+does_not_apply_to: [instant jumps in velocity]
+
+derived_from: []
+same_effect_as: []
+related: [average_acceleration, instantaneous_velocity]
+
+lean_status: stated
+sources:
+  - {supports: Acceleration at one moment as the derivative of velocity, url: 'https://openstax.org/books/university-physics-volume-1/pages/3-3-average-and-instantaneous-acceleration'}
+review:
+  physics: pending
+  lean_meaning: pending
