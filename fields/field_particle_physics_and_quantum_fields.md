@@ -34,6 +34,7 @@ tags: [field]
 | [Invariant mass of several particles](../physics/particle_physics_and_quantum_fields/particles_and_conservation_laws/invariant_mass/invariant_mass.md) | `M_inv = sqrt(E_t**2 - (p_t * c_0)**2) / c_0**2` | Definition | Stated, not proved |
 | [Klein–Gordon frequency of a free field](../physics/particle_physics_and_quantum_fields/quantum_fields/klein_gordon_dispersion/klein_gordon_dispersion.md) | `omega**2 = (c_0 * k)**2 + (m * c_0**2 / hbar)**2` | Derived formula | Proved from its stated assumptions |
 | [Momentum from space symmetry](../physics/particle_physics_and_quantum_fields/symmetries/translation_symmetry/translation_symmetry.md) | `p_1 = p_2` | Derived formula | Proved from its stated assumptions |
+| [Strength of the strong force](../physics/particle_physics_and_quantum_fields/strong_force/strong_coupling/strong_coupling.md) | `alpha_s = 12 * pi / ((33 - 2 * n_f) * log(Q_e**2 / Lam**2))` | Law | Stated, not proved |
 
 ## Objects
 

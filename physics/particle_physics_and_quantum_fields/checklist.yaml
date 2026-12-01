@@ -8,5 +8,5 @@ rules:
   - {id: klein_gordon_dispersion, kind: derived, topic: quantum_fields, status: done}
   - {id: fine_structure_constant, kind: definition, topic: quantum_electrodynamics, status: done}
   - {id: exchange_force_range, kind: derived, topic: electroweak_force, status: done}
-  - {id: strong_coupling, kind: law, topic: strong_force, status: planned}
+  - {id: strong_coupling, kind: law, topic: strong_force, status: done}
   - {id: w_boson_mass, kind: law, topic: higgs_mechanism, status: planned}

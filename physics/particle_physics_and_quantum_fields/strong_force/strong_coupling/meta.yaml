@@ -1,0 +1,29 @@
+id: strong_coupling
+title: Strength of the strong force
+kind: law
+sector: particle_physics_and_quantum_fields
+topic: strong_force
+also_in: []
+fields: [particle_physics_and_quantum_fields]
+
+formula: "alpha_s = 12 * pi / ((33 - 2 * n_f) * log(Q_e**2 / Lam**2))"
+unit_check: automatic
+symbols:
+  alpha_s: {meaning: strength of the strong interaction, unit: '1'}
+  n_f: {meaning: number of quark types included at this energy, unit: '1'}
+  Q_e: {meaning: energy scale of the interaction, unit: J}
+  Lam: {meaning: 'measured QCD scale, as an energy', unit: J}
+constraints: [Lam > 0, Q_e > Lam, n_f is a whole number from 0 to 16]
+assumes: [lowest-order formula with three colours, energy scale is far above Lam, Lam matches the chosen number of quark types]
+does_not_apply_to: [energies near or below Lam, accurate work without higher-order terms]
+
+derived_from: []
+same_effect_as: []
+related: [fine_structure_constant]
+
+lean_status: stated
+sources:
+  - {supports: How the strong coupling changes with energy (slide 6), url: 'https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/b8c3b6df081f29cf3584208c0448f7c9_MIT8_701f20_lec5.5.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
