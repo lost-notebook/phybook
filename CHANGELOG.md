@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add Carnot limit for a refrigerator rule
+
+- **Changed:** `refrigerator_limit`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Thermodynamics and Heat Transfer.
+
 ## 2026-12-01: Add refrigerator performance (COP) rule
 
 - **Changed:** `refrigerator_performance`

@@ -1,0 +1,28 @@
+id: refrigerator_limit
+title: Carnot limit for a refrigerator
+kind: derived
+sector: thermodynamics_and_heat_transfer
+topic: heat_engines
+also_in: []
+fields: [thermodynamics]
+
+formula: "COP <= T_c / (T_h - T_c)"
+unit_check: manual
+symbols:
+  COP: {meaning: coefficient of performance for cooling, unit: '1'}
+  T_c: {meaning: absolute temperature of the cold space, unit: K}
+  T_h: {meaning: absolute temperature of the warm side, unit: K}
+constraints: [T_c > 0, T_h > T_c]
+assumes: [heat moves only from one cold space to one warm side, both stay at a constant temperature, complete cycle]
+does_not_apply_to: []
+
+derived_from: [refrigerator_performance, refrigerator_balance, entropy_change, second_law_thermodynamics]
+same_effect_as: []
+related: [carnot_limit]
+
+lean_status: proved
+sources:
+  - {supports: The limit for a Carnot refrigerator, url: 'https://openstax.org/books/university-physics-volume-2/pages/4-5-the-carnot-cycle'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -46,6 +46,7 @@ Use it for cooling. A heat pump used for **heating** has a different COP: the he
 
 - **Topic:** [Heat engines](../heat_engines.md)
 - **Fields:** [Thermodynamics](../../../../fields/field_thermodynamics.md)
+- **Used to derive:** [Carnot limit for a refrigerator](../refrigerator_limit/refrigerator_limit.md)
 - **Related:** [Refrigerator energy balance](../refrigerator_balance/refrigerator_balance.md)
 
 ## Sources

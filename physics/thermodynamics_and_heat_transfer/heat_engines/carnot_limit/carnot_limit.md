@@ -48,6 +48,7 @@ Use it for an engine with one steady hot source and one steady cold side. Real e
 - **Topic:** [Heat engines](../heat_engines.md)
 - **Fields:** [Thermodynamics](../../../../fields/field_thermodynamics.md)
 - **Builds on:** [Heat engine efficiency](../engine_efficiency/engine_efficiency.md), [Heat engine energy balance](../heat_engine_balance/heat_engine_balance.md), [Entropy change at constant temperature](../../entropy/entropy_change/entropy_change.md), [Second law of thermodynamics](../../laws_of_thermodynamics/second_law_thermodynamics/second_law_thermodynamics.md)
+- **Related:** [Carnot limit for a refrigerator](../refrigerator_limit/refrigerator_limit.md)
 
 ## Sources
 
