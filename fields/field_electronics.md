@@ -38,6 +38,7 @@ tags: [field]
 | [Resistive heating](../physics/electromagnetism/circuits/resistive_heating/resistive_heating.md) | `P = i**2 * R` | Derived formula | Proved from its stated assumptions |
 | [Resistors in parallel](../physics/electromagnetism/circuits/parallel_resistors/parallel_resistors.md) | `1 / R_eq = 1 / R_1 + 1 / R_2` | Derived formula | Proved from its stated assumptions |
 | [Resistors in series](../physics/electromagnetism/circuits/series_resistors/series_resistors.md) | `R_eq = R_1 + R_2` | Derived formula | Proved from its stated assumptions |
+| [RL circuit switching on](../physics/electromagnetism/circuits/rl_current/rl_current.md) | `i = (V_0 / R) * (1 - exp(-t * R / L))` | Derived formula | Proved from its stated assumptions |
 | [Voltage](../physics/electromagnetism/electrostatics/voltage/voltage.md) | `V_ab = W_ab / q` | Definition | Stated, not proved |
 | [Voltage divider](../physics/electromagnetism/circuits/voltage_divider/voltage_divider.md) | `V_out = V_in * R_2 / (R_1 + R_2)` | Derived formula | Proved from its stated assumptions |
 

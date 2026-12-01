@@ -47,7 +47,7 @@ Use it when inductance stays constant. An iron core can saturate at high current
 
 - **Topic:** [Induction](../induction.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md), [Electronics](../../../../fields/field_electronics.md)
-- **Used to derive:** [Energy stored in an inductor](../inductor_energy/inductor_energy.md)
+- **Used to derive:** [RL circuit switching on](../../circuits/rl_current/rl_current.md), [Energy stored in an inductor](../inductor_energy/inductor_energy.md)
 - **Related:** [Faraday's law for a coil](../faraday_coil/faraday_coil.md)
 
 ## Sources

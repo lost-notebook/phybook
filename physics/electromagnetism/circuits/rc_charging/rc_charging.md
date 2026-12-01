@@ -50,7 +50,7 @@ Use it for a capacitor that starts at zero volts. If it doesn't, the formula nee
 - **Topic:** [Circuits](../circuits.md)
 - **Fields:** [Electronics](../../../../fields/field_electronics.md), [Electromagnetism](../../../../fields/field_electromagnetism.md)
 - **Builds on:** [Ohm's law](../ohms_law/ohms_law.md), [Kirchhoff's voltage law](../kirchhoff_voltage_law/kirchhoff_voltage_law.md)
-- **Related:** [Capacitance](../../electrostatics/capacitance/capacitance.md), [Cooling over time](../../../thermodynamics_and_heat_transfer/convection/newton_cooling/newton_cooling.md)
+- **Related:** [Capacitance](../../electrostatics/capacitance/capacitance.md), [Cooling over time](../../../thermodynamics_and_heat_transfer/convection/newton_cooling/newton_cooling.md), [RL circuit switching on](../rl_current/rl_current.md)
 
 ## Sources
 

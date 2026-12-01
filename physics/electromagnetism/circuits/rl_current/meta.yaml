@@ -1,0 +1,30 @@
+id: rl_current
+title: RL circuit switching on
+kind: derived
+sector: electromagnetism
+topic: circuits
+also_in: []
+fields: [electronics, electromagnetism]
+
+formula: "i = (V_0 / R) * (1 - exp(-t * R / L))"
+unit_check: automatic
+symbols:
+  i: {meaning: current at time t, unit: A}
+  V_0: {meaning: constant supply voltage, unit: V}
+  R: {meaning: resistance, unit: ohm}
+  t: {meaning: time since the supply was connected, unit: s}
+  L: {meaning: inductance, unit: H}
+constraints: [t >= 0, R > 0, L > 0]
+assumes: [current starts at zero, 'constant supply voltage, resistance and inductance', resistor and inductor are in series]
+does_not_apply_to: [a spinning motor without back-EMF, current that doesn't start at zero]
+
+derived_from: [ohms_law, inductance, kirchhoff_voltage_law]
+same_effect_as: []
+related: [rc_charging]
+
+lean_status: proved
+sources:
+  - {supports: Current in an RL circuit after it is switched on, url: 'https://openstax.org/books/university-physics-volume-2/pages/14-4-rl-circuits'}
+review:
+  physics: pending
+  lean_meaning: pending
