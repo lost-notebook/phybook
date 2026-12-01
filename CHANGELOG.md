@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add a checklist for each sector
+
+- **Changed:** `physics/*/checklist.yaml`
+- **What:** Added 18 checklists. Three contain the 24 rules needed for the first example, the motor with propeller. The other 15 are empty and marked `not_agreed_yet`.
+- **Why:** To show what's done and what's missing.
+
 ## 2026-12-01: Add shared Obsidian settings
 
 - **Changed:** `.obsidian/app.json`, `.obsidian/graph.json`

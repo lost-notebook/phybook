@@ -1,0 +1,9 @@
+# Core rules for this sector. Status: planned, in_progress or done.
+status: agreed
+rules:
+  - {id: newton_second_law, kind: law, topic: dynamics, status: planned}
+  - {id: newton_third_law, kind: law, topic: dynamics, status: planned}
+  - {id: weight, kind: definition, topic: forces, status: planned}
+  - {id: ground_support, kind: derived, topic: forces, status: planned}
+  - {id: load_factor, kind: definition, topic: forces, status: planned}
+  - {id: rotational_second_law, kind: law, topic: rotational_motion, status: planned}

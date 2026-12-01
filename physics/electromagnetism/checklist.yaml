@@ -1,0 +1,7 @@
+# Core rules for this sector. Status: planned, in_progress or done.
+status: agreed
+rules:
+  - {id: ohms_law, kind: experimental, topic: circuits, status: planned}
+  - {id: electrical_power, kind: definition, topic: circuits, status: planned}
+  - {id: resistive_heating, kind: derived, topic: circuits, status: planned}
+  - {id: dc_motor_torque, kind: experimental, topic: electric_motors, status: planned}
