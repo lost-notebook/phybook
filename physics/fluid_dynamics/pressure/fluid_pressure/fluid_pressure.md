@@ -46,6 +46,7 @@ Use the part of the force at right angles to the surface. If pressure varies, th
 
 - **Topic:** [Pressure](../pressure.md)
 - **Fields:** [Fluid Mechanics](../../../../fields/field_fluid_mechanics.md)
+- **Used to derive:** [Pressure with depth](../hydrostatic_pressure/hydrostatic_pressure.md)
 
 ## Sources
 

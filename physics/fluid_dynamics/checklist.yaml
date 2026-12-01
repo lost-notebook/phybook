@@ -17,7 +17,7 @@ rules:
   - {id: airflow_on_body, kind: experimental, topic: drag, status: done}
   - {id: mass_density, kind: definition, topic: pressure, status: done}
   - {id: fluid_pressure, kind: definition, topic: pressure, status: done}
-  - {id: hydrostatic_pressure, kind: derived, topic: pressure, status: planned}
+  - {id: hydrostatic_pressure, kind: derived, topic: pressure, status: done}
   - {id: pascals_principle, kind: law, topic: pressure, status: planned}
   - {id: hydraulic_press, kind: derived, topic: pressure, status: planned}
   - {id: buoyant_force, kind: derived, topic: buoyancy, status: planned}

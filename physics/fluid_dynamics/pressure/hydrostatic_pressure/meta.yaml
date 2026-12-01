@@ -1,0 +1,30 @@
+id: hydrostatic_pressure
+title: Pressure with depth
+kind: derived
+sector: fluid_dynamics
+topic: pressure
+also_in: []
+fields: [fluid_mechanics]
+
+formula: "p = p_0 + rho * g * h"
+unit_check: automatic
+symbols:
+  p: {meaning: pressure at depth h, unit: Pa}
+  p_0: {meaning: pressure at the top, unit: Pa}
+  rho: {meaning: fluid density, unit: kg/m^3}
+  g: {meaning: strength of gravity, unit: m/s^2}
+  h: {meaning: depth below the top, unit: m}
+constraints: [rho > 0, g > 0, h >= 0]
+assumes: [still fluid, constant density, constant gravity]
+does_not_apply_to: [moving or accelerating fluids, large height differences in a gas]
+
+derived_from: [mass_density, weight, fluid_pressure, newton_second_law]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Pressure at a depth in a fluid with constant density, url: 'https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure'}
+review:
+  physics: pending
+  lean_meaning: pending
