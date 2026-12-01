@@ -6,7 +6,7 @@ rules:
   - {id: snells_law, kind: law, topic: refraction, status: done}
   - {id: critical_angle, kind: derived, topic: reflection, status: done}
   - {id: thin_lens_equation, kind: derived, topic: lenses_and_mirrors, status: done}
-  - {id: mirror_equation, kind: derived, topic: lenses_and_mirrors, status: planned}
+  - {id: mirror_equation, kind: derived, topic: lenses_and_mirrors, status: done}
   - {id: image_magnification, kind: definition, topic: lenses_and_mirrors, status: planned}
   - {id: lensmaker_equation, kind: derived, topic: lenses_and_mirrors, status: planned}
   - {id: double_slit_maxima, kind: derived, topic: optical_interference, status: planned}

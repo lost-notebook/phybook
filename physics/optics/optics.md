@@ -5,13 +5,13 @@ tags: [sector]
 # Optics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 5 of 13 rules done. **Reviewed by a person:** 0 of 5.
+**Core checklist:** 6 of 13 rules done. **Reviewed by a person:** 0 of 6.
 
 ## Topics
 
 - [Reflection](reflection/reflection.md): 2 rules
 - [Refraction](refraction/refraction.md): 2 rules
-- [Lenses and mirrors](lenses_and_mirrors/lenses_and_mirrors.md): 1 rule
+- [Lenses and mirrors](lenses_and_mirrors/lenses_and_mirrors.md): 2 rules
 - Interference: no rules yet
 - Diffraction: no rules yet
 - Polarisation: no rules yet
@@ -21,7 +21,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `mirror_equation` (planned)
 - `image_magnification` (planned)
 - `lensmaker_equation` (planned)
 - `double_slit_maxima` (planned)

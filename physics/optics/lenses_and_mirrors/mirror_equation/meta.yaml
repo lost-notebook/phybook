@@ -1,0 +1,28 @@
+id: mirror_equation
+title: Curved mirror equation
+kind: derived
+sector: optics
+topic: lenses_and_mirrors
+also_in: []
+fields: [optics]
+
+formula: "1 / d_o + 1 / d_i = 2 / R"
+unit_check: automatic
+symbols:
+  d_o: {meaning: distance from the object to the mirror, unit: m}
+  d_i: {meaning: distance from the image to the mirror, unit: m}
+  R: {meaning: radius of the mirror's curve, unit: m}
+constraints: [d_o > 0, d_i != 0, R != 0]
+assumes: [spherical mirror, rays stay close to the mirror's axis at small angles, 'real image from a concave mirror, with the object beyond its centre, for this proof']
+does_not_apply_to: [rays far from the mirror's axis]
+
+derived_from: []
+same_effect_as: []
+related: [law_of_reflection, thin_lens_equation]
+
+lean_status: proved
+sources:
+  - {supports: 'The mirror equation, its signs and how it is worked out', url: 'https://openstax.org/books/university-physics-volume-3/pages/2-2-spherical-mirrors'}
+review:
+  physics: pending
+  lean_meaning: pending

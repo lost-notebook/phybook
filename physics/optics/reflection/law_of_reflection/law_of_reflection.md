@@ -44,6 +44,7 @@ Use it at each point on a smooth surface. A rough surface has many tiny areas fa
 
 - **Topic:** [Reflection](../reflection.md)
 - **Fields:** [Optics](../../../../fields/field_optics.md)
+- **Related:** [Curved mirror equation](../../lenses_and_mirrors/mirror_equation/mirror_equation.md)
 
 ## Sources
 
