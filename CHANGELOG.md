@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add the note generator
+
+- **Changed:** `scripts/generate.py`, `scripts/tests/test_generate.py`
+- **What:** Added a script that updates each note's tags, facts and links in both directions. Tests check that it never changes handwritten text.
+- **Why:** So connections are written once, in YAML, and stay up to date.
+
 ## 2026-12-01: Add library checks
 
 - **Changed:** `scripts/check.py`, `scripts/tests/`
