@@ -5,7 +5,7 @@ tags: [sector]
 # Classical mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 89 of 90 rules done. **Reviewed by a person:** 0 of 89.
+**Core checklist:** 90 of 90 rules done. **Reviewed by a person:** 0 of 90.
 
 ## Topics
 
@@ -18,14 +18,10 @@ tags: [sector]
 - [Rotational motion](rotational_motion/rotational_motion.md): 15 rules
 - [Friction](friction/friction.md): 5 rules
 - [Oscillations](oscillations/oscillations.md): 9 rules
-- Lagrangian and Hamiltonian mechanics: no rules yet
+- [Lagrangian and Hamiltonian mechanics](lagrangian_and_hamiltonian_mechanics/lagrangian_and_hamiltonian_mechanics.md): 1 rule
 - [Statics](statics/statics.md): 8 rules
 - [Vehicle dynamics](vehicle_dynamics/vehicle_dynamics.md): 8 rules
 - [Ballistics](ballistics/ballistics.md): 3 rules
-
-## Not done yet
-
-- `lagrangian_particle` (planned)
 
 ## Related rules stored elsewhere
 

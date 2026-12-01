@@ -47,7 +47,7 @@ Use it only for conservative forces, such as gravity and ideal springs. Friction
 - **Topic:** [Energy](../energy.md)
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
 - **Used to derive:** [Conservation of mechanical energy](../mechanical_energy_conservation/mechanical_energy_conservation.md), [Bernoulli's equation](../../../fluid_dynamics/fluid_flow/bernoulli_equation/bernoulli_equation.md)
-- **Related:** [Work](../work/work.md), [Gravitational energy near the Earth's surface](../gravitational_potential_energy/gravitational_potential_energy.md), [Energy stored in a spring](../spring_potential_energy/spring_potential_energy.md)
+- **Related:** [Work](../work/work.md), [Gravitational energy near the Earth's surface](../gravitational_potential_energy/gravitational_potential_energy.md), [Energy stored in a spring](../spring_potential_energy/spring_potential_energy.md), [Newton's law from a Lagrangian](../../lagrangian_and_hamiltonian_mechanics/lagrangian_particle/lagrangian_particle.md)
 
 ## Sources
 
