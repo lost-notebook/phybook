@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Remove the weightless lever from the human arm
+
+- **Changed:** `human_arm_holding`
+- **What:** Removes the lever rule.
+- **Why:** The lever rule ignores the arm's own weight, but this situation includes it.
+
 ## 2026-12-01: Fix the friction link for the box on a ramp
 
 - **Changed:** `box_on_ramp_at_rest`

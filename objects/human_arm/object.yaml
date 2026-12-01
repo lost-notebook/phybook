@@ -44,7 +44,6 @@ situations:
     calculate_with: force_equilibrium
   other_rules:
   - torque_equilibrium
-  - lever
   - hill_muscle
   - body_efficiency
   - normal_stress
