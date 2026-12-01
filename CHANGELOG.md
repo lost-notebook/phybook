@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add wheel torque to the disc brake
+
+- **Changed:** `disc_brake_braking`
+- **What:** Adds the wheel's torque and explains that this page covers torques about the axle.
+- **Why:** Pad friction alone doesn't give the disc's total torque.
+
 ## 2026-12-01: Remove beats from a single guitar string
 
 - **Changed:** `guitar_string_plucked`

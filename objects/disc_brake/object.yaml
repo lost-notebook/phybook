@@ -31,6 +31,9 @@ situations:
   - name: friction from the second pad
     direction: opposite to the disc's motion
     calculate_with: kinetic_friction
+  - name: torque from the wheel through the hub
+    direction: in the direction of spin when the wheel drives the disc
+    calculate_with: rotational_second_law
   other_rules:
   - torque
   - rotational_power
