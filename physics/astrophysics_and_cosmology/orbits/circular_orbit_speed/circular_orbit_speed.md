@@ -49,6 +49,7 @@ Measure from the planet's centre. Oval orbits change speed, and low satellites c
 - **Topic:** [Orbits](../orbits.md)
 - **Fields:** [Astrophysics and Cosmology](../../../../fields/field_astrophysics_and_cosmology.md), [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
 - **Builds on:** [Newton's law of gravitation](../../../classical_mechanics/gravity/universal_gravitation/universal_gravitation.md), [Centripetal force](../../../classical_mechanics/dynamics/centripetal_force/centripetal_force.md)
+- **Used to derive:** [Kepler's third law for a circular orbit](../kepler_third_law/kepler_third_law.md)
 
 ## Sources
 

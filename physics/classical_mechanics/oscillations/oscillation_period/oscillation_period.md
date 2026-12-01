@@ -44,7 +44,7 @@ It works for any regular, repeating motion.
 
 - **Topic:** [Oscillations](../oscillations.md)
 - **Fields:** [Vibrations and Oscillations](../../../../fields/field_vibrations_and_oscillations.md), [Wave Physics](../../../../fields/field_wave_physics.md)
-- **Used to derive:** [Period of a simple pendulum (small swings)](../pendulum_period/pendulum_period.md), [Period of a mass on a spring](../spring_oscillator_period/spring_oscillator_period.md)
+- **Used to derive:** [Kepler's third law for a circular orbit](../../../astrophysics_and_cosmology/orbits/kepler_third_law/kepler_third_law.md), [Period of a simple pendulum (small swings)](../pendulum_period/pendulum_period.md), [Period of a mass on a spring](../spring_oscillator_period/spring_oscillator_period.md)
 - **Related:** [Angular speed from turns per second](../../rotational_motion/spin_rate/spin_rate.md)
 
 ## Sources

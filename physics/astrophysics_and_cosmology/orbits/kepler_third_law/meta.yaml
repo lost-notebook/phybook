@@ -1,0 +1,29 @@
+id: kepler_third_law
+title: Kepler's third law for a circular orbit
+kind: derived
+sector: astrophysics_and_cosmology
+topic: orbits
+also_in: []
+fields: [astrophysics_and_cosmology, classical_mechanics]
+
+formula: "T**2 = 4 * pi**2 * r**3 / (G * M)"
+unit_check: automatic
+symbols:
+  T: {meaning: orbital period, unit: s}
+  r: {meaning: distance between centres, unit: m}
+  G: {meaning: gravitational constant, unit: N*m^2/kg^2}
+  M: {meaning: mass being orbited, unit: kg}
+constraints: [r > 0, G > 0, M > 0]
+assumes: ['circular orbit around a much larger mass, for this proof', 'no drag, thrust or other forces']
+does_not_apply_to: [masses of similar size without using their total mass]
+
+derived_from: [circular_orbit_speed, tangential_speed, oscillation_period]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Kepler's third law, url: 'https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -5,11 +5,11 @@ tags: [sector]
 # Astrophysics and cosmology
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 1 of 6 rules done. **Reviewed by a person:** 0 of 1.
+**Core checklist:** 2 of 6 rules done. **Reviewed by a person:** 0 of 2.
 
 ## Topics
 
-- [Orbits](orbits/orbits.md): 1 rule
+- [Orbits](orbits/orbits.md): 2 rules
 - Stars: no rules yet
 - Stellar evolution: no rules yet
 - Compact objects: no rules yet
@@ -19,7 +19,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `kepler_third_law` (planned)
 - `escape_speed` (planned)
 - `star_luminosity` (planned)
 - `hubble_law` (planned)
