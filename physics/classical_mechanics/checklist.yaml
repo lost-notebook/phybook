@@ -88,4 +88,4 @@ rules:
   - {id: coupled_oscillators, kind: derived, topic: oscillations, status: done}
   - {id: drag_deceleration, kind: derived, topic: ballistics, status: done}
   - {id: drag_speed_loss, kind: derived, topic: ballistics, status: done}
-  - {id: spinning_ball_lift, kind: law, topic: ballistics, status: planned}
+  - {id: spinning_ball_lift, kind: law, topic: ballistics, status: done}

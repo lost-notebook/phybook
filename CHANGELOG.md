@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add ideal lift of a spinning ball rule
+
+- **Changed:** `spinning_ball_lift`
+- **What:** Added this law, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for the Medium-priority fields.
+
 ## 2026-12-01: Add speed lost to drag over distance rule
 
 - **Changed:** `drag_speed_loss`
