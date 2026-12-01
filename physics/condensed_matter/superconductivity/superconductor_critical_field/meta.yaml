@@ -1,0 +1,29 @@
+id: superconductor_critical_field
+title: Critical field of a type-I superconductor
+kind: experimental
+sector: condensed_matter
+topic: superconductivity
+also_in: []
+fields: [solid_state_physics, electromagnetism]
+
+formula: "B_c = B_c0 * (1 - (T / T_c)**2)"
+unit_check: automatic
+symbols:
+  B_c: {meaning: critical field at temperature T, unit: T}
+  B_c0: {meaning: measured critical field at absolute zero, unit: T}
+  T: {meaning: absolute temperature, unit: K}
+  T_c: {meaning: critical temperature without a magnetic field, unit: K}
+constraints: [B_c0 > 0, T >= 0, T_c > 0, T <= T_c]
+assumes: [type-I superconductor, 'long, thin sample along the field', temperature is no more than T_c]
+does_not_apply_to: [type-II superconductors, temperatures above T_c]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Critical magnetic field and temperature, url: 'https://openstax.org/books/university-physics-volume-3/pages/9-8-superconductivity'}
+review:
+  physics: pending
+  lean_meaning: pending

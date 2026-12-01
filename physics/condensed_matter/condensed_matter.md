@@ -5,7 +5,7 @@ tags: [sector]
 # Condensed matter
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 11 of 12 rules done. **Reviewed by a person:** 0 of 11.
+**Core checklist:** 12 of 12 rules done. **Reviewed by a person:** 0 of 12.
 
 ## Topics
 
@@ -14,11 +14,7 @@ tags: [sector]
 - [Electron bands](electron_bands/electron_bands.md): 2 rules
 - [Semiconductors](semiconductors/semiconductors.md): 5 rules
 - [Magnetic materials](magnetic_materials/magnetic_materials.md): 1 rule
-- Superconductivity: no rules yet
-
-## Not done yet
-
-- `superconductor_critical_field` (planned)
+- [Superconductivity](superconductivity/superconductivity.md): 1 rule
 
 ## Related rules stored elsewhere
 

@@ -41,6 +41,7 @@ tags: [field]
 | [Built-in voltage of a p–n junction](../physics/condensed_matter/semiconductors/built_in_voltage/built_in_voltage.md) | `V_bi = (k_B * T / q) * log(N_A * N_D / n_i**2)` | Derived formula | Proved from its stated assumptions |
 | [Carriers in an n-type semiconductor](../physics/condensed_matter/semiconductors/doped_carriers/doped_carriers.md) | `n = N_D; p = n_i**2 / N_D` | Derived formula | Proved from its stated assumptions |
 | [Carriers in an undoped semiconductor](../physics/condensed_matter/semiconductors/intrinsic_concentration/intrinsic_concentration.md) | `n_i = sqrt(N_c * N_v) * exp(-E_g / (2 * k_B * T))` | Derived formula | Proved from its stated assumptions |
+| [Critical field of a type-I superconductor](../physics/condensed_matter/superconductivity/superconductor_critical_field/superconductor_critical_field.md) | `B_c = B_c0 * (1 - (T / T_c)**2)` | Experimental formula | Stated, not proved |
 | [Density of a cubic crystal](../physics/condensed_matter/crystals/cubic_crystal_density/cubic_crystal_density.md) | `rho = n * M / (N_A * a**3)` | Derived formula | Proved from its stated assumptions |
 | [Drude conductivity](../physics/condensed_matter/electron_bands/drude_conductivity/drude_conductivity.md) | `sigma = n * e**2 * tau / m_e` | Derived formula | Proved from its stated assumptions |
 | [Electrons and holes in a semiconductor](../physics/condensed_matter/semiconductors/mass_action/mass_action.md) | `n * p = N_c * N_v * exp(-E_g / (k_B * T))` | Derived formula | Proved from its stated assumptions |
