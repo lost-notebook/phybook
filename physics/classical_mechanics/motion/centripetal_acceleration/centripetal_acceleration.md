@@ -52,6 +52,8 @@ The proof is for a circle at constant speed. If the speed changes, there's also 
 - **Builds on:** [Instantaneous velocity](../instantaneous_velocity/instantaneous_velocity.md), [Instantaneous acceleration](../instantaneous_acceleration/instantaneous_acceleration.md)
 - **Used to derive:** [Centripetal force](../../dynamics/centripetal_force/centripetal_force.md)
 - **Related:** [Speed of a point on a spinning object](../../rotational_motion/tangential_speed/tangential_speed.md)
+- **Situations:** [Car: Steady cornering](../../../../objects/car/situations/car_cornering.md)
+- **Objects:** [Car](../../../../objects/car/car.md)
 
 ## Sources
 

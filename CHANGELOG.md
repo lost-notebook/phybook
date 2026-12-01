@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Fix how the car cornering limits are compared
+
+- **Changed:** `car_cornering`
+- **What:** Turns the rollover limit into a speed before comparing it, and links centripetal acceleration.
+- **Why:** A speed and an acceleration can't be compared directly.
+
 ## 2026-12-01: Remove the weightless lever from the human arm
 
 - **Changed:** `human_arm_holding`

@@ -102,6 +102,7 @@ situations:
   - rollover_limit
   - static_friction_limit
   - newton_second_law
+  - centripetal_acceleration
   results: []
   missing_rules: []
 results:
