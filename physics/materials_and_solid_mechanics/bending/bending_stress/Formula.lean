@@ -14,14 +14,17 @@ unstretched layer, with its sign (m); `I`: second moment of area (m^4). -/
 def formula (σ M y I : ℝ) : Prop :=
   σ = M * y / I
 
-/-- Everything the result needs. -/
-def assumptions (σ M y I E ε R_b : ℝ) : Prop :=
-  0 < E ∧ 0 < I ∧ 0 < R_b ∧ M = E * I / R_b ∧ Phybook.bending_strain.formula ε y R_b ∧
-    Phybook.youngs_modulus.formula σ E ε
+/-- Everything the result needs. The beam is either straight, or bent in the direction `s`, which is
+1 or -1. Then `s * y` is the distance toward the outside of the bend. -/
+def assumptions (σ M y I E ε R_b s : ℝ) : Prop :=
+  0 < E ∧ 0 < I ∧ Phybook.youngs_modulus.formula σ E ε ∧
+    ((M = 0 ∧ ε = 0) ∨
+      (0 < R_b ∧ -R_b < s * y ∧ (s = 1 ∨ s = -1) ∧ M = s * (E * I / R_b) ∧
+        Phybook.bending_strain.formula ε (s * y) R_b))
 
 /-- The assumptions lead to the formula. -/
 abbrev statement : Prop :=
-  ∀ (σ M y I E ε R_b : ℝ),
-    assumptions σ M y I E ε R_b → formula σ M y I
+  ∀ (σ M y I E ε R_b s : ℝ),
+    assumptions σ M y I E ε R_b s → formula σ M y I
 
 end Phybook.bending_stress

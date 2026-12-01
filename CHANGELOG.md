@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Cover both bending directions in bending stress
+
+- **Changed:** `bending_stress`
+- **What:** Covers bending both ways and straight beams, and keeps every layer length above zero. Both reviews stay pending.
+- **Why:** The old proof only covered a positive bending moment, but the page allows either sign and zero. The formula is unchanged. No other Lean file imports this rule.
+
 ## 2026-12-01: Add the missing limits to the lensmaker's equation
 
 - **Changed:** `lensmaker_equation`

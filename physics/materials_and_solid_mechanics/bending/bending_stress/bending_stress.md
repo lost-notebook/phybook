@@ -28,7 +28,9 @@ sigma = M * y / I
 
 ## What it means
 
-Stress is zero at the unstretched layer and greatest at the **outer surfaces**. Lean starts with the link between bending moment and curvature, `M = E I / R_b`, then uses strain and Young's modulus.
+Stress is zero at the unstretched layer and greatest at the **outer surfaces**. Lean covers bending in **either direction**, and a straight beam with no moment.
+
+For a bent beam, it starts with `M = s E I / R_b`, where `s` is 1 or −1 for the bend direction and `R_b` stays positive. It then uses strain and Young's modulus. For a straight beam, it starts with no moment and no strain.
 
 ## Worked example
 
