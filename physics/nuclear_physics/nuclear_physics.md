@@ -5,7 +5,7 @@ tags: [sector]
 # Nuclear physics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 4 of 9 rules done. **Reviewed by a person:** 0 of 4.
+**Core checklist:** 5 of 9 rules done. **Reviewed by a person:** 0 of 5.
 
 ## Topics
 
@@ -15,12 +15,11 @@ tags: [sector]
 - Nuclear reactions: no rules yet
 - Fission: no rules yet
 - Fusion: no rules yet
-- [Radiation and matter](radiation_and_matter/radiation_and_matter.md): 1 rule
+- [Radiation and matter](radiation_and_matter/radiation_and_matter.md): 2 rules
 - Radiation dose: no rules yet
 
 ## Not done yet
 
-- `half_value_layer` (planned)
 - `compton_shift` (planned)
 - `absorbed_dose` (planned)
 - `equivalent_dose` (planned)

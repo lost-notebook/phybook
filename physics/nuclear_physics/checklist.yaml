@@ -5,7 +5,7 @@ rules:
   - {id: half_life, kind: derived, topic: radioactivity, status: done}
   - {id: radioactive_activity, kind: definition, topic: radioactivity, status: done}
   - {id: radiation_attenuation, kind: derived, topic: radiation_and_matter, status: done}
-  - {id: half_value_layer, kind: derived, topic: radiation_and_matter, status: planned}
+  - {id: half_value_layer, kind: derived, topic: radiation_and_matter, status: done}
   - {id: compton_shift, kind: derived, topic: radiation_and_matter, status: planned}
   - {id: absorbed_dose, kind: definition, topic: radiation_dose, status: planned}
   - {id: equivalent_dose, kind: definition, topic: radiation_dose, status: planned}

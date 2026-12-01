@@ -1,0 +1,27 @@
+id: half_value_layer
+title: Half-value layer
+kind: derived
+sector: nuclear_physics
+topic: radiation_and_matter
+also_in: []
+fields: [radiation_physics]
+
+formula: "x_h = log(2) / mu"
+unit_check: automatic
+symbols:
+  x_h: {meaning: thickness that halves the direct intensity, unit: m}
+  mu: {meaning: measured attenuation coefficient, unit: 1/m}
+constraints: [mu > 0]
+assumes: [narrow beam of X-rays or gamma rays with one energy, scattered radiation isn't counted]
+does_not_apply_to: [designing safe shielding]
+
+derived_from: [radiation_attenuation]
+same_effect_as: []
+related: [half_life]
+
+lean_status: proved
+sources:
+  - {supports: X-ray and gamma-ray attenuation coefficients, url: 'https://nvlpubs.nist.gov/nistpubs/Legacy/NSRDS/nbsnsrds29.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

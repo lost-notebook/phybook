@@ -9,5 +9,6 @@ tags: [topic]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Half-value layer](half_value_layer/half_value_layer.md) | `x_h = log(2) / mu` | Derived formula | Proved from its stated assumptions |
 | [Radiation passing through a material](radiation_attenuation/radiation_attenuation.md) | `I = I_0 * exp(-mu * x)` | Derived formula | Proved from its stated assumptions |
 <!-- END GENERATED: links -->

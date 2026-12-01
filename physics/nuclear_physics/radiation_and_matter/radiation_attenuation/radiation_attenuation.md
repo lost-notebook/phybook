@@ -48,6 +48,7 @@ Use a coefficient for the right material and energy. Real shielding must also in
 
 - **Topic:** [Radiation and matter](../radiation_and_matter.md)
 - **Fields:** [Radiation Physics](../../../../fields/field_radiation_physics.md)
+- **Used to derive:** [Half-value layer](../half_value_layer/half_value_layer.md)
 - **Related:** [Sound spreading with distance](../../../waves_and_acoustics/sound/spherical_spreading/spherical_spreading.md)
 
 ## Sources

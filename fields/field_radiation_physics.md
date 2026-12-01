@@ -26,6 +26,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Half-life](../physics/nuclear_physics/radioactivity/half_life/half_life.md) | `t_h = log(2) / lam` | Derived formula | Proved from its stated assumptions |
+| [Half-value layer](../physics/nuclear_physics/radiation_and_matter/half_value_layer/half_value_layer.md) | `x_h = log(2) / mu` | Derived formula | Proved from its stated assumptions |
 | [Radiation passing through a material](../physics/nuclear_physics/radiation_and_matter/radiation_attenuation/radiation_attenuation.md) | `I = I_0 * exp(-mu * x)` | Derived formula | Proved from its stated assumptions |
 | [Radioactive activity](../physics/nuclear_physics/radioactivity/radioactive_activity/radioactive_activity.md) | `A_c = lam * N` | Definition | Stated, not proved |
 | [Radioactive decay](../physics/nuclear_physics/radioactivity/radioactive_decay/radioactive_decay.md) | `N = N_0 * exp(-lam * t)` | Derived formula | Proved from its stated assumptions |

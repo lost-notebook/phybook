@@ -45,6 +45,7 @@ It works for one type of unstable nucleus. After each half-life, half of what **
 - **Topic:** [Radioactivity](../radioactivity.md)
 - **Fields:** [Radiation Physics](../../../../fields/field_radiation_physics.md)
 - **Builds on:** [Radioactive decay](../radioactive_decay/radioactive_decay.md)
+- **Related:** [Half-value layer](../../radiation_and_matter/half_value_layer/half_value_layer.md)
 
 ## Sources
 
