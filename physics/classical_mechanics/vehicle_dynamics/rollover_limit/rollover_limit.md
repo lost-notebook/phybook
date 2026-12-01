@@ -50,6 +50,8 @@ Real vehicles can roll over below this limit, because their bodies lean and thei
 - **Fields:** [Vehicle Dynamics](../../../../fields/field_vehicle_dynamics.md)
 - **Builds on:** [Weight](../../forces/weight/weight.md), [Balanced forces](../../statics/force_equilibrium/force_equilibrium.md), [Newton's second law](../../dynamics/newton_second_law/newton_second_law.md), [Balanced torques](../../statics/torque_equilibrium/torque_equilibrium.md)
 - **Related:** [Angle where an object tips](../../statics/tipping_angle/tipping_angle.md), [Flat-road cornering limit](../cornering_limit/cornering_limit.md)
+- **Situations:** [Car: Steady cornering](../../../../objects/car/situations/car_cornering.md)
+- **Objects:** [Car](../../../../objects/car/car.md)
 
 ## Sources
 

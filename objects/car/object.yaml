@@ -79,5 +79,29 @@ situations:
   - kinetic_friction
   results: []
   missing_rules: []
+- id: car_cornering
+  title: Steady cornering
+  conditions:
+  - flat, level road
+  - constant speed and radius
+  - air drag and rolling resistance ignored
+  - tyres don't slide
+  effects:
+  - name: weight
+    direction: down
+    calculate_with: weight
+  - name: push from the road
+    direction: up
+    calculate_with: force_equilibrium
+  - name: sideways friction from the road
+    direction: toward the centre of the turn
+    calculate_with: centripetal_force
+  other_rules:
+  - cornering_limit
+  - rollover_limit
+  - static_friction_limit
+  - newton_second_law
+  results: []
+  missing_rules: []
 results: []
 missing_rules: []
