@@ -49,6 +49,8 @@ Use power gain, not field gain, which is half as large. Gain usually falls as th
 
 - **Topic:** [Lasers](../lasers.md)
 - **Fields:** [Photonics](../../../../fields/field_photonics.md)
+- **Situations:** [Fibre-optic cable: Sending light](../../../../objects/fibre_optic_cable/situations/fibre_optic_cable_sending.md)
+- **Objects:** [Fibre-optic cable](../../../../objects/fibre_optic_cable/fibre_optic_cable.md)
 
 ## Sources
 

@@ -49,6 +49,8 @@ Use the 2.405 limit for this type of round fibre. Other designs have different l
 - **Topic:** [Optical fibres](../optical_fibres.md)
 - **Fields:** [Photonics](../../../../fields/field_photonics.md)
 - **Related:** [Numerical aperture of an optical fibre](../fibre_numerical_aperture/fibre_numerical_aperture.md)
+- **Situations:** [Fibre-optic cable: Sending light](../../../../objects/fibre_optic_cable/situations/fibre_optic_cable_sending.md)
+- **Objects:** [Fibre-optic cable](../../../../objects/fibre_optic_cable/fibre_optic_cable.md)
 
 ## Sources
 

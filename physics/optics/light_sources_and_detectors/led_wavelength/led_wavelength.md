@@ -50,6 +50,8 @@ A real LED gives off a range of wavelengths. Its peak can differ from this value
 - **Also in:** [Condensed matter](../../../condensed_matter/condensed_matter.md)
 - **Fields:** [Photonics](../../../../fields/field_photonics.md), [Solid-State Physics](../../../../fields/field_solid_state_physics.md), [Electronics](../../../../fields/field_electronics.md)
 - **Builds on:** [Photon energy](../../../quantum_mechanics/quantum_states/photon_energy/photon_energy.md), [Wave speed, frequency and wavelength](../../../waves_and_acoustics/wave_motion/wave_speed/wave_speed.md)
+- **Situations:** [Fibre-optic cable: Sending light](../../../../objects/fibre_optic_cable/situations/fibre_optic_cable_sending.md)
+- **Objects:** [Fibre-optic cable](../../../../objects/fibre_optic_cable/fibre_optic_cable.md)
 
 ## Sources
 

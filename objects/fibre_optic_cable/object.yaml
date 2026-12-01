@@ -13,7 +13,33 @@ properties:
     meaning: loss in decibels for each metre
     unit: dB/m
 rules: []
-situations: []
+situations:
+- id: fibre_optic_cable_sending
+  title: Sending light
+  conditions:
+  - steady wavelength and power
+  - same loss throughout
+  - no amplifier
+  - losses at connectors, joins and bends ignored
+  effects:
+  - name: light guided by the fibre
+    direction: along the fibre
+    calculate_with: critical_angle
+    also_described_by:
+    - fibre_numerical_aperture
+  - name: loss of optical power
+    direction: less power along the fibre
+    calculate_with: fibre_loss
+  other_rules:
+  - snells_law
+  - fibre_v_number
+  - laser_threshold
+  - led_wavelength
+  - photodiode_response
+  results: []
+  missing_rules:
+  - signal spreading
+  - losses at connectors, joins and bends
 results: []
 missing_rules:
 - signal spreading

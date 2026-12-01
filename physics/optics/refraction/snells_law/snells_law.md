@@ -50,8 +50,8 @@ Use each material's index for that colour. If this would need `sin θ₂` to be 
 - **Fields:** [Optics](../../../../fields/field_optics.md), [Photonics](../../../../fields/field_photonics.md)
 - **Used to derive:** [Numerical aperture of an optical fibre](../../optical_fibres/fibre_numerical_aperture/fibre_numerical_aperture.md), [Critical angle](../../reflection/critical_angle/critical_angle.md)
 - **Related:** [Refractive index](../refractive_index/refractive_index.md), [Lensmaker's equation](../../lenses_and_mirrors/lensmaker_equation/lensmaker_equation.md)
-- **Situations:** [Camera: Focused on an object](../../../../objects/camera/situations/camera_focused.md)
-- **Objects:** [Camera](../../../../objects/camera/camera.md)
+- **Situations:** [Camera: Focused on an object](../../../../objects/camera/situations/camera_focused.md), [Fibre-optic cable: Sending light](../../../../objects/fibre_optic_cable/situations/fibre_optic_cable_sending.md)
+- **Objects:** [Camera](../../../../objects/camera/camera.md), [Fibre-optic cable](../../../../objects/fibre_optic_cable/fibre_optic_cable.md)
 
 ## Sources
 
