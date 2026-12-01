@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add loudspeaker object
+
+- **Changed:** `loudspeaker`
+- **What:** Added its parts, properties, directions and signs, and links to rules.
+- **Why:** Needed for Wave Physics, Acoustics and Optics.
+
 ## 2026-12-01: Add guitar string: lowest frequency result
 
 - **Changed:** `guitar_string_frequency`

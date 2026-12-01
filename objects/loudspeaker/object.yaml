@@ -1,0 +1,14 @@
+id: loudspeaker
+title: Loudspeaker
+fields:
+- acoustics
+directions: Distance is measured outward from the speaker. Power sent out is positive.
+parts: []
+properties:
+  P:
+    meaning: sound power sent out, not electrical power
+    unit: W
+rules: []
+situations: []
+results: []
+missing_rules: []
