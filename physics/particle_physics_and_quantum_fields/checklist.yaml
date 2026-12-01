@@ -7,4 +7,4 @@ rules:
   - {id: translation_symmetry, kind: derived, topic: symmetries, status: done}
   - {id: klein_gordon_dispersion, kind: derived, topic: quantum_fields, status: done}
   - {id: fine_structure_constant, kind: definition, topic: quantum_electrodynamics, status: done}
-  - {id: exchange_force_range, kind: derived, topic: electroweak_force, status: planned}
+  - {id: exchange_force_range, kind: derived, topic: electroweak_force, status: done}

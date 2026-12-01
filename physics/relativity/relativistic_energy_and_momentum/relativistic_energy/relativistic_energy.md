@@ -47,7 +47,7 @@ At low speeds, kinetic energy is close to `mv²/2`. Add other kinds of energy se
 
 - **Topic:** [Relativistic energy and momentum](../relativistic_energy_and_momentum.md)
 - **Fields:** [Relativity](../../../../fields/field_relativity.md), [Particle Physics and Quantum Fields](../../../../fields/field_particle_physics_and_quantum_fields.md), [Nuclear Physics](../../../../fields/field_nuclear_physics.md)
-- **Used to derive:** [Nuclear binding energy](../../../nuclear_physics/binding_energy/nuclear_binding_energy/nuclear_binding_energy.md), [Energy released in a nuclear reaction](../../../nuclear_physics/nuclear_reactions/nuclear_reaction_energy/nuclear_reaction_energy.md), [Energy–momentum relation](../energy_momentum_relation/energy_momentum_relation.md)
+- **Used to derive:** [Nuclear binding energy](../../../nuclear_physics/binding_energy/nuclear_binding_energy/nuclear_binding_energy.md), [Energy released in a nuclear reaction](../../../nuclear_physics/nuclear_reactions/nuclear_reaction_energy/nuclear_reaction_energy.md), [Estimated range of a force](../../../particle_physics_and_quantum_fields/electroweak_force/exchange_force_range/exchange_force_range.md), [Energy–momentum relation](../energy_momentum_relation/energy_momentum_relation.md)
 - **Related:** [Relativistic momentum](../relativistic_momentum/relativistic_momentum.md), [Kinetic energy](../../../classical_mechanics/energy/kinetic_energy/kinetic_energy.md)
 
 ## Sources
