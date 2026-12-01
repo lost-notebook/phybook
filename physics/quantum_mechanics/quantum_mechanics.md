@@ -5,7 +5,7 @@ tags: [sector]
 # Quantum mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** not agreed yet.
+**Core checklist:** 0 of 1 rules done. **Reviewed by a person:** 0 of 0.
 
 ## Topics
 
@@ -16,4 +16,8 @@ tags: [sector]
 - Angular momentum and spin: no rules yet
 - Perturbation theory: no rules yet
 - Entanglement: no rules yet
+
+## Not done yet
+
+- `photon_energy` (planned)
 <!-- END GENERATED: links -->

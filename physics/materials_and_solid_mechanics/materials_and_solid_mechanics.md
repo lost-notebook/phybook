@@ -5,7 +5,7 @@ tags: [sector]
 # Materials and solid mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 4 of 4 rules done. **Reviewed by a person:** 0 of 4.
+**Core checklist:** 4 of 28 rules done. **Reviewed by a person:** 0 of 4.
 
 ## Topics
 
@@ -23,6 +23,33 @@ tags: [sector]
 - Diffusion: no rules yet
 - Thermal expansion: no rules yet
 - Creep: no rules yet
+
+## Not done yet
+
+- `normal_stress` (planned)
+- `normal_strain` (planned)
+- `youngs_modulus` (planned)
+- `poisson_ratio` (planned)
+- `shear_modulus` (planned)
+- `rod_extension` (planned)
+- `shaft_torsion` (planned)
+- `rectangle_second_moment` (planned)
+- `bending_strain` (planned)
+- `bending_stress` (planned)
+- `beam_sag_point_load` (planned)
+- `beam_sag_uniform_load` (planned)
+- `euler_buckling` (planned)
+- `von_mises_stress` (planned)
+- `linear_thermal_expansion` (planned)
+- `thermal_stress` (planned)
+- `fick_first_law` (planned)
+- `fick_second_law` (planned)
+- `diffusion_temperature` (planned)
+- `griffith_fracture` (planned)
+- `basquin_fatigue` (planned)
+- `paris_crack_growth` (planned)
+- `power_law_creep` (planned)
+- `hall_petch` (planned)
 
 ## Related rules stored elsewhere
 

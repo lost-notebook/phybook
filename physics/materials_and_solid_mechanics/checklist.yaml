@@ -5,3 +5,27 @@ rules:
   - {id: archard_wear, kind: experimental, topic: wear_and_lubrication, status: done}
   - {id: petrov_bearing_torque, kind: derived, topic: wear_and_lubrication, status: done}
   - {id: film_parameter, kind: definition, topic: wear_and_lubrication, status: done}
+  - {id: normal_stress, kind: definition, topic: stress, status: planned}
+  - {id: normal_strain, kind: definition, topic: strain, status: planned}
+  - {id: youngs_modulus, kind: experimental, topic: elasticity, status: planned}
+  - {id: poisson_ratio, kind: definition, topic: elasticity, status: planned}
+  - {id: shear_modulus, kind: experimental, topic: elasticity, status: planned}
+  - {id: rod_extension, kind: derived, topic: elasticity, status: planned}
+  - {id: shaft_torsion, kind: derived, topic: torsion, status: planned}
+  - {id: rectangle_second_moment, kind: derived, topic: bending, status: planned}
+  - {id: bending_strain, kind: derived, topic: bending, status: planned}
+  - {id: bending_stress, kind: derived, topic: bending, status: planned}
+  - {id: beam_sag_point_load, kind: derived, topic: bending, status: planned}
+  - {id: beam_sag_uniform_load, kind: derived, topic: bending, status: planned}
+  - {id: euler_buckling, kind: derived, topic: buckling, status: planned}
+  - {id: von_mises_stress, kind: definition, topic: stress, status: planned}
+  - {id: linear_thermal_expansion, kind: experimental, topic: thermal_expansion, status: planned}
+  - {id: thermal_stress, kind: derived, topic: thermal_expansion, status: planned}
+  - {id: fick_first_law, kind: experimental, topic: diffusion, status: planned}
+  - {id: fick_second_law, kind: derived, topic: diffusion, status: planned}
+  - {id: diffusion_temperature, kind: experimental, topic: diffusion, status: planned}
+  - {id: griffith_fracture, kind: derived, topic: fracture, status: planned}
+  - {id: basquin_fatigue, kind: experimental, topic: fatigue, status: planned}
+  - {id: paris_crack_growth, kind: experimental, topic: fatigue, status: planned}
+  - {id: power_law_creep, kind: experimental, topic: creep, status: planned}
+  - {id: hall_petch, kind: experimental, topic: material_structure, status: planned}

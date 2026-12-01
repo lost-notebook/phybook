@@ -1,3 +1,12 @@
 # Core rules for this sector. Status: planned, in_progress or done.
-status: not_agreed_yet
-rules: []
+status: agreed
+rules:
+  - {id: cubic_crystal_density, kind: derived, topic: crystals, status: planned}
+  - {id: bragg_law, kind: derived, topic: crystals, status: planned}
+  - {id: drude_conductivity, kind: derived, topic: electron_bands, status: planned}
+  - {id: fermi_energy, kind: derived, topic: electron_bands, status: planned}
+  - {id: mass_action, kind: derived, topic: semiconductors, status: planned}
+  - {id: intrinsic_concentration, kind: derived, topic: semiconductors, status: planned}
+  - {id: doped_carriers, kind: derived, topic: semiconductors, status: planned}
+  - {id: hall_voltage, kind: derived, topic: semiconductors, status: planned}
+  - {id: built_in_voltage, kind: derived, topic: semiconductors, status: planned}

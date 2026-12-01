@@ -10,7 +10,7 @@ This book holds the laws, definitions and formulas. Each rule is stored once, un
 | Sector | Core checklist |
 |---|---|
 | [Classical mechanics](classical_mechanics/classical_mechanics.md) | 85 of 85 done |
-| [Materials and solid mechanics](materials_and_solid_mechanics/materials_and_solid_mechanics.md) | 4 of 4 done |
+| [Materials and solid mechanics](materials_and_solid_mechanics/materials_and_solid_mechanics.md) | 4 of 28 done |
 | [Fluid dynamics](fluid_dynamics/fluid_dynamics.md) | 36 of 36 done |
 | [Thermodynamics and heat transfer](thermodynamics_and_heat_transfer/thermodynamics_and_heat_transfer.md) | 28 of 28 done |
 | [Statistical mechanics](statistical_mechanics/statistical_mechanics.md) | not agreed yet |
@@ -18,9 +18,9 @@ This book holds the laws, definitions and formulas. Each rule is stored once, un
 | [Electromagnetism](electromagnetism/electromagnetism.md) | 39 of 39 done |
 | [Optics](optics/optics.md) | 13 of 13 done |
 | [Relativity](relativity/relativity.md) | not agreed yet |
-| [Quantum mechanics](quantum_mechanics/quantum_mechanics.md) | not agreed yet |
+| [Quantum mechanics](quantum_mechanics/quantum_mechanics.md) | 0 of 1 done |
 | [Atomic and molecular physics](atomic_and_molecular_physics/atomic_and_molecular_physics.md) | not agreed yet |
-| [Condensed matter](condensed_matter/condensed_matter.md) | not agreed yet |
+| [Condensed matter](condensed_matter/condensed_matter.md) | 0 of 9 done |
 | [Nuclear physics](nuclear_physics/nuclear_physics.md) | not agreed yet |
 | [Particle physics and quantum fields](particle_physics_and_quantum_fields/particle_physics_and_quantum_fields.md) | not agreed yet |
 | [Plasma physics](plasma_physics/plasma_physics.md) | not agreed yet |

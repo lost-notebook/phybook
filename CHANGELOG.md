@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add Mechanics of Materials, Materials Physics and Solid-State Physics rules to the checklists
+
+- **Changed:** `physics/*/checklist.yaml`
+- **What:** Listed the core rules for Mechanics of Materials, Materials Physics and Solid-State Physics as planned, under their main sectors.
+- **Why:** So the list is clear before the rules are added.
+
 ## 2026-12-01: Add camera: distance from lens to sensor result
 
 - **Changed:** `camera_image_distance`
