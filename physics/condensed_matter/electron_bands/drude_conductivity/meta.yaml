@@ -1,0 +1,31 @@
+id: drude_conductivity
+title: Drude conductivity
+kind: derived
+sector: condensed_matter
+topic: electron_bands
+also_in: []
+fields: [solid_state_physics, electromagnetism]
+
+formula: "sigma = n * e**2 * tau / m_e"
+unit_check: automatic
+symbols:
+  sigma: {meaning: electrical conductivity, unit: S/m}
+  n: {meaning: moving electrons in each cubic metre, unit: 1/m^3}
+  e: {meaning: size of an electron's charge, unit: C}
+  tau: {meaning: average time used in the model between collisions, unit: s}
+  m_e: {meaning: effective mass of the electrons, unit: kg}
+constraints: [n > 0, e > 0, tau > 0, m_e > 0]
+assumes: [steady current in a small electric field, simple Drude model with one kind of electron]
+does_not_apply_to: [superconductors, strong electric fields]
+
+derived_from: []
+same_effect_as: []
+related: [ohms_law, electric_current]
+
+lean_status: proved
+sources:
+  - {supports: Conductivity and resistivity, url: 'https://openstax.org/books/university-physics-volume-2/pages/9-3-resistivity-and-resistance'}
+  - {supports: Free electrons in metals, url: 'https://openstax.org/books/university-physics-volume-3/pages/9-4-free-electron-model-of-metals'}
+review:
+  physics: pending
+  lean_meaning: pending
