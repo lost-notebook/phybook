@@ -46,6 +46,7 @@ You can use this definition at any speed. At high speeds, air is compressed, so 
 
 - **Topic:** [Lift](../lift.md)
 - **Fields:** [Aerodynamics](../../../../fields/field_aerodynamics.md)
+- **Related:** [Lift](../lift_force/lift_force.md)
 
 ## Sources
 

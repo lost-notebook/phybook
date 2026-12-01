@@ -1,0 +1,30 @@
+id: lift_force
+title: Lift
+kind: experimental
+sector: fluid_dynamics
+topic: lift
+also_in: []
+fields: [aerodynamics]
+
+formula: "L = C_L * rho * S * v**2 / 2"
+unit_check: automatic
+symbols:
+  L: {meaning: size of the lift, unit: N}
+  C_L: {meaning: measured lift coefficient, unit: '1'}
+  rho: {meaning: air density, unit: kg/m^3}
+  S: {meaning: reference area used to measure C_L, unit: m^2}
+  v: {meaning: speed relative to the air, unit: m/s}
+constraints: [rho > 0, S > 0]
+assumes: [C_L was measured for this shape and angle in matching conditions]
+does_not_apply_to: [conditions where C_L wasn't measured]
+
+derived_from: []
+same_effect_as: []
+related: [dynamic_pressure, air_drag]
+
+lean_status: stated
+sources:
+  - {supports: 'Lift from a measured lift coefficient, density, area and speed', url: 'https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/'}
+review:
+  physics: pending
+  lean_meaning: pending
