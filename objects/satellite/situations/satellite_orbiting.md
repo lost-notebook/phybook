@@ -15,6 +15,8 @@ tags: [situation]
 
 **Other rules:** [Circular orbit speed](../../../physics/astrophysics_and_cosmology/orbits/circular_orbit_speed/circular_orbit_speed.md), [Kepler's third law for a circular orbit](../../../physics/astrophysics_and_cosmology/orbits/kepler_third_law/kepler_third_law.md), [Escape speed](../../../physics/astrophysics_and_cosmology/orbits/escape_speed/escape_speed.md), [Load factor (g-force)](../../../physics/classical_mechanics/forces/load_factor/load_factor.md), [Gravitational energy of two objects](../../../physics/classical_mechanics/gravity/gravitational_potential_energy_general/gravitational_potential_energy_general.md), [Centripetal force](../../../physics/classical_mechanics/dynamics/centripetal_force/centripetal_force.md)
 
+**Results:** [Satellite: total energy in a circular orbit](../results/satellite_orbit_energy/satellite_orbit_energy.md)
+
 **Missing rules:** air drag on satellites; changing orbits
 <!-- END GENERATED: links -->
 

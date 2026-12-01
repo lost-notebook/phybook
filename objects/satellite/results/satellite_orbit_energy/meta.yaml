@@ -1,0 +1,28 @@
+id: satellite_orbit_energy
+title: 'Satellite: total energy in a circular orbit'
+kind: derived
+object: satellite
+fields: [astrophysics_and_cosmology, classical_mechanics]
+
+formula: "E = -G * M * m / (2 * r)"
+unit_check: automatic
+symbols:
+  E: {meaning: total mechanical energy, unit: J}
+  G: {meaning: gravitational constant, unit: N*m^2/kg^2}
+  M: {meaning: planet mass, unit: kg}
+  m: {meaning: satellite mass, unit: kg}
+  r: {meaning: distance between centres, unit: m}
+constraints: [G > 0, M > 0, m > 0, r > 0]
+assumes: [circular orbit around a much heavier planet, no drag or thrust, zero potential energy at infinite distance]
+does_not_apply_to: [oval orbits without replacing r, orbits with drag or thrust]
+
+derived_from: [circular_orbit_speed, kinetic_energy, gravitational_potential_energy_general]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Energy of a circular orbit, url: 'https://openstax.org/books/university-physics-volume-1/pages/13-4-satellite-orbits-and-energy'}
+review:
+  physics: pending
+  lean_meaning: pending

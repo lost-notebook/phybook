@@ -31,9 +31,11 @@ situations:
   - load_factor
   - gravitational_potential_energy_general
   - centripetal_force
-  results: []
+  results:
+  - satellite_orbit_energy
   missing_rules:
   - air drag on satellites
   - changing orbits
-results: []
+results:
+- satellite_orbit_energy
 missing_rules: []
