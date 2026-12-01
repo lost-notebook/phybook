@@ -9,7 +9,11 @@ tags: [field]
 
 ## Rules
 
-No rules yet.
+### [Electromagnetism](../physics/electromagnetism/electromagnetism.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Ohm's law](../physics/electromagnetism/circuits/ohms_law/ohms_law.md) | `V = i * R` | Experimental formula | Stated, not proved |
 
 ## Objects
 

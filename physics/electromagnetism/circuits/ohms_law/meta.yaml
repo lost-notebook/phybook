@@ -1,0 +1,28 @@
+id: ohms_law
+title: Ohm's law
+kind: experimental
+sector: electromagnetism
+topic: circuits
+also_in: []
+fields: [electromagnetism, electronics]
+
+formula: "V = i * R"
+unit_check: automatic
+symbols:
+  V: {meaning: voltage across the resistor, unit: V}
+  i: {meaning: current through the resistor, unit: A}
+  R: {meaning: resistance, unit: ohm}
+constraints: [R > 0]
+assumes: [resistance doesn't change with voltage or current, constant temperature]
+does_not_apply_to: [diodes and other parts that don't follow this law, a whole spinning motor]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: 'The formula, why it''s based on experiments, and examples that don''t follow it', url: 'https://openstax.org/books/university-physics-volume-2/pages/9-4-ohms-law'}
+review:
+  physics: pending
+  lean_meaning: pending
