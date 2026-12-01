@@ -16,6 +16,7 @@ tags: [field]
 | [Collision where objects stick together](../physics/classical_mechanics/momentum/inelastic_collision/inelastic_collision.md) | `v_f = (m_1 * v_1 + m_2 * v_2) / (m_1 + m_2)` | Derived formula | Proved from its stated assumptions |
 | [Conservation of mechanical energy](../physics/classical_mechanics/energy/mechanical_energy_conservation/mechanical_energy_conservation.md) | `K_i + U_i = K_f + U_f` | Derived formula | Proved from its stated assumptions |
 | [Conservation of momentum for two objects](../physics/classical_mechanics/momentum/momentum_conservation/momentum_conservation.md) | `p_1i + p_2i = p_1f + p_2f` | Derived formula | Proved from its stated assumptions |
+| [Elastic collision along a line](../physics/classical_mechanics/momentum/elastic_collision/elastic_collision.md) | `u_1 = ((m_1 - m_2) * v_1 + 2 * m_2 * v_2) / (m_1 + m_2); u_2 = ((m_2 - m_1) * v_2 + 2 * m_1 * v_1) / (m_1 + m_2)` | Derived formula | Proved from its stated assumptions |
 | [Energy stored in a spring](../physics/classical_mechanics/energy/spring_potential_energy/spring_potential_energy.md) | `U = k * x**2 / 2` | Definition | Stated, not proved |
 | [Gravitational energy near the Earth's surface](../physics/classical_mechanics/energy/gravitational_potential_energy/gravitational_potential_energy.md) | `U = m * g * h` | Definition | Stated, not proved |
 | [Impulse](../physics/classical_mechanics/momentum/impulse/impulse.md) | `J = F_avg * dt` | Definition | Stated, not proved |

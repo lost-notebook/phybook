@@ -49,7 +49,7 @@ Use it when the net outside impulse is very small, such as during a short collis
 - **Topic:** [Momentum](../momentum.md)
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
 - **Builds on:** [Newton's third law](../../dynamics/newton_third_law/newton_third_law.md), [Impulse](../impulse/impulse.md), [Impulse–momentum theorem](../impulse_momentum_theorem/impulse_momentum_theorem.md)
-- **Used to derive:** [Collision where objects stick together](../inelastic_collision/inelastic_collision.md)
+- **Used to derive:** [Elastic collision along a line](../elastic_collision/elastic_collision.md), [Collision where objects stick together](../inelastic_collision/inelastic_collision.md)
 
 ## Sources
 
