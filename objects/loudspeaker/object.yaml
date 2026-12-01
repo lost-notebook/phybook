@@ -25,8 +25,6 @@ situations:
   - sound_intensity
   - sound_level
   - gas_sound_speed
-  - absorption_area
-  - sabine_reverberation
   - acoustic_impedance
   results:
   - loudspeaker_level_change

@@ -13,7 +13,7 @@ tags: [situation]
 |---|---|---|---|
 | sound spreading out | away from the speaker | [Sound spreading with distance](../../../physics/waves_and_acoustics/sound/spherical_spreading/spherical_spreading.md) | – |
 
-**Other rules:** [Sound intensity](../../../physics/waves_and_acoustics/sound/sound_intensity/sound_intensity.md), [Sound intensity level](../../../physics/waves_and_acoustics/sound/sound_level/sound_level.md), [Speed of sound in a gas](../../../physics/waves_and_acoustics/sound/gas_sound_speed/gas_sound_speed.md), [Sound absorption area](../../../physics/waves_and_acoustics/sound/absorption_area/absorption_area.md), [Sabine's reverberation formula](../../../physics/waves_and_acoustics/sound/sabine_reverberation/sabine_reverberation.md), [Acoustic impedance](../../../physics/waves_and_acoustics/sound/acoustic_impedance/acoustic_impedance.md)
+**Other rules:** [Sound intensity](../../../physics/waves_and_acoustics/sound/sound_intensity/sound_intensity.md), [Sound intensity level](../../../physics/waves_and_acoustics/sound/sound_level/sound_level.md), [Speed of sound in a gas](../../../physics/waves_and_acoustics/sound/gas_sound_speed/gas_sound_speed.md), [Acoustic impedance](../../../physics/waves_and_acoustics/sound/acoustic_impedance/acoustic_impedance.md)
 
 **Results:** [Loudspeaker: level change with distance](../results/loudspeaker_level_change/loudspeaker_level_change.md)
 

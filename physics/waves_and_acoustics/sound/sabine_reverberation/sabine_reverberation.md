@@ -49,8 +49,6 @@ Use it for rooms where absorption is fairly even. It becomes less accurate when 
 - **Topic:** [Sound](../sound.md)
 - **Fields:** [Acoustics](../../../../fields/field_acoustics.md)
 - **Related:** [Sound absorption area](../absorption_area/absorption_area.md), [Sound intensity level](../sound_level/sound_level.md)
-- **Situations:** [Loudspeaker: Playing in an open space](../../../../objects/loudspeaker/situations/loudspeaker_open_space.md)
-- **Objects:** [Loudspeaker](../../../../objects/loudspeaker/loudspeaker.md)
 
 ## Sources
 

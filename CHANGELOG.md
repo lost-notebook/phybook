@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Remove room rules from outdoor loudspeaker
+
+- **Changed:** `loudspeaker_open_space`
+- **What:** Removes the absorption area and Sabine rules.
+- **Why:** They're for rooms, but this situation has no reflections.
+
 ## 2026-12-01: List missing rubber tension for the balloon
 
 - **Changed:** `bursting_balloon`
