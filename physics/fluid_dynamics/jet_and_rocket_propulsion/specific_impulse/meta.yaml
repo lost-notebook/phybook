@@ -1,0 +1,29 @@
+id: specific_impulse
+title: Specific impulse
+kind: definition
+sector: fluid_dynamics
+topic: jet_and_rocket_propulsion
+also_in: []
+fields: [propulsion_physics]
+
+formula: "I_sp = F / (m_p * g_0)"
+unit_check: automatic
+symbols:
+  I_sp: {meaning: specific impulse, unit: s}
+  F: {meaning: thrust, unit: N}
+  m_p: {meaning: mass flow rate of propellant, unit: kg/s}
+  g_0: {meaning: 'standard gravity, 9.80665 m/s²', unit: m/s^2}
+constraints: [m_p > 0, g_0 > 0]
+assumes: [steady thrust and mass flow]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [general_thrust]
+
+lean_status: stated
+sources:
+  - {supports: Specific impulse from thrust and mass flow rate, url: 'https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/'}
+review:
+  physics: pending
+  lean_meaning: pending
