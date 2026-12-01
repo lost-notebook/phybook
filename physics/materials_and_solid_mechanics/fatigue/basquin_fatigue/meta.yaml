@@ -1,0 +1,29 @@
+id: basquin_fatigue
+title: Fatigue life (Basquin)
+kind: experimental
+sector: materials_and_solid_mechanics
+topic: fatigue
+also_in: []
+fields: [materials_physics, mechanics_of_materials]
+
+formula: "sigma_a * N_f**b = C_1"
+unit_check: manual
+symbols:
+  sigma_a: {meaning: 'size of the repeated stress, from the middle to its peak', unit: Pa}
+  N_f: {meaning: number of cycles before failure, unit: '1'}
+  b: {meaning: measured constant, unit: '1'}
+  C_1: {meaning: measured constant, unit: Pa}
+constraints: [sigma_a > 0, N_f > 0, b > 0, C_1 > 0]
+assumes: [many cycles with mostly elastic strain, 'no average stress, or it''s handled separately', 'constants match the material, surface and surroundings']
+does_not_apply_to: [large permanent strains, safety decisions]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Basquin's law for many stress cycles, url: 'https://ocw.mit.edu/courses/16-01-unified-engineering-i-ii-iii-iv-fall-2005-spring-2006/f46ab73b31f6a4622ba62ab4e5366e95_gm19_20notes2.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
