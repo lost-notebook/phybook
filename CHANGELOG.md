@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add Statics, Tribology, Vehicle Dynamics and Vibrations rules to the checklists
+
+- **Changed:** `physics/*/checklist.yaml`
+- **What:** Listed the core rules for Statics, Tribology, Vehicle Dynamics and Vibrations as planned, under their main sectors.
+- **Why:** So the list is clear before the rules are added.
+
 ## 2026-12-01: Update the motor pages with the new rules
 
 - **Changed:** `motor`, `motor_with_propeller`, `README.md`

@@ -5,7 +5,7 @@ tags: [sector]
 # Classical mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 58 of 58 rules done. **Reviewed by a person:** 0 of 58.
+**Core checklist:** 58 of 85 rules done. **Reviewed by a person:** 0 of 58.
 
 ## Topics
 
@@ -22,6 +22,36 @@ tags: [sector]
 - Statics: no rules yet
 - Vehicle dynamics: no rules yet
 - Ballistics: no rules yet
+
+## Not done yet
+
+- `force_equilibrium` (planned)
+- `torque_equilibrium` (planned)
+- `lever` (planned)
+- `ideal_pulley` (planned)
+- `center_of_gravity` (planned)
+- `uniform_load` (planned)
+- `truss_joint` (planned)
+- `tipping_angle` (planned)
+- `rolling_resistance` (planned)
+- `belt_friction` (planned)
+- `road_load` (planned)
+- `wheel_drive_force` (planned)
+- `braking_distance` (planned)
+- `weight_transfer` (planned)
+- `cornering_limit` (planned)
+- `banked_turn` (planned)
+- `rollover_limit` (planned)
+- `tyre_slip` (planned)
+- `oscillation_period` (planned)
+- `simple_harmonic_motion` (planned)
+- `spring_oscillator_period` (planned)
+- `pendulum_period` (planned)
+- `damped_frequency` (planned)
+- `critical_damping` (planned)
+- `forced_amplitude` (planned)
+- `quality_factor` (planned)
+- `coupled_oscillators` (planned)
 
 ## Related rules stored elsewhere
 

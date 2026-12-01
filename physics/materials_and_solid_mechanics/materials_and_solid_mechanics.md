@@ -5,7 +5,7 @@ tags: [sector]
 # Materials and solid mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** not agreed yet.
+**Core checklist:** 0 of 4 rules done. **Reviewed by a person:** 0 of 0.
 
 ## Topics
 
@@ -23,6 +23,13 @@ tags: [sector]
 - Diffusion: no rules yet
 - Thermal expansion: no rules yet
 - Creep: no rules yet
+
+## Not done yet
+
+- `hertz_peak_pressure` (planned)
+- `archard_wear` (planned)
+- `petrov_bearing_torque` (planned)
+- `film_parameter` (planned)
 
 ## Related rules stored elsewhere
 

@@ -59,3 +59,30 @@ rules:
   - {id: angular_momentum, kind: definition, topic: rotational_motion, status: done}
   - {id: angular_momentum_conservation, kind: law, topic: rotational_motion, status: done}
   - {id: rolling_without_slipping, kind: definition, topic: rotational_motion, status: done}
+  - {id: force_equilibrium, kind: derived, topic: statics, status: planned}
+  - {id: torque_equilibrium, kind: derived, topic: statics, status: planned}
+  - {id: lever, kind: derived, topic: statics, status: planned}
+  - {id: ideal_pulley, kind: derived, topic: statics, status: planned}
+  - {id: center_of_gravity, kind: derived, topic: statics, status: planned}
+  - {id: uniform_load, kind: derived, topic: statics, status: planned}
+  - {id: truss_joint, kind: derived, topic: statics, status: planned}
+  - {id: tipping_angle, kind: derived, topic: statics, status: planned}
+  - {id: rolling_resistance, kind: experimental, topic: friction, status: planned}
+  - {id: belt_friction, kind: derived, topic: friction, status: planned}
+  - {id: road_load, kind: derived, topic: vehicle_dynamics, status: planned}
+  - {id: wheel_drive_force, kind: derived, topic: vehicle_dynamics, status: planned}
+  - {id: braking_distance, kind: derived, topic: vehicle_dynamics, status: planned}
+  - {id: weight_transfer, kind: derived, topic: vehicle_dynamics, status: planned}
+  - {id: cornering_limit, kind: derived, topic: vehicle_dynamics, status: planned}
+  - {id: banked_turn, kind: derived, topic: vehicle_dynamics, status: planned}
+  - {id: rollover_limit, kind: derived, topic: vehicle_dynamics, status: planned}
+  - {id: tyre_slip, kind: definition, topic: vehicle_dynamics, status: planned}
+  - {id: oscillation_period, kind: definition, topic: oscillations, status: planned}
+  - {id: simple_harmonic_motion, kind: derived, topic: oscillations, status: planned}
+  - {id: spring_oscillator_period, kind: derived, topic: oscillations, status: planned}
+  - {id: pendulum_period, kind: derived, topic: oscillations, status: planned}
+  - {id: damped_frequency, kind: derived, topic: oscillations, status: planned}
+  - {id: critical_damping, kind: derived, topic: oscillations, status: planned}
+  - {id: forced_amplitude, kind: derived, topic: oscillations, status: planned}
+  - {id: quality_factor, kind: definition, topic: oscillations, status: planned}
+  - {id: coupled_oscillators, kind: derived, topic: oscillations, status: planned}
