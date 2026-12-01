@@ -5,3 +5,38 @@ rules:
   - {id: electrical_power, kind: definition, topic: circuits, status: done}
   - {id: resistive_heating, kind: derived, topic: circuits, status: done}
   - {id: dc_motor_torque, kind: experimental, topic: electric_motors, status: done}
+  - {id: coulombs_law, kind: law, topic: electrostatics, status: planned}
+  - {id: electric_field, kind: definition, topic: electrostatics, status: planned}
+  - {id: point_charge_field, kind: derived, topic: electrostatics, status: planned}
+  - {id: voltage, kind: definition, topic: electrostatics, status: planned}
+  - {id: uniform_field_voltage, kind: derived, topic: electrostatics, status: planned}
+  - {id: capacitance, kind: definition, topic: electrostatics, status: planned}
+  - {id: parallel_plate_capacitor, kind: derived, topic: electrostatics, status: planned}
+  - {id: capacitor_energy, kind: derived, topic: electrostatics, status: planned}
+  - {id: electric_current, kind: definition, topic: circuits, status: planned}
+  - {id: lorentz_force, kind: law, topic: magnetism, status: planned}
+  - {id: magnetic_force_on_charge, kind: law, topic: magnetism, status: planned}
+  - {id: magnetic_force_on_wire, kind: derived, topic: magnetism, status: planned}
+  - {id: maxwell_equations, kind: law, topic: maxwells_equations, status: planned}
+  - {id: wire_magnetic_field, kind: derived, topic: magnetism, status: planned}
+  - {id: magnetic_flux, kind: definition, topic: induction, status: planned}
+  - {id: faraday_coil, kind: derived, topic: induction, status: planned}
+  - {id: transformer, kind: derived, topic: induction, status: planned}
+  - {id: inductance, kind: definition, topic: induction, status: planned}
+  - {id: inductor_energy, kind: derived, topic: induction, status: planned}
+  - {id: motor_back_emf, kind: derived, topic: electric_motors, status: planned}
+  - {id: motor_shaft_torque, kind: experimental, topic: electric_motors, status: planned}
+  - {id: kirchhoff_current_law, kind: law, topic: circuits, status: planned}
+  - {id: kirchhoff_voltage_law, kind: law, topic: circuits, status: planned}
+  - {id: series_resistors, kind: derived, topic: circuits, status: planned}
+  - {id: parallel_resistors, kind: derived, topic: circuits, status: planned}
+  - {id: voltage_divider, kind: derived, topic: circuits, status: planned}
+  - {id: rc_charging, kind: derived, topic: circuits, status: planned}
+  - {id: rl_current, kind: derived, topic: circuits, status: planned}
+  - {id: rlc_impedance, kind: derived, topic: circuits, status: planned}
+  - {id: rlc_resonance, kind: derived, topic: circuits, status: planned}
+  - {id: battery_terminal_voltage, kind: experimental, topic: batteries, status: planned}
+  - {id: diode_equation, kind: experimental, topic: electronics, status: planned}
+  - {id: mosfet_saturation, kind: experimental, topic: electronics, status: planned}
+  - {id: op_amp_gain, kind: derived, topic: electronics, status: planned}
+  - {id: motor_voltage_balance, kind: derived, topic: electric_motors, status: planned}
