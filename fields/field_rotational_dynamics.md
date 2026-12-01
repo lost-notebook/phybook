@@ -15,6 +15,12 @@ tags: [field]
 |---|---|---|---|
 | [Newton's second law for rotation](../physics/classical_mechanics/rotational_motion/rotational_second_law/rotational_second_law.md) | `tau_net = I * alpha` | Law | Stated, not proved |
 
+### [Fluid dynamics](../physics/fluid_dynamics/fluid_dynamics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Propeller torque](../physics/fluid_dynamics/propellers/propeller_torque/propeller_torque.md) | `Q = C_Q * rho * n**2 * D**5` | Experimental formula | Stated, not proved |
+
 ## Objects
 
 No objects yet.

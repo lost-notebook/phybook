@@ -22,4 +22,8 @@ tags: [sector]
 - Statics: no rules yet
 - Vehicle dynamics: no rules yet
 - Ballistics: no rules yet
+
+## Related rules stored elsewhere
+
+- [Propeller torque](../fluid_dynamics/propellers/propeller_torque/propeller_torque.md)
 <!-- END GENERATED: links -->

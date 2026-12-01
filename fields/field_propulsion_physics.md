@@ -21,6 +21,7 @@ tags: [field]
 | [Mass flow rate](../physics/fluid_dynamics/fluid_flow/mass_flow_rate/mass_flow_rate.md) | `m_dot = rho * A * v` | Definition | Stated, not proved |
 | [Propeller disk area](../physics/fluid_dynamics/propellers/propeller_disk_area/propeller_disk_area.md) | `A = pi * D**2 / 4` | Definition | Stated, not proved |
 | [Propeller thrust](../physics/fluid_dynamics/propellers/propeller_thrust/propeller_thrust.md) | `T = C_T * rho * n**2 * D**4` | Experimental formula | Stated, not proved |
+| [Propeller torque](../physics/fluid_dynamics/propellers/propeller_torque/propeller_torque.md) | `Q = C_Q * rho * n**2 * D**5` | Experimental formula | Stated, not proved |
 | [Rotor energy balance](../physics/fluid_dynamics/rotor_momentum_theory/rotor_energy_balance/rotor_energy_balance.md) | `T * v_i = m_dot * w**2 / 2` | Law | Stated, not proved |
 | [Rotor momentum balance](../physics/fluid_dynamics/rotor_momentum_theory/rotor_momentum_balance/rotor_momentum_balance.md) | `T = m_dot * w` | Law | Stated, not proved |
 
