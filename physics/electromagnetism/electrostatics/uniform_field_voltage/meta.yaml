@@ -1,0 +1,28 @@
+id: uniform_field_voltage
+title: Voltage in a uniform electric field
+kind: derived
+sector: electromagnetism
+topic: electrostatics
+also_in: []
+fields: [electromagnetism]
+
+formula: "V_ab = E * d"
+unit_check: automatic
+symbols:
+  V_ab: {meaning: voltage from a to b, unit: V}
+  E: {meaning: uniform electric field pointing from a to b, unit: N/C}
+  d: {meaning: distance from a to b along the field, unit: m}
+constraints: [E >= 0, d >= 0]
+assumes: ['uniform, steady electric field']
+does_not_apply_to: [fields that aren't uniform]
+
+derived_from: [electric_field, work, voltage]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Voltage and distance in a uniform electric field, url: 'https://openstax.org/books/university-physics-volume-2/pages/7-2-electric-potential-and-potential-difference'}
+review:
+  physics: pending
+  lean_meaning: pending

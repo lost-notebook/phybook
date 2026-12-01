@@ -13,4 +13,5 @@ tags: [topic]
 | [Electric field](electric_field/electric_field.md) | `E = F / q` | Definition | Stated, not proved |
 | [Electric field of a point charge](point_charge_field/point_charge_field.md) | `E = k * Q / r**2` | Derived formula | Proved from its stated assumptions |
 | [Voltage](voltage/voltage.md) | `V_ab = W_ab / q` | Definition | Stated, not proved |
+| [Voltage in a uniform electric field](uniform_field_voltage/uniform_field_voltage.md) | `V_ab = E * d` | Derived formula | Proved from its stated assumptions |
 <!-- END GENERATED: links -->
