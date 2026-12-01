@@ -56,5 +56,5 @@ Use it for smooth flow in a long, round pipe. Don't use it for turbulent flow or
 ## Sources
 
 - <https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence>: Poiseuille's law and its conditions
-- <https://web.mit.edu/snively/www/2_006%20Coursenotes.pdf>: Viscous flow in pipes, and the friction factor for smooth flow
+- <https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/6b93ddf752f1d39439e7e3460b094b82_lecture15.pdf>: The smooth-flow speed pattern with no slip at the wall, its average speed and the friction factor 64/Re (Lecture 15, pages 5–6)
 <!-- END GENERATED: links -->

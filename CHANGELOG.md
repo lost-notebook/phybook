@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Replace a source for Poiseuille's law
+
+- **Changed:** `poiseuille_flow`
+- **What:** An MIT OpenCourseWare lecture replaces the scanned course notes. The OpenStax source stays. The formula, conditions, note and Lean files are unchanged, and the reviews were already pending.
+- **Why:** The lecture works out the speed pattern used in the proof. The status of the old notes was unclear.
+
 ## 2026-12-01: Replace the source for belt friction
 
 - **Changed:** `belt_friction`
