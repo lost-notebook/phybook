@@ -3,4 +3,4 @@ status: agreed
 rules:
   - {id: bohr_hydrogen_energy, kind: derived, topic: hydrogen_atom, status: done}
   - {id: hydrogen_spectrum, kind: derived, topic: spectra, status: done}
-  - {id: molecular_rotation, kind: law, topic: molecular_motion, status: planned}
+  - {id: molecular_rotation, kind: law, topic: molecular_motion, status: done}

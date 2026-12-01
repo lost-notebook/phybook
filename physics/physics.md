@@ -19,7 +19,7 @@ This book holds the laws, definitions and formulas. Each rule is stored once, un
 | [Optics](optics/optics.md) | 19 of 19 done |
 | [Relativity](relativity/relativity.md) | 10 of 10 done |
 | [Quantum mechanics](quantum_mechanics/quantum_mechanics.md) | 8 of 8 done |
-| [Atomic and molecular physics](atomic_and_molecular_physics/atomic_and_molecular_physics.md) | 2 of 3 done |
+| [Atomic and molecular physics](atomic_and_molecular_physics/atomic_and_molecular_physics.md) | 3 of 3 done |
 | [Condensed matter](condensed_matter/condensed_matter.md) | 9 of 9 done |
 | [Nuclear physics](nuclear_physics/nuclear_physics.md) | 9 of 12 done |
 | [Particle physics and quantum fields](particle_physics_and_quantum_fields/particle_physics_and_quantum_fields.md) | 0 of 3 done |

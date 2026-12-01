@@ -1,0 +1,29 @@
+id: molecular_rotation
+title: Rotational energy of a simple molecule
+kind: law
+sector: atomic_and_molecular_physics
+topic: molecular_motion
+also_in: []
+fields: [atomic_and_molecular_physics, quantum_mechanics]
+
+formula: "E_l = l * (l + 1) * hbar**2 / (2 * I)"
+unit_check: automatic
+symbols:
+  E_l: {meaning: rotational energy, unit: J}
+  l: {meaning: 'rotation number: 0, 1, 2, ...', unit: '1'}
+  hbar: {meaning: reduced Planck constant, unit: J*s}
+  I: {meaning: molecule's moment of inertia, unit: kg*m^2}
+constraints: [l is a whole number from 0, hbar > 0, I > 0]
+assumes: [rigid molecule with two atoms, rotation is separate from vibration]
+does_not_apply_to: [molecules that stretch a lot as they rotate]
+
+derived_from: []
+same_effect_as: []
+related: [quantum_oscillator]
+
+lean_status: stated
+sources:
+  - {supports: Rotational energy levels of molecules, url: 'https://openstax.org/books/university-physics-volume-3/pages/9-2-molecular-spectra'}
+review:
+  physics: pending
+  lean_meaning: pending

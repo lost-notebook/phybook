@@ -26,6 +26,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Hydrogen energy levels (Bohr model)](../physics/atomic_and_molecular_physics/hydrogen_atom/bohr_hydrogen_energy/bohr_hydrogen_energy.md) | `E_n = -m_e * k**2 * e**4 / (2 * n**2 * hbar**2)` | Derived formula | Proved from its stated assumptions |
+| [Rotational energy of a simple molecule](../physics/atomic_and_molecular_physics/molecular_motion/molecular_rotation/molecular_rotation.md) | `E_l = l * (l + 1) * hbar**2 / (2 * I)` | Law | Stated, not proved |
 
 ## Objects
 

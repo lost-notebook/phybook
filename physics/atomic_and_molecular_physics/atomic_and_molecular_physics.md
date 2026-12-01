@@ -5,7 +5,7 @@ tags: [sector]
 # Atomic and molecular physics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 2 of 3 rules done. **Reviewed by a person:** 0 of 2.
+**Core checklist:** 3 of 3 rules done. **Reviewed by a person:** 0 of 3.
 
 ## Topics
 
@@ -14,9 +14,5 @@ tags: [sector]
 - [Spectra](spectra/spectra.md): 1 rule
 - Transitions: no rules yet
 - Molecular bonds: no rules yet
-- Molecular motion: no rules yet
-
-## Not done yet
-
-- `molecular_rotation` (planned)
+- [Molecular motion](molecular_motion/molecular_motion.md): 1 rule
 <!-- END GENERATED: links -->

@@ -48,7 +48,7 @@ It's a useful starting point for small molecular vibrations. Larger vibrations d
 
 - **Topic:** [Quantum systems](../quantum_systems.md)
 - **Fields:** [Quantum Mechanics](../../../../fields/field_quantum_mechanics.md), [Vibrations and Oscillations](../../../../fields/field_vibrations_and_oscillations.md)
-- **Related:** [Simple harmonic motion](../../../classical_mechanics/oscillations/simple_harmonic_motion/simple_harmonic_motion.md), [Time-independent Schrödinger equation](../../schrodinger_equation/schrodinger_time_independent/schrodinger_time_independent.md)
+- **Related:** [Simple harmonic motion](../../../classical_mechanics/oscillations/simple_harmonic_motion/simple_harmonic_motion.md), [Time-independent Schrödinger equation](../../schrodinger_equation/schrodinger_time_independent/schrodinger_time_independent.md), [Rotational energy of a simple molecule](../../../atomic_and_molecular_physics/molecular_motion/molecular_rotation/molecular_rotation.md)
 
 ## Sources
 
