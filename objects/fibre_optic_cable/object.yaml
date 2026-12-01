@@ -1,0 +1,20 @@
+id: fibre_optic_cable
+title: Fibre-optic cable
+fields:
+- photonics
+- optics
+directions: Power sent in the chosen direction is positive. Loss is given as a positive number of decibels.
+parts: []
+properties:
+  L:
+    meaning: fibre length
+    unit: m
+  a_dB:
+    meaning: loss in decibels for each metre
+    unit: dB/m
+rules: []
+situations: []
+results: []
+missing_rules:
+- signal spreading
+- losses at connectors, joins and bends

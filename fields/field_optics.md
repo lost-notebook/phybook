@@ -47,4 +47,5 @@ tags: [field]
 ## Objects
 
 - [Camera](../objects/camera/camera.md)
+- [Fibre-optic cable](../objects/fibre_optic_cable/fibre_optic_cable.md)
 <!-- END GENERATED: links -->

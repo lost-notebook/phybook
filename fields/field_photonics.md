@@ -30,5 +30,6 @@ tags: [field]
 
 ## Objects
 
+- [Fibre-optic cable](../objects/fibre_optic_cable/fibre_optic_cable.md)
 - [Silicon solar cell](../objects/solar_cell/solar_cell.md)
 <!-- END GENERATED: links -->
