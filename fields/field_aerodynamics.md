@@ -20,6 +20,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Air drag](../physics/fluid_dynamics/drag/air_drag/air_drag.md) | `F_d = C_d * rho * A_b * v**2 / 2` | Experimental formula | Stated, not proved |
+| [Bernoulli's equation](../physics/fluid_dynamics/fluid_flow/bernoulli_equation/bernoulli_equation.md) | `p_1 + rho * v_1**2 / 2 + rho * g * y_1 = p_2 + rho * v_2**2 / 2 + rho * g * y_2` | Derived formula | Proved from its stated assumptions |
 | [Propeller thrust](../physics/fluid_dynamics/propellers/propeller_thrust/propeller_thrust.md) | `T = C_T * rho * n**2 * D**4` | Experimental formula | Stated, not proved |
 | [Rotor airflow on the body](../physics/fluid_dynamics/drag/airflow_on_body/airflow_on_body.md) | `F_b = C_b * rho * A_s * v_b**2 / 2` | Experimental formula | Stated, not proved |
 | [Rotor ground effect (Cheeseman–Bennett)](../physics/fluid_dynamics/propellers/ground_effect/ground_effect.md) | `T_g = T / (1 - (R / (4 * z))**2)` | Experimental formula | Stated, not proved |

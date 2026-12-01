@@ -1,0 +1,33 @@
+id: bernoulli_equation
+title: Bernoulli's equation
+kind: derived
+sector: fluid_dynamics
+topic: fluid_flow
+also_in: [classical_mechanics]
+fields: [fluid_mechanics, aerodynamics]
+
+formula: "p_1 + rho * v_1**2 / 2 + rho * g * y_1 = p_2 + rho * v_2**2 / 2 + rho * g * y_2"
+unit_check: automatic
+symbols:
+  p_1: {meaning: pressure at point 1, unit: Pa}
+  rho: {meaning: fluid density, unit: kg/m^3}
+  v_1: {meaning: speed at point 1, unit: m/s}
+  g: {meaning: strength of gravity, unit: m/s^2}
+  y_1: {meaning: height of point 1, unit: m}
+  p_2: {meaning: pressure at point 2, unit: Pa}
+  v_2: {meaning: speed at point 2, unit: m/s}
+  y_2: {meaning: height of point 2, unit: m}
+constraints: [rho > 0, g > 0]
+assumes: [steady flow along one streamline, constant density, no friction, no energy added or removed]
+does_not_apply_to: ['flow across a pump, fan or propeller', significant friction, large changes in density]
+
+derived_from: [mass_density, work_energy_theorem, conservative_work, kinetic_energy, gravitational_potential_energy]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: 'Bernoulli''s equation, its limits and how it follows from work and energy', url: 'https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation'}
+review:
+  physics: pending
+  lean_meaning: pending

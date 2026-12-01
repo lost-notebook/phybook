@@ -25,5 +25,6 @@ tags: [sector]
 
 ## Related rules stored elsewhere
 
+- [Bernoulli's equation](../fluid_dynamics/fluid_flow/bernoulli_equation/bernoulli_equation.md)
 - [Propeller torque](../fluid_dynamics/propellers/propeller_torque/propeller_torque.md)
 <!-- END GENERATED: links -->

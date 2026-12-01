@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add Bernoulli's equation rule
+
+- **Changed:** `bernoulli_equation`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Fluid Mechanics and Aerodynamics.
+
 ## 2026-12-01: Add continuity equation rule
 
 - **Changed:** `continuity_equation`

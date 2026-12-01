@@ -46,7 +46,7 @@ Use it for a uniform material, or to find an average. A gas's density changes a 
 
 - **Topic:** [Pressure](../pressure.md)
 - **Fields:** [Fluid Mechanics](../../../../fields/field_fluid_mechanics.md)
-- **Used to derive:** [Pressure with depth](../hydrostatic_pressure/hydrostatic_pressure.md)
+- **Used to derive:** [Bernoulli's equation](../../fluid_flow/bernoulli_equation/bernoulli_equation.md), [Pressure with depth](../hydrostatic_pressure/hydrostatic_pressure.md)
 
 ## Sources
 

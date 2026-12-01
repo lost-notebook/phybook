@@ -23,7 +23,7 @@ rules:
   - {id: buoyant_force, kind: derived, topic: buoyancy, status: done}
   - {id: volume_flow_rate, kind: definition, topic: fluid_flow, status: done}
   - {id: continuity_equation, kind: derived, topic: fluid_flow, status: done}
-  - {id: bernoulli_equation, kind: derived, topic: fluid_flow, status: planned}
+  - {id: bernoulli_equation, kind: derived, topic: fluid_flow, status: done}
   - {id: torricelli_law, kind: derived, topic: fluid_flow, status: planned}
   - {id: newton_viscosity, kind: experimental, topic: viscosity, status: planned}
   - {id: reynolds_number, kind: definition, topic: turbulence, status: planned}
