@@ -48,6 +48,7 @@ It doesn't include losses inside the engine. Don't use it for rockets, or when s
 - **Topic:** [Jet and rocket propulsion](../jet_and_rocket_propulsion.md)
 - **Fields:** [Propulsion Physics](../../../../fields/field_propulsion_physics.md)
 - **Builds on:** [General thrust equation](../general_thrust/general_thrust.md), [Power from a moving force](../../../classical_mechanics/energy/mechanical_power/mechanical_power.md)
+- **Related:** [Betz limit](../../../earth_and_environmental_physics/renewable_energy/betz_limit/betz_limit.md)
 
 ## Sources
 

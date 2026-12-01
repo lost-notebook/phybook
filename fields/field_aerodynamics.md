@@ -49,6 +49,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Betz limit](../physics/earth_and_environmental_physics/renewable_energy/betz_limit/betz_limit.md) | `C_P <= 16 / 27` | Derived formula | Proved from its stated assumptions |
 | [Power carried by wind](../physics/earth_and_environmental_physics/renewable_energy/wind_power/wind_power.md) | `P_w = rho * A * v**3 / 2` | Derived formula | Proved from its stated assumptions |
 
 ## Objects

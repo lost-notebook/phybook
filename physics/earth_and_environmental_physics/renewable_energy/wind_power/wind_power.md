@@ -49,6 +49,7 @@ A turbine can't take all this power, because the air must keep moving. Average t
 - **Topic:** [Renewable energy](../renewable_energy.md)
 - **Fields:** [Environmental Physics](../../../../fields/field_environmental_physics.md), [Aerodynamics](../../../../fields/field_aerodynamics.md)
 - **Builds on:** [Mass flow rate](../../../fluid_dynamics/fluid_flow/mass_flow_rate/mass_flow_rate.md), [Kinetic energy](../../../classical_mechanics/energy/kinetic_energy/kinetic_energy.md)
+- **Used to derive:** [Betz limit](../betz_limit/betz_limit.md)
 
 ## Sources
 

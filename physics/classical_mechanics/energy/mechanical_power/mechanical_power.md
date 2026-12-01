@@ -45,7 +45,7 @@ It gives the power at one moment. If the force is at an angle, use only the part
 
 - **Topic:** [Energy](../energy.md)
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md), [Vehicle Dynamics](../../../../fields/field_vehicle_dynamics.md)
-- **Used to derive:** [Driving force from engine torque](../../vehicle_dynamics/wheel_drive_force/wheel_drive_force.md), [Propulsive efficiency](../../../fluid_dynamics/jet_and_rocket_propulsion/propulsive_efficiency/propulsive_efficiency.md), [Propeller efficiency](../../../fluid_dynamics/propellers/propeller_efficiency/propeller_efficiency.md)
+- **Used to derive:** [Driving force from engine torque](../../vehicle_dynamics/wheel_drive_force/wheel_drive_force.md), [Betz limit](../../../earth_and_environmental_physics/renewable_energy/betz_limit/betz_limit.md), [Propulsive efficiency](../../../fluid_dynamics/jet_and_rocket_propulsion/propulsive_efficiency/propulsive_efficiency.md), [Propeller efficiency](../../../fluid_dynamics/propellers/propeller_efficiency/propeller_efficiency.md)
 - **Related:** [Work](../work/work.md), [Rotational power](../../rotational_motion/rotational_power/rotational_power.md), [Force needed at a steady speed](../../vehicle_dynamics/road_load/road_load.md)
 - **Situations:** [Car: Driving at a steady speed](../../../../objects/car/situations/car_steady_speed.md)
 - **Objects:** [Car](../../../../objects/car/car.md)

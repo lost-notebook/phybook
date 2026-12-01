@@ -13,4 +13,4 @@ rules:
   - {id: gaussian_plume, kind: experimental, topic: pollution, status: done}
   - {id: darcy_groundwater, kind: experimental, topic: groundwater, status: done}
   - {id: wind_power, kind: derived, topic: renewable_energy, status: done}
-  - {id: betz_limit, kind: derived, topic: renewable_energy, status: planned}
+  - {id: betz_limit, kind: derived, topic: renewable_energy, status: done}
