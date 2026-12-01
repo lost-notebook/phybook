@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Replace the source for pipe pressure loss
+
+- **Changed:** `pipe_pressure_loss`
+- **What:** Three MIT OpenCourseWare lectures and a NASA report replace the scanned course notes. The lectures give the loss as head, so multiply by rho*g to get our pressure formula. The formula, conditions, note and Lean files are unchanged, and the reviews were already pending.
+- **Why:** Together, they cover the formula, its conditions, friction factors and other losses. The status of the old notes was unclear.
+
 ## 2026-12-01: Replace a source for Poiseuille's law
 
 - **Changed:** `poiseuille_flow`

@@ -55,5 +55,8 @@ Use it for straight parts of a full pipe, away from the entrance. Bends, valves 
 
 ## Sources
 
-- <https://web.mit.edu/snively/www/2_006%20Coursenotes.pdf>: Equations 9.140–9.143: pressure drop, the Darcy friction factor and how it differs from the Fanning factor
+- <https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/263989bf831663cb402904a68e7d2868_lecture14.pdf>: Friction loss when conditions are the same along the pipe, how height is included, and how the friction factor depends on flow and roughness (Lecture 14, pages 1–3)
+- <https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/6b93ddf752f1d39439e7e3460b094b82_lecture15.pdf>: The Darcy friction factor 64/Re for smooth flow (Lecture 15, page 6)
+- <https://ocw.mit.edu/courses/1-060-engineering-mechanics-ii-spring-2006/3a800660e36bf54f7920afabc2cdd229_lecture16.pdf>: The Darcy–Weisbach formula as head loss (multiply by rho*g for pressure), the friction chart and extra losses (Lecture 16, pages 1–4 and 6–8)
+- <https://ntrs.nasa.gov/api/citations/19720017818/downloads/19720017818.pdf>: The Fanning friction factor is one-fourth of the Darcy factor (page 34, PDF page 36)
 <!-- END GENERATED: links -->
