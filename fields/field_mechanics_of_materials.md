@@ -25,6 +25,7 @@ tags: [field]
 | [Normal stress](../physics/materials_and_solid_mechanics/stress/normal_stress/normal_stress.md) | `sigma = F / A` | Definition | Stated, not proved |
 | [Poisson's ratio](../physics/materials_and_solid_mechanics/elasticity/poisson_ratio/poisson_ratio.md) | `nu = -eps_t / eps_l` | Definition | Stated, not proved |
 | [Stretch of a rod](../physics/materials_and_solid_mechanics/elasticity/rod_extension/rod_extension.md) | `dL = F * L_0 / (A * E)` | Derived formula | Proved from its stated assumptions |
+| [Twisting a round shaft](../physics/materials_and_solid_mechanics/torsion/shaft_torsion/shaft_torsion.md) | `J = pi * R**4 / 2; phi = T * L / (G * J); tau_max = T * R / J` | Derived formula | Proved from its stated assumptions |
 
 ## Objects
 

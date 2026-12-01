@@ -11,7 +11,7 @@ rules:
   - {id: poisson_ratio, kind: definition, topic: elasticity, status: done}
   - {id: shear_modulus, kind: experimental, topic: elasticity, status: done}
   - {id: rod_extension, kind: derived, topic: elasticity, status: done}
-  - {id: shaft_torsion, kind: derived, topic: torsion, status: planned}
+  - {id: shaft_torsion, kind: derived, topic: torsion, status: done}
   - {id: rectangle_second_moment, kind: derived, topic: bending, status: planned}
   - {id: bending_strain, kind: derived, topic: bending, status: planned}
   - {id: bending_stress, kind: derived, topic: bending, status: planned}

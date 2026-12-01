@@ -36,6 +36,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Bearing friction (Petrov)](../physics/materials_and_solid_mechanics/wear_and_lubrication/petrov_bearing_torque/petrov_bearing_torque.md) | `tau_b = 2 * pi * mu * r**3 * b * omega / c` | Derived formula | Proved from its stated assumptions |
+| [Twisting a round shaft](../physics/materials_and_solid_mechanics/torsion/shaft_torsion/shaft_torsion.md) | `J = pi * R**4 / 2; phi = T * L / (G * J); tau_max = T * R / J` | Derived formula | Proved from its stated assumptions |
 
 ### [Fluid dynamics](../physics/fluid_dynamics/fluid_dynamics.md)
 

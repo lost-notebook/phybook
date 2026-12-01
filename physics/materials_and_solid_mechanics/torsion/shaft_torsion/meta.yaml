@@ -1,0 +1,32 @@
+id: shaft_torsion
+title: Twisting a round shaft
+kind: derived
+sector: materials_and_solid_mechanics
+topic: torsion
+also_in: []
+fields: [mechanics_of_materials, rotational_dynamics]
+
+formula: "J = pi * R**4 / 2; phi = T * L / (G * J); tau_max = T * R / J"
+unit_check: automatic
+symbols:
+  J: {meaning: polar second moment of area, unit: m^4}
+  R: {meaning: shaft radius, unit: m}
+  phi: {meaning: angle of twist, unit: rad}
+  T: {meaning: torque, unit: N*m}
+  L: {meaning: shaft length, unit: m}
+  G: {meaning: shear modulus, unit: Pa}
+  tau_max: {meaning: 'highest shear stress, at the surface', unit: Pa}
+constraints: [R > 0, L > 0, G > 0]
+assumes: [solid round shaft with the same torque all along it, cross-sections stay flat and turn without changing shape, 'small strains, within the elastic range', uniform material with the same properties in every direction]
+does_not_apply_to: [shafts that aren't round, after yielding]
+
+derived_from: [shear_modulus]
+same_effect_as: []
+related: [disk_moment_of_inertia]
+
+lean_status: proved
+sources:
+  - {supports: Torsion of round shafts and how the formulas are worked out, url: 'https://web.mit.edu/course/3/3.11/www/modules/torsion.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

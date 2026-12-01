@@ -47,7 +47,7 @@ Use it for a uniform solid disk or cylinder about its central axis. A bicycle wh
 
 - **Topic:** [Rotational motion](../rotational_motion.md)
 - **Fields:** [Rotational Dynamics](../../../../fields/field_rotational_dynamics.md)
-- **Related:** [Moment of inertia](../moment_of_inertia/moment_of_inertia.md)
+- **Related:** [Moment of inertia](../moment_of_inertia/moment_of_inertia.md), [Twisting a round shaft](../../../materials_and_solid_mechanics/torsion/shaft_torsion/shaft_torsion.md)
 
 ## Sources
 

@@ -5,7 +5,7 @@ tags: [sector]
 # Materials and solid mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 10 of 28 rules done. **Reviewed by a person:** 0 of 10.
+**Core checklist:** 11 of 28 rules done. **Reviewed by a person:** 0 of 11.
 
 ## Topics
 
@@ -13,7 +13,7 @@ tags: [sector]
 - [Strain](strain/strain.md): 1 rule
 - [Elasticity](elasticity/elasticity.md): 4 rules
 - Bending: no rules yet
-- Torsion: no rules yet
+- [Torsion](torsion/torsion.md): 1 rule
 - Buckling: no rules yet
 - Fatigue: no rules yet
 - Fracture: no rules yet
@@ -26,7 +26,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `shaft_torsion` (planned)
 - `rectangle_second_moment` (planned)
 - `bending_strain` (planned)
 - `bending_stress` (planned)
