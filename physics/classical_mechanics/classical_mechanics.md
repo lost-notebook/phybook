@@ -5,7 +5,7 @@ tags: [sector]
 # Classical mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 21 of 26 rules done. **Reviewed by a person:** 0 of 21.
+**Core checklist:** 22 of 26 rules done. **Reviewed by a person:** 0 of 22.
 
 ## Topics
 
@@ -16,7 +16,7 @@ tags: [sector]
 - Energy: no rules yet
 - Momentum: no rules yet
 - [Rotational motion](rotational_motion/rotational_motion.md): 1 rule
-- Friction: no rules yet
+- [Friction](friction/friction.md): 1 rule
 - Oscillations: no rules yet
 - Lagrangian and Hamiltonian mechanics: no rules yet
 - Statics: no rules yet
@@ -25,7 +25,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `static_friction_limit` (planned)
 - `kinetic_friction` (planned)
 - `sliding_angle` (planned)
 - `spring_force` (planned)

@@ -1,0 +1,55 @@
+---
+tags: [rule, experimental]
+---
+
+# Maximum static friction
+
+<!-- BEGIN GENERATED: facts -->
+**Experimental formula**
+
+```text
+f_max = mu_s * N
+```
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| `f_max` | largest possible static friction | `N` |
+| `mu_s` | measured coefficient of static friction | none |
+| `N` | normal force | `N` |
+
+- **Conditions:** `mu_s >= 0`; `N >= 0`
+- **Assumes:** dry surfaces that aren't sliding past each other; mu_s was measured for these surfaces
+- **Doesn't apply to:** surfaces already sliding; lubricated surfaces
+- **Lean:** Stated, not proved ([Formula.lean](Formula.lean))
+- **Units:** checked automatically
+- **Human review:** physics pending, Lean meaning pending
+<!-- END GENERATED: facts -->
+
+## What it means
+
+Static friction stops surfaces from starting to slide. It's only as large as it needs to be, up to this limit. If keeping the object still would need more than `f_max`, it slides.
+
+## Worked example
+
+A box has a normal force of 20 N, and `μ_s = 0.50` (made-up values). Static friction can be anything up to `0.50 × 20 = 10 N`. If you push the box sideways with 6 N and it stays still, friction is 6 N.
+
+## When it works
+
+Use it for dry surfaces that aren't sliding. It's an approximation based on experiments. Dirt, water, surface texture and other conditions can change `μ_s`.
+
+## Common mistakes
+
+- Assuming static friction always equals `f_max`.
+- Using weight instead of the normal force.
+
+<!-- BEGIN GENERATED: links -->
+## Connections
+
+- **Topic:** [Friction](../friction.md)
+- **Also in:** [Materials and solid mechanics](../../../materials_and_solid_mechanics/materials_and_solid_mechanics.md)
+- **Fields:** [Dynamics](../../../../fields/field_dynamics.md), [Tribology](../../../../fields/field_tribology.md), [Statics](../../../../fields/field_statics.md)
+
+## Sources
+
+- <https://openstax.org/books/university-physics-volume-1/pages/6-2-friction>: The limit on static friction, and that friction formulas are approximate
+<!-- END GENERATED: links -->

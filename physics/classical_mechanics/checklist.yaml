@@ -22,7 +22,7 @@ rules:
   - {id: newton_first_law, kind: law, topic: dynamics, status: done}
   - {id: weight_on_slope, kind: definition, topic: forces, status: done}
   - {id: slope_normal_force, kind: derived, topic: forces, status: done}
-  - {id: static_friction_limit, kind: experimental, topic: friction, status: planned}
+  - {id: static_friction_limit, kind: experimental, topic: friction, status: done}
   - {id: kinetic_friction, kind: experimental, topic: friction, status: planned}
   - {id: sliding_angle, kind: derived, topic: friction, status: planned}
   - {id: spring_force, kind: experimental, topic: forces, status: planned}

@@ -1,0 +1,28 @@
+id: static_friction_limit
+title: Maximum static friction
+kind: experimental
+sector: classical_mechanics
+topic: friction
+also_in: [materials_and_solid_mechanics]
+fields: [dynamics, tribology, statics]
+
+formula: "f_max = mu_s * N"
+unit_check: automatic
+symbols:
+  f_max: {meaning: largest possible static friction, unit: N}
+  mu_s: {meaning: measured coefficient of static friction, unit: '1'}
+  N: {meaning: normal force, unit: N}
+constraints: [mu_s >= 0, N >= 0]
+assumes: [dry surfaces that aren't sliding past each other, mu_s was measured for these surfaces]
+does_not_apply_to: [surfaces already sliding, lubricated surfaces]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: 'The limit on static friction, and that friction formulas are approximate', url: 'https://openstax.org/books/university-physics-volume-1/pages/6-2-friction'}
+review:
+  physics: pending
+  lean_meaning: pending

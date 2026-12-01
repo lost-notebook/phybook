@@ -23,4 +23,8 @@ tags: [sector]
 - Diffusion: no rules yet
 - Thermal expansion: no rules yet
 - Creep: no rules yet
+
+## Related rules stored elsewhere
+
+- [Maximum static friction](../classical_mechanics/friction/static_friction_limit/static_friction_limit.md)
 <!-- END GENERATED: links -->
