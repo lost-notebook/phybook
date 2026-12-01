@@ -14,5 +14,6 @@ This book shows what acts on an object in each situation, and links to the rules
 - [Motor with propeller](motor_with_propeller/motor_with_propeller.md)
 - [Paper plane](paper_plane/paper_plane.md)
 - [Propeller](propeller/propeller.md)
+- [Refrigerator](refrigerator/refrigerator.md)
 - [Water tank and tap](water_tank_and_tap/water_tank_and_tap.md)
 <!-- END GENERATED: links -->

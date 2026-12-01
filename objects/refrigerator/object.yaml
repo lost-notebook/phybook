@@ -1,0 +1,25 @@
+id: refrigerator
+title: Refrigerator
+fields:
+- thermodynamics
+- heat_transfer
+directions: Heat taken from the cold space, heat released to the room and work put in are all given as
+  positive amounts.
+parts: []
+properties:
+  Q_c:
+    meaning: heat taken from the cold space in one cycle
+    unit: J
+  W:
+    meaning: work put in during one cycle
+    unit: J
+  T_c:
+    meaning: absolute temperature of the cold space
+    unit: K
+  T_h:
+    meaning: absolute temperature of the room
+    unit: K
+rules: []
+situations: []
+results: []
+missing_rules: []

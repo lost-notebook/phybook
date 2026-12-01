@@ -33,5 +33,5 @@ tags: [field]
 
 ## Objects
 
-No objects yet.
+- [Refrigerator](../objects/refrigerator/refrigerator.md)
 <!-- END GENERATED: links -->
