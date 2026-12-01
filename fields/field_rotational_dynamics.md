@@ -23,5 +23,5 @@ tags: [field]
 
 ## Objects
 
-No objects yet.
+- [Motor](../objects/motor/motor.md)
 <!-- END GENERATED: links -->

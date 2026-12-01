@@ -1,0 +1,28 @@
+id: motor
+title: Motor
+fields:
+- electromagnetism
+- electronics
+- rotational_dynamics
+directions: Positive current produces positive torque in the motor's chosen direction of spin.
+parts: []
+properties:
+  K_t:
+    meaning: torque constant
+    unit: N*m/A
+  R:
+    meaning: winding resistance
+    unit: ohm
+  I:
+    meaning: moment of inertia of the spinning parts
+    unit: kg*m^2
+rules:
+- dc_motor_torque
+- resistive_heating
+- rotational_second_law
+situations: []
+results: []
+missing_rules:
+- motor back-EMF
+- motor friction torque
+- how hot the motor gets

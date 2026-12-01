@@ -49,6 +49,7 @@ It works for rigid objects turning about a fixed axis. Measure every torque and 
 - **Topic:** [Rotational motion](../rotational_motion.md)
 - **Fields:** [Rotational Dynamics](../../../../fields/field_rotational_dynamics.md)
 - **Related:** [Newton's second law](../../dynamics/newton_second_law/newton_second_law.md), [Propeller torque](../../../fluid_dynamics/propellers/propeller_torque/propeller_torque.md)
+- **Objects:** [Motor](../../../../objects/motor/motor.md)
 
 ## Sources
 

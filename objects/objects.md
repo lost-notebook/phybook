@@ -7,5 +7,5 @@ tags: [book]
 This book shows what acts on an object in each situation, and links to the rules in Book 1 that describe it. It adds only what is specific to the object.
 
 <!-- BEGIN GENERATED: links -->
-No objects yet.
+- [Motor](motor/motor.md)
 <!-- END GENERATED: links -->
