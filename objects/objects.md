@@ -35,4 +35,5 @@ This book shows what acts on an object in each situation, and links to the rules
 - [Ionisation smoke detector](smoke_detector/smoke_detector.md)
 - [Silicon solar cell](solar_cell/solar_cell.md)
 - [Water tank and tap](water_tank_and_tap/water_tank_and_tap.md)
+- [Wind turbine](wind_turbine/wind_turbine.md)
 <!-- END GENERATED: links -->

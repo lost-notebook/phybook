@@ -61,4 +61,5 @@ tags: [field]
 - [Motor with propeller](../objects/motor_with_propeller/motor_with_propeller.md)
 - [Paper plane](../objects/paper_plane/paper_plane.md)
 - [Propeller](../objects/propeller/propeller.md)
+- [Wind turbine](../objects/wind_turbine/wind_turbine.md)
 <!-- END GENERATED: links -->

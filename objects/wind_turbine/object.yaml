@@ -1,0 +1,18 @@
+id: wind_turbine
+title: Wind turbine
+fields:
+- environmental_physics
+- aerodynamics
+- rotational_dynamics
+directions: Power taken from the wind is positive.
+parts: []
+properties:
+  A:
+    meaning: area swept by the blades
+    unit: m^2
+rules: []
+situations: []
+results: []
+missing_rules:
+- full electrical output
+- blade strength and fatigue

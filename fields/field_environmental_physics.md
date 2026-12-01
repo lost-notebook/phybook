@@ -22,5 +22,5 @@ tags: [field]
 
 ## Objects
 
-No objects yet.
+- [Wind turbine](../objects/wind_turbine/wind_turbine.md)
 <!-- END GENERATED: links -->
