@@ -49,6 +49,8 @@ Say whether pressure is measured beside the blast or on a surface that reflects 
 - **Topic:** [Explosions and blast waves](../explosions_and_blast_waves.md)
 - **Fields:** [Explosion Physics](../../../../fields/field_explosion_physics.md)
 - **Related:** [Impulse](../../../classical_mechanics/momentum/impulse/impulse.md)
+- **Situations:** [Bursting balloon: Bursting](../../../../objects/bursting_balloon/situations/bursting_balloon_bursting.md)
+- **Objects:** [Bursting balloon](../../../../objects/bursting_balloon/bursting_balloon.md)
 
 ## Sources
 

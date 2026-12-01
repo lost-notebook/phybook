@@ -20,6 +20,16 @@ A small air-filled rubber balloon. This page explains its sound and energy, **no
 
 - **Fields:** [Explosion Physics](../../fields/field_explosion_physics.md), [Thermodynamics](../../fields/field_thermodynamics.md)
 
+### Situations
+
+- [Bursting](situations/bursting_balloon_bursting.md): [Pressure](../../physics/fluid_dynamics/pressure/fluid_pressure/fluid_pressure.md), [Extra internal energy in compressed gas](../../physics/thermodynamics_and_heat_transfer/gases/compressed_gas_energy/compressed_gas_energy.md), [Speed of sound in a gas](../../physics/waves_and_acoustics/sound/gas_sound_speed/gas_sound_speed.md), [Blast impulse on each square metre](../../physics/fluid_dynamics/explosions_and_blast_waves/blast_impulse/blast_impulse.md)
+
+### Physics by sector
+
+- **[Fluid dynamics](../../physics/fluid_dynamics/fluid_dynamics.md):** [Pressure](../../physics/fluid_dynamics/pressure/fluid_pressure/fluid_pressure.md), [Blast impulse on each square metre](../../physics/fluid_dynamics/explosions_and_blast_waves/blast_impulse/blast_impulse.md)
+- **[Thermodynamics and heat transfer](../../physics/thermodynamics_and_heat_transfer/thermodynamics_and_heat_transfer.md):** [Extra internal energy in compressed gas](../../physics/thermodynamics_and_heat_transfer/gases/compressed_gas_energy/compressed_gas_energy.md)
+- **[Waves and acoustics](../../physics/waves_and_acoustics/waves_and_acoustics.md):** [Speed of sound in a gas](../../physics/waves_and_acoustics/sound/gas_sound_speed/gas_sound_speed.md)
+
 ### Missing rules
 
 - energy stored in stretched rubber

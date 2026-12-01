@@ -53,8 +53,8 @@ Use it for gases that are close to ideal. Humidity slightly changes the speed in
 - **Fields:** [Acoustics](../../../../fields/field_acoustics.md), [Aerodynamics](../../../../fields/field_aerodynamics.md), [Atmospheric Physics](../../../../fields/field_atmospheric_physics.md)
 - **Builds on:** [Ideal gas law](../../../thermodynamics_and_heat_transfer/gases/ideal_gas_law/ideal_gas_law.md), [Density](../../../fluid_dynamics/pressure/mass_density/mass_density.md)
 - **Related:** [Mach number](../../../fluid_dynamics/compressible_flow/mach_number/mach_number.md)
-- **Situations:** [Loudspeaker: Playing in an open space](../../../../objects/loudspeaker/situations/loudspeaker_open_space.md)
-- **Objects:** [Loudspeaker](../../../../objects/loudspeaker/loudspeaker.md)
+- **Situations:** [Bursting balloon: Bursting](../../../../objects/bursting_balloon/situations/bursting_balloon_bursting.md), [Loudspeaker: Playing in an open space](../../../../objects/loudspeaker/situations/loudspeaker_open_space.md)
+- **Objects:** [Bursting balloon](../../../../objects/bursting_balloon/bursting_balloon.md), [Loudspeaker](../../../../objects/loudspeaker/loudspeaker.md)
 
 ## Sources
 

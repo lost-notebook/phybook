@@ -13,7 +13,24 @@ properties:
     meaning: pressure inside minus pressure outside
     unit: Pa
 rules: []
-situations: []
+situations:
+- id: bursting_balloon_bursting
+  title: Bursting
+  conditions:
+  - filled with air, not a gas that can burn
+  - outside pressure stays steady
+  effects:
+  - name: air pressure difference
+    direction: outward
+    calculate_with: fluid_pressure
+  other_rules:
+  - compressed_gas_energy
+  - gas_sound_speed
+  - blast_impulse
+  results: []
+  missing_rules:
+  - energy stored in stretched rubber
+  - exact burst sound and pressure
 results: []
 missing_rules:
 - energy stored in stretched rubber
