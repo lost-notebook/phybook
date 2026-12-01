@@ -1,0 +1,29 @@
+id: faraday_coil
+title: Faraday's law for a coil
+kind: derived
+sector: electromagnetism
+topic: induction
+also_in: []
+fields: [electromagnetism]
+
+formula: "emf = -N * dPhi"
+unit_check: automatic
+symbols:
+  emf: {meaning: voltage generated around the coil, unit: V}
+  N: {meaning: number of turns, unit: '1'}
+  dPhi: {meaning: rate of change of flux through each turn, unit: V}
+constraints: [N > 0]
+assumes: [the coil doesn't move or change shape, the same changing flux passes through every turn]
+does_not_apply_to: ['moving coils, for this proof']
+
+derived_from: [maxwell_equations]
+same_effect_as: []
+related: [magnetic_flux]
+
+lean_status: proved
+sources:
+  - {supports: Faraday's law for a coil with several turns, url: 'https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law'}
+  - {supports: Lenz's law and what the minus sign means, url: 'https://openstax.org/books/university-physics-volume-2/pages/13-2-lenzs-law'}
+review:
+  physics: pending
+  lean_meaning: pending

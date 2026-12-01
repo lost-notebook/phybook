@@ -46,6 +46,7 @@ Use it for a uniform field and a flat area. Otherwise, add up the flux through s
 
 - **Topic:** [Induction](../induction.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md)
+- **Related:** [Faraday's law for a coil](../faraday_coil/faraday_coil.md)
 
 ## Sources
 

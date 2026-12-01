@@ -9,5 +9,6 @@ tags: [topic]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Faraday's law for a coil](faraday_coil/faraday_coil.md) | `emf = -N * dPhi` | Derived formula | Proved from its stated assumptions |
 | [Magnetic flux](magnetic_flux/magnetic_flux.md) | `Phi = B * A * cos(theta)` | Definition | Stated, not proved |
 <!-- END GENERATED: links -->
