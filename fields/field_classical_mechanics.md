@@ -34,6 +34,12 @@ tags: [field]
 | [Work and potential energy](../physics/classical_mechanics/energy/conservative_work/conservative_work.md) | `W_c = -(U_f - U_i)` | Definition | Stated, not proved |
 | [Work–energy theorem](../physics/classical_mechanics/energy/work_energy_theorem/work_energy_theorem.md) | `W_net = K_f - K_i` | Derived formula | Proved from its stated assumptions |
 
+### [Astrophysics and cosmology](../physics/astrophysics_and_cosmology/astrophysics_and_cosmology.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Circular orbit speed](../physics/astrophysics_and_cosmology/orbits/circular_orbit_speed/circular_orbit_speed.md) | `v_o = sqrt(G * M / r)` | Derived formula | Proved from its stated assumptions |
+
 ## Objects
 
 No objects yet.

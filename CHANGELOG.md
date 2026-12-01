@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add circular orbit speed rule
+
+- **Changed:** `circular_orbit_speed`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for the Low-priority areas.
+
 ## 2026-12-01: Add gravitational energy of two objects rule
 
 - **Changed:** `gravitational_potential_energy_general`

@@ -1,7 +1,7 @@
 # Core rules for this sector. Status: planned, in_progress or done.
 status: agreed
 rules:
-  - {id: circular_orbit_speed, kind: derived, topic: orbits, status: planned}
+  - {id: circular_orbit_speed, kind: derived, topic: orbits, status: done}
   - {id: kepler_third_law, kind: derived, topic: orbits, status: planned}
   - {id: escape_speed, kind: derived, topic: orbits, status: planned}
   - {id: star_luminosity, kind: derived, topic: stars, status: planned}
