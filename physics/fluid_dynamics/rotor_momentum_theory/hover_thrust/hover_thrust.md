@@ -53,6 +53,8 @@ Use it for an ideal rotor hovering steadily in still air, away from the ground. 
 - **Used to derive:** [Ideal hover air speed](../hover_air_speed/hover_air_speed.md)
 - **Describes the same effect as:** [Propeller thrust](../../propellers/propeller_thrust/propeller_thrust.md)
 - **Related:** [Rotor ground effect (Cheeseman–Bennett)](../../propellers/ground_effect/ground_effect.md), [Propeller disk area](../../propellers/propeller_disk_area/propeller_disk_area.md)
+- **Situations:** [Motor with propeller: Hovering away from the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_hovering.md)
+- **Objects:** [Motor with propeller](../../../../objects/motor_with_propeller/motor_with_propeller.md)
 
 ## Sources
 

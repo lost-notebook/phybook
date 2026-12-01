@@ -64,6 +64,44 @@ situations:
   results: []
   missing_rules:
   - airflow on the body near the ground
+- id: motor_with_propeller_hovering
+  title: Hovering away from the ground
+  conditions:
+  - still air
+  - steady height and spin
+  - away from the ground
+  effects:
+  - name: weight
+    direction: down
+    calculate_with: weight
+  - name: thrust
+    direction: up
+    calculate_with: propeller_thrust
+    also_described_by:
+    - hover_thrust
+  - name: airflow on the body
+    direction: down
+    calculate_with: airflow_on_body
+  - name: air resistance to the propeller's spin
+    direction: opposite to the propeller's spin
+    calculate_with: propeller_torque
+  - name: guide torque on the motor body
+    direction: same direction as the propeller's spin
+    calculate_with: rotational_second_law
+  other_rules:
+  - newton_second_law
+  - newton_third_law
+  - load_factor
+  - dc_motor_torque
+  - resistive_heating
+  - propeller_disk_area
+  - mass_flow_rate
+  - far_wake_speed
+  - hover_air_speed
+  - rotor_disk_power
+  - ideal_hover_power
+  results: []
+  missing_rules: []
 results: []
 missing_rules:
 - maximum thrust from the battery and motor

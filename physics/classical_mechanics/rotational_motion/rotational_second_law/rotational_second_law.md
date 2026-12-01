@@ -49,7 +49,7 @@ It works for rigid objects turning about a fixed axis. Measure every torque and 
 - **Topic:** [Rotational motion](../rotational_motion.md)
 - **Fields:** [Rotational Dynamics](../../../../fields/field_rotational_dynamics.md)
 - **Related:** [Newton's second law](../../dynamics/newton_second_law/newton_second_law.md), [Propeller torque](../../../fluid_dynamics/propellers/propeller_torque/propeller_torque.md)
-- **Situations:** [Motor with propeller: On the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_on_ground.md)
+- **Situations:** [Motor with propeller: On the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_on_ground.md), [Motor with propeller: Hovering away from the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_hovering.md)
 - **Objects:** [Motor](../../../../objects/motor/motor.md), [Motor with propeller](../../../../objects/motor_with_propeller/motor_with_propeller.md), [Propeller](../../../../objects/propeller/propeller.md)
 
 ## Sources

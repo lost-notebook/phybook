@@ -49,6 +49,8 @@ Use it as an ideal minimum for steady hover in still air, away from the ground. 
 - **Topic:** [Rotor momentum theory](../rotor_momentum_theory.md)
 - **Fields:** [Propulsion Physics](../../../../fields/field_propulsion_physics.md)
 - **Builds on:** [Ideal rotor power](../rotor_disk_power/rotor_disk_power.md), [Ideal hover air speed](../hover_air_speed/hover_air_speed.md)
+- **Situations:** [Motor with propeller: Hovering away from the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_hovering.md)
+- **Objects:** [Motor with propeller](../../../../objects/motor_with_propeller/motor_with_propeller.md)
 
 ## Sources
 
