@@ -1,0 +1,26 @@
+id: torque_equilibrium
+title: Balanced torques
+kind: derived
+sector: classical_mechanics
+topic: statics
+also_in: []
+fields: [statics]
+
+formula: "sum of all outside torques about an axis = 0"
+unit_check: manual
+symbols:
+  tau_j: {meaning: 'outside torque j about the axis, with its sign', unit: N*m}
+constraints: []
+assumes: [rigid object that isn't changing its spin, fixed axis]
+does_not_apply_to: [objects changing their spin]
+
+derived_from: [rotational_second_law]
+same_effect_as: []
+related: [torque, force_equilibrium]
+
+lean_status: proved
+sources:
+  - {supports: Balancing forces and torques, url: 'https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium'}
+review:
+  physics: pending
+  lean_meaning: pending

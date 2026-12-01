@@ -15,6 +15,7 @@ tags: [field]
 |---|---|---|---|
 | [Angle where sliding starts](../physics/classical_mechanics/friction/sliding_angle/sliding_angle.md) | `tan(theta) = mu_s` | Derived formula | Proved from its stated assumptions |
 | [Balanced forces](../physics/classical_mechanics/statics/force_equilibrium/force_equilibrium.md) | `sum of all outside forces along a direction = 0` | Derived formula | Proved from its stated assumptions |
+| [Balanced torques](../physics/classical_mechanics/statics/torque_equilibrium/torque_equilibrium.md) | `sum of all outside torques about an axis = 0` | Derived formula | Proved from its stated assumptions |
 | [Centre of mass of two objects](../physics/classical_mechanics/momentum/center_of_mass/center_of_mass.md) | `x_cm = (m_1 * x_1 + m_2 * x_2) / (m_1 + m_2)` | Definition | Stated, not proved |
 | [Ground support](../physics/classical_mechanics/forces/ground_support/ground_support.md) | `N = W - T` | Derived formula | Proved from its stated assumptions |
 | [Maximum static friction](../physics/classical_mechanics/friction/static_friction_limit/static_friction_limit.md) | `f_max = mu_s * N` | Experimental formula | Stated, not proved |

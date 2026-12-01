@@ -5,7 +5,7 @@ tags: [sector]
 # Classical mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 59 of 85 rules done. **Reviewed by a person:** 0 of 59.
+**Core checklist:** 60 of 85 rules done. **Reviewed by a person:** 0 of 60.
 
 ## Topics
 
@@ -19,13 +19,12 @@ tags: [sector]
 - [Friction](friction/friction.md): 3 rules
 - Oscillations: no rules yet
 - Lagrangian and Hamiltonian mechanics: no rules yet
-- [Statics](statics/statics.md): 1 rule
+- [Statics](statics/statics.md): 2 rules
 - Vehicle dynamics: no rules yet
 - Ballistics: no rules yet
 
 ## Not done yet
 
-- `torque_equilibrium` (planned)
 - `lever` (planned)
 - `ideal_pulley` (planned)
 - `center_of_gravity` (planned)
