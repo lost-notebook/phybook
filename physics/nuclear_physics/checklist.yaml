@@ -13,5 +13,5 @@ rules:
   - {id: nuclear_radius, kind: experimental, topic: nuclear_structure, status: done}
   - {id: nuclear_binding_energy, kind: derived, topic: binding_energy, status: done}
   - {id: nuclear_reaction_energy, kind: derived, topic: nuclear_reactions, status: done}
-  - {id: fission_energy, kind: derived, topic: fission, status: planned}
+  - {id: fission_energy, kind: derived, topic: fission, status: done}
   - {id: fusion_coulomb_barrier, kind: law, topic: fusion, status: planned}

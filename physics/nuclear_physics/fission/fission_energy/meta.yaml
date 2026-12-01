@@ -1,0 +1,28 @@
+id: fission_energy
+title: Fission energy from binding energies
+kind: derived
+sector: nuclear_physics
+topic: fission
+also_in: []
+fields: [nuclear_physics]
+
+formula: "Q = B_f - B_i"
+unit_check: automatic
+symbols:
+  Q: {meaning: energy released, unit: J}
+  B_f: {meaning: total binding energy of final nuclei, unit: J}
+  B_i: {meaning: total binding energy of starting nuclei, unit: J}
+constraints: []
+assumes: [same numbers of protons and neutrons before and after, free neutrons have zero binding energy, later radioactive decay and electron changes aren't included]
+does_not_apply_to: [later radioactive decay without additional terms]
+
+derived_from: [nuclear_reaction_energy]
+same_effect_as: []
+related: [nuclear_binding_energy]
+
+lean_status: proved
+sources:
+  - {supports: Fission and binding energy, url: 'https://openstax.org/books/university-physics-volume-3/pages/10-5-fission'}
+review:
+  physics: pending
+  lean_meaning: pending

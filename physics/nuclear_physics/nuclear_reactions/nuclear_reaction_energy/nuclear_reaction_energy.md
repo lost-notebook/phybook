@@ -49,6 +49,7 @@ Include **every** particle. If you use atomic masses, make sure electrons balanc
 - **Topic:** [Nuclear reactions](../nuclear_reactions.md)
 - **Fields:** [Nuclear Physics](../../../../fields/field_nuclear_physics.md), [Particle Physics and Quantum Fields](../../../../fields/field_particle_physics_and_quantum_fields.md)
 - **Builds on:** [Relativistic energy](../../../relativity/relativistic_energy_and_momentum/relativistic_energy/relativistic_energy.md)
+- **Used to derive:** [Fission energy from binding energies](../../fission/fission_energy/fission_energy.md)
 - **Related:** [Nuclear binding energy](../../binding_energy/nuclear_binding_energy/nuclear_binding_energy.md), [Radioactive decay](../../radioactivity/radioactive_decay/radioactive_decay.md), [Conservation of electric charge](../../../particle_physics_and_quantum_fields/particles_and_conservation_laws/electric_charge_conservation/electric_charge_conservation.md)
 
 ## Sources
