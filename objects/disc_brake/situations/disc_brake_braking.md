@@ -16,6 +16,8 @@ tags: [situation]
 
 **Other rules:** [Torque](../../../physics/classical_mechanics/rotational_motion/torque/torque.md), [Rotational power](../../../physics/classical_mechanics/rotational_motion/rotational_power/rotational_power.md), [Newton's second law for rotation](../../../physics/classical_mechanics/rotational_motion/rotational_second_law/rotational_second_law.md), [Sliding wear (Archard)](../../../physics/materials_and_solid_mechanics/wear_and_lubrication/archard_wear/archard_wear.md), [Heat needed to change temperature](../../../physics/thermodynamics_and_heat_transfer/temperature/specific_heat/specific_heat.md)
 
+**Results:** [Disc brake: braking torque](../results/disc_brake_torque/disc_brake_torque.md)
+
 **Missing rules:** how brake friction changes with temperature
 <!-- END GENERATED: links -->
 

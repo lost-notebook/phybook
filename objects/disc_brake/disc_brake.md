@@ -31,6 +31,10 @@ One brake disc squeezed equally by two pads. This page covers friction while the
 - **[Materials and solid mechanics](../../physics/materials_and_solid_mechanics/materials_and_solid_mechanics.md):** [Sliding wear (Archard)](../../physics/materials_and_solid_mechanics/wear_and_lubrication/archard_wear/archard_wear.md)
 - **[Thermodynamics and heat transfer](../../physics/thermodynamics_and_heat_transfer/thermodynamics_and_heat_transfer.md):** [Heat needed to change temperature](../../physics/thermodynamics_and_heat_transfer/temperature/specific_heat/specific_heat.md)
 
+### Results
+
+- [Disc brake: braking torque](results/disc_brake_torque/disc_brake_torque.md) (Proved from its stated assumptions)
+
 ### Missing rules
 
 - how brake friction changes with temperature

@@ -1,0 +1,28 @@
+id: disc_brake_torque
+title: 'Disc brake: braking torque'
+kind: derived
+object: disc_brake
+fields: [tribology, vehicle_dynamics]
+
+formula: "tau = 2 * mu_k * N * r"
+unit_check: automatic
+symbols:
+  tau: {meaning: size of the total braking torque, unit: N*m}
+  mu_k: {meaning: coefficient of kinetic friction, unit: '1'}
+  N: {meaning: force of each pad on the disc, unit: N}
+  r: {meaning: effective radius where friction acts, unit: m}
+constraints: [mu_k >= 0, N >= 0, r > 0]
+assumes: [two pads push equally, disc is turning, friction acts at one effective radius]
+does_not_apply_to: [a stopped disc, designing or approving real brakes]
+
+derived_from: [kinetic_friction, torque]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Kinetic friction, url: 'https://openstax.org/books/university-physics-volume-1/pages/6-2-friction'}
+  - {supports: Torque from a force, url: 'https://openstax.org/books/university-physics-volume-1/pages/10-6-torque'}
+review:
+  physics: pending
+  lean_meaning: pending

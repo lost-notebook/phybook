@@ -37,8 +37,10 @@ situations:
   - rotational_second_law
   - archard_wear
   - specific_heat
-  results: []
+  results:
+  - disc_brake_torque
   missing_rules:
   - how brake friction changes with temperature
-results: []
+results:
+- disc_brake_torque
 missing_rules: []

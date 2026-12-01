@@ -48,7 +48,7 @@ Use it for dry surfaces that are sliding. It's an approximation, because `μ_k` 
 - **Topic:** [Friction](../friction.md)
 - **Also in:** [Materials and solid mechanics](../../../materials_and_solid_mechanics/materials_and_solid_mechanics.md)
 - **Fields:** [Dynamics](../../../../fields/field_dynamics.md), [Tribology](../../../../fields/field_tribology.md)
-- **Used in results:** [Box on a ramp: acceleration while sliding down](../../../../objects/box_on_ramp/results/box_on_ramp_sliding_acceleration/box_on_ramp_sliding_acceleration.md)
+- **Used in results:** [Box on a ramp: acceleration while sliding down](../../../../objects/box_on_ramp/results/box_on_ramp_sliding_acceleration/box_on_ramp_sliding_acceleration.md), [Disc brake: braking torque](../../../../objects/disc_brake/results/disc_brake_torque/disc_brake_torque.md)
 - **Related:** [Maximum static friction](../static_friction_limit/static_friction_limit.md), [Rolling resistance](../rolling_resistance/rolling_resistance.md)
 - **Situations:** [Box on a ramp: Sliding down](../../../../objects/box_on_ramp/situations/box_on_ramp_sliding_down.md), [Brake pad and disc: Braking](../../../../objects/disc_brake/situations/disc_brake_braking.md)
 - **Objects:** [Box on a ramp](../../../../objects/box_on_ramp/box_on_ramp.md), [Brake pad and disc](../../../../objects/disc_brake/disc_brake.md)
