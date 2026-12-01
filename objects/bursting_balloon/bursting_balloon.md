@@ -38,4 +38,5 @@ A small air-filled rubber balloon. This page explains its sound and energy, **no
 
 - energy stored in stretched rubber
 - exact burst sound and pressure
+- tension in the stretched rubber, and how it pulls the tear open
 <!-- END GENERATED: links -->

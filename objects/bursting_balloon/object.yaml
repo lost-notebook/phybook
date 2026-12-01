@@ -32,8 +32,10 @@ situations:
   missing_rules:
   - energy stored in stretched rubber
   - exact burst sound and pressure
+  - tension in the stretched rubber, and how it pulls the tear open
 results:
 - bursting_balloon_gas_energy
 missing_rules:
 - energy stored in stretched rubber
 - exact burst sound and pressure
+- tension in the stretched rubber, and how it pulls the tear open

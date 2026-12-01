@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: List missing rubber tension for the balloon
+
+- **Changed:** `bursting_balloon`
+- **What:** Lists the rubber tension that opens the tear as a missing rule.
+- **Why:** It's a real force with no suitable rule yet.
+
 ## 2026-12-01: Add work to the running refrigerator
 
 - **Changed:** `refrigerator_running`

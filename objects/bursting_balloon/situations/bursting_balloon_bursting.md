@@ -17,7 +17,7 @@ tags: [situation]
 
 **Results:** [Balloon: extra internal energy of the air](../results/bursting_balloon_gas_energy/bursting_balloon_gas_energy.md)
 
-**Missing rules:** energy stored in stretched rubber; exact burst sound and pressure
+**Missing rules:** energy stored in stretched rubber; exact burst sound and pressure; tension in the stretched rubber, and how it pulls the tear open
 <!-- END GENERATED: links -->
 
 When the rubber splits, the squeezed air suddenly expands and makes a pressure wave we hear as a pop. **Stretched rubber also stores energy**, so the gas rule doesn't include all of it.
