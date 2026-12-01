@@ -1,0 +1,21 @@
+# Changelog
+
+Every change to Phybook, newest first. Each entry says what changed and why.
+
+## 2026-12-01: Add the changelog
+
+- **Changed:** `CHANGELOG.md`
+- **What:** Started a changelog, including the two earlier changes below.
+- **Why:** So anyone can see what changed and why without reading the Git history.
+
+## 2026-12-01: Add licences and copyright notice
+
+- **Changed:** `LICENSE`, `LICENSE-CONTENT`, `NOTICE`
+- **What:** Code uses Apache-2.0, and everything else uses CC BY 4.0. `NOTICE` names Ash310u as the copyright holder.
+- **Why:** To make it clear how others can use Phybook and who to credit.
+
+## 2026-12-01: Add .gitignore
+
+- **Changed:** `.gitignore`
+- **What:** Git now ignores build output, Python and editor files, and the private plan.
+- **Why:** To keep these files out of the public repository.
