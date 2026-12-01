@@ -1,0 +1,30 @@
+id: hill_muscle
+title: Muscle speed and force (Hill)
+kind: experimental
+sector: biophysics
+topic: muscles
+also_in: []
+fields: [biomechanics]
+
+formula: "v / v_max = (1 - F / F_max) / (1 + C * F / F_max)"
+unit_check: automatic
+symbols:
+  v: {meaning: speed at which the muscle gets shorter, unit: m/s}
+  v_max: {meaning: measured highest shortening speed, unit: m/s}
+  F: {meaning: muscle force, unit: N}
+  F_max: {meaning: measured largest force at constant length, unit: N}
+  C: {meaning: measured curve constant, unit: '1'}
+constraints: [v >= 0, v_max > 0, F >= 0, F <= F_max, F_max > 0, C >= 0]
+assumes: [muscle is fully active and getting shorter at a steady speed, 'all values match the same muscle, starting length and temperature']
+does_not_apply_to: [muscles being stretched, 'tired or partly active muscles, unless measured']
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Hill's equation for muscle force and speed, url: 'https://ocw.mit.edu/courses/20-310j-molecular-cellular-and-tissue-biomechanics-spring-2015/a1a4e39e9608b018dc8b98d462183b91_MIT20_310JS15_Lecture22.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
