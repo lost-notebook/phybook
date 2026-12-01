@@ -1,7 +1,7 @@
 # Core rules for this sector. Status: planned, in_progress or done.
 status: agreed
 rules:
-  - {id: radioactive_decay, kind: derived, topic: radioactivity, status: planned}
+  - {id: radioactive_decay, kind: derived, topic: radioactivity, status: done}
   - {id: half_life, kind: derived, topic: radioactivity, status: planned}
   - {id: radioactive_activity, kind: definition, topic: radioactivity, status: planned}
   - {id: radiation_attenuation, kind: derived, topic: radiation_and_matter, status: planned}

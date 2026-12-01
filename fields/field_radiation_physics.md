@@ -21,6 +21,12 @@ tags: [field]
 |---|---|---|---|
 | [Photon energy](../physics/quantum_mechanics/quantum_states/photon_energy/photon_energy.md) | `E = h * f` | Law | Stated, not proved |
 
+### [Nuclear physics](../physics/nuclear_physics/nuclear_physics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Radioactive decay](../physics/nuclear_physics/radioactivity/radioactive_decay/radioactive_decay.md) | `N = N_0 * exp(-lam * t)` | Derived formula | Proved from its stated assumptions |
+
 ## Objects
 
 No objects yet.

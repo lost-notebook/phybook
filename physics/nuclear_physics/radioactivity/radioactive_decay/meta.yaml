@@ -1,0 +1,29 @@
+id: radioactive_decay
+title: Radioactive decay
+kind: derived
+sector: nuclear_physics
+topic: radioactivity
+also_in: []
+fields: [radiation_physics]
+
+formula: "N = N_0 * exp(-lam * t)"
+unit_check: automatic
+symbols:
+  N: {meaning: average number of unstable nuclei left, unit: '1'}
+  N_0: {meaning: starting number, unit: '1'}
+  lam: {meaning: decay constant, unit: 1/s}
+  t: {meaning: time, unit: s}
+constraints: [N_0 > 0, lam > 0, t >= 0]
+assumes: ['many unstable nuclei, or an average over repeated samples', constant decay constant, no new unstable nuclei are made]
+does_not_apply_to: [predicting the decay of one nucleus]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: 'Radioactive decay, half-life and activity', url: 'https://openstax.org/books/university-physics-volume-3/pages/10-3-radioactive-decay'}
+review:
+  physics: pending
+  lean_meaning: pending
