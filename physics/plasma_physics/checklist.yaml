@@ -10,3 +10,4 @@ rules:
   - {id: paschen_law, kind: experimental, topic: plasma_properties, status: done}
   - {id: magnetic_pressure, kind: law, topic: magnetohydrodynamics, status: done}
   - {id: plasma_beta, kind: definition, topic: confinement, status: done}
+  - {id: alfven_speed, kind: law, topic: plasma_waves, status: planned}

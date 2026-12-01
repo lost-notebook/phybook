@@ -14,3 +14,4 @@ rules:
   - {id: darcy_groundwater, kind: experimental, topic: groundwater, status: done}
   - {id: wind_power, kind: derived, topic: renewable_energy, status: done}
   - {id: betz_limit, kind: derived, topic: renewable_energy, status: done}
+  - {id: moist_lapse_rate, kind: derived, topic: atmosphere, status: planned}

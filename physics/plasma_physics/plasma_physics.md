@@ -5,7 +5,7 @@ tags: [sector]
 # Plasma physics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 9 of 9 rules done. **Reviewed by a person:** 0 of 9.
+**Core checklist:** 9 of 10 rules done. **Reviewed by a person:** 0 of 9.
 
 ## Topics
 
@@ -14,4 +14,8 @@ tags: [sector]
 - [Plasma waves](plasma_waves/plasma_waves.md): 1 rule
 - [Magnetohydrodynamics](magnetohydrodynamics/magnetohydrodynamics.md): 1 rule
 - [Confinement](confinement/confinement.md): 1 rule
+
+## Not done yet
+
+- `alfven_speed` (planned)
 <!-- END GENERATED: links -->
