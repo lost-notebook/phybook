@@ -32,7 +32,7 @@ related: [motor_with_propeller_maximum_extra_mass]
 lean_status: proved
 sources:
   - {supports: 'The DC motor circuit, torque and back-EMF', url: 'https://ocw.mit.edu/courses/2-12-introduction-to-robotics-fall-2005/9158f91fc935aae58345446fc110f6e7_chapter2.pdf'}
-  - {supports: A simple motor model with resistance and no-load current, url: 'https://web.mit.edu/drela/Public/web/qprop/motor1_theory.pdf'}
+  - {supports: 'A DC motor model with resistance, back-EMF and friction. It also applies to brushless motors if the constants are used carefully (equations 1–8, pages 87–88, PDF pages 95–96)', url: 'https://ntrs.nasa.gov/api/citations/19900017265/downloads/19900017265.pdf'}
   - {supports: 'Section 11.7.4: propeller thrust and torque coefficients', url: 'https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node86.html'}
   - {supports: Battery voltage and internal resistance, url: 'https://openstax.org/books/university-physics-volume-2/pages/10-1-electromotive-force'}
 review:

@@ -73,7 +73,7 @@ With `C_T = 0.10`, `C_Q = 0.0080`, `ρ = 1.2 kg/m³` and `D = 0.30 m`, `a ≈ 2.
 ## Sources
 
 - <https://ocw.mit.edu/courses/2-12-introduction-to-robotics-fall-2005/9158f91fc935aae58345446fc110f6e7_chapter2.pdf>: The DC motor circuit, torque and back-EMF
-- <https://web.mit.edu/drela/Public/web/qprop/motor1_theory.pdf>: A simple motor model with resistance and no-load current
+- <https://ntrs.nasa.gov/api/citations/19900017265/downloads/19900017265.pdf>: A DC motor model with resistance, back-EMF and friction. It also applies to brushless motors if the constants are used carefully (equations 1–8, pages 87–88, PDF pages 95–96)
 - <https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node86.html>: Section 11.7.4: propeller thrust and torque coefficients
 - <https://openstax.org/books/university-physics-volume-2/pages/10-1-electromotive-force>: Battery voltage and internal resistance
 <!-- END GENERATED: links -->
