@@ -1,0 +1,28 @@
+id: two_wave_interference
+title: Interference of two equal waves
+kind: derived
+sector: waves_and_acoustics
+topic: wave_interference
+also_in: []
+fields: [wave_physics, acoustics, optics]
+
+formula: "A_r = 2 * A * cos(phi / 2)"
+unit_check: automatic
+symbols:
+  A_r: {meaning: 'combined amplitude, which can be negative', unit: m}
+  A: {meaning: amplitude of each wave, unit: m}
+  phi: {meaning: phase difference, unit: rad}
+constraints: [A > 0]
+assumes: ['same amplitude, frequency and direction', constant phase difference, waves simply add]
+does_not_apply_to: [waves without a steady phase difference]
+
+derived_from: [wave_superposition]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Two waves with a phase difference, url: 'https://openstax.org/books/university-physics-volume-1/pages/16-5-interference-of-waves'}
+review:
+  physics: pending
+  lean_meaning: pending
