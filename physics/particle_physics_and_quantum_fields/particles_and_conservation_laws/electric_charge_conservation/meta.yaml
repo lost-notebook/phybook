@@ -9,7 +9,7 @@ fields: [particle_physics_and_quantum_fields]
 formula: "sum of q_j over starting particles = sum of q_j over final particles"
 unit_check: manual
 symbols:
-  q_j: {meaning: 'electric charge, using units of proton charge of particle j', unit: '1'}
+  q_j: {meaning: 'charge of particle j divided by the proton''s charge', unit: '1'}
 constraints: []
 assumes: [isolated reaction, all starting and final particles are included]
 does_not_apply_to: [proving a reaction can happen by itself]
@@ -21,6 +21,7 @@ related: [nuclear_reaction_energy]
 lean_status: stated
 sources:
   - {supports: Conserved quantities in particle reactions, url: 'https://openstax.org/books/university-physics-volume-3/pages/11-2-particle-conservation-laws'}
+  - {supports: Electric charges of quarks and antiquarks, url: 'https://openstax.org/books/university-physics-volume-3/pages/11-3-quarks'}
 review:
   physics: pending
   lean_meaning: pending

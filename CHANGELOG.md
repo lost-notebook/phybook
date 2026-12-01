@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Allow quark charges in charge conservation
+
+- **Changed:** `electric_charge_conservation`
+- **What:** Uses fractions instead of whole numbers, and adds a source for quark charges. Both reviews stay pending.
+- **Why:** Quark charges are thirds. Whole-number charges still work the same way. No other Lean file imports this rule.
+
 ## 2026-12-01: Define group velocity at one wave number
 
 - **Changed:** `group_velocity`

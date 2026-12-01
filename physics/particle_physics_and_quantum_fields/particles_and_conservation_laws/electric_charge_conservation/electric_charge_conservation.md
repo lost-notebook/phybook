@@ -13,7 +13,7 @@ sum of q_j over starting particles = sum of q_j over final particles
 
 | Symbol | Meaning | Unit |
 |---|---|---|
-| `q_j` | electric charge, using units of proton charge of particle j | none |
+| `q_j` | charge of particle j divided by the proton's charge | none |
 
 - **Assumes:** isolated reaction; all starting and final particles are included
 - **Doesn't apply to:** proving a reaction can happen by itself
@@ -24,7 +24,7 @@ sum of q_j over starting particles = sum of q_j over final particles
 
 ## What it means
 
-The total electric charge stays the same in every known particle reaction. Particles can change, but their **total charge can't**.
+The total electric charge stays the same in every known particle reaction. Particles can change, but their **total charge can't**. Quarks have charges of +2/3 or −1/3, and antiquarks have the opposite charges.
 
 ## Worked example
 
@@ -37,6 +37,8 @@ Use it to check whether a reaction is allowed. It must also conserve energy, mom
 ## Common mistakes
 
 - Leaving out an antiparticle's sign.
+- Counting a proton or neutron and the quarks inside it. Use one or the other.
+- Rounding thirds. Keep them as fractions.
 - Thinking this one check is enough to allow a reaction.
 
 <!-- BEGIN GENERATED: links -->
@@ -49,4 +51,5 @@ Use it to check whether a reaction is allowed. It must also conserve energy, mom
 ## Sources
 
 - <https://openstax.org/books/university-physics-volume-3/pages/11-2-particle-conservation-laws>: Conserved quantities in particle reactions
+- <https://openstax.org/books/university-physics-volume-3/pages/11-3-quarks>: Electric charges of quarks and antiquarks
 <!-- END GENERATED: links -->
