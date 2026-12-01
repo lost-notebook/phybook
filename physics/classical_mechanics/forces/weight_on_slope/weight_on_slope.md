@@ -50,7 +50,7 @@ Use it for a flat slope, with the angle measured from horizontal. In the formula
 - **Fields:** [Dynamics](../../../../fields/field_dynamics.md), [Statics](../../../../fields/field_statics.md)
 - **Used to derive:** [Normal force on a slope](../slope_normal_force/slope_normal_force.md), [Angle where sliding starts](../../friction/sliding_angle/sliding_angle.md)
 - **Related:** [Weight](../weight/weight.md)
-- **Situations:** [Box on a ramp: At rest](../../../../objects/box_on_ramp/situations/box_on_ramp_at_rest.md)
+- **Situations:** [Box on a ramp: At rest](../../../../objects/box_on_ramp/situations/box_on_ramp_at_rest.md), [Box on a ramp: Sliding down](../../../../objects/box_on_ramp/situations/box_on_ramp_sliding_down.md)
 - **Objects:** [Box on a ramp](../../../../objects/box_on_ramp/box_on_ramp.md)
 
 ## Sources

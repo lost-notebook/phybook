@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add situation: Box on a ramp, sliding down
+
+- **Changed:** `box_on_ramp_sliding_down`
+- **What:** Added what acts on the object in this situation, and the rules that apply.
+- **Why:** Needed for Kinematics and Dynamics.
+
 ## 2026-12-01: Add situation: Box on a ramp, at rest
 
 - **Changed:** `box_on_ramp_at_rest`

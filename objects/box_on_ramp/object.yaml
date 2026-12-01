@@ -43,5 +43,26 @@ situations:
   - sliding_angle
   results: []
   missing_rules: []
+- id: box_on_ramp_sliding_down
+  title: Sliding down
+  conditions:
+  - sliding down the ramp
+  - dry surfaces
+  - air drag small enough to ignore
+  effects:
+  - name: weight
+    direction: straight down
+    calculate_with: weight
+  - name: normal force
+    direction: away from the ramp
+    calculate_with: slope_normal_force
+  - name: kinetic friction
+    direction: up the ramp
+    calculate_with: kinetic_friction
+  other_rules:
+  - weight_on_slope
+  - newton_second_law
+  results: []
+  missing_rules: []
 results: []
 missing_rules: []
