@@ -23,6 +23,12 @@ tags: [field]
 | [Energy released in a nuclear reaction](../physics/nuclear_physics/nuclear_reactions/nuclear_reaction_energy/nuclear_reaction_energy.md) | `Q = (m_i - m_f) * c_0**2` | Derived formula | Proved from its stated assumptions |
 | [Nuclear binding energy](../physics/nuclear_physics/binding_energy/nuclear_binding_energy/nuclear_binding_energy.md) | `E_b = (Z * m_p + N_n * m_n - m_nuc) * c_0**2` | Derived formula | Proved from its stated assumptions |
 
+### [Particle physics and quantum fields](../physics/particle_physics_and_quantum_fields/particle_physics_and_quantum_fields.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Baryon number conservation](../physics/particle_physics_and_quantum_fields/particles_and_conservation_laws/baryon_number_conservation/baryon_number_conservation.md) | `sum of b_j over starting particles = sum of b_j over final particles` | Law | Stated, not proved |
+
 ## Objects
 
 No objects yet.

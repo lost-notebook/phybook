@@ -27,6 +27,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Baryon number conservation](../physics/particle_physics_and_quantum_fields/particles_and_conservation_laws/baryon_number_conservation/baryon_number_conservation.md) | `sum of b_j over starting particles = sum of b_j over final particles` | Law | Stated, not proved |
 | [Conservation of electric charge](../physics/particle_physics_and_quantum_fields/particles_and_conservation_laws/electric_charge_conservation/electric_charge_conservation.md) | `sum of q_j over starting particles = sum of q_j over final particles` | Law | Stated, not proved |
 
 ## Objects

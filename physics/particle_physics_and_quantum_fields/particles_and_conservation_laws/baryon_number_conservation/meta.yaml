@@ -1,0 +1,26 @@
+id: baryon_number_conservation
+title: Baryon number conservation
+kind: law
+sector: particle_physics_and_quantum_fields
+topic: particles_and_conservation_laws
+also_in: []
+fields: [particle_physics_and_quantum_fields, nuclear_physics]
+
+formula: "sum of b_j over starting particles = sum of b_j over final particles"
+unit_check: manual
+symbols:
+  b_j: {meaning: baryon number of particle j, unit: '1'}
+constraints: []
+assumes: [isolated reaction, all starting and final particles are included, rare theoretical changes aren't included]
+does_not_apply_to: [proving a reaction can happen by itself, theories where baryon number changes]
+
+derived_from: []
+same_effect_as: []
+related: [electric_charge_conservation]
+
+lean_status: stated
+sources:
+  - {supports: Conserved quantities in particle reactions, url: 'https://openstax.org/books/university-physics-volume-3/pages/11-2-particle-conservation-laws'}
+review:
+  physics: pending
+  lean_meaning: pending
