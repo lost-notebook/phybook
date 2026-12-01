@@ -1,0 +1,25 @@
+id: drone_rotor_thrust
+title: 'Drone: thrust from each propeller'
+kind: derived
+object: drone
+fields: [propulsion_physics, dynamics]
+
+formula: "T_r = W / 4"
+unit_check: automatic
+symbols:
+  T_r: {meaning: thrust from each propeller, unit: N}
+  W: {meaning: total weight, unit: N}
+constraints: [W > 0]
+assumes: ['steady, level hover', four equal thrusts, weight and propeller thrust are the only vertical forces, airflow force on the body can be ignored]
+does_not_apply_to: [a tilted or unbalanced drone, choosing motors without spare thrust]
+
+derived_from: [force_equilibrium]
+same_effect_as: []
+related: [weight, propeller_thrust]
+
+lean_status: proved
+sources:
+  - {supports: Balancing forces, url: 'https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law'}
+review:
+  physics: pending
+  lean_meaning: pending

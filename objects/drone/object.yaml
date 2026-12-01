@@ -74,11 +74,13 @@ situations:
   - ideal_hover_power
   - dc_motor_torque
   - battery_terminal_voltage
-  results: []
+  results:
+  - drone_rotor_thrust
   missing_rules:
   - how propellers affect each other
   - flight controller and stability
-results: []
+results:
+- drone_rotor_thrust
 missing_rules:
 - flight controller and sensors
 - tilting and moving sideways

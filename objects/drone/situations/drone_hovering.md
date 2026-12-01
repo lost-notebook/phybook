@@ -24,6 +24,8 @@ tags: [situation]
 
 **Other rules:** [Balanced forces](../../../physics/classical_mechanics/statics/force_equilibrium/force_equilibrium.md), [Balanced torques](../../../physics/classical_mechanics/statics/torque_equilibrium/torque_equilibrium.md), [Newton's second law](../../../physics/classical_mechanics/dynamics/newton_second_law/newton_second_law.md), [Load factor (g-force)](../../../physics/classical_mechanics/forces/load_factor/load_factor.md), [Rotor figure of merit](../../../physics/fluid_dynamics/rotor_momentum_theory/figure_of_merit/figure_of_merit.md), [Ideal hover air speed](../../../physics/fluid_dynamics/rotor_momentum_theory/hover_air_speed/hover_air_speed.md), [Ideal hover power](../../../physics/fluid_dynamics/rotor_momentum_theory/ideal_hover_power/ideal_hover_power.md), [DC motor torque](../../../physics/electromagnetism/electric_motors/dc_motor_torque/dc_motor_torque.md), [Battery voltage under load](../../../physics/electromagnetism/batteries/battery_terminal_voltage/battery_terminal_voltage.md)
 
+**Results:** [Drone: thrust from each propeller](../results/drone_rotor_thrust/drone_rotor_thrust.md)
+
 **Missing rules:** how propellers affect each other; flight controller and stability
 <!-- END GENERATED: links -->
 

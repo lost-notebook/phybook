@@ -35,6 +35,10 @@ This page covers only an ideal hover. It doesn't cover the flight controller, ho
 - **[Fluid dynamics](../../physics/fluid_dynamics/fluid_dynamics.md):** [Propeller thrust](../../physics/fluid_dynamics/propellers/propeller_thrust/propeller_thrust.md), [Ideal hover thrust](../../physics/fluid_dynamics/rotor_momentum_theory/hover_thrust/hover_thrust.md), [Rotor airflow on the body](../../physics/fluid_dynamics/drag/airflow_on_body/airflow_on_body.md), [Propeller torque](../../physics/fluid_dynamics/propellers/propeller_torque/propeller_torque.md), [Rotor figure of merit](../../physics/fluid_dynamics/rotor_momentum_theory/figure_of_merit/figure_of_merit.md), [Ideal hover air speed](../../physics/fluid_dynamics/rotor_momentum_theory/hover_air_speed/hover_air_speed.md), [Ideal hover power](../../physics/fluid_dynamics/rotor_momentum_theory/ideal_hover_power/ideal_hover_power.md)
 - **[Electromagnetism](../../physics/electromagnetism/electromagnetism.md):** [DC motor torque](../../physics/electromagnetism/electric_motors/dc_motor_torque/dc_motor_torque.md), [Battery voltage under load](../../physics/electromagnetism/batteries/battery_terminal_voltage/battery_terminal_voltage.md)
 
+### Results
+
+- [Drone: thrust from each propeller](results/drone_rotor_thrust/drone_rotor_thrust.md) (Proved from its stated assumptions)
+
 ### Missing rules
 
 - flight controller and sensors
