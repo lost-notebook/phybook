@@ -1,0 +1,30 @@
+id: constant_acceleration_speed
+title: Velocity and position with constant acceleration
+kind: derived
+sector: classical_mechanics
+topic: motion
+also_in: []
+fields: [kinematics]
+
+formula: "v**2 = v_0**2 + 2 * a * (x - x_0)"
+unit_check: automatic
+symbols:
+  v: {meaning: velocity at position x, unit: m/s}
+  v_0: {meaning: starting velocity, unit: m/s}
+  a: {meaning: constant acceleration, unit: m/s^2}
+  x: {meaning: position, unit: m}
+  x_0: {meaning: starting position, unit: m}
+constraints: []
+assumes: [constant acceleration, motion along a straight line]
+does_not_apply_to: [changing acceleration]
+
+derived_from: [constant_acceleration_velocity, constant_acceleration_position]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: 'The link between velocity, position and constant acceleration', url: 'https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration'}
+review:
+  physics: pending
+  lean_meaning: pending
