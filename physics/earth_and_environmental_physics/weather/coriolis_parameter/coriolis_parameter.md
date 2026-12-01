@@ -49,6 +49,7 @@ It matters most for large or long-lasting movements. It's far too weak to decide
 
 - **Topic:** [Weather](../weather.md)
 - **Fields:** [Atmospheric Physics](../../../../fields/field_atmospheric_physics.md)
+- **Used to derive:** [Geostrophic wind](../geostrophic_wind/geostrophic_wind.md)
 
 ## Sources
 

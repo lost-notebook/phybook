@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add geostrophic wind rule
+
+- **Changed:** `geostrophic_wind`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for the Medium-priority fields.
+
 ## 2026-12-01: Add Coriolis acceleration rule
 
 - **Changed:** `coriolis_parameter`

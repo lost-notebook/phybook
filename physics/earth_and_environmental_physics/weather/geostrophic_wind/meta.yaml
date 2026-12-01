@@ -1,0 +1,29 @@
+id: geostrophic_wind
+title: Geostrophic wind
+kind: derived
+sector: earth_and_environmental_physics
+topic: weather
+also_in: []
+fields: [atmospheric_physics]
+
+formula: "v_g = G_p / (rho * abs(f_c))"
+unit_check: automatic
+symbols:
+  v_g: {meaning: wind speed, unit: m/s}
+  G_p: {meaning: size of the horizontal pressure gradient, unit: Pa/m}
+  rho: {meaning: air density, unit: kg/m^3}
+  f_c: {meaning: Coriolis parameter, unit: rad/s}
+constraints: [G_p >= 0, rho > 0, f_c != 0]
+assumes: ['large, steady and almost straight wind', high enough above the ground to ignore friction, away from the equator, pressure gradient balances the Coriolis effect]
+does_not_apply_to: [near the equator, close to the ground, tightly curved winds]
+
+derived_from: [coriolis_parameter]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Geostrophic balance, url: 'https://ocw.mit.edu/courses/12-800-fluid-dynamics-of-the-atmosphere-and-ocean-fall-2004/63da77dcb61a8b0ece8f3d028f81bc53_lecture16.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
