@@ -52,6 +52,7 @@ Use a `C_Q` measured for the same propeller in similar conditions. The formula g
 - **Also in:** [Classical mechanics](../../../classical_mechanics/classical_mechanics.md)
 - **Fields:** [Propulsion Physics](../../../../fields/field_propulsion_physics.md), [Rotational Dynamics](../../../../fields/field_rotational_dynamics.md)
 - **Related:** [Propeller thrust](../propeller_thrust/propeller_thrust.md), [Newton's second law for rotation](../../../classical_mechanics/rotational_motion/rotational_second_law/rotational_second_law.md), [DC motor torque](../../../electromagnetism/electric_motors/dc_motor_torque/dc_motor_torque.md)
+- **Objects:** [Propeller](../../../../objects/propeller/propeller.md)
 
 ## Sources
 

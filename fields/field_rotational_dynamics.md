@@ -24,4 +24,5 @@ tags: [field]
 ## Objects
 
 - [Motor](../objects/motor/motor.md)
+- [Propeller](../objects/propeller/propeller.md)
 <!-- END GENERATED: links -->

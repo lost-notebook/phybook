@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add propeller object
+
+- **Changed:** `propeller`
+- **What:** Added its parts, properties, directions and signs, and links to rules.
+- **Why:** Needed for the motor-with-propeller example.
+
 ## 2026-12-01: Add motor object
 
 - **Changed:** `motor`

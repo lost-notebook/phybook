@@ -1,0 +1,31 @@
+id: propeller
+title: Propeller
+fields:
+- propulsion_physics
+- aerodynamics
+- rotational_dynamics
+directions: Thrust is positive along the shaft, opposite to the way the air is pushed. `Q` is the size
+  of the air's torque, which acts opposite to the spin.
+parts: []
+properties:
+  D:
+    meaning: propeller diameter
+    unit: m
+  C_T:
+    meaning: measured thrust coefficient
+    unit: '1'
+  C_Q:
+    meaning: measured torque coefficient
+    unit: '1'
+  I:
+    meaning: moment of inertia
+    unit: kg*m^2
+rules:
+- propeller_thrust
+- propeller_torque
+- propeller_disk_area
+- newton_third_law
+- rotational_second_law
+situations: []
+results: []
+missing_rules: []

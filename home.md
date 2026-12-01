@@ -10,7 +10,7 @@ Nothing here is a simulator. Each formula says when it works and when it doesn't
 
 <!-- BEGIN GENERATED: links -->
 - [Book 1: Physics](physics/physics.md): 24 rules
-- [Book 2: Objects](objects/objects.md): 1 objects and 0 results
+- [Book 2: Objects](objects/objects.md): 2 objects and 0 results
 
 **Lean:** 6 of 6 derived formulas and results proved. **Reviewed by a person:** 0 of 24 entries.
 

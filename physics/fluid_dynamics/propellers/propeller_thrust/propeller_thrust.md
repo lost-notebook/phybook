@@ -55,6 +55,7 @@ Use a `C_T` measured for the same propeller in similar conditions. Hover data ma
 - **Fields:** [Propulsion Physics](../../../../fields/field_propulsion_physics.md), [Aerodynamics](../../../../fields/field_aerodynamics.md)
 - **Describes the same effect as:** [Ideal hover thrust](../../rotor_momentum_theory/hover_thrust/hover_thrust.md)
 - **Related:** [Propeller disk area](../propeller_disk_area/propeller_disk_area.md), [Rotor ground effect (Cheeseman–Bennett)](../ground_effect/ground_effect.md), [Propeller torque](../propeller_torque/propeller_torque.md)
+- **Objects:** [Propeller](../../../../objects/propeller/propeller.md)
 
 ## Sources
 

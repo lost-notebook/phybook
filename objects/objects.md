@@ -8,4 +8,5 @@ This book shows what acts on an object in each situation, and links to the rules
 
 <!-- BEGIN GENERATED: links -->
 - [Motor](motor/motor.md)
+- [Propeller](propeller/propeller.md)
 <!-- END GENERATED: links -->
