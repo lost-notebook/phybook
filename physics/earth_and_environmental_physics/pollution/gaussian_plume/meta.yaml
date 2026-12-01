@@ -1,0 +1,33 @@
+id: gaussian_plume
+title: Gaussian pollution plume without ground reflection
+kind: experimental
+sector: earth_and_environmental_physics
+topic: pollution
+also_in: []
+fields: [environmental_physics]
+
+formula: "c = (Q / (2 * pi * s_y * s_z * u)) * exp(-y**2 / (2 * s_y**2)) * exp(-(z - H)**2 / (2 * s_z**2))"
+unit_check: automatic
+symbols:
+  c: {meaning: average pollution concentration, unit: kg/m^3}
+  Q: {meaning: amount of pollution released each second, unit: kg/s}
+  s_y: {meaning: sideways spread at this distance downwind, unit: m}
+  s_z: {meaning: vertical spread at this distance downwind, unit: m}
+  u: {meaning: average wind speed, unit: m/s}
+  y: {meaning: sideways distance from the plume's centre, unit: m}
+  z: {meaning: height above the ground, unit: m}
+  H: {meaning: effective release height, unit: m}
+constraints: [Q >= 0, s_y > 0, s_z > 0, u > 0]
+assumes: [steady release and average wind, pollution stays in the air and doesn't react, 'measured spread values match the distance, ground and weather', reflection from the ground can be ignored]
+does_not_apply_to: [ground-level concentrations when reflection matters, 'buildings, hills or very light winds', 'health, safety or emergency decisions']
+
+derived_from: []
+same_effect_as: []
+related: [fick_second_law]
+
+lean_status: stated
+sources:
+  - {supports: 'Equation 2 on page 8: a Gaussian plume formula and its limits', url: 'https://ntrs.nasa.gov/api/citations/19730011931/downloads/19730011931.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

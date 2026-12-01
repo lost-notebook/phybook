@@ -48,6 +48,7 @@ Use it when the diffusion coefficient is constant. If it changes with concentrat
 - **Topic:** [Diffusion](../diffusion.md)
 - **Fields:** [Materials Physics](../../../../fields/field_materials_physics.md)
 - **Builds on:** [Fick's first law](../fick_first_law/fick_first_law.md)
+- **Related:** [Gaussian pollution plume without ground reflection](../../../earth_and_environmental_physics/pollution/gaussian_plume/gaussian_plume.md)
 
 ## Sources
 
