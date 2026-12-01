@@ -17,7 +17,7 @@ def formula (d W L E b h : ℝ) : Prop :=
 
 /-- Everything the result needs. -/
 def assumptions (d W L E b h w I x_F : ℝ) : Prop :=
-  0 < L ∧ 0 < E ∧ 0 < b ∧ 0 < h ∧ Phybook.uniform_load.formula W w L x_F ∧
+  0 < L ∧ 0 < E ∧ 0 < b ∧ 0 < h ∧ 0 < w ∧ Phybook.uniform_load.formula W w L x_F ∧
     Phybook.rectangle_second_moment.formula I b h ∧
     Phybook.beam_sag_uniform_load.formula d w L E I
 

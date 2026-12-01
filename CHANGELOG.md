@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Require a load above zero for the shelf
+
+- **Changed:** `loaded_shelf_sag`
+- **What:** Requires a load above zero on the page and in Lean, with a new Lean example. Both reviews stay pending.
+- **Why:** The load rule it uses already needs this.
+
 ## 2026-12-01: Say the shelf ends can turn freely
 
 - **Changed:** `loaded_shelf_sag` and `loaded_shelf_even_load`

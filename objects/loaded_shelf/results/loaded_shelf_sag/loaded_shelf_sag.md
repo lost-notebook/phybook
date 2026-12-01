@@ -20,7 +20,7 @@ d = 5 * W * L**3 / (32 * E * b * h**3)
 | `b` | depth from front to back | `m` |
 | `h` | thickness | `m` |
 
-- **Conditions:** `W >= 0`; `L > 0`; `E > 0`; `b > 0`; `h > 0`
+- **Conditions:** `W > 0`; `L > 0`; `E > 0`; `b > 0`; `h > 0`
 - **Assumes:** small strains, within the elastic range; uniform material with the same properties in every direction; long, slender, straight beam; flat cross-sections stay flat and at right angles to the beam; rectangular shelf; both ends are supported but free to turn; even load between supports; small sag, with shear ignored
 - **Doesn't apply to:** safe load limits; sagging over time; shelves with fixed ends; short, deep shelves
 - **Lean:** Proved from its stated assumptions ([Formula.lean](Formula.lean), [Proof.lean](Proof.lean))
