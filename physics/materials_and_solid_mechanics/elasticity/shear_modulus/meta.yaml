@@ -1,0 +1,28 @@
+id: shear_modulus
+title: Hooke's law for shear
+kind: experimental
+sector: materials_and_solid_mechanics
+topic: elasticity
+also_in: []
+fields: [mechanics_of_materials]
+
+formula: "tau = G * gam"
+unit_check: automatic
+symbols:
+  tau: {meaning: shear stress, unit: Pa}
+  G: {meaning: measured shear modulus, unit: Pa}
+  gam: {meaning: 'shear strain, as an angle', unit: rad}
+constraints: [G > 0]
+assumes: ['small shear strain, within the linear elastic range']
+does_not_apply_to: [after yielding]
+
+derived_from: []
+same_effect_as: []
+related: [youngs_modulus]
+
+lean_status: stated
+sources:
+  - {supports: Shear stress and shear strain, url: 'https://web.mit.edu/course/3/3.11/www/modules/torsion.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -9,7 +9,7 @@ rules:
   - {id: normal_strain, kind: definition, topic: strain, status: done}
   - {id: youngs_modulus, kind: experimental, topic: elasticity, status: done}
   - {id: poisson_ratio, kind: definition, topic: elasticity, status: done}
-  - {id: shear_modulus, kind: experimental, topic: elasticity, status: planned}
+  - {id: shear_modulus, kind: experimental, topic: elasticity, status: done}
   - {id: rod_extension, kind: derived, topic: elasticity, status: planned}
   - {id: shaft_torsion, kind: derived, topic: torsion, status: planned}
   - {id: rectangle_second_moment, kind: derived, topic: bending, status: planned}
