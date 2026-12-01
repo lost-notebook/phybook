@@ -32,6 +32,7 @@ tags: [field]
 | [Second moment of area of a rectangle](../physics/materials_and_solid_mechanics/bending/rectangle_second_moment/rectangle_second_moment.md) | `I = b * h**3 / 12` | Derived formula | Proved from its stated assumptions |
 | [Stretch of a rod](../physics/materials_and_solid_mechanics/elasticity/rod_extension/rod_extension.md) | `dL = F * L_0 / (A * E)` | Derived formula | Proved from its stated assumptions |
 | [Twisting a round shaft](../physics/materials_and_solid_mechanics/torsion/shaft_torsion/shaft_torsion.md) | `J = pi * R**4 / 2; phi = T * L / (G * J); tau_max = T * R / J` | Derived formula | Proved from its stated assumptions |
+| [Von Mises stress](../physics/materials_and_solid_mechanics/stress/von_mises_stress/von_mises_stress.md) | `sigma_v = sqrt(sigma**2 + 3 * tau**2)` | Definition | Stated, not proved |
 
 ## Objects
 

@@ -1,0 +1,28 @@
+id: von_mises_stress
+title: Von Mises stress
+kind: definition
+sector: materials_and_solid_mechanics
+topic: stress
+also_in: []
+fields: [mechanics_of_materials]
+
+formula: "sigma_v = sqrt(sigma**2 + 3 * tau**2)"
+unit_check: automatic
+symbols:
+  sigma_v: {meaning: von Mises stress, unit: Pa}
+  sigma: {meaning: normal stress, unit: Pa}
+  tau: {meaning: shear stress, unit: Pa}
+constraints: []
+assumes: [only one normal stress and one shear stress act, material with the same properties in every direction]
+does_not_apply_to: [brittle materials, fatigue from repeated loads, other combinations of stress]
+
+derived_from: []
+same_effect_as: []
+related: [normal_stress, shaft_torsion, bending_stress]
+
+lean_status: stated
+sources:
+  - {supports: The von Mises stress and yielding, url: 'https://web.mit.edu/course/3/3.11/www/modules/yield.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

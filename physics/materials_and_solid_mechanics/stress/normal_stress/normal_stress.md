@@ -47,7 +47,7 @@ Use it away from places where the load is applied, and away from holes and sharp
 - **Topic:** [Stress](../stress.md)
 - **Fields:** [Mechanics of Materials](../../../../fields/field_mechanics_of_materials.md)
 - **Used to derive:** [Stretch of a rod](../../elasticity/rod_extension/rod_extension.md)
-- **Related:** [Pressure](../../../fluid_dynamics/pressure/fluid_pressure/fluid_pressure.md)
+- **Related:** [Pressure](../../../fluid_dynamics/pressure/fluid_pressure/fluid_pressure.md), [Von Mises stress](../von_mises_stress/von_mises_stress.md)
 
 ## Sources
 

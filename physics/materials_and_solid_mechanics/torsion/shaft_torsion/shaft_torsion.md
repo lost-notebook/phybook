@@ -54,7 +54,7 @@ Use it for a solid round shaft before it yields. Hollow shafts need a different 
 - **Topic:** [Torsion](../torsion.md)
 - **Fields:** [Mechanics of Materials](../../../../fields/field_mechanics_of_materials.md), [Rotational Dynamics](../../../../fields/field_rotational_dynamics.md)
 - **Builds on:** [Hooke's law for shear](../../elasticity/shear_modulus/shear_modulus.md)
-- **Related:** [Moment of inertia of a solid disk](../../../classical_mechanics/rotational_motion/disk_moment_of_inertia/disk_moment_of_inertia.md)
+- **Related:** [Moment of inertia of a solid disk](../../../classical_mechanics/rotational_motion/disk_moment_of_inertia/disk_moment_of_inertia.md), [Von Mises stress](../../stress/von_mises_stress/von_mises_stress.md)
 
 ## Sources
 

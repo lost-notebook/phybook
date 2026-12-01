@@ -5,11 +5,11 @@ tags: [sector]
 # Materials and solid mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 17 of 28 rules done. **Reviewed by a person:** 0 of 17.
+**Core checklist:** 18 of 28 rules done. **Reviewed by a person:** 0 of 18.
 
 ## Topics
 
-- [Stress](stress/stress.md): 1 rule
+- [Stress](stress/stress.md): 2 rules
 - [Strain](strain/strain.md): 1 rule
 - [Elasticity](elasticity/elasticity.md): 4 rules
 - [Bending](bending/bending.md): 5 rules
@@ -26,7 +26,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `von_mises_stress` (planned)
 - `linear_thermal_expansion` (planned)
 - `thermal_stress` (planned)
 - `fick_first_law` (planned)
