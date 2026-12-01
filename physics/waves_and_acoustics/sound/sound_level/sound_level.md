@@ -47,7 +47,7 @@ Water uses a different reference, so you can't directly compare decibel values i
 
 - **Topic:** [Sound](../sound.md)
 - **Fields:** [Acoustics](../../../../fields/field_acoustics.md)
-- **Related:** [Sound intensity](../sound_intensity/sound_intensity.md)
+- **Related:** [Sound intensity](../sound_intensity/sound_intensity.md), [Sabine's reverberation formula](../sabine_reverberation/sabine_reverberation.md)
 
 ## Sources
 

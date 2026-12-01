@@ -46,6 +46,7 @@ Include people and furniture. Measured coefficients can be greater than 1 becaus
 
 - **Topic:** [Sound](../sound.md)
 - **Fields:** [Acoustics](../../../../fields/field_acoustics.md)
+- **Related:** [Sabine's reverberation formula](../sabine_reverberation/sabine_reverberation.md)
 
 ## Sources
 

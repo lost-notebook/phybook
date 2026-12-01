@@ -20,6 +20,7 @@ tags: [field]
 | [Beats](../physics/waves_and_acoustics/wave_interference/beat_frequency/beat_frequency.md) | `f_b = abs(f_1 - f_2)` | Derived formula | Proved from its stated assumptions |
 | [Doppler effect for sound](../physics/waves_and_acoustics/doppler_effect/doppler_shift/doppler_shift.md) | `f_o = f_s * (c + v_o) / (c - v_s)` | Derived formula | Proved from its stated assumptions |
 | [Interference of two equal waves](../physics/waves_and_acoustics/wave_interference/two_wave_interference/two_wave_interference.md) | `A_r = 2 * A * cos(phi / 2)` | Derived formula | Proved from its stated assumptions |
+| [Sabine's reverberation formula](../physics/waves_and_acoustics/sound/sabine_reverberation/sabine_reverberation.md) | `T_60 = k_S * V / A` | Experimental formula | Stated, not proved |
 | [Sound absorption area](../physics/waves_and_acoustics/sound/absorption_area/absorption_area.md) | `A = sum of a_j * S_j over all surfaces j` | Definition | Stated, not proved |
 | [Sound intensity](../physics/waves_and_acoustics/sound/sound_intensity/sound_intensity.md) | `I = P / A` | Definition | Stated, not proved |
 | [Sound intensity level](../physics/waves_and_acoustics/sound/sound_level/sound_level.md) | `beta = 10 * log10(I / I_0)` | Definition | Stated, not proved |

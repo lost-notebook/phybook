@@ -1,0 +1,29 @@
+id: sabine_reverberation
+title: Sabine's reverberation formula
+kind: experimental
+sector: waves_and_acoustics
+topic: sound
+also_in: []
+fields: [acoustics]
+
+formula: "T_60 = k_S * V / A"
+unit_check: automatic
+symbols:
+  T_60: {meaning: time for the sound level to drop by 60 dB, unit: s}
+  k_S: {meaning: 'constant, about 0.161 s/m for air at 20 °C', unit: s/m}
+  V: {meaning: room volume, unit: m^3}
+  A: {meaning: total absorption area, unit: m^2}
+constraints: [k_S > 0, V > 0, A > 0]
+assumes: [sound spread evenly around the room in all directions, 'low to moderate absorption, spread fairly evenly', absorption by the air can be ignored]
+does_not_apply_to: [outdoors, strong or very uneven absorption]
+
+derived_from: []
+same_effect_as: []
+related: [absorption_area, sound_level]
+
+lean_status: stated
+sources:
+  - {supports: 'Equation 1: Sabine''s formula, where 0.161 comes from and its limits', url: 'https://ntrs.nasa.gov/api/citations/20150023091/downloads/20150023091.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
