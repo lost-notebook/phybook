@@ -9,6 +9,12 @@ tags: [field]
 
 ## Rules
 
+### [Statistical mechanics](../physics/statistical_mechanics/statistical_mechanics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Bose–Einstein distribution](../physics/statistical_mechanics/quantum_statistics/bose_einstein_distribution/bose_einstein_distribution.md) | `f_n = 1 / (exp((E - mu_c) / (k_B * T)) - 1)` | Law | Stated, not proved |
+
 ### [Optics](../physics/optics/optics.md)
 
 | Rule | Formula | Kind | Lean |

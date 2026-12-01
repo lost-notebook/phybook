@@ -8,4 +8,4 @@ rules:
   - {id: molecular_energy, kind: derived, topic: kinetic_theory, status: done}
   - {id: rms_molecular_speed, kind: derived, topic: kinetic_theory, status: done}
   - {id: fermi_dirac_distribution, kind: law, topic: quantum_statistics, status: done}
-  - {id: bose_einstein_distribution, kind: law, topic: quantum_statistics, status: planned}
+  - {id: bose_einstein_distribution, kind: law, topic: quantum_statistics, status: done}

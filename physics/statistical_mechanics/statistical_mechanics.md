@@ -5,7 +5,7 @@ tags: [sector]
 # Statistical mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 7 of 8 rules done. **Reviewed by a person:** 0 of 7.
+**Core checklist:** 8 of 8 rules done. **Reviewed by a person:** 0 of 8.
 
 ## Topics
 
@@ -13,12 +13,8 @@ tags: [sector]
 - [Ensembles](ensembles/ensembles.md): 1 rule
 - [Partition functions](partition_functions/partition_functions.md): 1 rule
 - [Kinetic theory](kinetic_theory/kinetic_theory.md): 3 rules
-- [Quantum statistics](quantum_statistics/quantum_statistics.md): 1 rule
+- [Quantum statistics](quantum_statistics/quantum_statistics.md): 2 rules
 - Phase transitions: no rules yet
-
-## Not done yet
-
-- `bose_einstein_distribution` (planned)
 
 ## Related rules stored elsewhere
 

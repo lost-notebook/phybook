@@ -1,0 +1,30 @@
+id: bose_einstein_distribution
+title: Bose–Einstein distribution
+kind: law
+sector: statistical_mechanics
+topic: quantum_statistics
+also_in: [quantum_mechanics]
+fields: [statistical_mechanics, photonics]
+
+formula: "f_n = 1 / (exp((E - mu_c) / (k_B * T)) - 1)"
+unit_check: automatic
+symbols:
+  f_n: {meaning: average number of particles in one state, unit: '1'}
+  E: {meaning: energy of the state, unit: J}
+  mu_c: {meaning: chemical potential, unit: J}
+  k_B: {meaning: Boltzmann constant, unit: J/K}
+  T: {meaning: absolute temperature, unit: K}
+constraints: [E > mu_c, k_B > 0, T > 0]
+assumes: [identical particles that don't interact, thermal equilibrium, one specific state]
+does_not_apply_to: [particles with strong interactions, systems out of equilibrium]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Identical particles and Bose and Fermi distributions, url: 'https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/6e02558ecf4b7af37d2cdff550fc0f71_MIT8_06S16_chap4.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
