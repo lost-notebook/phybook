@@ -35,6 +35,7 @@ tags: [field]
 | [Ohm's law](../physics/electromagnetism/circuits/ohms_law/ohms_law.md) | `V = i * R` | Experimental formula | Stated, not proved |
 | [Parallel-plate capacitor](../physics/electromagnetism/electrostatics/parallel_plate_capacitor/parallel_plate_capacitor.md) | `C = eps * A / d` | Derived formula | Proved from its stated assumptions |
 | [Resistive heating](../physics/electromagnetism/circuits/resistive_heating/resistive_heating.md) | `P = i**2 * R` | Derived formula | Proved from its stated assumptions |
+| [Resistors in series](../physics/electromagnetism/circuits/series_resistors/series_resistors.md) | `R_eq = R_1 + R_2` | Derived formula | Proved from its stated assumptions |
 | [Voltage](../physics/electromagnetism/electrostatics/voltage/voltage.md) | `V_ab = W_ab / q` | Definition | Stated, not proved |
 
 ## Objects

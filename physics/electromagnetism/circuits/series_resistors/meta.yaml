@@ -1,0 +1,28 @@
+id: series_resistors
+title: Resistors in series
+kind: derived
+sector: electromagnetism
+topic: circuits
+also_in: []
+fields: [electromagnetism, electronics]
+
+formula: "R_eq = R_1 + R_2"
+unit_check: automatic
+symbols:
+  R_eq: {meaning: total resistance, unit: ohm}
+  R_1: {meaning: resistance of resistor 1, unit: ohm}
+  R_2: {meaning: resistance of resistor 2, unit: ohm}
+constraints: [R_1 > 0, R_2 > 0]
+assumes: [the same current flows through both resistors, both resistors follow Ohm's law]
+does_not_apply_to: []
+
+derived_from: [kirchhoff_voltage_law, ohms_law]
+same_effect_as: []
+related: [series_thermal_resistance]
+
+lean_status: proved
+sources:
+  - {supports: Resistors in series, url: 'https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel'}
+review:
+  physics: pending
+  lean_meaning: pending

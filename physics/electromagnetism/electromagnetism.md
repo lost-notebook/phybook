@@ -5,12 +5,12 @@ tags: [sector]
 # Electromagnetism
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 27 of 39 rules done. **Reviewed by a person:** 0 of 27.
+**Core checklist:** 28 of 39 rules done. **Reviewed by a person:** 0 of 28.
 
 ## Topics
 
 - [Electrostatics](electrostatics/electrostatics.md): 8 rules
-- [Circuits](circuits/circuits.md): 6 rules
+- [Circuits](circuits/circuits.md): 7 rules
 - [Magnetism](magnetism/magnetism.md): 4 rules
 - [Induction](induction/induction.md): 5 rules
 - [Electric motors](electric_motors/electric_motors.md): 3 rules
@@ -21,7 +21,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `series_resistors` (planned)
 - `parallel_resistors` (planned)
 - `voltage_divider` (planned)
 - `rc_charging` (planned)

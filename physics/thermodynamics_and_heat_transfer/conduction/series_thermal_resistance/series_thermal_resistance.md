@@ -48,7 +48,7 @@ Use it for layers one after another. For more than two layers, keep adding. Gaps
 - **Topic:** [Conduction](../conduction.md)
 - **Fields:** [Heat Transfer](../../../../fields/field_heat_transfer.md), [Electronics](../../../../fields/field_electronics.md)
 - **Builds on:** [Thermal resistance](../thermal_resistance/thermal_resistance.md)
-- **Related:** [Heat exchanger](../../convection/heat_exchanger_rate/heat_exchanger_rate.md)
+- **Related:** [Resistors in series](../../../electromagnetism/circuits/series_resistors/series_resistors.md), [Heat exchanger](../../convection/heat_exchanger_rate/heat_exchanger_rate.md)
 - **Situations:** [Cup of tea: Cooling in a covered cup](../../../../objects/cup_of_tea/situations/cup_of_tea_cooling.md), [Refrigerator: Running steadily](../../../../objects/refrigerator/situations/refrigerator_running.md)
 - **Objects:** [Cup of tea](../../../../objects/cup_of_tea/cup_of_tea.md), [Refrigerator](../../../../objects/refrigerator/refrigerator.md)
 
