@@ -65,7 +65,7 @@ rules:
   - {id: ideal_pulley, kind: derived, topic: statics, status: done}
   - {id: center_of_gravity, kind: derived, topic: statics, status: done}
   - {id: uniform_load, kind: derived, topic: statics, status: done}
-  - {id: truss_joint, kind: derived, topic: statics, status: planned}
+  - {id: truss_joint, kind: derived, topic: statics, status: done}
   - {id: tipping_angle, kind: derived, topic: statics, status: planned}
   - {id: rolling_resistance, kind: experimental, topic: friction, status: planned}
   - {id: belt_friction, kind: derived, topic: friction, status: planned}

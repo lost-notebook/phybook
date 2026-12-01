@@ -25,6 +25,7 @@ tags: [field]
 | [Maximum static friction](../physics/classical_mechanics/friction/static_friction_limit/static_friction_limit.md) | `f_max = mu_s * N` | Experimental formula | Stated, not proved |
 | [Normal force on a slope](../physics/classical_mechanics/forces/slope_normal_force/slope_normal_force.md) | `N = W * cos(theta)` | Derived formula | Proved from its stated assumptions |
 | [Torque](../physics/classical_mechanics/rotational_motion/torque/torque.md) | `tau = r * F * sin(theta)` | Definition | Stated, not proved |
+| [Two equal bars holding a load](../physics/classical_mechanics/statics/truss_joint/truss_joint.md) | `F = W / (2 * sin(theta))` | Derived formula | Proved from its stated assumptions |
 | [Weight on a slope](../physics/classical_mechanics/forces/weight_on_slope/weight_on_slope.md) | `W_par = W * sin(theta); W_perp = W * cos(theta)` | Definition | Stated, not proved |
 
 ## Objects

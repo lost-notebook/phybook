@@ -45,7 +45,7 @@ Check each direction separately. Balanced forces alone don't stop an object from
 - **Topic:** [Statics](../statics.md)
 - **Fields:** [Statics](../../../../fields/field_statics.md)
 - **Builds on:** [Newton's second law](../../dynamics/newton_second_law/newton_second_law.md)
-- **Used to derive:** [Ideal pulley system](../ideal_pulley/ideal_pulley.md)
+- **Used to derive:** [Ideal pulley system](../ideal_pulley/ideal_pulley.md), [Two equal bars holding a load](../truss_joint/truss_joint.md)
 - **Related:** [Balanced torques](../torque_equilibrium/torque_equilibrium.md)
 
 ## Sources
