@@ -9,6 +9,12 @@ tags: [field]
 
 ## Rules
 
+### [Statistical mechanics](../physics/statistical_mechanics/statistical_mechanics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Fermi–Dirac distribution](../physics/statistical_mechanics/quantum_statistics/fermi_dirac_distribution/fermi_dirac_distribution.md) | `f_n = 1 / (exp((E - mu_c) / (k_B * T)) + 1)` | Law | Stated, not proved |
+
 ### [Electromagnetism](../physics/electromagnetism/electromagnetism.md)
 
 | Rule | Formula | Kind | Lean |

@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add Fermi–Dirac distribution rule
+
+- **Changed:** `fermi_dirac_distribution`
+- **What:** Added this law, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for the Low-priority areas.
+
 ## 2026-12-01: Add root-mean-square speed of gas molecules rule
 
 - **Changed:** `rms_molecular_speed`

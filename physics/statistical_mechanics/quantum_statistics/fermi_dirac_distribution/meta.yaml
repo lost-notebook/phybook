@@ -1,0 +1,30 @@
+id: fermi_dirac_distribution
+title: Fermi–Dirac distribution
+kind: law
+sector: statistical_mechanics
+topic: quantum_statistics
+also_in: [quantum_mechanics]
+fields: [statistical_mechanics, solid_state_physics]
+
+formula: "f_n = 1 / (exp((E - mu_c) / (k_B * T)) + 1)"
+unit_check: automatic
+symbols:
+  f_n: {meaning: average number of particles in one state, unit: '1'}
+  E: {meaning: energy of the state, unit: J}
+  mu_c: {meaning: chemical potential, unit: J}
+  k_B: {meaning: Boltzmann constant, unit: J/K}
+  T: {meaning: absolute temperature, unit: K}
+constraints: [k_B > 0, T > 0]
+assumes: [identical particles that don't interact, thermal equilibrium, one specific state]
+does_not_apply_to: [particles with strong interactions, systems out of equilibrium]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Filling electron energy states, url: 'https://openstax.org/books/university-physics-volume-3/pages/9-4-free-electron-model-of-metals'}
+review:
+  physics: pending
+  lean_meaning: pending
