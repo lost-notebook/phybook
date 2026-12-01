@@ -1,0 +1,30 @@
+id: adiabatic_process
+title: Ideal gas with no heat transfer
+kind: derived
+sector: thermodynamics_and_heat_transfer
+topic: gases
+also_in: []
+fields: [thermodynamics]
+
+formula: "p_1 * V_1**gamma = p_2 * V_2**gamma"
+unit_check: manual
+symbols:
+  p_1: {meaning: starting absolute pressure, unit: Pa}
+  V_1: {meaning: starting volume, unit: m^3}
+  gamma: {meaning: ratio of specific heats, unit: '1'}
+  p_2: {meaning: final absolute pressure, unit: Pa}
+  V_2: {meaning: final volume, unit: m^3}
+constraints: [p_1 > 0, V_1 > 0, p_2 > 0, V_2 > 0, gamma > 1]
+assumes: [ideal gas with constant specific heats, no heat transfer, change slow enough for the gas to stay close to equilibrium, no friction]
+does_not_apply_to: [sudden free expansion, significant heat transfer]
+
+derived_from: [ideal_gas_law]
+same_effect_as: []
+related: [first_law_thermodynamics, isothermal_work]
+
+lean_status: proved
+sources:
+  - {supports: 'Adiabatic changes in an ideal gas, worked out from the first law', url: 'https://openstax.org/books/university-physics-volume-2/pages/3-6-adiabatic-processes-for-an-ideal-gas'}
+review:
+  physics: pending
+  lean_meaning: pending

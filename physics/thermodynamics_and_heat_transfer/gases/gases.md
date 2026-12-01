@@ -10,6 +10,7 @@ tags: [topic]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Ideal gas law](ideal_gas_law/ideal_gas_law.md) | `p * V = n * R * T` | Experimental formula | Stated, not proved |
+| [Ideal gas with no heat transfer](adiabatic_process/adiabatic_process.md) | `p_1 * V_1**gamma = p_2 * V_2**gamma` | Derived formula | Proved from its stated assumptions |
 | [Work by a gas at constant pressure](constant_pressure_work/constant_pressure_work.md) | `W = p * dV` | Derived formula | Proved from its stated assumptions |
 | [Work by a gas at constant temperature](isothermal_work/isothermal_work.md) | `W = n * R * T * log(V_2 / V_1)` | Derived formula | Proved from its stated assumptions |
 <!-- END GENERATED: links -->

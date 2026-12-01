@@ -17,6 +17,7 @@ tags: [field]
 | [First law of thermodynamics](../physics/thermodynamics_and_heat_transfer/laws_of_thermodynamics/first_law_thermodynamics/first_law_thermodynamics.md) | `dU = Q - W` | Law | Stated, not proved |
 | [Heat needed to change temperature](../physics/thermodynamics_and_heat_transfer/temperature/specific_heat/specific_heat.md) | `Q = m * c * dT` | Experimental formula | Stated, not proved |
 | [Ideal gas law](../physics/thermodynamics_and_heat_transfer/gases/ideal_gas_law/ideal_gas_law.md) | `p * V = n * R * T` | Experimental formula | Stated, not proved |
+| [Ideal gas with no heat transfer](../physics/thermodynamics_and_heat_transfer/gases/adiabatic_process/adiabatic_process.md) | `p_1 * V_1**gamma = p_2 * V_2**gamma` | Derived formula | Proved from its stated assumptions |
 | [Latent heat](../physics/thermodynamics_and_heat_transfer/phase_changes/latent_heat/latent_heat.md) | `Q = m * L` | Experimental formula | Stated, not proved |
 | [Work by a gas at constant pressure](../physics/thermodynamics_and_heat_transfer/gases/constant_pressure_work/constant_pressure_work.md) | `W = p * dV` | Derived formula | Proved from its stated assumptions |
 | [Work by a gas at constant temperature](../physics/thermodynamics_and_heat_transfer/gases/isothermal_work/isothermal_work.md) | `W = n * R * T * log(V_2 / V_1)` | Derived formula | Proved from its stated assumptions |

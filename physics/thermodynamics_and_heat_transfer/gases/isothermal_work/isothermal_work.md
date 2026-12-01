@@ -51,7 +51,7 @@ Use it when an ideal gas can exchange enough heat to stay at the same temperatur
 - **Topic:** [Gases](../gases.md)
 - **Fields:** [Thermodynamics](../../../../fields/field_thermodynamics.md)
 - **Builds on:** [Ideal gas law](../ideal_gas_law/ideal_gas_law.md)
-- **Related:** [Work by a gas at constant pressure](../constant_pressure_work/constant_pressure_work.md), [First law of thermodynamics](../../laws_of_thermodynamics/first_law_thermodynamics/first_law_thermodynamics.md)
+- **Related:** [Work by a gas at constant pressure](../constant_pressure_work/constant_pressure_work.md), [First law of thermodynamics](../../laws_of_thermodynamics/first_law_thermodynamics/first_law_thermodynamics.md), [Ideal gas with no heat transfer](../adiabatic_process/adiabatic_process.md)
 
 ## Sources
 
