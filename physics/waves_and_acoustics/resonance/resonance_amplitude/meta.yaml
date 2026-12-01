@@ -1,0 +1,29 @@
+id: resonance_amplitude
+title: Vibration size at the natural frequency
+kind: derived
+sector: waves_and_acoustics
+topic: resonance
+also_in: []
+fields: [vibrations_and_oscillations, acoustics]
+
+formula: "A = F_0 / (b * omega_0)"
+unit_check: automatic
+symbols:
+  A: {meaning: 'size of the steady vibration, from the balance point', unit: m}
+  F_0: {meaning: largest driving force, unit: N}
+  b: {meaning: damping coefficient, unit: kg/s}
+  omega_0: {meaning: natural angular frequency without damping, unit: rad/s}
+constraints: [F_0 >= 0, b > 0, omega_0 > 0]
+assumes: [ideal spring with damping proportional to speed, driven at its natural frequency without damping, starting movement has died away]
+does_not_apply_to: [other driving frequencies, vibrations beyond the spring's linear range]
+
+derived_from: [forced_amplitude]
+same_effect_as: []
+related: [quality_factor]
+
+lean_status: proved
+sources:
+  - {supports: 'Amplitude of a forced, damped vibration and resonance', url: 'https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations'}
+review:
+  physics: pending
+  lean_meaning: pending

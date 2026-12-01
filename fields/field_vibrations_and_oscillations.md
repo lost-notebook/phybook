@@ -30,6 +30,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Energy of a mass vibrating on a spring](../physics/waves_and_acoustics/vibration/vibration_energy/vibration_energy.md) | `E = k * A**2 / 2` | Derived formula | Proved from its stated assumptions |
+| [Vibration size at the natural frequency](../physics/waves_and_acoustics/resonance/resonance_amplitude/resonance_amplitude.md) | `A = F_0 / (b * omega_0)` | Derived formula | Proved from its stated assumptions |
 
 ### [Electromagnetism](../physics/electromagnetism/electromagnetism.md)
 

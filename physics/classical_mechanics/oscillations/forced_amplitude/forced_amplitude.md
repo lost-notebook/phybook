@@ -50,6 +50,7 @@ Use it after the starting movement dies away. Near resonance, movement can becom
 
 - **Topic:** [Oscillations](../oscillations.md)
 - **Fields:** [Vibrations and Oscillations](../../../../fields/field_vibrations_and_oscillations.md)
+- **Used to derive:** [Vibration size at the natural frequency](../../../waves_and_acoustics/resonance/resonance_amplitude/resonance_amplitude.md)
 - **Related:** [Damped oscillation](../damped_frequency/damped_frequency.md), [AC impedance of a series RLC circuit](../../../electromagnetism/circuits/rlc_impedance/rlc_impedance.md), [Quality factor](../quality_factor/quality_factor.md)
 
 ## Sources

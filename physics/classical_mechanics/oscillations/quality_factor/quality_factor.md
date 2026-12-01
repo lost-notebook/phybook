@@ -46,7 +46,7 @@ Use this version for a mass on a spring. Electrical circuits use a matching defi
 
 - **Topic:** [Oscillations](../oscillations.md)
 - **Fields:** [Vibrations and Oscillations](../../../../fields/field_vibrations_and_oscillations.md)
-- **Related:** [Forced vibration](../forced_amplitude/forced_amplitude.md)
+- **Related:** [Forced vibration](../forced_amplitude/forced_amplitude.md), [Vibration size at the natural frequency](../../../waves_and_acoustics/resonance/resonance_amplitude/resonance_amplitude.md)
 
 ## Sources
 

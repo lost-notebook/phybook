@@ -27,6 +27,7 @@ tags: [field]
 | [Sound spreading with distance](../physics/waves_and_acoustics/sound/spherical_spreading/spherical_spreading.md) | `I = P / (4 * pi * r**2)` | Derived formula | Proved from its stated assumptions |
 | [Speed of sound in a gas](../physics/waves_and_acoustics/sound/gas_sound_speed/gas_sound_speed.md) | `c = sqrt(gamma * R * T / M)` | Derived formula | Proved from its stated assumptions |
 | [Standing waves on a string](../physics/waves_and_acoustics/standing_waves/string_standing_wave/string_standing_wave.md) | `f_n = n * v / (2 * L)` | Derived formula | Proved from its stated assumptions |
+| [Vibration size at the natural frequency](../physics/waves_and_acoustics/resonance/resonance_amplitude/resonance_amplitude.md) | `A = F_0 / (b * omega_0)` | Derived formula | Proved from its stated assumptions |
 | [Wave speed on a string](../physics/waves_and_acoustics/wave_motion/string_wave_speed/string_wave_speed.md) | `v = sqrt(F_T / mu)` | Derived formula | Proved from its stated assumptions |
 | [Wave speed, frequency and wavelength](../physics/waves_and_acoustics/wave_motion/wave_speed/wave_speed.md) | `v = f * lam` | Derived formula | Proved from its stated assumptions |
 

@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add vibration size at the natural frequency rule
+
+- **Changed:** `resonance_amplitude`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for the remaining topics.
+
 ## 2026-12-01: Add energy of a mass vibrating on a spring rule
 
 - **Changed:** `vibration_energy`
