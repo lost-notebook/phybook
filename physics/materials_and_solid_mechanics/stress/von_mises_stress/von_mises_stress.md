@@ -47,6 +47,8 @@ Use it for a bar under tension, compression or bending that's also twisted. Othe
 - **Topic:** [Stress](../stress.md)
 - **Fields:** [Mechanics of Materials](../../../../fields/field_mechanics_of_materials.md)
 - **Related:** [Normal stress](../normal_stress/normal_stress.md), [Twisting a round shaft](../../torsion/shaft_torsion/shaft_torsion.md), [Bending stress](../../bending/bending_stress/bending_stress.md)
+- **Situations:** [Loaded shelf: Carrying an even load](../../../../objects/loaded_shelf/situations/loaded_shelf_even_load.md)
+- **Objects:** [Loaded shelf](../../../../objects/loaded_shelf/loaded_shelf.md)
 
 ## Sources
 

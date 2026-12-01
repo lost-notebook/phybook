@@ -50,6 +50,8 @@ Use it for slender beams before they yield, away from supports and sudden shape 
 - **Fields:** [Mechanics of Materials](../../../../fields/field_mechanics_of_materials.md)
 - **Builds on:** [Bending strain](../bending_strain/bending_strain.md), [Hooke's law for materials](../../elasticity/youngs_modulus/youngs_modulus.md)
 - **Related:** [Second moment of area of a rectangle](../rectangle_second_moment/rectangle_second_moment.md), [Sag of a beam with a central load](../beam_sag_point_load/beam_sag_point_load.md), [Sag of a beam with an even load](../beam_sag_uniform_load/beam_sag_uniform_load.md), [Von Mises stress](../../stress/von_mises_stress/von_mises_stress.md)
+- **Situations:** [Loaded shelf: Carrying an even load](../../../../objects/loaded_shelf/situations/loaded_shelf_even_load.md)
+- **Objects:** [Loaded shelf](../../../../objects/loaded_shelf/loaded_shelf.md)
 
 ## Sources
 

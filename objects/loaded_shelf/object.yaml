@@ -22,6 +22,32 @@ properties:
     meaning: total load
     unit: N
 rules: []
-situations: []
+situations:
+- id: loaded_shelf_even_load
+  title: Carrying an even load
+  conditions:
+  - load is spread evenly between the supports
+  - W includes the shelf's own weight
+  - small sag
+  - material stays elastic
+  effects:
+  - name: load spread along the shelf
+    direction: down
+    calculate_with: uniform_load
+  - name: push from the supports
+    direction: up
+    calculate_with: force_equilibrium
+  other_rules:
+  - torque_equilibrium
+  - bending_strain
+  - bending_stress
+  - rectangle_second_moment
+  - beam_sag_uniform_load
+  - youngs_modulus
+  - von_mises_stress
+  results: []
+  missing_rules:
+  - slow sagging of wood over time
+  - strength of screws and supports
 results: []
 missing_rules: []

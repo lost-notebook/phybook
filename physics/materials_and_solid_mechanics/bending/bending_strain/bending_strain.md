@@ -49,6 +49,8 @@ Use it for an even bend. After large permanent bends, the unstretched layer can 
 - **Fields:** [Mechanics of Materials](../../../../fields/field_mechanics_of_materials.md), [Materials Physics](../../../../fields/field_materials_physics.md)
 - **Builds on:** [Normal strain](../../strain/normal_strain/normal_strain.md)
 - **Used to derive:** [Bending stress](../bending_stress/bending_stress.md)
+- **Situations:** [Loaded shelf: Carrying an even load](../../../../objects/loaded_shelf/situations/loaded_shelf_even_load.md)
+- **Objects:** [Loaded shelf](../../../../objects/loaded_shelf/loaded_shelf.md)
 
 ## Sources
 

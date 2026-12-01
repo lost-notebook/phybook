@@ -48,8 +48,8 @@ Measure every torque about the same axis. The proof is for a fixed axis. Use any
 - **Used to derive:** [Ideal lever](../lever/lever.md), [Angle where an object tips](../tipping_angle/tipping_angle.md), [Rollover limit on a flat turn](../../vehicle_dynamics/rollover_limit/rollover_limit.md), [Weight transfer while braking](../../vehicle_dynamics/weight_transfer/weight_transfer.md)
 - **Used in results:** [Ladder: friction needed](../../../../objects/ladder/results/ladder_friction/ladder_friction.md)
 - **Related:** [Torque](../../rotational_motion/torque/torque.md), [Balanced forces](../force_equilibrium/force_equilibrium.md)
-- **Situations:** [Ladder against a wall: At rest](../../../../objects/ladder/situations/ladder_at_rest.md)
-- **Objects:** [Ladder against a wall](../../../../objects/ladder/ladder.md)
+- **Situations:** [Ladder against a wall: At rest](../../../../objects/ladder/situations/ladder_at_rest.md), [Loaded shelf: Carrying an even load](../../../../objects/loaded_shelf/situations/loaded_shelf_even_load.md)
+- **Objects:** [Ladder against a wall](../../../../objects/ladder/ladder.md), [Loaded shelf](../../../../objects/loaded_shelf/loaded_shelf.md)
 
 ## Sources
 
