@@ -19,6 +19,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Wave equation](../physics/waves_and_acoustics/wave_motion/wave_equation/wave_equation.md) | `y_tt = v**2 * y_xx` | Derived formula | Proved from its stated assumptions |
 | [Wave speed, frequency and wavelength](../physics/waves_and_acoustics/wave_motion/wave_speed/wave_speed.md) | `v = f * lam` | Derived formula | Proved from its stated assumptions |
 
 ## Objects
