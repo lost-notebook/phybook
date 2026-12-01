@@ -1,0 +1,28 @@
+id: heat_engine_balance
+title: Heat engine energy balance
+kind: derived
+sector: thermodynamics_and_heat_transfer
+topic: heat_engines
+also_in: []
+fields: [thermodynamics, combustion_physics]
+
+formula: "W = Q_h - Q_c"
+unit_check: automatic
+symbols:
+  W: {meaning: work done by the engine in one cycle, unit: J}
+  Q_h: {meaning: heat taken from the hot source in one cycle, unit: J}
+  Q_c: {meaning: heat given to the cold side in one cycle, unit: J}
+constraints: [Q_h >= 0, Q_c >= 0]
+assumes: [complete cycle, same internal energy at the start and end, the engine gives heat only to the cold side]
+does_not_apply_to: [part of a cycle]
+
+derived_from: [first_law_thermodynamics]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Energy balance for a heat engine cycle, url: 'https://openstax.org/books/university-physics-volume-2/pages/4-2-heat-engines'}
+review:
+  physics: pending
+  lean_meaning: pending

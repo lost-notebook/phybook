@@ -16,6 +16,7 @@ tags: [field]
 | [Celsius to kelvin](../physics/thermodynamics_and_heat_transfer/temperature/celsius_to_kelvin/celsius_to_kelvin.md) | `T_K = T_C + 273.15` | Definition | Stated, not proved |
 | [Entropy change at constant temperature](../physics/thermodynamics_and_heat_transfer/entropy/entropy_change/entropy_change.md) | `dS = Q / T` | Definition | Stated, not proved |
 | [First law of thermodynamics](../physics/thermodynamics_and_heat_transfer/laws_of_thermodynamics/first_law_thermodynamics/first_law_thermodynamics.md) | `dU = Q - W` | Law | Stated, not proved |
+| [Heat engine energy balance](../physics/thermodynamics_and_heat_transfer/heat_engines/heat_engine_balance/heat_engine_balance.md) | `W = Q_h - Q_c` | Derived formula | Proved from its stated assumptions |
 | [Heat needed to change temperature](../physics/thermodynamics_and_heat_transfer/temperature/specific_heat/specific_heat.md) | `Q = m * c * dT` | Experimental formula | Stated, not proved |
 | [Ideal gas law](../physics/thermodynamics_and_heat_transfer/gases/ideal_gas_law/ideal_gas_law.md) | `p * V = n * R * T` | Experimental formula | Stated, not proved |
 | [Ideal gas with no heat transfer](../physics/thermodynamics_and_heat_transfer/gases/adiabatic_process/adiabatic_process.md) | `p_1 * V_1**gamma = p_2 * V_2**gamma` | Derived formula | Proved from its stated assumptions |
