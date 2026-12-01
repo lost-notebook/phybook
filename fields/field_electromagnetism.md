@@ -58,6 +58,7 @@ tags: [field]
 
 ## Objects
 
+- [Battery-powered LED light](../objects/led_light/led_light.md)
 - [Motor](../objects/motor/motor.md)
 - [Motor with propeller](../objects/motor_with_propeller/motor_with_propeller.md)
 <!-- END GENERATED: links -->

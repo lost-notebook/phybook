@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add battery-powered LED light object
+
+- **Changed:** `led_light`
+- **What:** Added its parts, properties, directions and signs, and links to rules.
+- **Why:** Needed for Electromagnetism and Electronics.
+
 ## 2026-12-01: Add motor with propeller: full-power thrust result
 
 - **Changed:** `motor_with_propeller_full_power_thrust`

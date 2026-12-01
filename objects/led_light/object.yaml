@@ -1,0 +1,24 @@
+id: led_light
+title: Battery-powered LED light
+fields:
+- electronics
+- electromagnetism
+directions: Positive current flows out of the battery's positive terminal, then through the resistor and
+  LED.
+parts: []
+properties:
+  V_s:
+    meaning: battery voltage while the light is on
+    unit: V
+  V_led:
+    meaning: LED voltage at the chosen current, from its data sheet
+    unit: V
+  R:
+    meaning: series resistance
+    unit: ohm
+rules: []
+situations: []
+results: []
+missing_rules:
+- LED brightness
+- battery life
