@@ -17,6 +17,7 @@ tags: [field]
 | [Braking distance](../physics/classical_mechanics/vehicle_dynamics/braking_distance/braking_distance.md) | `d = v**2 / (2 * mu * g)` | Derived formula | Proved from its stated assumptions |
 | [Centripetal force](../physics/classical_mechanics/dynamics/centripetal_force/centripetal_force.md) | `F_c = m * v**2 / r` | Derived formula | Proved from its stated assumptions |
 | [Driving force from engine torque](../physics/classical_mechanics/vehicle_dynamics/wheel_drive_force/wheel_drive_force.md) | `F = eta * G * tau_e / R` | Derived formula | Proved from its stated assumptions |
+| [Flat-road cornering limit](../physics/classical_mechanics/vehicle_dynamics/cornering_limit/cornering_limit.md) | `v_max = sqrt(mu_s * g * r)` | Derived formula | Proved from its stated assumptions |
 | [Force needed at a steady speed](../physics/classical_mechanics/vehicle_dynamics/road_load/road_load.md) | `F = F_d + F_rr + W_par` | Derived formula | Proved from its stated assumptions |
 | [Power from a moving force](../physics/classical_mechanics/energy/mechanical_power/mechanical_power.md) | `P = F * v` | Definition | Stated, not proved |
 | [Rolling resistance](../physics/classical_mechanics/friction/rolling_resistance/rolling_resistance.md) | `F_rr = C_rr * N` | Experimental formula | Stated, not proved |

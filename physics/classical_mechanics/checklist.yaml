@@ -73,7 +73,7 @@ rules:
   - {id: wheel_drive_force, kind: derived, topic: vehicle_dynamics, status: done}
   - {id: braking_distance, kind: derived, topic: vehicle_dynamics, status: done}
   - {id: weight_transfer, kind: derived, topic: vehicle_dynamics, status: done}
-  - {id: cornering_limit, kind: derived, topic: vehicle_dynamics, status: planned}
+  - {id: cornering_limit, kind: derived, topic: vehicle_dynamics, status: done}
   - {id: banked_turn, kind: derived, topic: vehicle_dynamics, status: planned}
   - {id: rollover_limit, kind: derived, topic: vehicle_dynamics, status: planned}
   - {id: tyre_slip, kind: definition, topic: vehicle_dynamics, status: planned}
