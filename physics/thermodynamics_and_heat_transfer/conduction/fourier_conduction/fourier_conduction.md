@@ -50,6 +50,7 @@ Use it after temperatures stop changing, and when little heat flows out through 
 
 - **Topic:** [Conduction](../conduction.md)
 - **Fields:** [Heat Transfer](../../../../fields/field_heat_transfer.md)
+- **Used to derive:** [Thermal resistance of a flat wall](../wall_thermal_resistance/wall_thermal_resistance.md)
 
 ## Sources
 

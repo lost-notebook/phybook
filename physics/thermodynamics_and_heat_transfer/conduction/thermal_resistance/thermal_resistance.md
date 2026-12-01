@@ -46,6 +46,7 @@ Use it for steady heat flow. Thermal resistance may change with temperature, esp
 
 - **Topic:** [Conduction](../conduction.md)
 - **Fields:** [Heat Transfer](../../../../fields/field_heat_transfer.md), [Electronics](../../../../fields/field_electronics.md)
+- **Used to derive:** [Thermal resistance of a flat wall](../wall_thermal_resistance/wall_thermal_resistance.md)
 - **Related:** [Ohm's law](../../../electromagnetism/circuits/ohms_law/ohms_law.md)
 
 ## Sources

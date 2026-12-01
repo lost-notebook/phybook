@@ -11,4 +11,5 @@ tags: [topic]
 |---|---|---|---|
 | [Fourier's law for a flat wall](fourier_conduction/fourier_conduction.md) | `q = k * A * (T_1 - T_2) / L` | Experimental formula | Stated, not proved |
 | [Thermal resistance](thermal_resistance/thermal_resistance.md) | `R_t = dT / q` | Definition | Stated, not proved |
+| [Thermal resistance of a flat wall](wall_thermal_resistance/wall_thermal_resistance.md) | `R_t = L / (k * A)` | Derived formula | Proved from its stated assumptions |
 <!-- END GENERATED: links -->

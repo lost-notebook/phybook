@@ -1,0 +1,29 @@
+id: wall_thermal_resistance
+title: Thermal resistance of a flat wall
+kind: derived
+sector: thermodynamics_and_heat_transfer
+topic: conduction
+also_in: []
+fields: [heat_transfer]
+
+formula: "R_t = L / (k * A)"
+unit_check: automatic
+symbols:
+  R_t: {meaning: thermal resistance, unit: K/W}
+  L: {meaning: thickness of the wall, unit: m}
+  k: {meaning: thermal conductivity, unit: W/(m*K)}
+  A: {meaning: area of the wall, unit: m^2}
+constraints: [L > 0, k > 0, A > 0]
+assumes: [steady heat flow straight through a flat wall, constant thermal conductivity]
+does_not_apply_to: ['curved walls, such as thick pipes']
+
+derived_from: [fourier_conduction, thermal_resistance]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Thermal resistance of a slab, url: 'https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node118.html'}
+review:
+  physics: pending
+  lean_meaning: pending
