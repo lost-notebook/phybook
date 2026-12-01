@@ -26,6 +26,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Bragg's law](../physics/condensed_matter/crystals/bragg_law/bragg_law.md) | `2 * d * sin(theta) = m * lam` | Derived formula | Proved from its stated assumptions |
+| [Carriers in an undoped semiconductor](../physics/condensed_matter/semiconductors/intrinsic_concentration/intrinsic_concentration.md) | `n_i = sqrt(N_c * N_v) * exp(-E_g / (2 * k_B * T))` | Derived formula | Proved from its stated assumptions |
 | [Density of a cubic crystal](../physics/condensed_matter/crystals/cubic_crystal_density/cubic_crystal_density.md) | `rho = n * M / (N_A * a**3)` | Derived formula | Proved from its stated assumptions |
 | [Drude conductivity](../physics/condensed_matter/electron_bands/drude_conductivity/drude_conductivity.md) | `sigma = n * e**2 * tau / m_e` | Derived formula | Proved from its stated assumptions |
 | [Electrons and holes in a semiconductor](../physics/condensed_matter/semiconductors/mass_action/mass_action.md) | `n * p = N_c * N_v * exp(-E_g / (k_B * T))` | Derived formula | Proved from its stated assumptions |
