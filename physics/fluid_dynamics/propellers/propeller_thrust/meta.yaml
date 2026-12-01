@@ -1,0 +1,30 @@
+id: propeller_thrust
+title: Propeller thrust
+kind: experimental
+sector: fluid_dynamics
+topic: propellers
+also_in: []
+fields: [propulsion_physics, aerodynamics]
+
+formula: "T = C_T * rho * n**2 * D**4"
+unit_check: automatic
+symbols:
+  T: {meaning: thrust, unit: N}
+  C_T: {meaning: measured thrust coefficient, unit: '1'}
+  rho: {meaning: air density, unit: kg/m^3}
+  n: {meaning: 'spin speed, in turns per second', unit: rev/s}
+  D: {meaning: propeller diameter, unit: m}
+constraints: [rho > 0, n >= 0, D > 0]
+assumes: [C_T was measured for this propeller in matching conditions]
+does_not_apply_to: [conditions where C_T wasn't measured]
+
+derived_from: []
+same_effect_as: [hover_thrust]
+related: [propeller_disk_area]
+
+lean_status: stated
+sources:
+  - {supports: 'Section 11.7.4: propeller thrust from a thrust coefficient, air density, spin speed and diameter', url: 'https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node86.html'}
+review:
+  physics: pending
+  lean_meaning: pending

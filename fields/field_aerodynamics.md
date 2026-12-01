@@ -15,6 +15,12 @@ tags: [field]
 |---|---|---|---|
 | [Load factor (g-force)](../physics/classical_mechanics/forces/load_factor/load_factor.md) | `n_z = F_up / W` | Definition | Stated, not proved |
 
+### [Fluid dynamics](../physics/fluid_dynamics/fluid_dynamics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Propeller thrust](../physics/fluid_dynamics/propellers/propeller_thrust/propeller_thrust.md) | `T = C_T * rho * n**2 * D**4` | Experimental formula | Stated, not proved |
+
 ## Objects
 
 No objects yet.

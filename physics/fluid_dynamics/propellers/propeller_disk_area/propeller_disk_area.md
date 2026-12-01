@@ -45,7 +45,7 @@ Use it wherever a rotor formula needs the full disk area. Some detailed models l
 
 - **Topic:** [Propellers](../propellers.md)
 - **Fields:** [Propulsion Physics](../../../../fields/field_propulsion_physics.md)
-- **Related:** [Ideal hover thrust](../../rotor_momentum_theory/hover_thrust/hover_thrust.md)
+- **Related:** [Ideal hover thrust](../../rotor_momentum_theory/hover_thrust/hover_thrust.md), [Propeller thrust](../propeller_thrust/propeller_thrust.md)
 
 ## Sources
 

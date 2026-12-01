@@ -10,4 +10,5 @@ tags: [topic]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Propeller disk area](propeller_disk_area/propeller_disk_area.md) | `A = pi * D**2 / 4` | Definition | Stated, not proved |
+| [Propeller thrust](propeller_thrust/propeller_thrust.md) | `T = C_T * rho * n**2 * D**4` | Experimental formula | Stated, not proved |
 <!-- END GENERATED: links -->
