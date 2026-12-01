@@ -1,0 +1,29 @@
+id: absorbed_dose
+title: Absorbed dose
+kind: definition
+sector: nuclear_physics
+topic: radiation_dose
+also_in: []
+fields: [radiation_physics]
+
+formula: "D_a = E_a / m"
+unit_check: automatic
+symbols:
+  D_a: {meaning: absorbed dose, unit: Gy}
+  E_a: {meaning: radiation energy absorbed, unit: J}
+  m: {meaning: mass that absorbs it, unit: kg}
+constraints: [E_a >= 0, m > 0]
+assumes: [average over the chosen mass]
+does_not_apply_to: [medical or safety decisions]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Absorbed dose and how it is used in radiation protection, url: 'https://ntrs.nasa.gov/api/citations/20170000821/downloads/20170000821.pdf'}
+  - {supports: Absorbed radiation dose, url: 'https://openstax.org/books/university-physics-volume-3/pages/10-7-medical-applications-and-biological-effects-of-nuclear-radiation'}
+review:
+  physics: pending
+  lean_meaning: pending

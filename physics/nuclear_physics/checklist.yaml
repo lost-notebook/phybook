@@ -7,6 +7,6 @@ rules:
   - {id: radiation_attenuation, kind: derived, topic: radiation_and_matter, status: done}
   - {id: half_value_layer, kind: derived, topic: radiation_and_matter, status: done}
   - {id: compton_shift, kind: derived, topic: radiation_and_matter, status: done}
-  - {id: absorbed_dose, kind: definition, topic: radiation_dose, status: planned}
+  - {id: absorbed_dose, kind: definition, topic: radiation_dose, status: done}
   - {id: equivalent_dose, kind: definition, topic: radiation_dose, status: planned}
   - {id: effective_dose, kind: definition, topic: radiation_dose, status: planned}

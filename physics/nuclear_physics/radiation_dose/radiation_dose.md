@@ -1,0 +1,13 @@
+---
+tags: [topic]
+---
+
+# Radiation dose
+
+<!-- BEGIN GENERATED: links -->
+**Sector:** [Nuclear physics](../nuclear_physics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Absorbed dose](absorbed_dose/absorbed_dose.md) | `D_a = E_a / m` | Definition | Stated, not proved |
+<!-- END GENERATED: links -->
