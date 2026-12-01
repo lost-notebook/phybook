@@ -14,7 +14,7 @@ rules:
   - {id: gas_sound_speed, kind: derived, topic: sound, status: done}
   - {id: sound_intensity, kind: definition, topic: sound, status: done}
   - {id: spherical_spreading, kind: derived, topic: sound, status: done}
-  - {id: sound_level, kind: definition, topic: sound, status: planned}
+  - {id: sound_level, kind: definition, topic: sound, status: done}
   - {id: open_pipe_frequency, kind: derived, topic: standing_waves, status: planned}
   - {id: closed_pipe_frequency, kind: derived, topic: standing_waves, status: planned}
   - {id: doppler_shift, kind: derived, topic: doppler_effect, status: planned}

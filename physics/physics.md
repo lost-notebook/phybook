@@ -14,7 +14,7 @@ This book holds the laws, definitions and formulas. Each rule is stored once, un
 | [Fluid dynamics](fluid_dynamics/fluid_dynamics.md) | 36 of 36 done |
 | [Thermodynamics and heat transfer](thermodynamics_and_heat_transfer/thermodynamics_and_heat_transfer.md) | 28 of 28 done |
 | [Statistical mechanics](statistical_mechanics/statistical_mechanics.md) | not agreed yet |
-| [Waves and acoustics](waves_and_acoustics/waves_and_acoustics.md) | 13 of 20 done |
+| [Waves and acoustics](waves_and_acoustics/waves_and_acoustics.md) | 14 of 20 done |
 | [Electromagnetism](electromagnetism/electromagnetism.md) | 39 of 39 done |
 | [Optics](optics/optics.md) | 0 of 13 done |
 | [Relativity](relativity/relativity.md) | not agreed yet |
