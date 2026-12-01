@@ -1,0 +1,30 @@
+id: hydrogen_spectrum
+title: Hydrogen spectral lines
+kind: derived
+sector: atomic_and_molecular_physics
+topic: spectra
+also_in: []
+fields: [atomic_and_molecular_physics, optics]
+
+formula: "1 / lam = Ry * (1 / n_1**2 - 1 / n_2**2)"
+unit_check: automatic
+symbols:
+  lam: {meaning: wavelength in empty space, unit: m}
+  Ry: {meaning: Rydberg constant for hydrogen, unit: 1/m}
+  n_1: {meaning: lower level, unit: '1'}
+  n_2: {meaning: higher level, unit: '1'}
+constraints: [Ry > 0, n_1 and n_2 are whole numbers, n_2 > n_1, n_1 > 0]
+assumes: [main energy levels of hydrogen, one photon changes the energy between two levels, small recoil effects are ignored]
+does_not_apply_to: [atoms with several electrons, very accurate spectra]
+
+derived_from: [photon_energy, wave_speed]
+same_effect_as: []
+related: [bohr_hydrogen_energy]
+
+lean_status: proved
+sources:
+  - {supports: Hydrogen spectral lines, url: 'https://openstax.org/books/university-physics-volume-3/pages/6-4-bohrs-model-of-the-hydrogen-atom'}
+  - {supports: Atomic transitions and spectra, url: 'https://openstax.org/books/university-physics-volume-3/pages/8-5-atomic-spectra-and-x-rays'}
+review:
+  physics: pending
+  lean_meaning: pending

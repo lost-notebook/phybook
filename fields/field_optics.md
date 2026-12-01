@@ -38,6 +38,12 @@ tags: [field]
 | [Snell's law](../physics/optics/refraction/snells_law/snells_law.md) | `n_1 * sin(theta_1) = n_2 * sin(theta_2)` | Law | Stated, not proved |
 | [Thin lens equation](../physics/optics/lenses_and_mirrors/thin_lens_equation/thin_lens_equation.md) | `1 / f = 1 / d_o + 1 / d_i` | Derived formula | Proved from its stated assumptions |
 
+### [Atomic and molecular physics](../physics/atomic_and_molecular_physics/atomic_and_molecular_physics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Hydrogen spectral lines](../physics/atomic_and_molecular_physics/spectra/hydrogen_spectrum/hydrogen_spectrum.md) | `1 / lam = Ry * (1 / n_1**2 - 1 / n_2**2)` | Derived formula | Proved from its stated assumptions |
+
 ### [Condensed matter](../physics/condensed_matter/condensed_matter.md)
 
 | Rule | Formula | Kind | Lean |

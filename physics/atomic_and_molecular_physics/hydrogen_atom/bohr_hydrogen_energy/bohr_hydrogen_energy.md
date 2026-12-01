@@ -52,6 +52,7 @@ Use it for hydrogen's main levels. Accurate values also need the proton's motion
 - **Also in:** [Quantum mechanics](../../../quantum_mechanics/quantum_mechanics.md)
 - **Fields:** [Atomic and Molecular Physics](../../../../fields/field_atomic_and_molecular_physics.md), [Quantum Mechanics](../../../../fields/field_quantum_mechanics.md)
 - **Builds on:** [Coulomb's law](../../../electromagnetism/electrostatics/coulombs_law/coulombs_law.md), [Centripetal force](../../../classical_mechanics/dynamics/centripetal_force/centripetal_force.md), [Kinetic energy](../../../classical_mechanics/energy/kinetic_energy/kinetic_energy.md)
+- **Related:** [Hydrogen spectral lines](../../spectra/hydrogen_spectrum/hydrogen_spectrum.md)
 
 ## Sources
 
