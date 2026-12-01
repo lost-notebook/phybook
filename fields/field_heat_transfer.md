@@ -19,6 +19,7 @@ tags: [field]
 | [Latent heat](../physics/thermodynamics_and_heat_transfer/phase_changes/latent_heat/latent_heat.md) | `Q = m * L` | Experimental formula | Stated, not proved |
 | [Thermal resistance](../physics/thermodynamics_and_heat_transfer/conduction/thermal_resistance/thermal_resistance.md) | `R_t = dT / q` | Definition | Stated, not proved |
 | [Thermal resistance of a flat wall](../physics/thermodynamics_and_heat_transfer/conduction/wall_thermal_resistance/wall_thermal_resistance.md) | `R_t = L / (k * A)` | Derived formula | Proved from its stated assumptions |
+| [Thermal resistances in series](../physics/thermodynamics_and_heat_transfer/conduction/series_thermal_resistance/series_thermal_resistance.md) | `R_total = R_1 + R_2` | Derived formula | Proved from its stated assumptions |
 
 ### [Electromagnetism](../physics/electromagnetism/electromagnetism.md)
 

@@ -1,0 +1,28 @@
+id: series_thermal_resistance
+title: Thermal resistances in series
+kind: derived
+sector: thermodynamics_and_heat_transfer
+topic: conduction
+also_in: []
+fields: [heat_transfer, electronics]
+
+formula: "R_total = R_1 + R_2"
+unit_check: automatic
+symbols:
+  R_total: {meaning: total thermal resistance, unit: K/W}
+  R_1: {meaning: thermal resistance of layer 1, unit: K/W}
+  R_2: {meaning: thermal resistance of layer 2, unit: K/W}
+constraints: [R_1 > 0, R_2 > 0]
+assumes: [steady heat flow, all the heat passes through both layers, any resistance between the layers is included]
+does_not_apply_to: [side-by-side heat paths]
+
+derived_from: [thermal_resistance]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Adding thermal resistances in series, url: 'https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node118.html'}
+review:
+  physics: pending
+  lean_meaning: pending

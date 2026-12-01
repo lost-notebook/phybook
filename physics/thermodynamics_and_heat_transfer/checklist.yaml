@@ -21,7 +21,7 @@ rules:
   - {id: fourier_conduction, kind: experimental, topic: conduction, status: done}
   - {id: thermal_resistance, kind: definition, topic: conduction, status: done}
   - {id: wall_thermal_resistance, kind: derived, topic: conduction, status: done}
-  - {id: series_thermal_resistance, kind: derived, topic: conduction, status: planned}
+  - {id: series_thermal_resistance, kind: derived, topic: conduction, status: done}
   - {id: newton_convection, kind: experimental, topic: convection, status: planned}
   - {id: stefan_boltzmann_law, kind: law, topic: thermal_radiation, status: planned}
   - {id: net_radiation, kind: derived, topic: thermal_radiation, status: planned}

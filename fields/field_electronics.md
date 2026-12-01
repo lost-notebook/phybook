@@ -14,6 +14,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Thermal resistance](../physics/thermodynamics_and_heat_transfer/conduction/thermal_resistance/thermal_resistance.md) | `R_t = dT / q` | Definition | Stated, not proved |
+| [Thermal resistances in series](../physics/thermodynamics_and_heat_transfer/conduction/series_thermal_resistance/series_thermal_resistance.md) | `R_total = R_1 + R_2` | Derived formula | Proved from its stated assumptions |
 
 ### [Electromagnetism](../physics/electromagnetism/electromagnetism.md)
 
