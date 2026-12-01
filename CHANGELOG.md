@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Replace the source for the walking Froude number
+
+- **Changed:** `walking_froude_number`
+- **What:** An MIT OpenCourseWare book replaces a research paper. The formula, conditions, note and Lean files are unchanged, and the reviews were already pending.
+- **Why:** The book gives the same formula, covers lower gravity and is course material.
+
 ## 2026-12-01: Add sources for the Biot number
 
 - **Changed:** `biot_number`

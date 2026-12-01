@@ -51,5 +51,5 @@ Other fields define Froude numbers differently. Some use the square root of this
 
 ## Sources
 
-- <https://web.mit.edu/aeroastro/www/people/dnewman/pdf2/Exoskeleton%20Energetics_2017.pdf>: Froude number for walking and running, including in lower gravity
+- <https://ocw.mit.edu/courses/res-6-011-the-art-of-insight-in-science-and-engineering-mastering-complexity-fall-2014/3bca850386a3005c22134fa62fb3bad5_MITRES_6-011F14_art_insfin.pdf>: The walking Froude number and leg length, and its use in lower gravity (book pages 143–144, PDF pages 162–163)
 <!-- END GENERATED: links -->
