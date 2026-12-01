@@ -5,7 +5,7 @@ tags: [sector]
 # Fluid dynamics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 14 of 14 rules done. **Reviewed by a person:** 0 of 14.
+**Core checklist:** 14 of 36 rules done. **Reviewed by a person:** 0 of 14.
 
 ## Topics
 
@@ -21,6 +21,31 @@ tags: [sector]
 - Compressible flow: no rules yet
 - Jet and rocket propulsion: no rules yet
 - Explosions and blast waves: no rules yet
+
+## Not done yet
+
+- `mass_density` (planned)
+- `fluid_pressure` (planned)
+- `hydrostatic_pressure` (planned)
+- `pascals_principle` (planned)
+- `hydraulic_press` (planned)
+- `buoyant_force` (planned)
+- `volume_flow_rate` (planned)
+- `continuity_equation` (planned)
+- `bernoulli_equation` (planned)
+- `torricelli_law` (planned)
+- `newton_viscosity` (planned)
+- `reynolds_number` (planned)
+- `poiseuille_flow` (planned)
+- `pipe_pressure_loss` (planned)
+- `dynamic_pressure` (planned)
+- `lift_force` (planned)
+- `lift_to_drag_ratio` (planned)
+- `glide_ratio` (planned)
+- `terminal_speed` (planned)
+- `stall_speed` (planned)
+- `induced_drag` (planned)
+- `mach_number` (planned)
 
 ## Related rules stored elsewhere
 

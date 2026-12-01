@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add Fluid Mechanics and Aerodynamics rules to the checklists
+
+- **Changed:** `physics/*/checklist.yaml`
+- **What:** Listed the core rules for Fluid Mechanics and Aerodynamics as planned, under their main sectors.
+- **Why:** So the list is clear before the rules are added.
+
 ## 2026-12-01: Add bicycle wheel: total rolling energy result
 
 - **Changed:** `bicycle_wheel_rolling_energy`

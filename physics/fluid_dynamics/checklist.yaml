@@ -15,3 +15,25 @@ rules:
   - {id: ground_effect, kind: experimental, topic: propellers, status: done}
   - {id: air_drag, kind: experimental, topic: drag, status: done}
   - {id: airflow_on_body, kind: experimental, topic: drag, status: done}
+  - {id: mass_density, kind: definition, topic: pressure, status: planned}
+  - {id: fluid_pressure, kind: definition, topic: pressure, status: planned}
+  - {id: hydrostatic_pressure, kind: derived, topic: pressure, status: planned}
+  - {id: pascals_principle, kind: law, topic: pressure, status: planned}
+  - {id: hydraulic_press, kind: derived, topic: pressure, status: planned}
+  - {id: buoyant_force, kind: derived, topic: buoyancy, status: planned}
+  - {id: volume_flow_rate, kind: definition, topic: fluid_flow, status: planned}
+  - {id: continuity_equation, kind: derived, topic: fluid_flow, status: planned}
+  - {id: bernoulli_equation, kind: derived, topic: fluid_flow, status: planned}
+  - {id: torricelli_law, kind: derived, topic: fluid_flow, status: planned}
+  - {id: newton_viscosity, kind: experimental, topic: viscosity, status: planned}
+  - {id: reynolds_number, kind: definition, topic: turbulence, status: planned}
+  - {id: poiseuille_flow, kind: derived, topic: viscosity, status: planned}
+  - {id: pipe_pressure_loss, kind: experimental, topic: fluid_flow, status: planned}
+  - {id: dynamic_pressure, kind: definition, topic: lift, status: planned}
+  - {id: lift_force, kind: experimental, topic: lift, status: planned}
+  - {id: lift_to_drag_ratio, kind: definition, topic: lift, status: planned}
+  - {id: glide_ratio, kind: derived, topic: lift, status: planned}
+  - {id: terminal_speed, kind: derived, topic: drag, status: planned}
+  - {id: stall_speed, kind: derived, topic: lift, status: planned}
+  - {id: induced_drag, kind: experimental, topic: drag, status: planned}
+  - {id: mach_number, kind: definition, topic: compressible_flow, status: planned}
