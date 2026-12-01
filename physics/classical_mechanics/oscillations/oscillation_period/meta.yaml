@@ -1,0 +1,27 @@
+id: oscillation_period
+title: Period and angular frequency
+kind: definition
+sector: classical_mechanics
+topic: oscillations
+also_in: []
+fields: [vibrations_and_oscillations, wave_physics]
+
+formula: "T = 2 * pi / omega"
+unit_check: automatic
+symbols:
+  T: {meaning: time for one full cycle, unit: s}
+  omega: {meaning: angular frequency, unit: rad/s}
+constraints: [omega > 0]
+assumes: ['regular, repeating motion']
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [spin_rate]
+
+lean_status: stated
+sources:
+  - {supports: 'Period, frequency and angular frequency', url: 'https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion'}
+review:
+  physics: pending
+  lean_meaning: pending

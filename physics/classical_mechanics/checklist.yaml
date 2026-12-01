@@ -77,7 +77,7 @@ rules:
   - {id: banked_turn, kind: derived, topic: vehicle_dynamics, status: done}
   - {id: rollover_limit, kind: derived, topic: vehicle_dynamics, status: done}
   - {id: tyre_slip, kind: definition, topic: vehicle_dynamics, status: done}
-  - {id: oscillation_period, kind: definition, topic: oscillations, status: planned}
+  - {id: oscillation_period, kind: definition, topic: oscillations, status: done}
   - {id: simple_harmonic_motion, kind: derived, topic: oscillations, status: planned}
   - {id: spring_oscillator_period, kind: derived, topic: oscillations, status: planned}
   - {id: pendulum_period, kind: derived, topic: oscillations, status: planned}

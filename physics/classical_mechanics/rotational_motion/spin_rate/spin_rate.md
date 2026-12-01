@@ -45,7 +45,7 @@ It always works. For RPM, divide by 60 first to get turns per second.
 - **Topic:** [Rotational motion](../rotational_motion.md)
 - **Fields:** [Rotational Dynamics](../../../../fields/field_rotational_dynamics.md), [Propulsion Physics](../../../../fields/field_propulsion_physics.md)
 - **Used in results:** [Motor with propeller: full-power thrust](../../../../objects/motor_with_propeller/results/motor_with_propeller_full_power_thrust/motor_with_propeller_full_power_thrust.md)
-- **Related:** [Angular velocity](../angular_velocity/angular_velocity.md), [Propeller thrust](../../../fluid_dynamics/propellers/propeller_thrust/propeller_thrust.md), [Rotational power](../rotational_power/rotational_power.md), [Speed of a point on a spinning object](../tangential_speed/tangential_speed.md), [Motor back-EMF](../../../electromagnetism/electric_motors/motor_back_emf/motor_back_emf.md)
+- **Related:** [Angular velocity](../angular_velocity/angular_velocity.md), [Propeller thrust](../../../fluid_dynamics/propellers/propeller_thrust/propeller_thrust.md), [Period and angular frequency](../../oscillations/oscillation_period/oscillation_period.md), [Rotational power](../rotational_power/rotational_power.md), [Speed of a point on a spinning object](../tangential_speed/tangential_speed.md), [Motor back-EMF](../../../electromagnetism/electric_motors/motor_back_emf/motor_back_emf.md)
 - **Situations:** [Motor: Running at a steady speed](../../../../objects/motor/situations/motor_running_steadily.md)
 - **Objects:** [Motor](../../../../objects/motor/motor.md), [Motor with propeller](../../../../objects/motor_with_propeller/motor_with_propeller.md)
 
