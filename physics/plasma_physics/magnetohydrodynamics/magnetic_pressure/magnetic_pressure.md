@@ -46,6 +46,7 @@ Pressure alone doesn't describe curved fields. Very fast or small-scale plasmas 
 
 - **Topic:** [Magnetohydrodynamics](../magnetohydrodynamics.md)
 - **Fields:** [Plasma Physics](../../../../fields/field_plasma_physics.md), [Electromagnetism](../../../../fields/field_electromagnetism.md)
+- **Related:** [Plasma beta](../../confinement/plasma_beta/plasma_beta.md)
 
 ## Sources
 

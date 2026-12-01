@@ -1,0 +1,28 @@
+id: plasma_beta
+title: Plasma beta
+kind: definition
+sector: plasma_physics
+topic: confinement
+also_in: []
+fields: [plasma_physics]
+
+formula: "beta = p / p_B"
+unit_check: automatic
+symbols:
+  beta: {meaning: plasma beta, unit: '1'}
+  p: {meaning: total plasma pressure, unit: Pa}
+  p_B: {meaning: magnetic pressure, unit: Pa}
+constraints: [p >= 0, p_B > 0]
+assumes: [both pressures use matching places or averages]
+does_not_apply_to: [deciding by itself whether plasma is stable or confined well]
+
+derived_from: []
+same_effect_as: []
+related: [magnetic_pressure]
+
+lean_status: stated
+sources:
+  - {supports: 'The ratio of kinetic and magnetic pressure, called beta', url: 'https://ocw.mit.edu/courses/22-611j-introduction-to-plasma-physics-i-fall-2003/05a1bba54c1ba9ff2208355d70120ce0_chap4.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

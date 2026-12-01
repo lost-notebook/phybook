@@ -26,6 +26,7 @@ tags: [field]
 | [Electrons in a Debye sphere](../physics/plasma_physics/plasma_properties/plasma_parameter/plasma_parameter.md) | `N_D = 4 * pi * n_e * lam_D**3 / 3` | Definition | Stated, not proved |
 | [Magnetic pressure](../physics/plasma_physics/magnetohydrodynamics/magnetic_pressure/magnetic_pressure.md) | `p_B = B**2 / (2 * mu_0)` | Law | Stated, not proved |
 | [Paschen voltage for a gas gap](../physics/plasma_physics/plasma_properties/paschen_law/paschen_law.md) | `V_b = B_g * p * d / log(A_g * p * d / log(1 / g_s))` | Experimental formula | Stated, not proved |
+| [Plasma beta](../physics/plasma_physics/confinement/plasma_beta/plasma_beta.md) | `beta = p / p_B` | Definition | Stated, not proved |
 | [Saha equation](../physics/plasma_physics/plasma_properties/saha_equation/saha_equation.md) | `n_e * n_i / n_n = 2 * (Z_i / Z_n) * (2 * pi * m_e * k_B * T / h**2)**(3/2) * exp(-E_i / (k_B * T))` | Law | Stated, not proved |
 
 ## Objects

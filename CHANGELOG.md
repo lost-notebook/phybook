@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add plasma beta rule
+
+- **Changed:** `plasma_beta`
+- **What:** Added this definition, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for the remaining topics.
+
 ## 2026-12-01: Add magnetic pressure rule
 
 - **Changed:** `magnetic_pressure`
