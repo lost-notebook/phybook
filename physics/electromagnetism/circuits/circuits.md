@@ -9,6 +9,7 @@ tags: [topic]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [AC impedance of a series RLC circuit](rlc_impedance/rlc_impedance.md) | `Z = sqrt(R**2 + (omega * L - 1 / (omega * C))**2)` | Derived formula | Proved from its stated assumptions |
 | [Electric current](electric_current/electric_current.md) | `i = dQ / dt` | Definition | Stated, not proved |
 | [Electrical power](electrical_power/electrical_power.md) | `P = V * i` | Definition | Stated, not proved |
 | [Kirchhoff's current law](kirchhoff_current_law/kirchhoff_current_law.md) | `sum of all currents into a junction = 0` | Law | Stated, not proved |

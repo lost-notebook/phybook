@@ -1,0 +1,30 @@
+id: rlc_impedance
+title: AC impedance of a series RLC circuit
+kind: derived
+sector: electromagnetism
+topic: circuits
+also_in: []
+fields: [electronics, electromagnetism]
+
+formula: "Z = sqrt(R**2 + (omega * L - 1 / (omega * C))**2)"
+unit_check: automatic
+symbols:
+  Z: {meaning: size of the impedance, unit: ohm}
+  R: {meaning: resistance, unit: ohm}
+  omega: {meaning: angular frequency of the AC supply, unit: rad/s}
+  L: {meaning: inductance, unit: H}
+  C: {meaning: capacitance, unit: F}
+constraints: [R > 0, omega > 0, L > 0, C > 0]
+assumes: ['resistor, inductor and capacitor are in series', steady sine-wave AC, 'constant R, L and C']
+does_not_apply_to: [the moments just after switching on, 'signals that aren''t sine waves, unless each frequency is handled separately']
+
+derived_from: []
+same_effect_as: []
+related: [ohms_law, inductance, capacitance]
+
+lean_status: proved
+sources:
+  - {supports: Impedance of a series RLC circuit, url: 'https://openstax.org/books/university-physics-volume-2/pages/15-3-rlc-series-circuits-with-ac'}
+review:
+  physics: pending
+  lean_meaning: pending

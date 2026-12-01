@@ -19,6 +19,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [AC impedance of a series RLC circuit](../physics/electromagnetism/circuits/rlc_impedance/rlc_impedance.md) | `Z = sqrt(R**2 + (omega * L - 1 / (omega * C))**2)` | Derived formula | Proved from its stated assumptions |
 | [Capacitance](../physics/electromagnetism/electrostatics/capacitance/capacitance.md) | `C = Q / V` | Definition | Stated, not proved |
 | [Coulomb's law](../physics/electromagnetism/electrostatics/coulombs_law/coulombs_law.md) | `F = k * q_1 * q_2 / r**2` | Law | Stated, not proved |
 | [DC motor torque](../physics/electromagnetism/electric_motors/dc_motor_torque/dc_motor_torque.md) | `tau = K_t * i` | Experimental formula | Stated, not proved |
