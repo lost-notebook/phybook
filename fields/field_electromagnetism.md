@@ -68,6 +68,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Circular motion in a magnetic field](../physics/plasma_physics/charged_particle_motion/cyclotron_motion/cyclotron_motion.md) | `omega_c = q * B / m; r_c = m * v / (q * B)` | Derived formula | Proved from its stated assumptions |
+| [Paschen voltage for a gas gap](../physics/plasma_physics/plasma_properties/paschen_law/paschen_law.md) | `V_b = B_g * p * d / log(A_g * p * d / log(1 / g_s))` | Experimental formula | Stated, not proved |
 
 ## Objects
 

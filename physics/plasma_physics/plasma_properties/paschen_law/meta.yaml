@@ -1,0 +1,31 @@
+id: paschen_law
+title: Paschen voltage for a gas gap
+kind: experimental
+sector: plasma_physics
+topic: plasma_properties
+also_in: []
+fields: [plasma_physics, electromagnetism]
+
+formula: "V_b = B_g * p * d / log(A_g * p * d / log(1 / g_s))"
+unit_check: automatic
+symbols:
+  V_b: {meaning: gas breakdown voltage, unit: V}
+  B_g: {meaning: measured gas constant, unit: V/(Pa*m)}
+  p: {meaning: gas pressure, unit: Pa}
+  d: {meaning: gap between electrodes, unit: m}
+  A_g: {meaning: measured gas constant, unit: 1/(Pa*m)}
+  g_s: {meaning: average new electrons released at the electrode for each arriving ion, unit: '1'}
+constraints: [B_g > 0, p > 0, d > 0, A_g > 0, g_s > 0, g_s < 1, A_g*p*d > log(1/g_s)]
+assumes: [uniform electric field in a steady gas gap, 'constants match the gas, temperature, pressure and field', g_s is much less than 1, the two logarithms are positive, gap isn't microscopic]
+does_not_apply_to: [electrical safety, tiny gaps, sharp electrodes or uneven fields]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: 'Equation 9.46: Paschen''s law, using ln(1/γ), and some limits', url: 'https://web.mit.edu/course/22/22.09/ClassHandouts/Charged%20Particle%20Accel/CHAP09.PDF'}
+review:
+  physics: pending
+  lean_meaning: pending

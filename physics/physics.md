@@ -23,7 +23,7 @@ This book holds the laws, definitions and formulas. Each rule is stored once, un
 | [Condensed matter](condensed_matter/condensed_matter.md) | 9 of 9 done |
 | [Nuclear physics](nuclear_physics/nuclear_physics.md) | 9 of 9 done |
 | [Particle physics and quantum fields](particle_physics_and_quantum_fields/particle_physics_and_quantum_fields.md) | not agreed yet |
-| [Plasma physics](plasma_physics/plasma_physics.md) | 6 of 7 done |
+| [Plasma physics](plasma_physics/plasma_physics.md) | 7 of 7 done |
 | [Astrophysics and cosmology](astrophysics_and_cosmology/astrophysics_and_cosmology.md) | not agreed yet |
 | [Earth and environmental physics](earth_and_environmental_physics/earth_and_environmental_physics.md) | 13 of 13 done |
 | [Biophysics](biophysics/biophysics.md) | 7 of 7 done |
