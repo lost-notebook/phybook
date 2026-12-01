@@ -36,7 +36,7 @@ rules:
   - {id: spring_potential_energy, kind: definition, topic: energy, status: done}
   - {id: conservative_work, kind: definition, topic: energy, status: done}
   - {id: mechanical_energy_conservation, kind: derived, topic: energy, status: done}
-  - {id: mechanical_power, kind: definition, topic: energy, status: planned}
+  - {id: mechanical_power, kind: definition, topic: energy, status: done}
   - {id: linear_momentum, kind: definition, topic: momentum, status: planned}
   - {id: impulse, kind: definition, topic: momentum, status: planned}
   - {id: impulse_momentum_theorem, kind: derived, topic: momentum, status: planned}

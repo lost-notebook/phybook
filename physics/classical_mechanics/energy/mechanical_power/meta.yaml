@@ -1,0 +1,28 @@
+id: mechanical_power
+title: Power from a moving force
+kind: definition
+sector: classical_mechanics
+topic: energy
+also_in: []
+fields: [classical_mechanics, vehicle_dynamics]
+
+formula: "P = F * v"
+unit_check: automatic
+symbols:
+  P: {meaning: power supplied by the force, unit: W}
+  F: {meaning: part of the force along the motion, unit: N}
+  v: {meaning: velocity along the same direction, unit: m/s}
+constraints: []
+assumes: [force and velocity at the same moment]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [work]
+
+lean_status: stated
+sources:
+  - {supports: 'Power as the rate of doing work, and as force times velocity', url: 'https://openstax.org/books/university-physics-volume-1/pages/7-4-power'}
+review:
+  physics: pending
+  lean_meaning: pending
