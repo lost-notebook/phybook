@@ -26,6 +26,12 @@ tags: [field]
 | [Photon from an atomic energy change](../physics/atomic_and_molecular_physics/transitions/transition_photon/transition_photon.md) | `E_p = E_u - E_d` | Law | Stated, not proved |
 | [Rotational energy of a simple molecule](../physics/atomic_and_molecular_physics/molecular_motion/molecular_rotation/molecular_rotation.md) | `E_l = l * (l + 1) * hbar**2 / (2 * I)` | Law | Stated, not proved |
 
+### [Particle physics and quantum fields](../physics/particle_physics_and_quantum_fields/particle_physics_and_quantum_fields.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Fine-structure constant](../physics/particle_physics_and_quantum_fields/quantum_electrodynamics/fine_structure_constant/fine_structure_constant.md) | `alpha = k * e**2 / (hbar * c_0)` | Definition | Stated, not proved |
+
 ## Objects
 
 No objects yet.

@@ -1,0 +1,30 @@
+id: fine_structure_constant
+title: Fine-structure constant
+kind: definition
+sector: particle_physics_and_quantum_fields
+topic: quantum_electrodynamics
+also_in: []
+fields: [particle_physics_and_quantum_fields, atomic_and_molecular_physics]
+
+formula: "alpha = k * e**2 / (hbar * c_0)"
+unit_check: automatic
+symbols:
+  alpha: {meaning: fine-structure constant at low energy, unit: '1'}
+  k: {meaning: Coulomb constant, unit: N*m^2/C^2}
+  e: {meaning: size of an electron's charge, unit: C}
+  hbar: {meaning: reduced Planck constant, unit: J*s}
+  c_0: {meaning: speed of light in empty space, unit: m/s}
+constraints: [k > 0, e > 0, hbar > 0, c_0 > 0]
+assumes: [low-energy limit]
+does_not_apply_to: [high energies without allowing for its changing strength]
+
+derived_from: []
+same_effect_as: []
+related: [coulombs_law]
+
+lean_status: stated
+sources:
+  - {supports: The fine-structure constant, url: 'https://physics.nist.gov/cuu/Constants/alpha.html'}
+review:
+  physics: pending
+  lean_meaning: pending
