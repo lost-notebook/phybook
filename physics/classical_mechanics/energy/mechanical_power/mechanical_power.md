@@ -47,6 +47,8 @@ It gives the power at one moment. If the force is at an angle, use only the part
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md), [Vehicle Dynamics](../../../../fields/field_vehicle_dynamics.md)
 - **Used to derive:** [Driving force from engine torque](../../vehicle_dynamics/wheel_drive_force/wheel_drive_force.md)
 - **Related:** [Work](../work/work.md), [Rotational power](../../rotational_motion/rotational_power/rotational_power.md), [Force needed at a steady speed](../../vehicle_dynamics/road_load/road_load.md)
+- **Situations:** [Car: Driving at a steady speed](../../../../objects/car/situations/car_steady_speed.md)
+- **Objects:** [Car](../../../../objects/car/car.md)
 
 ## Sources
 

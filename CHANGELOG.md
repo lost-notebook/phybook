@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add situation: Car, driving at a steady speed
+
+- **Changed:** `car_steady_speed`
+- **What:** Added what acts on the object in this situation, and the rules that apply.
+- **Why:** Needed for Statics, Tribology, Vehicle Dynamics and Vibrations.
+
 ## 2026-12-01: Add car object
 
 - **Changed:** `car`

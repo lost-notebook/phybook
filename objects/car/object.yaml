@@ -26,6 +26,34 @@ properties:
 rules:
 - tyre_slip
 - wheel_drive_force
-situations: []
+situations:
+- id: car_steady_speed
+  title: Driving at a steady speed
+  conditions:
+  - straight, level road
+  - steady speed
+  - still air
+  effects:
+  - name: weight
+    direction: down
+    calculate_with: weight
+  - name: push from the road
+    direction: up
+    calculate_with: force_equilibrium
+  - name: driving force
+    direction: forward
+    calculate_with: road_load
+  - name: air drag
+    direction: backward
+    calculate_with: air_drag
+  - name: rolling resistance
+    direction: backward
+    calculate_with: rolling_resistance
+  other_rules:
+  - mechanical_power
+  - weight_on_slope
+  - static_friction_limit
+  results: []
+  missing_rules: []
 results: []
 missing_rules: []

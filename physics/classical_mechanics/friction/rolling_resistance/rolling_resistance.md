@@ -48,6 +48,8 @@ Use a value measured for similar conditions. Low tyre pressure, soft ground and 
 - **Topic:** [Friction](../friction.md)
 - **Fields:** [Tribology](../../../../fields/field_tribology.md), [Vehicle Dynamics](../../../../fields/field_vehicle_dynamics.md)
 - **Related:** [Rolling without slipping](../../rotational_motion/rolling_without_slipping/rolling_without_slipping.md), [Kinetic friction](../kinetic_friction/kinetic_friction.md), [Force needed at a steady speed](../../vehicle_dynamics/road_load/road_load.md)
+- **Situations:** [Car: Driving at a steady speed](../../../../objects/car/situations/car_steady_speed.md)
+- **Objects:** [Car](../../../../objects/car/car.md)
 
 ## Sources
 

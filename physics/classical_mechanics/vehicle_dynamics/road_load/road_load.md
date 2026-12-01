@@ -50,6 +50,8 @@ Use it at a steady speed. To speed up, the car needs an extra force equal to mas
 - **Fields:** [Vehicle Dynamics](../../../../fields/field_vehicle_dynamics.md)
 - **Builds on:** [Balanced forces](../../statics/force_equilibrium/force_equilibrium.md)
 - **Related:** [Air drag](../../../fluid_dynamics/drag/air_drag/air_drag.md), [Rolling resistance](../../friction/rolling_resistance/rolling_resistance.md), [Weight on a slope](../../forces/weight_on_slope/weight_on_slope.md), [Power from a moving force](../../energy/mechanical_power/mechanical_power.md)
+- **Situations:** [Car: Driving at a steady speed](../../../../objects/car/situations/car_steady_speed.md)
+- **Objects:** [Car](../../../../objects/car/car.md)
 
 ## Sources
 
