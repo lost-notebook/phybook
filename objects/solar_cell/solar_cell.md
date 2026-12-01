@@ -30,6 +30,10 @@ A silicon p–n junction that turns light into electrical power. This page cover
 - **[Quantum mechanics](../../physics/quantum_mechanics/quantum_mechanics.md):** [Photon energy](../../physics/quantum_mechanics/quantum_states/photon_energy/photon_energy.md)
 - **[Condensed matter](../../physics/condensed_matter/condensed_matter.md):** [Built-in voltage of a p–n junction](../../physics/condensed_matter/semiconductors/built_in_voltage/built_in_voltage.md)
 
+### Results
+
+- [Solar cell: longest useful wavelength](results/solar_cell_longest_wavelength/solar_cell_longest_wavelength.md) (Proved from its stated assumptions)
+
 ### Missing rules
 
 - current, power and efficiency in sunlight

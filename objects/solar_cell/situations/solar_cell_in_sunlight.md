@@ -15,6 +15,8 @@ tags: [situation]
 
 **Other rules:** [Wave speed, frequency and wavelength](../../../physics/waves_and_acoustics/wave_motion/wave_speed/wave_speed.md), [Ideal diode equation](../../../physics/electromagnetism/electronics/diode_equation/diode_equation.md), [Built-in voltage of a p–n junction](../../../physics/condensed_matter/semiconductors/built_in_voltage/built_in_voltage.md)
 
+**Results:** [Solar cell: longest useful wavelength](../results/solar_cell_longest_wavelength/solar_cell_longest_wavelength.md)
+
 **Missing rules:** current, power and efficiency in sunlight
 <!-- END GENERATED: links -->
 

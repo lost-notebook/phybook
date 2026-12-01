@@ -25,9 +25,11 @@ situations:
   - wave_speed
   - diode_equation
   - built_in_voltage
-  results: []
+  results:
+  - solar_cell_longest_wavelength
   missing_rules:
   - current, power and efficiency in sunlight
-results: []
+results:
+- solar_cell_longest_wavelength
 missing_rules:
 - current, power and efficiency in sunlight

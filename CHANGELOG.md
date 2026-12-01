@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add solar cell: longest useful wavelength result
+
+- **Changed:** `solar_cell_longest_wavelength`
+- **What:** Added this object result, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Mechanics of Materials, Materials Physics and Solid-State Physics.
+
 ## 2026-12-01: Add situation: Silicon solar cell, in sunlight
 
 - **Changed:** `solar_cell_in_sunlight`
