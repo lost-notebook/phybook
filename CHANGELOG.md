@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add scaled distance for blast safety rule
+
+- **Changed:** `blast_scaled_distance`
+- **What:** Added this definition, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for the Medium-priority fields.
+
 ## 2026-12-01: Add pressure jump across a normal shock rule
 
 - **Changed:** `normal_shock_pressure`

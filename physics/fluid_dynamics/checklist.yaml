@@ -46,5 +46,5 @@ rules:
   - {id: rocket_equation, kind: derived, topic: jet_and_rocket_propulsion, status: done}
   - {id: thrust_specific_fuel, kind: definition, topic: jet_and_rocket_propulsion, status: done}
   - {id: normal_shock_pressure, kind: law, topic: explosions_and_blast_waves, status: done}
-  - {id: blast_scaled_distance, kind: definition, topic: explosions_and_blast_waves, status: planned}
+  - {id: blast_scaled_distance, kind: definition, topic: explosions_and_blast_waves, status: done}
   - {id: blast_impulse, kind: definition, topic: explosions_and_blast_waves, status: planned}

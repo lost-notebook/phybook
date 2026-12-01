@@ -1,0 +1,28 @@
+id: blast_scaled_distance
+title: Scaled distance for blast safety
+kind: definition
+sector: fluid_dynamics
+topic: explosions_and_blast_waves
+also_in: []
+fields: [explosion_physics]
+
+formula: "Z = R / W**(1/3)"
+unit_check: automatic
+symbols:
+  Z: {meaning: scaled distance, unit: m/kg^(1/3)}
+  R: {meaning: distance from the blast, unit: m}
+  W: {meaning: 'equivalent reference mass, as defined by the data', unit: kg}
+constraints: [R > 0, W > 0]
+assumes: ['blast data is for a similar kind of source, shape and surroundings']
+does_not_apply_to: [choosing a safe distance, different surroundings or types of source]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Scaled distance for comparing blast measurements, url: 'https://ntrs.nasa.gov/api/citations/19770018296/downloads/19770018296.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
