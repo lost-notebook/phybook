@@ -50,7 +50,7 @@ Use it for averages. You can't know exactly when one nucleus will decay. If deca
 - **Fields:** [Radiation Physics](../../../../fields/field_radiation_physics.md)
 - **Used to derive:** [Half-life](../half_life/half_life.md)
 - **Used in results:** [Smoke detector: source activity over time](../../../../objects/smoke_detector/results/smoke_detector_activity/smoke_detector_activity.md)
-- **Related:** [Radioactive activity](../radioactive_activity/radioactive_activity.md)
+- **Related:** [Energy released in a nuclear reaction](../../nuclear_reactions/nuclear_reaction_energy/nuclear_reaction_energy.md), [Radioactive activity](../radioactive_activity/radioactive_activity.md)
 - **Situations:** [Ionisation smoke detector: Checking for smoke](../../../../objects/smoke_detector/situations/smoke_detector_monitoring.md)
 - **Objects:** [Ionisation smoke detector](../../../../objects/smoke_detector/smoke_detector.md)
 

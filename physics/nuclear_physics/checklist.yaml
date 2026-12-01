@@ -12,4 +12,4 @@ rules:
   - {id: effective_dose, kind: definition, topic: radiation_dose, status: done}
   - {id: nuclear_radius, kind: experimental, topic: nuclear_structure, status: done}
   - {id: nuclear_binding_energy, kind: derived, topic: binding_energy, status: done}
-  - {id: nuclear_reaction_energy, kind: derived, topic: nuclear_reactions, status: planned}
+  - {id: nuclear_reaction_energy, kind: derived, topic: nuclear_reactions, status: done}

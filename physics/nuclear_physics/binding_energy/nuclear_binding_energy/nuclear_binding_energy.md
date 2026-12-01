@@ -51,6 +51,7 @@ Use nuclear masses throughout. If using atomic masses, count electrons consisten
 - **Topic:** [Binding energy](../binding_energy.md)
 - **Fields:** [Nuclear Physics](../../../../fields/field_nuclear_physics.md)
 - **Builds on:** [Relativistic energy](../../../relativity/relativistic_energy_and_momentum/relativistic_energy/relativistic_energy.md)
+- **Related:** [Energy released in a nuclear reaction](../../nuclear_reactions/nuclear_reaction_energy/nuclear_reaction_energy.md)
 
 ## Sources
 

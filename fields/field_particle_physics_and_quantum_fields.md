@@ -17,6 +17,12 @@ tags: [field]
 | [Relativistic energy](../physics/relativity/relativistic_energy_and_momentum/relativistic_energy/relativistic_energy.md) | `E = gam * m * c_0**2` | Definition | Stated, not proved |
 | [Relativistic momentum](../physics/relativity/relativistic_energy_and_momentum/relativistic_momentum/relativistic_momentum.md) | `p = gam * m * v` | Definition | Stated, not proved |
 
+### [Nuclear physics](../physics/nuclear_physics/nuclear_physics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Energy released in a nuclear reaction](../physics/nuclear_physics/nuclear_reactions/nuclear_reaction_energy/nuclear_reaction_energy.md) | `Q = (m_i - m_f) * c_0**2` | Derived formula | Proved from its stated assumptions |
+
 ## Objects
 
 No objects yet.

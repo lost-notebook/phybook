@@ -1,0 +1,31 @@
+id: nuclear_reaction_energy
+title: Energy released in a nuclear reaction
+kind: derived
+sector: nuclear_physics
+topic: nuclear_reactions
+also_in: []
+fields: [nuclear_physics, particle_physics_and_quantum_fields]
+
+formula: "Q = (m_i - m_f) * c_0**2"
+unit_check: automatic
+symbols:
+  Q: {meaning: 'released energy, negative if energy must be added', unit: J}
+  m_i: {meaning: total starting rest mass, unit: kg}
+  m_f: {meaning: total final rest mass, unit: kg}
+  c_0: {meaning: speed of light in empty space, unit: m/s}
+constraints: [m_i >= 0, m_f >= 0, c_0 > 0]
+assumes: [isolated reaction, all starting and final particles are included, 'Q means the change in total kinetic energy, including light']
+does_not_apply_to: [finding the full minimum starting energy]
+
+derived_from: [relativistic_energy]
+same_effect_as: []
+related: [nuclear_binding_energy, radioactive_decay]
+
+lean_status: proved
+sources:
+  - {supports: Energy in nuclear reactions, url: 'https://openstax.org/books/university-physics-volume-3/pages/10-4-nuclear-reactions'}
+  - {supports: Energy released by fission, url: 'https://openstax.org/books/university-physics-volume-3/pages/10-5-fission'}
+  - {supports: Energy released by fusion, url: 'https://openstax.org/books/university-physics-volume-3/pages/10-6-nuclear-fusion'}
+review:
+  physics: pending
+  lean_meaning: pending

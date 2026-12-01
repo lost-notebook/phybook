@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add energy released in a nuclear reaction rule
+
+- **Changed:** `nuclear_reaction_energy`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for the Low-priority areas.
+
 ## 2026-12-01: Add nuclear binding energy rule
 
 - **Changed:** `nuclear_binding_energy`
