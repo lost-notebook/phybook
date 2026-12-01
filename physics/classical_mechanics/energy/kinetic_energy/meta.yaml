@@ -1,0 +1,28 @@
+id: kinetic_energy
+title: Kinetic energy
+kind: definition
+sector: classical_mechanics
+topic: energy
+also_in: []
+fields: [classical_mechanics]
+
+formula: "K = m * v**2 / 2"
+unit_check: automatic
+symbols:
+  K: {meaning: kinetic energy, unit: J}
+  m: {meaning: mass, unit: kg}
+  v: {meaning: speed, unit: m/s}
+constraints: [m > 0]
+assumes: [speeds much lower than the speed of light, 'motion from place to place, not spinning']
+does_not_apply_to: [speeds close to the speed of light]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Kinetic energy from mass and speed, url: 'https://openstax.org/books/university-physics-volume-1/pages/7-2-kinetic-energy'}
+review:
+  physics: pending
+  lean_meaning: pending
