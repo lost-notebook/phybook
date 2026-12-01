@@ -1,0 +1,18 @@
+id: satellite
+title: Satellite
+fields:
+- astrophysics_and_cosmology
+- classical_mechanics
+directions: Outward from the planet is positive. Orbital speed is given as a size.
+parts: []
+properties:
+  m:
+    meaning: satellite mass
+    unit: kg
+  r:
+    meaning: distance from the planet's centre
+    unit: m
+rules: []
+situations: []
+results: []
+missing_rules: []

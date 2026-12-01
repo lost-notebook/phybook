@@ -34,6 +34,7 @@ This book shows what acts on an object in each situation, and links to the rules
 - [Propeller](propeller/propeller.md)
 - [Rain cloud](rain_cloud/rain_cloud.md)
 - [Refrigerator](refrigerator/refrigerator.md)
+- [Satellite](satellite/satellite.md)
 - [Ionisation smoke detector](smoke_detector/smoke_detector.md)
 - [Silicon solar cell](solar_cell/solar_cell.md)
 - [Water tank and tap](water_tank_and_tap/water_tank_and_tap.md)

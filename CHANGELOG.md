@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add satellite object
+
+- **Changed:** `satellite`
+- **What:** Added its parts, properties, directions and signs, and links to rules.
+- **Why:** Needed for the Low-priority areas.
+
 ## 2026-12-01: Add speed of electromagnetic waves rule
 
 - **Changed:** `electromagnetic_wave_speed`
