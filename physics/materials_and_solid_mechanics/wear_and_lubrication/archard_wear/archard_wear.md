@@ -49,6 +49,8 @@ With `K_w = 1.0 × 10⁻⁴`, a 50 N force, 1000 m of sliding and a hardness of 
 
 - **Topic:** [Wear and lubrication](../wear_and_lubrication.md)
 - **Fields:** [Tribology](../../../../fields/field_tribology.md)
+- **Situations:** [Brake pad and disc: Braking](../../../../objects/disc_brake/situations/disc_brake_braking.md)
+- **Objects:** [Brake pad and disc](../../../../objects/disc_brake/disc_brake.md)
 
 ## Sources
 

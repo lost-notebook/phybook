@@ -17,6 +17,28 @@ properties:
     meaning: effective radius where friction acts
     unit: m
 rules: []
-situations: []
+situations:
+- id: disc_brake_braking
+  title: Braking
+  conditions:
+  - disc is turning
+  - both pads push equally
+  - constant friction coefficient
+  effects:
+  - name: friction from the first pad
+    direction: opposite to the disc's motion
+    calculate_with: kinetic_friction
+  - name: friction from the second pad
+    direction: opposite to the disc's motion
+    calculate_with: kinetic_friction
+  other_rules:
+  - torque
+  - rotational_power
+  - rotational_second_law
+  - archard_wear
+  - specific_heat
+  results: []
+  missing_rules:
+  - how brake friction changes with temperature
 results: []
 missing_rules: []

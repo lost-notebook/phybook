@@ -20,4 +20,18 @@ One brake disc squeezed equally by two pads. This page covers friction while the
 ## Connections
 
 - **Fields:** [Tribology](../../fields/field_tribology.md), [Vehicle Dynamics](../../fields/field_vehicle_dynamics.md)
+
+### Situations
+
+- [Braking](situations/disc_brake_braking.md): [Kinetic friction](../../physics/classical_mechanics/friction/kinetic_friction/kinetic_friction.md), [Torque](../../physics/classical_mechanics/rotational_motion/torque/torque.md), [Rotational power](../../physics/classical_mechanics/rotational_motion/rotational_power/rotational_power.md), [Newton's second law for rotation](../../physics/classical_mechanics/rotational_motion/rotational_second_law/rotational_second_law.md), [Sliding wear (Archard)](../../physics/materials_and_solid_mechanics/wear_and_lubrication/archard_wear/archard_wear.md), [Heat needed to change temperature](../../physics/thermodynamics_and_heat_transfer/temperature/specific_heat/specific_heat.md)
+
+### Physics by sector
+
+- **[Classical mechanics](../../physics/classical_mechanics/classical_mechanics.md):** [Kinetic friction](../../physics/classical_mechanics/friction/kinetic_friction/kinetic_friction.md), [Torque](../../physics/classical_mechanics/rotational_motion/torque/torque.md), [Rotational power](../../physics/classical_mechanics/rotational_motion/rotational_power/rotational_power.md), [Newton's second law for rotation](../../physics/classical_mechanics/rotational_motion/rotational_second_law/rotational_second_law.md)
+- **[Materials and solid mechanics](../../physics/materials_and_solid_mechanics/materials_and_solid_mechanics.md):** [Sliding wear (Archard)](../../physics/materials_and_solid_mechanics/wear_and_lubrication/archard_wear/archard_wear.md)
+- **[Thermodynamics and heat transfer](../../physics/thermodynamics_and_heat_transfer/thermodynamics_and_heat_transfer.md):** [Heat needed to change temperature](../../physics/thermodynamics_and_heat_transfer/temperature/specific_heat/specific_heat.md)
+
+### Missing rules
+
+- how brake friction changes with temperature
 <!-- END GENERATED: links -->

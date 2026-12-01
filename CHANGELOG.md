@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add situation: Brake pad and disc, braking
+
+- **Changed:** `disc_brake_braking`
+- **What:** Added what acts on the object in this situation, and the rules that apply.
+- **Why:** Needed for Statics, Tribology, Vehicle Dynamics and Vibrations.
+
 ## 2026-12-01: Add brake pad and disc object
 
 - **Changed:** `disc_brake`
