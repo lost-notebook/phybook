@@ -14,6 +14,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [De Broglie wavelength](../physics/quantum_mechanics/quantum_states/de_broglie_wavelength/de_broglie_wavelength.md) | `lam = h / p` | Law | Stated, not proved |
+| [Heisenberg uncertainty principle](../physics/quantum_mechanics/operators_and_measurement/uncertainty_principle/uncertainty_principle.md) | `dx * dp >= hbar / 2` | Law | Stated, not proved |
 
 ## Objects
 

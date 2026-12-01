@@ -1,0 +1,28 @@
+id: uncertainty_principle
+title: Heisenberg uncertainty principle
+kind: law
+sector: quantum_mechanics
+topic: operators_and_measurement
+also_in: []
+fields: [quantum_mechanics]
+
+formula: "dx * dp >= hbar / 2"
+unit_check: manual
+symbols:
+  dx: {meaning: standard deviation of position, unit: m}
+  dp: {meaning: standard deviation of momentum, unit: kg*m/s}
+  hbar: {meaning: reduced Planck constant, unit: J*s}
+constraints: [dx > 0, dp > 0, hbar > 0]
+assumes: [both values are for the same state and direction]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Position and momentum uncertainty, url: 'https://openstax.org/books/university-physics-volume-3/pages/7-2-the-heisenberg-uncertainty-principle'}
+review:
+  physics: pending
+  lean_meaning: pending
