@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Remove five unused web.mit.edu pages
+
+- **Changed:** `sources.yaml`
+- **What:** Five pages were removed from the allowed list, leaving 22: the photodiode catalogue, rope rescue paper, space suit paper, scanned fluid notes and fracture notes.
+- **Why:** No entry uses them now. Their entries use MIT OpenCourseWare, NASA or NIST instead.
+
 ## 2026-12-01: Add a source for motor shaft torque
 
 - **Changed:** `motor_shaft_torque`
