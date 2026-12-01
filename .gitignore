@@ -20,5 +20,6 @@ __pycache__/
 
 # Private plan and AI agent instructions
 /PLAN.md
+/ROADMAP.md
 /AGENTS.md
 /CLAUDE.md

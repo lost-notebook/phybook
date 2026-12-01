@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Update .gitignore
+
+- **Changed:** `.gitignore`
+- **What:** Updated the list of private files that Git ignores.
+- **Why:** To keep private files out of every updated copy of the project, not just one computer.
+
 ## 2026-12-01: List the missing air torque on the motor body
 
 - **Changed:** all five `motor_with_propeller` situations
