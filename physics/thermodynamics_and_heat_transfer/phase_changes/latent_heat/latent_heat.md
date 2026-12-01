@@ -48,8 +48,8 @@ Use the value for the right change, because boiling and melting need different a
 - **Topic:** [Phase changes](../phase_changes.md)
 - **Fields:** [Thermodynamics](../../../../fields/field_thermodynamics.md), [Heat Transfer](../../../../fields/field_heat_transfer.md)
 - **Related:** [Heat needed to change temperature](../../temperature/specific_heat/specific_heat.md), [Heat from burning fuel](../../combustion/combustion_heat/combustion_heat.md)
-- **Situations:** [Refrigerator: Running steadily](../../../../objects/refrigerator/situations/refrigerator_running.md)
-- **Objects:** [Refrigerator](../../../../objects/refrigerator/refrigerator.md)
+- **Situations:** [Gas stove: Heating water](../../../../objects/gas_stove/situations/gas_stove_heating_water.md), [Refrigerator: Running steadily](../../../../objects/refrigerator/situations/refrigerator_running.md)
+- **Objects:** [Gas stove](../../../../objects/gas_stove/gas_stove.md), [Refrigerator](../../../../objects/refrigerator/refrigerator.md)
 
 ## Sources
 

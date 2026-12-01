@@ -16,7 +16,33 @@ properties:
     meaning: fraction of that heat that reaches the water
     unit: '1'
 rules: []
-situations: []
+situations:
+- id: gas_stove_heating_water
+  title: Heating water
+  conditions:
+  - steady burner
+  - water isn't boiling
+  - heat that warms the pan is included in the efficiency
+  effects:
+  - name: heat released by burning fuel
+    direction: from the flame to the pan and surroundings
+    calculate_with: combustion_heat
+  - name: heat needed to warm the water
+    direction: into the water
+    calculate_with: specific_heat
+  other_rules:
+  - air_fuel_ratio
+  - equivalence_ratio
+  - hydrocarbon_air_need
+  - combustion_efficiency
+  - simple_flame_temperature
+  - reaction_rate_constant
+  - latent_heat
+  - newton_convection
+  results: []
+  missing_rules:
+  - flame speed
+  - how much carbon monoxide is produced
 results: []
 missing_rules:
 - flame speed

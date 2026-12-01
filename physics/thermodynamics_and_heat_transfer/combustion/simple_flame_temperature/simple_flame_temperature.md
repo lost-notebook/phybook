@@ -51,6 +51,8 @@ Use it as a rough estimate with exactly enough or extra air. Accurate values mus
 - **Fields:** [Combustion Physics](../../../../fields/field_combustion_physics.md)
 - **Builds on:** [Air–fuel ratio](../air_fuel_ratio/air_fuel_ratio.md), [Heat from burning fuel](../combustion_heat/combustion_heat.md), [Heat needed to change temperature](../../temperature/specific_heat/specific_heat.md)
 - **Related:** [Equivalence ratio](../equivalence_ratio/equivalence_ratio.md)
+- **Situations:** [Gas stove: Heating water](../../../../objects/gas_stove/situations/gas_stove_heating_water.md)
+- **Objects:** [Gas stove](../../../../objects/gas_stove/gas_stove.md)
 
 ## Sources
 

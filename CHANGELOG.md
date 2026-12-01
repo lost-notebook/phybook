@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add situation: Gas stove, heating water
+
+- **Changed:** `gas_stove_heating_water`
+- **What:** Added what acts on the object in this situation, and the rules that apply.
+- **Why:** Needed for Combustion, Propulsion and Biomechanics.
+
 ## 2026-12-01: Add gas stove object
 
 - **Changed:** `gas_stove`

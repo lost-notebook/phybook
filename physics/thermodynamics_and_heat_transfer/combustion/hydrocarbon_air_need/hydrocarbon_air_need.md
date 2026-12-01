@@ -52,6 +52,8 @@ Use it for fuels containing only carbon and hydrogen. If the fuel already contai
 - **Fields:** [Combustion Physics](../../../../fields/field_combustion_physics.md)
 - **Builds on:** [Air–fuel ratio](../air_fuel_ratio/air_fuel_ratio.md)
 - **Related:** [Equivalence ratio](../equivalence_ratio/equivalence_ratio.md)
+- **Situations:** [Gas stove: Heating water](../../../../objects/gas_stove/situations/gas_stove_heating_water.md)
+- **Objects:** [Gas stove](../../../../objects/gas_stove/gas_stove.md)
 
 ## Sources
 

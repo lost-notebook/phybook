@@ -48,6 +48,8 @@ Use the same kind of heating value throughout. An efficient burner can still mak
 - **Topic:** [Combustion](../combustion.md)
 - **Fields:** [Combustion Physics](../../../../fields/field_combustion_physics.md)
 - **Related:** [Heat from burning fuel](../combustion_heat/combustion_heat.md)
+- **Situations:** [Gas stove: Heating water](../../../../objects/gas_stove/situations/gas_stove_heating_water.md)
+- **Objects:** [Gas stove](../../../../objects/gas_stove/gas_stove.md)
 
 ## Sources
 

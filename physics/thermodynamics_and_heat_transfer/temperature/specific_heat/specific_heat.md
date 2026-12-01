@@ -50,8 +50,8 @@ Use it when the material doesn't melt, freeze, boil or condense. Gases need the 
 - **Fields:** [Thermodynamics](../../../../fields/field_thermodynamics.md), [Heat Transfer](../../../../fields/field_heat_transfer.md)
 - **Used to derive:** [Simple ideal flame temperature](../../combustion/simple_flame_temperature/simple_flame_temperature.md)
 - **Related:** [Cooling over time](../../convection/newton_cooling/newton_cooling.md), [Latent heat](../../phase_changes/latent_heat/latent_heat.md)
-- **Situations:** [Cup of tea: Cooling in a covered cup](../../../../objects/cup_of_tea/situations/cup_of_tea_cooling.md), [Brake pad and disc: Braking](../../../../objects/disc_brake/situations/disc_brake_braking.md), [Refrigerator: Running steadily](../../../../objects/refrigerator/situations/refrigerator_running.md)
-- **Objects:** [Cup of tea](../../../../objects/cup_of_tea/cup_of_tea.md), [Brake pad and disc](../../../../objects/disc_brake/disc_brake.md), [Refrigerator](../../../../objects/refrigerator/refrigerator.md)
+- **Situations:** [Cup of tea: Cooling in a covered cup](../../../../objects/cup_of_tea/situations/cup_of_tea_cooling.md), [Brake pad and disc: Braking](../../../../objects/disc_brake/situations/disc_brake_braking.md), [Gas stove: Heating water](../../../../objects/gas_stove/situations/gas_stove_heating_water.md), [Refrigerator: Running steadily](../../../../objects/refrigerator/situations/refrigerator_running.md)
+- **Objects:** [Cup of tea](../../../../objects/cup_of_tea/cup_of_tea.md), [Brake pad and disc](../../../../objects/disc_brake/disc_brake.md), [Gas stove](../../../../objects/gas_stove/gas_stove.md), [Refrigerator](../../../../objects/refrigerator/refrigerator.md)
 
 ## Sources
 

@@ -47,6 +47,8 @@ Having enough air overall doesn't mean the fuel burns completely. Poor mixing ca
 - **Topic:** [Combustion](../combustion.md)
 - **Fields:** [Combustion Physics](../../../../fields/field_combustion_physics.md)
 - **Related:** [Air–fuel ratio](../air_fuel_ratio/air_fuel_ratio.md), [Air needed to burn a hydrocarbon](../hydrocarbon_air_need/hydrocarbon_air_need.md), [Simple ideal flame temperature](../simple_flame_temperature/simple_flame_temperature.md)
+- **Situations:** [Gas stove: Heating water](../../../../objects/gas_stove/situations/gas_stove_heating_water.md)
+- **Objects:** [Gas stove](../../../../objects/gas_stove/gas_stove.md)
 
 ## Sources
 

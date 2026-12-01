@@ -49,6 +49,8 @@ Use the lower heating value if the water leaves as vapour. Real burners may not 
 - **Fields:** [Combustion Physics](../../../../fields/field_combustion_physics.md), [Thermodynamics](../../../../fields/field_thermodynamics.md)
 - **Used to derive:** [Simple ideal flame temperature](../simple_flame_temperature/simple_flame_temperature.md)
 - **Related:** [Latent heat](../../phase_changes/latent_heat/latent_heat.md), [Combustion efficiency](../combustion_efficiency/combustion_efficiency.md)
+- **Situations:** [Gas stove: Heating water](../../../../objects/gas_stove/situations/gas_stove_heating_water.md)
+- **Objects:** [Gas stove](../../../../objects/gas_stove/gas_stove.md)
 
 ## Sources
 

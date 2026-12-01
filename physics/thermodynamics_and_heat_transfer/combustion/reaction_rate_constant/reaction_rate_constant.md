@@ -50,6 +50,8 @@ Combustion involves many reactions, and their constants only work in the tested 
 - **Topic:** [Combustion](../combustion.md)
 - **Fields:** [Combustion Physics](../../../../fields/field_combustion_physics.md)
 - **Related:** [Diffusion and temperature](../../../materials_and_solid_mechanics/diffusion/diffusion_temperature/diffusion_temperature.md)
+- **Situations:** [Gas stove: Heating water](../../../../objects/gas_stove/situations/gas_stove_heating_water.md)
+- **Objects:** [Gas stove](../../../../objects/gas_stove/gas_stove.md)
 
 ## Sources
 
