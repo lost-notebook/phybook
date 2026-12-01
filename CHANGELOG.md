@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Limit bending strain to small bends
+
+- **Changed:** `bending_strain`
+- **What:** It now covers only small rotations and strains in something that starts straight. A 0.10% strain example replaces the 10% one. Its formula and Lean files are unchanged. Its reviews were already pending. The two entries that build on it are updated in the next commits.
+- **Why:** Its source uses small rotations and doesn't support the old large-bend example.
+
 ## 2026-12-01: Include quarks in baryon number conservation
 
 - **Changed:** `baryon_number_conservation`

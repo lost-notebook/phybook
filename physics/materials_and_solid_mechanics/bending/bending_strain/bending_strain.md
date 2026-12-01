@@ -18,8 +18,8 @@ eps = y / R_b
 | `R_b` | radius of the bend, measured to the unstretched layer | `m` |
 
 - **Conditions:** `R_b > 0`; `y > -R_b`
-- **Assumes:** flat cross-sections stay flat; even bend
-- **Doesn't apply to:** very sharp bends
+- **Assumes:** starts straight; small rotations and strains; flat cross-sections stay flat; even bend
+- **Doesn't apply to:** large bends, including large permanent bends
 - **Lean:** Proved from its stated assumptions ([Formula.lean](Formula.lean), [Proof.lean](Proof.lean))
 - **Units:** checked automatically
 - **Human review:** physics pending, Lean meaning pending
@@ -31,14 +31,15 @@ When something bends, its outside stretches and its inside is squashed. One laye
 
 ## Worked example
 
-The outside of a wire is 0.00050 m from the unstretched layer, and its bend radius is 0.0050 m. Its strain is `0.00050 / 0.0050 = 0.10`, or 10% (made-up values).
+The outside of a wire is 0.00050 m from the unstretched layer, and its bend radius is 0.50 m. Its strain is `0.00050 / 0.50 = 0.0010`, or 0.10%. Over a bent length of 0.050 m, the wire turns by only `0.050 / 0.50 = 0.10 rad` (made-up values).
 
 ## When it works
 
-Use it for an even bend. After large permanent bends, the unstretched layer can move away from the centre. Very sharp bends need a fuller model.
+Use it for a small, even bend in something that starts straight. The source uses **small rotations**. Lean's arc calculation doesn't limit the bend's size, but that doesn't show that the model works for large bends. Phybook doesn't cover those yet.
 
 ## Common mistakes
 
+- Using it for a large or permanent bend just because the proof works.
 - Using the thickness instead of the distance to the unstretched layer.
 - Measuring the radius to the inside surface without adding the distance to the unstretched layer.
 
@@ -55,5 +56,5 @@ Use it for an even bend. After large permanent bends, the unstretched layer can 
 
 ## Sources
 
-- <https://web.mit.edu/course/3/3.11/www/modules/bstress.pdf>: Strain and curvature in a bent beam
+- <https://web.mit.edu/course/3/3.11/www/modules/bstress.pdf>: Strain and curvature in a bent beam with small rotations (pages 1–2)
 <!-- END GENERATED: links -->
