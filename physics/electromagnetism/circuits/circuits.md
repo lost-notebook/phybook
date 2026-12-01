@@ -17,4 +17,5 @@ tags: [topic]
 | [Resistive heating](resistive_heating/resistive_heating.md) | `P = i**2 * R` | Derived formula | Proved from its stated assumptions |
 | [Resistors in parallel](parallel_resistors/parallel_resistors.md) | `1 / R_eq = 1 / R_1 + 1 / R_2` | Derived formula | Proved from its stated assumptions |
 | [Resistors in series](series_resistors/series_resistors.md) | `R_eq = R_1 + R_2` | Derived formula | Proved from its stated assumptions |
+| [Voltage divider](voltage_divider/voltage_divider.md) | `V_out = V_in * R_2 / (R_1 + R_2)` | Derived formula | Proved from its stated assumptions |
 <!-- END GENERATED: links -->

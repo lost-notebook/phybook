@@ -47,6 +47,7 @@ tags: [field]
 | [Resistors in series](../physics/electromagnetism/circuits/series_resistors/series_resistors.md) | `R_eq = R_1 + R_2` | Derived formula | Proved from its stated assumptions |
 | [Size of the magnetic force on a charge](../physics/electromagnetism/magnetism/magnetic_force_on_charge/magnetic_force_on_charge.md) | `F = q * v * B * sin(theta)` | Law | Stated, not proved |
 | [Voltage](../physics/electromagnetism/electrostatics/voltage/voltage.md) | `V_ab = W_ab / q` | Definition | Stated, not proved |
+| [Voltage divider](../physics/electromagnetism/circuits/voltage_divider/voltage_divider.md) | `V_out = V_in * R_2 / (R_1 + R_2)` | Derived formula | Proved from its stated assumptions |
 | [Voltage in a uniform electric field](../physics/electromagnetism/electrostatics/uniform_field_voltage/uniform_field_voltage.md) | `V_ab = E * d` | Derived formula | Proved from its stated assumptions |
 
 ## Objects

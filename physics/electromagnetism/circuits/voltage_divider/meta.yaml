@@ -1,0 +1,29 @@
+id: voltage_divider
+title: Voltage divider
+kind: derived
+sector: electromagnetism
+topic: circuits
+also_in: []
+fields: [electronics, electromagnetism]
+
+formula: "V_out = V_in * R_2 / (R_1 + R_2)"
+unit_check: automatic
+symbols:
+  V_out: {meaning: voltage across resistor 2, unit: V}
+  V_in: {meaning: voltage across both resistors, unit: V}
+  R_1: {meaning: resistance of resistor 1, unit: ohm}
+  R_2: {meaning: resistance of resistor 2, unit: ohm}
+constraints: [R_1 > 0, R_2 > 0]
+assumes: [almost no current is drawn from the output, both resistors follow Ohm's law]
+does_not_apply_to: [outputs that draw significant current]
+
+derived_from: [series_resistors, ohms_law]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Voltage across resistors in series, url: 'https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -30,7 +30,7 @@ rules:
   - {id: kirchhoff_voltage_law, kind: law, topic: circuits, status: done}
   - {id: series_resistors, kind: derived, topic: circuits, status: done}
   - {id: parallel_resistors, kind: derived, topic: circuits, status: done}
-  - {id: voltage_divider, kind: derived, topic: circuits, status: planned}
+  - {id: voltage_divider, kind: derived, topic: circuits, status: done}
   - {id: rc_charging, kind: derived, topic: circuits, status: planned}
   - {id: rl_current, kind: derived, topic: circuits, status: planned}
   - {id: rlc_impedance, kind: derived, topic: circuits, status: planned}
