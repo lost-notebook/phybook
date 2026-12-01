@@ -48,6 +48,7 @@ The expansion rate must be measured and changes over time. Using redshift as spe
 
 - **Topic:** [Expansion of the universe](../expansion_of_the_universe.md)
 - **Fields:** [Astrophysics and Cosmology](../../../../fields/field_astrophysics_and_cosmology.md)
+- **Related:** [Cosmological redshift](../cosmological_redshift/cosmological_redshift.md)
 
 ## Sources
 

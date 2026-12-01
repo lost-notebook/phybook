@@ -1,0 +1,28 @@
+id: cosmological_redshift
+title: Cosmological redshift
+kind: definition
+sector: astrophysics_and_cosmology
+topic: expansion_of_the_universe
+also_in: []
+fields: [astrophysics_and_cosmology]
+
+formula: "z = (lam_o - lam_e) / lam_e"
+unit_check: automatic
+symbols:
+  z: {meaning: redshift, unit: '1'}
+  lam_o: {meaning: observed wavelength, unit: m}
+  lam_e: {meaning: wavelength when sent out, unit: m}
+constraints: [lam_o > 0, lam_e > 0]
+assumes: [same spectral feature is compared]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [hubble_law, doppler_shift]
+
+lean_status: stated
+sources:
+  - {supports: Redshift and the expanding universe, url: 'https://openstax.org/books/university-physics-volume-3/pages/11-6-the-big-bang'}
+review:
+  physics: pending
+  lean_meaning: pending

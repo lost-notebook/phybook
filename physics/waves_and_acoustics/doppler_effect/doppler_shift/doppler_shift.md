@@ -51,6 +51,7 @@ Measure both speeds relative to the air. If movement is at an angle, use only th
 - **Topic:** [Doppler effect](../doppler_effect.md)
 - **Fields:** [Acoustics](../../../../fields/field_acoustics.md), [Wave Physics](../../../../fields/field_wave_physics.md)
 - **Builds on:** [Wave speed, frequency and wavelength](../../wave_motion/wave_speed/wave_speed.md)
+- **Related:** [Cosmological redshift](../../../astrophysics_and_cosmology/expansion_of_the_universe/cosmological_redshift/cosmological_redshift.md)
 
 ## Sources
 

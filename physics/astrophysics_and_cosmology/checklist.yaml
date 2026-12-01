@@ -6,4 +6,4 @@ rules:
   - {id: escape_speed, kind: derived, topic: orbits, status: done}
   - {id: star_luminosity, kind: derived, topic: stars, status: done}
   - {id: hubble_law, kind: experimental, topic: expansion_of_the_universe, status: done}
-  - {id: cosmological_redshift, kind: definition, topic: expansion_of_the_universe, status: planned}
+  - {id: cosmological_redshift, kind: definition, topic: expansion_of_the_universe, status: done}
