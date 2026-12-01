@@ -1,0 +1,28 @@
+id: propulsive_efficiency
+title: Propulsive efficiency
+kind: derived
+sector: fluid_dynamics
+topic: jet_and_rocket_propulsion
+also_in: []
+fields: [propulsion_physics]
+
+formula: "eta_p = 2 / (1 + v_e / v_0)"
+unit_check: automatic
+symbols:
+  eta_p: {meaning: propulsive efficiency, unit: '1'}
+  v_e: {meaning: exhaust speed relative to the engine, unit: m/s}
+  v_0: {meaning: flight speed relative to the air, unit: m/s}
+constraints: [v_0 > 0, v_e > v_0]
+assumes: [air-breathing engine moving forward, same mass flow rate in and out, exit pressure matches outside pressure, still air ahead of the engine]
+does_not_apply_to: [rockets, hovering, overall engine efficiency]
+
+derived_from: [general_thrust, mechanical_power]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Propulsive efficiency, url: 'https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node86.html'}
+review:
+  physics: pending
+  lean_meaning: pending
