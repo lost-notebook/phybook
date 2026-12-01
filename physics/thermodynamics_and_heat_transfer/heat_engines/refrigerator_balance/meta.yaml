@@ -1,0 +1,28 @@
+id: refrigerator_balance
+title: Refrigerator energy balance
+kind: derived
+sector: thermodynamics_and_heat_transfer
+topic: heat_engines
+also_in: []
+fields: [thermodynamics]
+
+formula: "Q_h = Q_c + W"
+unit_check: automatic
+symbols:
+  Q_h: {meaning: heat given to the warm side in one cycle, unit: J}
+  Q_c: {meaning: heat taken from the cold space in one cycle, unit: J}
+  W: {meaning: work put into the refrigerator in one cycle, unit: J}
+constraints: [Q_h >= 0, Q_c >= 0, W >= 0]
+assumes: [complete cycle, same internal energy at the start and end, no other heat transfer]
+does_not_apply_to: [part of a cycle]
+
+derived_from: [first_law_thermodynamics]
+same_effect_as: []
+related: [heat_engine_balance]
+
+lean_status: proved
+sources:
+  - {supports: Energy balance for refrigerators and heat pumps, url: 'https://openstax.org/books/university-physics-volume-2/pages/4-3-refrigerators-and-heat-pumps'}
+review:
+  physics: pending
+  lean_meaning: pending

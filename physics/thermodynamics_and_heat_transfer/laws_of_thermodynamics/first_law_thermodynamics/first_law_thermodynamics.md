@@ -46,7 +46,7 @@ Use it for a system that no material enters or leaves. Here, `Q` is positive whe
 
 - **Topic:** [Laws of thermodynamics](../laws_of_thermodynamics.md)
 - **Fields:** [Thermodynamics](../../../../fields/field_thermodynamics.md)
-- **Used to derive:** [Heat engine energy balance](../../heat_engines/heat_engine_balance/heat_engine_balance.md)
+- **Used to derive:** [Heat engine energy balance](../../heat_engines/heat_engine_balance/heat_engine_balance.md), [Refrigerator energy balance](../../heat_engines/refrigerator_balance/refrigerator_balance.md)
 - **Related:** [Ideal gas with no heat transfer](../../gases/adiabatic_process/adiabatic_process.md), [Work by a gas at constant temperature](../../gases/isothermal_work/isothermal_work.md)
 
 ## Sources
