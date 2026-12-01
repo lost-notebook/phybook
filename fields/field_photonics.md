@@ -14,6 +14,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Critical angle](../physics/optics/reflection/critical_angle/critical_angle.md) | `sin(theta_c) = n_2 / n_1` | Derived formula | Proved from its stated assumptions |
+| [Laser gain needed to start](../physics/optics/lasers/laser_threshold/laser_threshold.md) | `g_th = a_l - log(R_1 * R_2) / (2 * L)` | Derived formula | Proved from its stated assumptions |
 | [Snell's law](../physics/optics/refraction/snells_law/snells_law.md) | `n_1 * sin(theta_1) = n_2 * sin(theta_2)` | Law | Stated, not proved |
 
 ### [Quantum mechanics](../physics/quantum_mechanics/quantum_mechanics.md)

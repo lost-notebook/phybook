@@ -5,7 +5,7 @@ tags: [sector]
 # Optics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 13 of 19 rules done. **Reviewed by a person:** 0 of 13.
+**Core checklist:** 14 of 19 rules done. **Reviewed by a person:** 0 of 14.
 
 ## Topics
 
@@ -15,13 +15,12 @@ tags: [sector]
 - [Interference](optical_interference/optical_interference.md): 1 rule
 - [Diffraction](diffraction/diffraction.md): 3 rules
 - [Polarisation](polarisation/polarisation.md): 1 rule
-- Lasers: no rules yet
+- [Lasers](lasers/lasers.md): 1 rule
 - Optical fibres: no rules yet
 - Light sources and detectors: no rules yet
 
 ## Not done yet
 
-- `laser_threshold` (planned)
 - `fibre_numerical_aperture` (planned)
 - `fibre_loss` (planned)
 - `fibre_v_number` (planned)

@@ -1,0 +1,30 @@
+id: laser_threshold
+title: Laser gain needed to start
+kind: derived
+sector: optics
+topic: lasers
+also_in: []
+fields: [photonics]
+
+formula: "g_th = a_l - log(R_1 * R_2) / (2 * L)"
+unit_check: automatic
+symbols:
+  g_th: {meaning: gain needed for each metre, unit: 1/m}
+  a_l: {meaning: loss for each metre inside the laser, unit: 1/m}
+  R_1: {meaning: fraction of power reflected by mirror 1, unit: '1'}
+  R_2: {meaning: fraction of power reflected by mirror 2, unit: '1'}
+  L: {meaning: distance between the mirrors, unit: m}
+constraints: [a_l >= 0, R_1 > 0, R_1 <= 1, R_2 > 0, R_2 <= 1, L > 0]
+assumes: [gain and loss are even between two mirrors, all other losses are included, steady light at the laser's threshold, the laser light is well matched to the mirrors]
+does_not_apply_to: [building a laser or deciding whether it's safe]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Laser gain and round trips between mirrors, url: 'https://web.mit.edu/6.014/www/handouts/lecture19_notes.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
