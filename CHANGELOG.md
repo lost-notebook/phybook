@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add galaxy mass from rotation speed rule
+
+- **Changed:** `galaxy_enclosed_mass`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for the remaining topics.
+
 ## 2026-12-01: Add Chandrasekhar white-dwarf mass limit rule
 
 - **Changed:** `chandrasekhar_limit`

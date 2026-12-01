@@ -1,0 +1,30 @@
+id: galaxy_enclosed_mass
+title: Galaxy mass from rotation speed
+kind: derived
+sector: astrophysics_and_cosmology
+topic: galaxies
+also_in: []
+fields: [astrophysics_and_cosmology]
+
+formula: "M = v**2 * r / G"
+unit_check: automatic
+symbols:
+  M: {meaning: mass inside radius r in this simple model, unit: kg}
+  v: {meaning: circular orbit speed, unit: m/s}
+  r: {meaning: distance from the galaxy's centre, unit: m}
+  G: {meaning: gravitational constant, unit: N*m^2/kg^2}
+constraints: [v >= 0, r > 0, G > 0]
+assumes: [circular orbits, mass is spread evenly in every direction from the centre, other motion can be ignored]
+does_not_apply_to: [a galaxy's total mass, accurate results for disk-shaped galaxies]
+
+derived_from: [circular_orbit_speed]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Finding mass from orbital speed and distance, url: 'https://imagine.gsfc.nasa.gov/educators/galaxies/imagine/imagine_book_2009.pdf'}
+  - {supports: 'Mass inside an orbit, and dark matter', url: 'https://openstax.org/books/astronomy-2e/pages/25-3-the-mass-of-the-galaxy'}
+review:
+  physics: pending
+  lean_meaning: pending

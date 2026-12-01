@@ -49,7 +49,7 @@ Measure from the planet's centre. Oval orbits change speed, and low satellites c
 - **Topic:** [Orbits](../orbits.md)
 - **Fields:** [Astrophysics and Cosmology](../../../../fields/field_astrophysics_and_cosmology.md), [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
 - **Builds on:** [Newton's law of gravitation](../../../classical_mechanics/gravity/universal_gravitation/universal_gravitation.md), [Centripetal force](../../../classical_mechanics/dynamics/centripetal_force/centripetal_force.md)
-- **Used to derive:** [Kepler's third law for a circular orbit](../kepler_third_law/kepler_third_law.md)
+- **Used to derive:** [Galaxy mass from rotation speed](../../galaxies/galaxy_enclosed_mass/galaxy_enclosed_mass.md), [Kepler's third law for a circular orbit](../kepler_third_law/kepler_third_law.md)
 - **Used in results:** [Satellite: total energy in a circular orbit](../../../../objects/satellite/results/satellite_orbit_energy/satellite_orbit_energy.md)
 - **Related:** [Escape speed](../escape_speed/escape_speed.md)
 - **Situations:** [Satellite: In a circular orbit](../../../../objects/satellite/situations/satellite_orbiting.md)
