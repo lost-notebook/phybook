@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Limit bending stress to small rotations
+
+- **Changed:** `bending_stress`, `loaded_shelf_even_load`
+- **What:** Bending stress now covers only small rotations, and the shelf situation that uses it includes small rotations and strains. Bending stress's formula and Lean files are unchanged, and its reviews were already pending.
+- **Why:** Bending stress uses `bending_strain`, and its source also starts with small rotations.
+
 ## 2026-12-01: Limit paper clip strain to small bends
 
 - **Changed:** `paper_clip`, `paper_clip_bending`, `paper_clip_surface_strain`

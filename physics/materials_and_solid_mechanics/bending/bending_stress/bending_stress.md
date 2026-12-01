@@ -19,8 +19,8 @@ sigma = M * y / I
 | `I` | second moment of area | `m^4` |
 
 - **Conditions:** `I > 0`
-- **Assumes:** small strains, within the elastic range; uniform material with the same properties in every direction; long, slender, straight beam; flat cross-sections stay flat and at right angles to the beam; bending about a main axis of the cross-section; no stretching force along the beam; constant temperature
-- **Doesn't apply to:** short, deep beams; after yielding
+- **Assumes:** small rotations, and small strains within the elastic range; uniform material with the same properties in every direction; long, slender, straight beam; flat cross-sections stay flat and at right angles to the beam; bending about a main axis of the cross-section; no stretching force along the beam; constant temperature
+- **Doesn't apply to:** large bends; short, deep beams; after yielding
 - **Lean:** Proved from its stated assumptions ([Formula.lean](Formula.lean), [Proof.lean](Proof.lean))
 - **Units:** checked automatically
 - **Human review:** physics pending, Lean meaning pending
@@ -38,7 +38,7 @@ With `M = 20 N·m`, `y = 0.010 m` and `I = 1.3 × 10⁻⁷ m⁴`, the stress is 
 
 ## When it works
 
-Use it for slender beams before they yield, away from supports and sudden shape changes. Short, deep beams need to include more shear effects.
+Use it for small bends in slender beams before they yield, away from supports and sudden shape changes. Short, deep beams need to include more shear effects.
 
 ## Common mistakes
 

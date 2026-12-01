@@ -28,7 +28,7 @@ situations:
   conditions:
   - load is spread evenly between the supports
   - W includes the shelf's own weight
-  - small sag
+  - small sag, rotations and strains
   - material stays elastic
   - both ends are supported but free to turn
   - long, slender, straight shelf with the same rectangular cross-section all along

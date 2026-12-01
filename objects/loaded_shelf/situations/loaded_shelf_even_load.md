@@ -7,7 +7,7 @@ tags: [situation]
 <!-- BEGIN GENERATED: links -->
 **Object:** [Loaded shelf](../loaded_shelf.md)
 
-**Conditions:** load is spread evenly between the supports; W includes the shelf's own weight; small sag; material stays elastic; both ends are supported but free to turn; long, slender, straight shelf with the same rectangular cross-section all along; uniform material with the same properties in every direction; flat cross-sections stay flat and at right angles to the shelf; shear is ignored
+**Conditions:** load is spread evenly between the supports; W includes the shelf's own weight; small sag, rotations and strains; material stays elastic; both ends are supported but free to turn; long, slender, straight shelf with the same rectangular cross-section all along; uniform material with the same properties in every direction; flat cross-sections stay flat and at right angles to the shelf; shear is ignored
 
 | Effect | Direction | Calculate with | Also described by (don't add again) |
 |---|---|---|---|
