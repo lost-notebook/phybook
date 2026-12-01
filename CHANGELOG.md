@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add guitar string object
+
+- **Changed:** `guitar_string`
+- **What:** Added its parts, properties, directions and signs, and links to rules.
+- **Why:** Needed for Wave Physics, Acoustics and Optics.
+
 ## 2026-12-01: Add Sabine's reverberation formula rule
 
 - **Changed:** `sabine_reverberation`

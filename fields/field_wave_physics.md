@@ -33,5 +33,5 @@ tags: [field]
 
 ## Objects
 
-No objects yet.
+- [Guitar string](../objects/guitar_string/guitar_string.md)
 <!-- END GENERATED: links -->

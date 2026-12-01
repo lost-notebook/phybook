@@ -1,0 +1,21 @@
+id: guitar_string
+title: Guitar string
+fields:
+- wave_physics
+- acoustics
+directions: Movement to one side of the string's rest position is positive.
+parts: []
+properties:
+  L:
+    meaning: vibrating length
+    unit: m
+  F_T:
+    meaning: tension
+    unit: N
+  mu:
+    meaning: mass of each metre of string
+    unit: kg/m
+rules: []
+situations: []
+results: []
+missing_rules: []
