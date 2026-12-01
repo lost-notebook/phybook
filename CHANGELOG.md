@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Replace the source for photodiode response
+
+- **Changed:** `photodiode_response`
+- **What:** NASA and NIST reports replace a company catalogue. NASA's formula matches ours when there's no built-in gain (G = 1). The formula, conditions, note and Lean files are unchanged, and the reviews were already pending.
+- **Why:** NASA supports the formula and the effects of gain and the band gap. NIST supports quantum efficiency and the bright-light limit.
+
 ## 2026-12-01: Replace the source for pipe pressure loss
 
 - **Changed:** `pipe_pressure_loss`

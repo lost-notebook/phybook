@@ -25,7 +25,8 @@ related: []
 
 lean_status: proved
 sources:
-  - {supports: Photodiode response and quantum efficiency, url: 'https://web.mit.edu/6.101/www/reference/Photodiode_Characteristics.pdf'}
+  - {supports: 'The response formula with a separate gain G, which is 1 here, dark current, and the drop near the band gap (equations 4–7, pages 5–6 and 9, PDF pages 10–11 and 14)', url: 'https://ntrs.nasa.gov/api/citations/20000075199/downloads/20000075199.pdf'}
+  - {supports: 'Quantum efficiency as electrons per photon, response at different wavelengths and the effect of bright light (pages 35 and 68–69, PDF pages 44 and 77–78). The formula above doesn''t use this source''s air refractive index', url: 'https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=841265'}
 review:
   physics: pending
   lean_meaning: pending

@@ -57,5 +57,6 @@ Quantum efficiency depends on wavelength. Photons with much less energy than the
 
 ## Sources
 
-- <https://web.mit.edu/6.101/www/reference/Photodiode_Characteristics.pdf>: Photodiode response and quantum efficiency
+- <https://ntrs.nasa.gov/api/citations/20000075199/downloads/20000075199.pdf>: The response formula with a separate gain G, which is 1 here, dark current, and the drop near the band gap (equations 4–7, pages 5–6 and 9, PDF pages 10–11 and 14)
+- <https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=841265>: Quantum efficiency as electrons per photon, response at different wavelengths and the effect of bright light (pages 35 and 68–69, PDF pages 44 and 77–78). The formula above doesn't use this source's air refractive index
 <!-- END GENERATED: links -->
