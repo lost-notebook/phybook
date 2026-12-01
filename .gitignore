@@ -12,6 +12,12 @@ __pycache__/
 .idea/
 .DS_Store
 
+# Personal Obsidian files. Only app.json and graph.json are shared.
+.obsidian/*
+!.obsidian/app.json
+!.obsidian/graph.json
+.trash/
+
 # Private plan and AI agent instructions
 /PLAN.md
 /AGENTS.md

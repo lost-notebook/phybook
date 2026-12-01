@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Keep personal Obsidian files out of Git
+
+- **Changed:** `.gitignore`
+- **What:** Git now ignores personal Obsidian files. Only `app.json` and `graph.json` are shared.
+- **Why:** So one person's window layout doesn't end up in everyone's copy.
+
 ## 2026-12-01: Add proof checks
 
 - **Changed:** `scripts/check_proofs.py`, `scripts/tests/test_check_proofs.py`
