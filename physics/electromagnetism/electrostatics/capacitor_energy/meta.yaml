@@ -1,0 +1,28 @@
+id: capacitor_energy
+title: Energy stored in a capacitor
+kind: derived
+sector: electromagnetism
+topic: electrostatics
+also_in: []
+fields: [electromagnetism, electronics]
+
+formula: "U = C * V**2 / 2"
+unit_check: automatic
+symbols:
+  U: {meaning: stored energy, unit: J}
+  C: {meaning: capacitance, unit: F}
+  V: {meaning: voltage between the plates, unit: V}
+constraints: [C > 0, V >= 0]
+assumes: [constant capacitance, charged from zero]
+does_not_apply_to: [capacitance that changes with voltage]
+
+derived_from: [capacitance]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Energy stored in a capacitor, url: 'https://openstax.org/books/university-physics-volume-2/pages/8-3-energy-stored-in-a-capacitor'}
+review:
+  physics: pending
+  lean_meaning: pending

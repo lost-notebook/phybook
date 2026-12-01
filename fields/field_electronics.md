@@ -23,6 +23,7 @@ tags: [field]
 | [Capacitance](../physics/electromagnetism/electrostatics/capacitance/capacitance.md) | `C = Q / V` | Definition | Stated, not proved |
 | [DC motor torque](../physics/electromagnetism/electric_motors/dc_motor_torque/dc_motor_torque.md) | `tau = K_t * i` | Experimental formula | Stated, not proved |
 | [Electrical power](../physics/electromagnetism/circuits/electrical_power/electrical_power.md) | `P = V * i` | Definition | Stated, not proved |
+| [Energy stored in a capacitor](../physics/electromagnetism/electrostatics/capacitor_energy/capacitor_energy.md) | `U = C * V**2 / 2` | Derived formula | Proved from its stated assumptions |
 | [Ohm's law](../physics/electromagnetism/circuits/ohms_law/ohms_law.md) | `V = i * R` | Experimental formula | Stated, not proved |
 | [Parallel-plate capacitor](../physics/electromagnetism/electrostatics/parallel_plate_capacitor/parallel_plate_capacitor.md) | `C = eps * A / d` | Derived formula | Proved from its stated assumptions |
 | [Resistive heating](../physics/electromagnetism/circuits/resistive_heating/resistive_heating.md) | `P = i**2 * R` | Derived formula | Proved from its stated assumptions |
