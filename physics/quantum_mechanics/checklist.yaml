@@ -2,7 +2,7 @@
 status: agreed
 rules:
   - {id: photon_energy, kind: law, topic: quantum_states, status: done}
-  - {id: de_broglie_wavelength, kind: law, topic: quantum_states, status: planned}
+  - {id: de_broglie_wavelength, kind: law, topic: quantum_states, status: done}
   - {id: uncertainty_principle, kind: law, topic: operators_and_measurement, status: planned}
   - {id: position_probability, kind: definition, topic: quantum_states, status: planned}
   - {id: schrodinger_time_independent, kind: law, topic: schrodinger_equation, status: planned}

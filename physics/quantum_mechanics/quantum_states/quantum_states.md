@@ -9,5 +9,6 @@ tags: [topic]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [De Broglie wavelength](de_broglie_wavelength/de_broglie_wavelength.md) | `lam = h / p` | Law | Stated, not proved |
 | [Photon energy](photon_energy/photon_energy.md) | `E = h * f` | Law | Stated, not proved |
 <!-- END GENERATED: links -->

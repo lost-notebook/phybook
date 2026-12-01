@@ -5,11 +5,11 @@ tags: [sector]
 # Quantum mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 1 of 8 rules done. **Reviewed by a person:** 0 of 1.
+**Core checklist:** 2 of 8 rules done. **Reviewed by a person:** 0 of 2.
 
 ## Topics
 
-- [Quantum states](quantum_states/quantum_states.md): 1 rule
+- [Quantum states](quantum_states/quantum_states.md): 2 rules
 - Schrödinger equation: no rules yet
 - Operators and measurement: no rules yet
 - Quantum systems: no rules yet
@@ -19,7 +19,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `de_broglie_wavelength` (planned)
 - `uncertainty_principle` (planned)
 - `position_probability` (planned)
 - `schrodinger_time_independent` (planned)

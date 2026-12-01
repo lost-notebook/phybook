@@ -9,7 +9,11 @@ tags: [field]
 
 ## Rules
 
-No rules yet.
+### [Quantum mechanics](../physics/quantum_mechanics/quantum_mechanics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [De Broglie wavelength](../physics/quantum_mechanics/quantum_states/de_broglie_wavelength/de_broglie_wavelength.md) | `lam = h / p` | Law | Stated, not proved |
 
 ## Objects
 

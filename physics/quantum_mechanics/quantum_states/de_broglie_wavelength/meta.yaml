@@ -1,0 +1,28 @@
+id: de_broglie_wavelength
+title: De Broglie wavelength
+kind: law
+sector: quantum_mechanics
+topic: quantum_states
+also_in: []
+fields: [quantum_mechanics]
+
+formula: "lam = h / p"
+unit_check: automatic
+symbols:
+  lam: {meaning: wavelength, unit: m}
+  h: {meaning: Planck constant, unit: J*s}
+  p: {meaning: size of the momentum, unit: kg*m/s}
+constraints: [h > 0, p > 0]
+assumes: [particle state has nearly one momentum]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [photon_energy]
+
+lean_status: stated
+sources:
+  - {supports: De Broglie wavelength, url: 'https://openstax.org/books/university-physics-volume-3/pages/6-5-de-broglies-matter-waves'}
+review:
+  physics: pending
+  lean_meaning: pending
