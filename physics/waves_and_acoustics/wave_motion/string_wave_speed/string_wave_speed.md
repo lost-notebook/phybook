@@ -49,7 +49,7 @@ Use it for small waves on a thin string. Thick strings, such as piano bass strin
 - **Fields:** [Wave Physics](../../../../fields/field_wave_physics.md), [Acoustics](../../../../fields/field_acoustics.md)
 - **Builds on:** [Centripetal force](../../../classical_mechanics/dynamics/centripetal_force/centripetal_force.md)
 - **Used in results:** [Guitar string: lowest frequency](../../../../objects/guitar_string/results/guitar_string_frequency/guitar_string_frequency.md)
-- **Related:** [Power of a wave on a string](../string_wave_power/string_wave_power.md)
+- **Related:** [Alfvén speed](../../../plasma_physics/plasma_waves/alfven_speed/alfven_speed.md), [Power of a wave on a string](../string_wave_power/string_wave_power.md)
 - **Situations:** [Guitar string: After being plucked](../../../../objects/guitar_string/situations/guitar_string_plucked.md)
 - **Objects:** [Guitar string](../../../../objects/guitar_string/guitar_string.md)
 

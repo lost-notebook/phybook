@@ -19,6 +19,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Alfvén speed](../physics/plasma_physics/plasma_waves/alfven_speed/alfven_speed.md) | `v_A = B / sqrt(mu_0 * rho)` | Law | Stated, not proved |
 | [Circular motion in a magnetic field](../physics/plasma_physics/charged_particle_motion/cyclotron_motion/cyclotron_motion.md) | `omega_c = q * B / m; r_c = m * v / (q * B)` | Derived formula | Proved from its stated assumptions |
 | [Drift across electric and magnetic fields](../physics/plasma_physics/charged_particle_motion/exb_drift_speed/exb_drift_speed.md) | `v_E = E / B` | Derived formula | Proved from its stated assumptions |
 | [Electron Debye length](../physics/plasma_physics/plasma_properties/debye_length/debye_length.md) | `lam_D = sqrt(eps_0 * k_B * T_e / (n_e * e**2))` | Definition | Stated, not proved |

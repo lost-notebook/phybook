@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add Alfvén speed rule
+
+- **Changed:** `alfven_speed`
+- **What:** Added this law, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for the last missing topics.
+
 ## 2026-12-01: Add the last missing topics rules to the checklists
 
 - **Changed:** `physics/*/checklist.yaml`
