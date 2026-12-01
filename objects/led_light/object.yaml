@@ -25,7 +25,8 @@ situations:
   - battery, resistor and LED in series
   - battery voltage is higher than the LED voltage
   - every part is within its limits
-  - current produced by light falling on the LED can be ignored
+  - 'only when using the ideal diode equation: ideal p–n junction, I_0 matches this LED and its temperature,
+    no breakdown, and the LED''s extra resistance and current produced by light can be ignored'
   effects:
   - name: resistor limiting the current
     direction: voltage drop in the direction of the current

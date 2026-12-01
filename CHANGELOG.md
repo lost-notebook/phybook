@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Explain when the LED diode conditions apply
+
+- **Changed:** `led_light_on`
+- **What:** All the ideal diode conditions, including the one about light, now apply only when using that equation. The resistor result can still use the data sheet's LED voltage at the chosen current. The result itself is unchanged.
+- **Why:** Real LEDs may not match the ideal diode equation, and the resistor result doesn't use it.
+
 ## 2026-12-01: Replace the source for the walking speed limit
 
 - **Changed:** `walking_speed_limit`
