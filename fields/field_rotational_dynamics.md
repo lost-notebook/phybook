@@ -14,6 +14,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Centripetal acceleration](../physics/classical_mechanics/motion/centripetal_acceleration/centripetal_acceleration.md) | `a_c = v**2 / r` | Derived formula | Proved from its stated assumptions |
+| [Centripetal force](../physics/classical_mechanics/dynamics/centripetal_force/centripetal_force.md) | `F_c = m * v**2 / r` | Derived formula | Proved from its stated assumptions |
 | [Newton's second law for rotation](../physics/classical_mechanics/rotational_motion/rotational_second_law/rotational_second_law.md) | `tau_net = I * alpha` | Law | Stated, not proved |
 
 ### [Fluid dynamics](../physics/fluid_dynamics/fluid_dynamics.md)

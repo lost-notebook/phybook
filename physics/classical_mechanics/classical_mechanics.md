@@ -5,13 +5,13 @@ tags: [sector]
 # Classical mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 25 of 26 rules done. **Reviewed by a person:** 0 of 25.
+**Core checklist:** 26 of 26 rules done. **Reviewed by a person:** 0 of 26.
 
 ## Topics
 
 - [Motion](motion/motion.md): 12 rules
 - [Forces](forces/forces.md): 6 rules
-- [Dynamics](dynamics/dynamics.md): 3 rules
+- [Dynamics](dynamics/dynamics.md): 4 rules
 - Gravity: no rules yet
 - Energy: no rules yet
 - Momentum: no rules yet
@@ -22,10 +22,6 @@ tags: [sector]
 - Statics: no rules yet
 - Vehicle dynamics: no rules yet
 - Ballistics: no rules yet
-
-## Not done yet
-
-- `centripetal_force` (planned)
 
 ## Related rules stored elsewhere
 

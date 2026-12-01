@@ -1,0 +1,29 @@
+id: centripetal_force
+title: Centripetal force
+kind: derived
+sector: classical_mechanics
+topic: dynamics
+also_in: []
+fields: [dynamics, rotational_dynamics, vehicle_dynamics]
+
+formula: "F_c = m * v**2 / r"
+unit_check: automatic
+symbols:
+  F_c: {meaning: net force needed toward the centre, unit: N}
+  m: {meaning: mass, unit: kg}
+  v: {meaning: speed, unit: m/s}
+  r: {meaning: radius of the circle, unit: m}
+constraints: [m > 0, r > 0, v >= 0]
+assumes: [circular motion at constant speed, constant mass]
+does_not_apply_to: [the whole net force when speed is changing]
+
+derived_from: [centripetal_acceleration, newton_second_law]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: The net force needed for circular motion, url: 'https://openstax.org/books/university-physics-volume-1/pages/6-3-centripetal-force'}
+review:
+  physics: pending
+  lean_meaning: pending

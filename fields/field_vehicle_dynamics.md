@@ -9,6 +9,12 @@ tags: [field]
 
 ## Rules
 
+### [Classical mechanics](../physics/classical_mechanics/classical_mechanics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Centripetal force](../physics/classical_mechanics/dynamics/centripetal_force/centripetal_force.md) | `F_c = m * v**2 / r` | Derived formula | Proved from its stated assumptions |
+
 ### [Fluid dynamics](../physics/fluid_dynamics/fluid_dynamics.md)
 
 | Rule | Formula | Kind | Lean |
