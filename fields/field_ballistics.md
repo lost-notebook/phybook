@@ -21,6 +21,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Air drag](../physics/fluid_dynamics/drag/air_drag/air_drag.md) | `F_d = C_d * rho * A_b * v**2 / 2` | Experimental formula | Stated, not proved |
+| [Terminal speed](../physics/fluid_dynamics/drag/terminal_speed/terminal_speed.md) | `v_t = sqrt(2 * W / (C_d * rho * A_b))` | Derived formula | Proved from its stated assumptions |
 
 ## Objects
 
