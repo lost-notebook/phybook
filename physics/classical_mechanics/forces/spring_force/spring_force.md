@@ -48,6 +48,7 @@ Use it while force is proportional to stretch. A spring stretched too far may st
 - **Topic:** [Forces](../forces.md)
 - **Also in:** [Materials and solid mechanics](../../../materials_and_solid_mechanics/materials_and_solid_mechanics.md)
 - **Fields:** [Dynamics](../../../../fields/field_dynamics.md), [Vibrations and Oscillations](../../../../fields/field_vibrations_and_oscillations.md)
+- **Related:** [Energy stored in a spring](../../energy/spring_potential_energy/spring_potential_energy.md)
 
 ## Sources
 

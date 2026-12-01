@@ -1,0 +1,28 @@
+id: spring_potential_energy
+title: Energy stored in a spring
+kind: definition
+sector: classical_mechanics
+topic: energy
+also_in: []
+fields: [classical_mechanics, vibrations_and_oscillations]
+
+formula: "U = k * x**2 / 2"
+unit_check: automatic
+symbols:
+  U: {meaning: energy stored in the spring, unit: J}
+  k: {meaning: spring constant, unit: N/m}
+  x: {meaning: stretch or compression from its natural length, unit: m}
+constraints: [k > 0]
+assumes: [the spring follows Hooke's law, energy is zero at the natural length]
+does_not_apply_to: [stretching beyond the linear range]
+
+derived_from: []
+same_effect_as: []
+related: [spring_force]
+
+lean_status: stated
+sources:
+  - {supports: Elastic potential energy of a spring, url: 'https://openstax.org/books/university-physics-volume-1/pages/8-1-potential-energy-of-a-system'}
+review:
+  physics: pending
+  lean_meaning: pending
