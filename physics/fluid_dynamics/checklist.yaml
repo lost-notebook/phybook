@@ -21,7 +21,7 @@ rules:
   - {id: pascals_principle, kind: law, topic: pressure, status: done}
   - {id: hydraulic_press, kind: derived, topic: pressure, status: done}
   - {id: buoyant_force, kind: derived, topic: buoyancy, status: done}
-  - {id: volume_flow_rate, kind: definition, topic: fluid_flow, status: planned}
+  - {id: volume_flow_rate, kind: definition, topic: fluid_flow, status: done}
   - {id: continuity_equation, kind: derived, topic: fluid_flow, status: planned}
   - {id: bernoulli_equation, kind: derived, topic: fluid_flow, status: planned}
   - {id: torricelli_law, kind: derived, topic: fluid_flow, status: planned}

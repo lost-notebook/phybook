@@ -1,0 +1,28 @@
+id: volume_flow_rate
+title: Volume flow rate
+kind: definition
+sector: fluid_dynamics
+topic: fluid_flow
+also_in: []
+fields: [fluid_mechanics]
+
+formula: "Q = A * v"
+unit_check: automatic
+symbols:
+  Q: {meaning: volume passing each second, unit: m^3/s}
+  A: {meaning: area the fluid passes through, unit: m^2}
+  v: {meaning: average fluid speed straight through the area, unit: m/s}
+constraints: [A > 0]
+assumes: [v is the average speed across the area]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [mass_flow_rate]
+
+lean_status: stated
+sources:
+  - {supports: Volume flow rate from area and average speed, url: 'https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics'}
+review:
+  physics: pending
+  lean_meaning: pending
