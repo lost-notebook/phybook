@@ -5,7 +5,7 @@ tags: [sector]
 # Classical mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 75 of 85 rules done. **Reviewed by a person:** 0 of 75.
+**Core checklist:** 76 of 85 rules done. **Reviewed by a person:** 0 of 76.
 
 ## Topics
 
@@ -20,12 +20,11 @@ tags: [sector]
 - Oscillations: no rules yet
 - Lagrangian and Hamiltonian mechanics: no rules yet
 - [Statics](statics/statics.md): 8 rules
-- [Vehicle dynamics](vehicle_dynamics/vehicle_dynamics.md): 7 rules
+- [Vehicle dynamics](vehicle_dynamics/vehicle_dynamics.md): 8 rules
 - Ballistics: no rules yet
 
 ## Not done yet
 
-- `tyre_slip` (planned)
 - `oscillation_period` (planned)
 - `simple_harmonic_motion` (planned)
 - `spring_oscillator_period` (planned)

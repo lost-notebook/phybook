@@ -19,6 +19,7 @@ tags: [field]
 | [Rolling resistance](../physics/classical_mechanics/friction/rolling_resistance/rolling_resistance.md) | `F_rr = C_rr * N` | Experimental formula | Stated, not proved |
 | [Rolling without slipping](../physics/classical_mechanics/rotational_motion/rolling_without_slipping/rolling_without_slipping.md) | `v = R * omega` | Definition | Stated, not proved |
 | [Rope or belt around a drum](../physics/classical_mechanics/friction/belt_friction/belt_friction.md) | `T_2 = T_1 * exp(mu * phi)` | Derived formula | Proved from its stated assumptions |
+| [Tyre slip while braking](../physics/classical_mechanics/vehicle_dynamics/tyre_slip/tyre_slip.md) | `s = (v - R_e * omega) / v` | Definition | Stated, not proved |
 
 ### [Materials and solid mechanics](../physics/materials_and_solid_mechanics/materials_and_solid_mechanics.md)
 

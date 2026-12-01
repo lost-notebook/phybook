@@ -1,0 +1,29 @@
+id: tyre_slip
+title: Tyre slip while braking
+kind: definition
+sector: classical_mechanics
+topic: vehicle_dynamics
+also_in: []
+fields: [vehicle_dynamics, tribology]
+
+formula: "s = (v - R_e * omega) / v"
+unit_check: automatic
+symbols:
+  s: {meaning: braking slip ratio, unit: '1'}
+  v: {meaning: vehicle speed, unit: m/s}
+  R_e: {meaning: tyre radius measured while rolling freely, unit: m}
+  omega: {meaning: angular speed of the wheel, unit: rad/s}
+constraints: [v > 0, R_e > 0]
+assumes: [braking in a straight line, vehicle is moving forward]
+does_not_apply_to: [speeding up, a stopped vehicle]
+
+derived_from: []
+same_effect_as: []
+related: [rolling_without_slipping]
+
+lean_status: stated
+sources:
+  - {supports: 'Slip ratio, from wheel speed and the speed over the ground', url: 'https://ntrs.nasa.gov/api/citations/19810021574/downloads/19810021574.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
