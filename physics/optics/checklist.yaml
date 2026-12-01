@@ -13,4 +13,4 @@ rules:
   - {id: diffraction_grating_maxima, kind: derived, topic: diffraction, status: done}
   - {id: single_slit_minima, kind: derived, topic: diffraction, status: done}
   - {id: rayleigh_criterion, kind: definition, topic: diffraction, status: done}
-  - {id: malus_law, kind: derived, topic: polarisation, status: planned}
+  - {id: malus_law, kind: derived, topic: polarisation, status: done}

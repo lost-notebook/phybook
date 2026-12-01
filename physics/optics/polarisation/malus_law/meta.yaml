@@ -1,0 +1,28 @@
+id: malus_law
+title: Malus's law
+kind: derived
+sector: optics
+topic: polarisation
+also_in: []
+fields: [optics]
+
+formula: "I = I_0 * cos(theta)**2"
+unit_check: automatic
+symbols:
+  I: {meaning: intensity after the polariser, unit: W/m^2}
+  I_0: {meaning: intensity of the polarised light arriving, unit: W/m^2}
+  theta: {meaning: angle between the light's polarisation and the polariser's axis, unit: rad}
+constraints: [I_0 >= 0]
+assumes: [light is already fully polarised in one direction, ideal polariser]
+does_not_apply_to: [light that isn't already polarised]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Malus's law, url: 'https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization'}
+review:
+  physics: pending
+  lean_meaning: pending
