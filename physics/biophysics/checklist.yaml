@@ -6,5 +6,5 @@ rules:
   - {id: walking_froude_number, kind: definition, topic: body_mechanics, status: done}
   - {id: walking_speed_limit, kind: derived, topic: body_mechanics, status: done}
   - {id: hill_muscle, kind: experimental, topic: muscles, status: done}
-  - {id: vessel_wall_tension, kind: derived, topic: blood_flow, status: planned}
+  - {id: vessel_wall_tension, kind: derived, topic: blood_flow, status: done}
   - {id: body_efficiency, kind: definition, topic: body_mechanics, status: planned}

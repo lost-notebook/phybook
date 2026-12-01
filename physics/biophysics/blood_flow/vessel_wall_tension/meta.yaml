@@ -1,0 +1,28 @@
+id: vessel_wall_tension
+title: Tension in a blood vessel wall (Laplace)
+kind: derived
+sector: biophysics
+topic: blood_flow
+also_in: []
+fields: [biomechanics, fluid_mechanics]
+
+formula: "T_w = p * r"
+unit_check: automatic
+symbols:
+  T_w: {meaning: tension around the wall for each metre of vessel, unit: N/m}
+  p: {meaning: pressure inside minus pressure outside, unit: Pa}
+  r: {meaning: vessel radius, unit: m}
+constraints: [r > 0]
+assumes: [round tube with a thin wall, vessel is still and its wall is balanced, 'same pressure all around the inside, and the same outside']
+does_not_apply_to: [thick walls, spheres, medical diagnosis]
+
+derived_from: [fluid_pressure, force_equilibrium]
+same_effect_as: []
+related: [poiseuille_flow, normal_stress]
+
+lean_status: proved
+sources:
+  - {supports: Force balance for a thin-walled cylinder, url: 'https://web.mit.edu/course/3/3.11/www/modules/pv.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

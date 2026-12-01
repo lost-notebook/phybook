@@ -9,10 +9,10 @@ Phybook is a physics library made of two connected rule books. Start with a fiel
 Nothing here is a simulator. Each formula says when it works and when it doesn't. **"Proved" means Lean has checked that a formula follows from its assumptions.** It doesn't mean that those assumptions match the real world.
 
 <!-- BEGIN GENERATED: links -->
-- [Book 1: Physics](physics/physics.md): 279 rules
+- [Book 1: Physics](physics/physics.md): 280 rules
 - [Book 2: Objects](objects/objects.md): 23 objects and 30 results
 
-**Lean:** 170 of 170 derived formulas and results proved. **Reviewed by a person:** 0 of 309 entries.
+**Lean:** 171 of 171 derived formulas and results proved. **Reviewed by a person:** 0 of 310 entries.
 
 ## Fields
 

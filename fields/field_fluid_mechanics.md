@@ -29,6 +29,12 @@ tags: [field]
 | [Torricelli's law](../physics/fluid_dynamics/fluid_flow/torricelli_law/torricelli_law.md) | `v = sqrt(2 * g * h)` | Derived formula | Proved from its stated assumptions |
 | [Volume flow rate](../physics/fluid_dynamics/fluid_flow/volume_flow_rate/volume_flow_rate.md) | `Q = A * v` | Definition | Stated, not proved |
 
+### [Biophysics](../physics/biophysics/biophysics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Tension in a blood vessel wall (Laplace)](../physics/biophysics/blood_flow/vessel_wall_tension/vessel_wall_tension.md) | `T_w = p * r` | Derived formula | Proved from its stated assumptions |
+
 ## Objects
 
 - [Water tank and tap](../objects/water_tank_and_tap/water_tank_and_tap.md)

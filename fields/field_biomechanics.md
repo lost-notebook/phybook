@@ -29,6 +29,7 @@ tags: [field]
 | [Muscle speed and force (Hill)](../physics/biophysics/muscles/hill_muscle/hill_muscle.md) | `v / v_max = (1 - F / F_max) / (1 + C * F / F_max)` | Experimental formula | Stated, not proved |
 | [Push from the ground on a moving body](../physics/biophysics/body_mechanics/ground_reaction_force/ground_reaction_force.md) | `N_g = m * (g + a)` | Derived formula | Proved from its stated assumptions |
 | [Simple walking speed limit](../physics/biophysics/body_mechanics/walking_speed_limit/walking_speed_limit.md) | `v_w = sqrt(g * L)` | Derived formula | Proved from its stated assumptions |
+| [Tension in a blood vessel wall (Laplace)](../physics/biophysics/blood_flow/vessel_wall_tension/vessel_wall_tension.md) | `T_w = p * r` | Derived formula | Proved from its stated assumptions |
 | [Walking Froude number](../physics/biophysics/body_mechanics/walking_froude_number/walking_froude_number.md) | `Fr = v**2 / (g * L)` | Definition | Stated, not proved |
 
 ## Objects

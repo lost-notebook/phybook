@@ -46,7 +46,7 @@ Use the part of the force at right angles to the surface. If pressure varies, th
 
 - **Topic:** [Pressure](../pressure.md)
 - **Fields:** [Fluid Mechanics](../../../../fields/field_fluid_mechanics.md)
-- **Used to derive:** [Archimedes' principle](../../buoyancy/buoyant_force/buoyant_force.md), [Hydraulic press](../hydraulic_press/hydraulic_press.md), [Pressure with depth](../hydrostatic_pressure/hydrostatic_pressure.md), [Work by a gas at constant pressure](../../../thermodynamics_and_heat_transfer/gases/constant_pressure_work/constant_pressure_work.md)
+- **Used to derive:** [Tension in a blood vessel wall (Laplace)](../../../biophysics/blood_flow/vessel_wall_tension/vessel_wall_tension.md), [Archimedes' principle](../../buoyancy/buoyant_force/buoyant_force.md), [Hydraulic press](../hydraulic_press/hydraulic_press.md), [Pressure with depth](../hydrostatic_pressure/hydrostatic_pressure.md), [Work by a gas at constant pressure](../../../thermodynamics_and_heat_transfer/gases/constant_pressure_work/constant_pressure_work.md)
 - **Related:** [Highest pressure in a round Hertz contact](../../../materials_and_solid_mechanics/contact/hertz_peak_pressure/hertz_peak_pressure.md), [Normal stress](../../../materials_and_solid_mechanics/stress/normal_stress/normal_stress.md)
 
 ## Sources
