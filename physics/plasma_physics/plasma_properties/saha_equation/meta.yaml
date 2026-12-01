@@ -1,0 +1,35 @@
+id: saha_equation
+title: Saha equation
+kind: law
+sector: plasma_physics
+topic: plasma_properties
+also_in: [statistical_mechanics, astrophysics_and_cosmology]
+fields: [plasma_physics]
+
+formula: "n_e * n_i / n_n = 2 * (Z_i / Z_n) * (2 * pi * m_e * k_B * T / h**2)**(3/2) * exp(-E_i / (k_B * T))"
+unit_check: automatic
+symbols:
+  n_e: {meaning: electrons in each cubic metre, unit: 1/m^3}
+  n_i: {meaning: singly charged ions in each cubic metre, unit: 1/m^3}
+  n_n: {meaning: neutral atoms in each cubic metre, unit: 1/m^3}
+  Z_i: {meaning: ion's internal partition function, unit: '1'}
+  Z_n: {meaning: neutral atom's internal partition function, unit: '1'}
+  m_e: {meaning: electron mass, unit: kg}
+  k_B: {meaning: Boltzmann constant, unit: J/K}
+  T: {meaning: absolute temperature, unit: K}
+  h: {meaning: Planck constant, unit: J*s}
+  E_i: {meaning: energy needed to remove one electron, unit: J}
+constraints: [n_n > 0, Z_i > 0, Z_n > 0, m_e > 0, k_B > 0, T > 0, h > 0]
+assumes: [thermal equilibrium with one temperature, gas is thin enough for the particles to act like ideal gases, first electron removed from neutral atoms, partition functions start from each particle's lowest energy]
+does_not_apply_to: [plasma out of thermal equilibrium, dense plasmas]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Saha equation for ionisation in equilibrium, url: 'https://ocw.mit.edu/courses/16-55-ionized-gases-fall-2014/68877305117df1af0c7b0bffbc5392e5_MIT16_55F14_Lecture22.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -20,4 +20,5 @@ tags: [sector]
 
 - [Electrons and holes in a semiconductor](../condensed_matter/semiconductors/mass_action/mass_action.md)
 - [Fermi energy of free electrons](../condensed_matter/electron_bands/fermi_energy/fermi_energy.md)
+- [Saha equation](../plasma_physics/plasma_properties/saha_equation/saha_equation.md)
 <!-- END GENERATED: links -->
