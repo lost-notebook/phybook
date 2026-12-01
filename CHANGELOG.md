@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Update the README status
+
+- **Changed:** `README.md`
+- **What:** Pointed readers to the home and sector pages for progress, and explained the difference between human review and Lean status.
+- **Why:** So the status stays accurate as rules are added.
+
 ## 2026-12-01: Add sector, field and home pages
 
 - **Changed:** `home.md`, `fields/`, `physics/`, `objects/objects.md`, `README.md`

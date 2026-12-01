@@ -7,11 +7,11 @@ A physics library made of **two connected rule books**:
 | **Physics** | What are the laws and formulas in each sector of physics? |
 | **Objects** | What acts on an object in a given situation, and which formulas describe it? |
 
-For example, the planned **motor with propeller** entry will show what acts on it on the ground, while hovering and while climbing. It will link to the formulas for weight, thrust, air drag and motor torque, and work out how much extra mass it can lift.
+For example, the first planned object is a **motor with propeller**. Its page will show what acts on it on the ground, while hovering and while climbing. It will link to the formulas for weight, thrust, air drag and motor torque, and work out how much extra mass it can lift.
 
-> **Status:** the library is set up, but there are no physics rules or objects yet. There are pages for 18 sectors and 30 everyday fields, along with Lean, scripts and Obsidian settings. Open [`home.md`](home.md) for the latest totals.
+> **Status:** Phybook is being built one rule at a time. Open [`home.md`](home.md) for the latest totals, or a sector page to see its progress. Fields and sectors without entries say so.
 >
-> No entry has been reviewed by a person yet.
+> **An entry hasn't been fully reviewed by a person unless its page says both reviews are approved.** Its Lean status is shown separately.
 
 ## How it's organised
 
@@ -19,15 +19,15 @@ For example, the planned **motor with propeller** entry will show what acts on i
 - **Fields** are 30 pages for browsing everyday physics, such as Aerodynamics. One rule can appear on several field pages without being copied.
 - **Objects** link each situation to the rules that apply.
 
-## Planned content
+## What each part contains
 
-- **Rules for 18 sectors of physics**, from classical mechanics to cosmology. Each sector will have its own checklist of core rules.
+- **Rules for 18 sectors of physics**, from classical mechanics to cosmology. Each sector has its own checklist of core rules. Some checklists are still empty.
 - **Clear formulas**, with explanations, units, conditions, limits and sources.
-- **Lean 4 formulas** that can be reused in later proofs. Derived formulas will be proved from stated assumptions. Lean can't prove that a formula matches the real world, so people will also review each entry.
-- **Object pages** that link each situation to the rules that apply, without copying them.
-- **Obsidian links** from objects to their formulas and sectors, and back again. The notes will also be readable without Obsidian.
+- **Lean 4 formulas** that can be reused in later proofs. Derived formulas are proved from stated assumptions, or clearly marked as not proved yet. Lean can't prove that a formula matches the real world, so each entry also needs human review.
+- **Object pages**, once added, that link each situation to the rules that apply, without copying them.
+- **Obsidian links** from objects to their formulas and sectors, and back again. The notes are also readable without Obsidian.
 
-Phybook is a library, not a simulator. It won't contain every physics formula, but its checklists will show what's done and what's missing.
+Phybook is a library, not a simulator. It doesn't contain every physics formula, but its checklists show what's done and what's missing.
 
 ## Getting started
 
