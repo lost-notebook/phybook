@@ -1,0 +1,29 @@
+id: invariant_mass
+title: Invariant mass of several particles
+kind: definition
+sector: particle_physics_and_quantum_fields
+topic: particles_and_conservation_laws
+also_in: []
+fields: [particle_physics_and_quantum_fields, relativity]
+
+formula: "M_inv = sqrt(E_t**2 - (p_t * c_0)**2) / c_0**2"
+unit_check: automatic
+symbols:
+  M_inv: {meaning: invariant mass, unit: kg}
+  E_t: {meaning: total energy of the particles, unit: J}
+  p_t: {meaning: size of their total momentum vector, unit: kg*m/s}
+  c_0: {meaning: speed of light in empty space, unit: m/s}
+constraints: [E_t >= p_t * c_0, p_t >= 0, c_0 > 0]
+assumes: [energies are added and momenta are added as vectors, both totals are from the same frame and time]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [energy_momentum_relation]
+
+lean_status: stated
+sources:
+  - {supports: 'Relation between energy, momentum and rest mass', url: 'https://openstax.org/books/university-physics-volume-3/pages/5-9-relativistic-energy'}
+review:
+  physics: pending
+  lean_meaning: pending

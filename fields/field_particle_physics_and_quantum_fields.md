@@ -29,6 +29,7 @@ tags: [field]
 |---|---|---|---|
 | [Baryon number conservation](../physics/particle_physics_and_quantum_fields/particles_and_conservation_laws/baryon_number_conservation/baryon_number_conservation.md) | `sum of b_j over starting particles = sum of b_j over final particles` | Law | Stated, not proved |
 | [Conservation of electric charge](../physics/particle_physics_and_quantum_fields/particles_and_conservation_laws/electric_charge_conservation/electric_charge_conservation.md) | `sum of q_j over starting particles = sum of q_j over final particles` | Law | Stated, not proved |
+| [Invariant mass of several particles](../physics/particle_physics_and_quantum_fields/particles_and_conservation_laws/invariant_mass/invariant_mass.md) | `M_inv = sqrt(E_t**2 - (p_t * c_0)**2) / c_0**2` | Definition | Stated, not proved |
 
 ## Objects
 

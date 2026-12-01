@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add invariant mass of several particles rule
+
+- **Changed:** `invariant_mass`
+- **What:** Added this definition, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for the Low-priority areas.
+
 ## 2026-12-01: Add baryon number conservation rule
 
 - **Changed:** `baryon_number_conservation`
