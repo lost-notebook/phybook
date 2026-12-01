@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add Thermodynamics and Heat Transfer rules to the checklists
+
+- **Changed:** `physics/*/checklist.yaml`
+- **What:** Listed the core rules for Thermodynamics and Heat Transfer as planned, under their main sectors.
+- **Why:** So the list is clear before the rules are added.
+
 ## 2026-12-01: Add paper plane: steady glide distance result
 
 - **Changed:** `paper_plane_glide_distance`

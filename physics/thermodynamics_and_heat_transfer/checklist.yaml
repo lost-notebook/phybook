@@ -1,3 +1,31 @@
 # Core rules for this sector. Status: planned, in_progress or done.
-status: not_agreed_yet
-rules: []
+status: agreed
+rules:
+  - {id: celsius_to_kelvin, kind: definition, topic: temperature, status: planned}
+  - {id: zeroth_law, kind: law, topic: laws_of_thermodynamics, status: planned}
+  - {id: ideal_gas_law, kind: experimental, topic: gases, status: planned}
+  - {id: specific_heat, kind: experimental, topic: temperature, status: planned}
+  - {id: latent_heat, kind: experimental, topic: phase_changes, status: planned}
+  - {id: first_law_thermodynamics, kind: law, topic: laws_of_thermodynamics, status: planned}
+  - {id: constant_pressure_work, kind: derived, topic: gases, status: planned}
+  - {id: isothermal_work, kind: derived, topic: gases, status: planned}
+  - {id: adiabatic_process, kind: derived, topic: gases, status: planned}
+  - {id: entropy_change, kind: definition, topic: entropy, status: planned}
+  - {id: second_law_thermodynamics, kind: law, topic: laws_of_thermodynamics, status: planned}
+  - {id: heat_engine_balance, kind: derived, topic: heat_engines, status: planned}
+  - {id: engine_efficiency, kind: definition, topic: heat_engines, status: planned}
+  - {id: carnot_limit, kind: derived, topic: heat_engines, status: planned}
+  - {id: refrigerator_balance, kind: derived, topic: heat_engines, status: planned}
+  - {id: refrigerator_performance, kind: definition, topic: heat_engines, status: planned}
+  - {id: refrigerator_limit, kind: derived, topic: heat_engines, status: planned}
+  - {id: fourier_conduction, kind: experimental, topic: conduction, status: planned}
+  - {id: thermal_resistance, kind: definition, topic: conduction, status: planned}
+  - {id: wall_thermal_resistance, kind: derived, topic: conduction, status: planned}
+  - {id: series_thermal_resistance, kind: derived, topic: conduction, status: planned}
+  - {id: newton_convection, kind: experimental, topic: convection, status: planned}
+  - {id: stefan_boltzmann_law, kind: law, topic: thermal_radiation, status: planned}
+  - {id: net_radiation, kind: derived, topic: thermal_radiation, status: planned}
+  - {id: biot_number, kind: definition, topic: convection, status: planned}
+  - {id: newton_cooling, kind: derived, topic: convection, status: planned}
+  - {id: log_mean_temperature, kind: definition, topic: convection, status: planned}
+  - {id: heat_exchanger_rate, kind: experimental, topic: convection, status: planned}

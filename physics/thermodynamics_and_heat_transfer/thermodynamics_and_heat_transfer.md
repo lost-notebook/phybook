@@ -5,7 +5,7 @@ tags: [sector]
 # Thermodynamics and heat transfer
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** not agreed yet.
+**Core checklist:** 0 of 28 rules done. **Reviewed by a person:** 0 of 0.
 
 ## Topics
 
@@ -19,6 +19,37 @@ tags: [sector]
 - Convection: no rules yet
 - Thermal radiation: no rules yet
 - Combustion: no rules yet
+
+## Not done yet
+
+- `celsius_to_kelvin` (planned)
+- `zeroth_law` (planned)
+- `ideal_gas_law` (planned)
+- `specific_heat` (planned)
+- `latent_heat` (planned)
+- `first_law_thermodynamics` (planned)
+- `constant_pressure_work` (planned)
+- `isothermal_work` (planned)
+- `adiabatic_process` (planned)
+- `entropy_change` (planned)
+- `second_law_thermodynamics` (planned)
+- `heat_engine_balance` (planned)
+- `engine_efficiency` (planned)
+- `carnot_limit` (planned)
+- `refrigerator_balance` (planned)
+- `refrigerator_performance` (planned)
+- `refrigerator_limit` (planned)
+- `fourier_conduction` (planned)
+- `thermal_resistance` (planned)
+- `wall_thermal_resistance` (planned)
+- `series_thermal_resistance` (planned)
+- `newton_convection` (planned)
+- `stefan_boltzmann_law` (planned)
+- `net_radiation` (planned)
+- `biot_number` (planned)
+- `newton_cooling` (planned)
+- `log_mean_temperature` (planned)
+- `heat_exchanger_rate` (planned)
 
 ## Related rules stored elsewhere
 
