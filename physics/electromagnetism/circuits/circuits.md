@@ -11,4 +11,5 @@ tags: [topic]
 |---|---|---|---|
 | [Electrical power](electrical_power/electrical_power.md) | `P = V * i` | Definition | Stated, not proved |
 | [Ohm's law](ohms_law/ohms_law.md) | `V = i * R` | Experimental formula | Stated, not proved |
+| [Resistive heating](resistive_heating/resistive_heating.md) | `P = i**2 * R` | Derived formula | Proved from its stated assumptions |
 <!-- END GENERATED: links -->

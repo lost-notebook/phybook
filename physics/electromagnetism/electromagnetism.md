@@ -5,12 +5,12 @@ tags: [sector]
 # Electromagnetism
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 2 of 4 rules done. **Reviewed by a person:** 0 of 2.
+**Core checklist:** 3 of 4 rules done. **Reviewed by a person:** 0 of 3.
 
 ## Topics
 
 - Electrostatics: no rules yet
-- [Circuits](circuits/circuits.md): 2 rules
+- [Circuits](circuits/circuits.md): 3 rules
 - Magnetism: no rules yet
 - Induction: no rules yet
 - Electric motors: no rules yet
@@ -21,6 +21,5 @@ tags: [sector]
 
 ## Not done yet
 
-- `resistive_heating` (planned)
 - `dc_motor_torque` (planned)
 <!-- END GENERATED: links -->

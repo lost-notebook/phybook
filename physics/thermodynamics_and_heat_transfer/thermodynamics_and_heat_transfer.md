@@ -19,4 +19,8 @@ tags: [sector]
 - Convection: no rules yet
 - Thermal radiation: no rules yet
 - Combustion: no rules yet
+
+## Related rules stored elsewhere
+
+- [Resistive heating](../electromagnetism/circuits/resistive_heating/resistive_heating.md)
 <!-- END GENERATED: links -->

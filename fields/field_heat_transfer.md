@@ -9,7 +9,11 @@ tags: [field]
 
 ## Rules
 
-No rules yet.
+### [Electromagnetism](../physics/electromagnetism/electromagnetism.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Resistive heating](../physics/electromagnetism/circuits/resistive_heating/resistive_heating.md) | `P = i**2 * R` | Derived formula | Proved from its stated assumptions |
 
 ## Objects
 
