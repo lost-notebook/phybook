@@ -5,7 +5,7 @@ tags: [sector]
 # Waves and acoustics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 16 of 20 rules done. **Reviewed by a person:** 0 of 16.
+**Core checklist:** 17 of 20 rules done. **Reviewed by a person:** 0 of 17.
 
 ## Topics
 
@@ -15,11 +15,10 @@ tags: [sector]
 - [Standing waves](standing_waves/standing_waves.md): 3 rules
 - Resonance: no rules yet
 - [Sound](sound/sound.md): 4 rules
-- Doppler effect: no rules yet
+- [Doppler effect](doppler_effect/doppler_effect.md): 1 rule
 
 ## Not done yet
 
-- `doppler_shift` (planned)
 - `acoustic_impedance` (planned)
 - `absorption_area` (planned)
 - `sabine_reverberation` (planned)

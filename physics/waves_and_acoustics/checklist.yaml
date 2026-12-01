@@ -17,7 +17,7 @@ rules:
   - {id: sound_level, kind: definition, topic: sound, status: done}
   - {id: open_pipe_frequency, kind: derived, topic: standing_waves, status: done}
   - {id: closed_pipe_frequency, kind: derived, topic: standing_waves, status: done}
-  - {id: doppler_shift, kind: derived, topic: doppler_effect, status: planned}
+  - {id: doppler_shift, kind: derived, topic: doppler_effect, status: done}
   - {id: acoustic_impedance, kind: definition, topic: sound, status: planned}
   - {id: absorption_area, kind: definition, topic: sound, status: planned}
   - {id: sabine_reverberation, kind: experimental, topic: sound, status: planned}

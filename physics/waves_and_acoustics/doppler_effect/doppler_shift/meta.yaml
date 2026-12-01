@@ -1,0 +1,30 @@
+id: doppler_shift
+title: Doppler effect for sound
+kind: derived
+sector: waves_and_acoustics
+topic: doppler_effect
+also_in: []
+fields: [acoustics, wave_physics]
+
+formula: "f_o = f_s * (c + v_o) / (c - v_s)"
+unit_check: automatic
+symbols:
+  f_o: {meaning: frequency heard by the observer, unit: Hz}
+  f_s: {meaning: frequency made by the source, unit: Hz}
+  c: {meaning: speed of sound, unit: m/s}
+  v_o: {meaning: 'observer''s speed toward the source, negative when moving away', unit: m/s}
+  v_s: {meaning: 'source''s speed toward the observer, negative when moving away', unit: m/s}
+constraints: [f_s > 0, c > 0, v_s < c, v_o > -c]
+assumes: [still air, movement along the line between the source and observer, source slower than sound, observer not moving away at or above the speed of sound]
+does_not_apply_to: [light, sources at or above the speed of sound, 'wind, unless speeds are measured relative to the air']
+
+derived_from: [wave_speed]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: How moving sources and observers change the frequency heard, url: 'https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect'}
+review:
+  physics: pending
+  lean_meaning: pending

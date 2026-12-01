@@ -21,6 +21,7 @@ tags: [field]
 |---|---|---|---|
 | [Adding waves](../physics/waves_and_acoustics/wave_interference/wave_superposition/wave_superposition.md) | `y = y_1 + y_2` | Law | Stated, not proved |
 | [Beats](../physics/waves_and_acoustics/wave_interference/beat_frequency/beat_frequency.md) | `f_b = abs(f_1 - f_2)` | Derived formula | Proved from its stated assumptions |
+| [Doppler effect for sound](../physics/waves_and_acoustics/doppler_effect/doppler_shift/doppler_shift.md) | `f_o = f_s * (c + v_o) / (c - v_s)` | Derived formula | Proved from its stated assumptions |
 | [Group velocity](../physics/waves_and_acoustics/wave_motion/group_velocity/group_velocity.md) | `v_g(k) = d(omega)/dk` | Definition | Stated, not proved |
 | [Interference of two equal waves](../physics/waves_and_acoustics/wave_interference/two_wave_interference/two_wave_interference.md) | `A_r = 2 * A * cos(phi / 2)` | Derived formula | Proved from its stated assumptions |
 | [Phase velocity](../physics/waves_and_acoustics/wave_motion/phase_velocity/phase_velocity.md) | `v_p = omega / k` | Definition | Stated, not proved |
