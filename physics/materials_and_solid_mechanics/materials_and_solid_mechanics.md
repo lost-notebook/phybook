@@ -5,7 +5,7 @@ tags: [sector]
 # Materials and solid mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 26 of 28 rules done. **Reviewed by a person:** 0 of 26.
+**Core checklist:** 27 of 28 rules done. **Reviewed by a person:** 0 of 27.
 
 ## Topics
 
@@ -22,11 +22,10 @@ tags: [sector]
 - Material structure: no rules yet
 - [Diffusion](diffusion/diffusion.md): 3 rules
 - [Thermal expansion](thermal_expansion/thermal_expansion.md): 2 rules
-- Creep: no rules yet
+- [Creep](creep/creep.md): 1 rule
 
 ## Not done yet
 
-- `power_law_creep` (planned)
 - `hall_petch` (planned)
 
 ## Related rules stored elsewhere

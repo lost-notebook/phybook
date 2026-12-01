@@ -49,7 +49,7 @@ Use values from tests in the same temperature range. Different kinds of diffusio
 
 - **Topic:** [Diffusion](../diffusion.md)
 - **Fields:** [Materials Physics](../../../../fields/field_materials_physics.md)
-- **Related:** [Fick's first law](../fick_first_law/fick_first_law.md)
+- **Related:** [Fick's first law](../fick_first_law/fick_first_law.md), [Power-law creep](../../creep/power_law_creep/power_law_creep.md)
 
 ## Sources
 

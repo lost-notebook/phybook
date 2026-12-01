@@ -1,0 +1,32 @@
+id: power_law_creep
+title: Power-law creep
+kind: experimental
+sector: materials_and_solid_mechanics
+topic: creep
+also_in: []
+fields: [materials_physics]
+
+formula: "rate = A_c * sigma**n_c * exp(-Q / (R * T))"
+unit_check: manual
+symbols:
+  rate: {meaning: steady creep strain rate, unit: 1/s}
+  A_c: {meaning: measured constant; its units depend on n_c, unit: varies}
+  sigma: {meaning: stress, unit: Pa}
+  n_c: {meaning: measured stress exponent, unit: '1'}
+  Q: {meaning: measured activation energy, unit: J/mol}
+  R: {meaning: gas constant, unit: J/(mol*K)}
+  T: {meaning: absolute temperature, unit: K}
+constraints: [A_c > 0, sigma > 0, Q > 0, R > 0, T > 0]
+assumes: [steady creep, one creep process dominates, 'constants match the material, grain size and conditions']
+does_not_apply_to: [creep just after loading or near failure]
+
+derived_from: []
+same_effect_as: []
+related: [diffusion_temperature]
+
+lean_status: stated
+sources:
+  - {supports: 'Power-law creep, its stress exponent and activation energy', url: 'https://ntrs.nasa.gov/api/citations/20020038217/downloads/20020038217.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
