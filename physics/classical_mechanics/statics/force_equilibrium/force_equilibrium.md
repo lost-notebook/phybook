@@ -45,7 +45,7 @@ Check each direction separately. Balanced forces alone don't stop an object from
 - **Topic:** [Statics](../statics.md)
 - **Fields:** [Statics](../../../../fields/field_statics.md)
 - **Builds on:** [Newton's second law](../../dynamics/newton_second_law/newton_second_law.md)
-- **Used to derive:** [Ideal pulley system](../ideal_pulley/ideal_pulley.md), [Two equal bars holding a load](../truss_joint/truss_joint.md)
+- **Used to derive:** [Ideal pulley system](../ideal_pulley/ideal_pulley.md), [Two equal bars holding a load](../truss_joint/truss_joint.md), [Force needed at a steady speed](../../vehicle_dynamics/road_load/road_load.md)
 - **Used in results:** [Ladder: friction needed](../../../../objects/ladder/results/ladder_friction/ladder_friction.md)
 - **Related:** [Balanced torques](../torque_equilibrium/torque_equilibrium.md)
 - **Situations:** [Ladder against a wall: At rest](../../../../objects/ladder/situations/ladder_at_rest.md)

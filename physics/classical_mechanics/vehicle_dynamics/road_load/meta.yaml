@@ -1,0 +1,29 @@
+id: road_load
+title: Force needed at a steady speed
+kind: derived
+sector: classical_mechanics
+topic: vehicle_dynamics
+also_in: []
+fields: [vehicle_dynamics]
+
+formula: "F = F_d + F_rr + W_par"
+unit_check: automatic
+symbols:
+  F: {meaning: driving force needed, unit: N}
+  F_d: {meaning: size of the air drag, unit: N}
+  F_rr: {meaning: size of the rolling resistance, unit: N}
+  W_par: {meaning: 'part of the weight acting down the road, negative when driving downhill', unit: N}
+constraints: [F_d >= 0, F_rr >= 0]
+assumes: [steady speed in a straight line, no other resistance]
+does_not_apply_to: [speeding up or slowing down]
+
+derived_from: [force_equilibrium]
+same_effect_as: []
+related: [air_drag, rolling_resistance, weight_on_slope, mechanical_power]
+
+lean_status: proved
+sources:
+  - {supports: Balancing forces when there is no acceleration, url: 'https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law'}
+review:
+  physics: pending
+  lean_meaning: pending
