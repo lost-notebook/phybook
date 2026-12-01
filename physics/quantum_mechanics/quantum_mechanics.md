@@ -19,5 +19,6 @@ tags: [sector]
 
 ## Related rules stored elsewhere
 
+- [Compton scattering](../nuclear_physics/radiation_and_matter/compton_shift/compton_shift.md)
 - [Fermi energy of free electrons](../condensed_matter/electron_bands/fermi_energy/fermi_energy.md)
 <!-- END GENERATED: links -->

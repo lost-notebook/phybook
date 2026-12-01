@@ -48,6 +48,7 @@ Use it for each photon. Brighter light of the same colour has more photons, not 
 - **Also in:** [Optics](../../../optics/optics.md), [Condensed matter](../../../condensed_matter/condensed_matter.md)
 - **Fields:** [Solid-State Physics](../../../../fields/field_solid_state_physics.md), [Photonics](../../../../fields/field_photonics.md), [Radiation Physics](../../../../fields/field_radiation_physics.md)
 - **Used in results:** [Solar cell: longest useful wavelength](../../../../objects/solar_cell/results/solar_cell_longest_wavelength/solar_cell_longest_wavelength.md)
+- **Related:** [Compton scattering](../../../nuclear_physics/radiation_and_matter/compton_shift/compton_shift.md)
 - **Situations:** [Silicon solar cell: In sunlight](../../../../objects/solar_cell/situations/solar_cell_in_sunlight.md)
 - **Objects:** [Silicon solar cell](../../../../objects/solar_cell/solar_cell.md)
 
