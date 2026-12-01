@@ -13,6 +13,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Angular acceleration](../physics/classical_mechanics/rotational_motion/angular_acceleration/angular_acceleration.md) | `alpha(t) = d(omega)/dt` | Definition | Stated, not proved |
 | [Angular velocity](../physics/classical_mechanics/rotational_motion/angular_velocity/angular_velocity.md) | `omega(t) = d(theta)/dt` | Definition | Stated, not proved |
 | [Average acceleration](../physics/classical_mechanics/motion/average_acceleration/average_acceleration.md) | `a_avg = dv / dt` | Definition | Stated, not proved |
 | [Average velocity](../physics/classical_mechanics/motion/average_velocity/average_velocity.md) | `v_avg = dx / dt` | Definition | Stated, not proved |

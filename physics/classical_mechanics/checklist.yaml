@@ -46,7 +46,7 @@ rules:
   - {id: coefficient_of_restitution, kind: experimental, topic: momentum, status: done}
   - {id: center_of_mass, kind: definition, topic: momentum, status: done}
   - {id: angular_velocity, kind: definition, topic: rotational_motion, status: done}
-  - {id: angular_acceleration, kind: definition, topic: rotational_motion, status: planned}
+  - {id: angular_acceleration, kind: definition, topic: rotational_motion, status: done}
   - {id: spin_rate, kind: definition, topic: rotational_motion, status: planned}
   - {id: constant_angular_acceleration, kind: derived, topic: rotational_motion, status: planned}
   - {id: tangential_speed, kind: derived, topic: rotational_motion, status: planned}
