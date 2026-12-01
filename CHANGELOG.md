@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add quantum harmonic oscillator rule
+
+- **Changed:** `quantum_oscillator`
+- **What:** Added this law, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for the Low-priority areas.
+
 ## 2026-12-01: Add particle in an infinite box rule
 
 - **Changed:** `particle_in_box`

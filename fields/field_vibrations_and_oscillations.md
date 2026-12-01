@@ -31,6 +31,12 @@ tags: [field]
 |---|---|---|---|
 | [RLC resonance](../physics/electromagnetism/circuits/rlc_resonance/rlc_resonance.md) | `omega_0 = 1 / sqrt(L * C)` | Derived formula | Proved from its stated assumptions |
 
+### [Quantum mechanics](../physics/quantum_mechanics/quantum_mechanics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Quantum harmonic oscillator](../physics/quantum_mechanics/quantum_systems/quantum_oscillator/quantum_oscillator.md) | `E_n = (n + 1/2) * hbar * omega` | Law | Stated, not proved |
+
 ## Objects
 
 - [Playground swing](../objects/playground_swing/playground_swing.md)

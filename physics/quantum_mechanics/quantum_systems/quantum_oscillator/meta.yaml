@@ -1,0 +1,29 @@
+id: quantum_oscillator
+title: Quantum harmonic oscillator
+kind: law
+sector: quantum_mechanics
+topic: quantum_systems
+also_in: []
+fields: [quantum_mechanics, vibrations_and_oscillations]
+
+formula: "E_n = (n + 1/2) * hbar * omega"
+unit_check: automatic
+symbols:
+  E_n: {meaning: energy of level n, unit: J}
+  n: {meaning: 'level number: 0, 1, 2, ...', unit: '1'}
+  hbar: {meaning: reduced Planck constant, unit: J*s}
+  omega: {meaning: classical angular frequency, unit: rad/s}
+constraints: [n is a whole number from 0, hbar > 0, omega > 0]
+assumes: [one-dimensional spring-like potential, particle moves much slower than light]
+does_not_apply_to: [large vibrations that don't follow a spring-like potential]
+
+derived_from: []
+same_effect_as: []
+related: [simple_harmonic_motion, schrodinger_time_independent]
+
+lean_status: stated
+sources:
+  - {supports: Energy levels of a quantum harmonic oscillator, url: 'https://openstax.org/books/university-physics-volume-3/pages/7-5-the-quantum-harmonic-oscillator'}
+review:
+  physics: pending
+  lean_meaning: pending

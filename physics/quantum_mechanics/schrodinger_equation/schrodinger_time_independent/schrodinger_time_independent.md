@@ -51,6 +51,7 @@ This version covers one dimension and smooth potentials. Walls or sharp edges ne
 - **Topic:** [Schrödinger equation](../schrodinger_equation.md)
 - **Fields:** [Quantum Mechanics](../../../../fields/field_quantum_mechanics.md)
 - **Used to derive:** [Particle in an infinite box](../../quantum_systems/particle_in_box/particle_in_box.md)
+- **Related:** [Quantum harmonic oscillator](../../quantum_systems/quantum_oscillator/quantum_oscillator.md)
 
 ## Sources
 
