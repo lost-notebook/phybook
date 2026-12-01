@@ -36,4 +36,4 @@ rules:
   - {id: terminal_speed, kind: derived, topic: drag, status: done}
   - {id: stall_speed, kind: derived, topic: lift, status: done}
   - {id: induced_drag, kind: experimental, topic: drag, status: done}
-  - {id: mach_number, kind: definition, topic: compressible_flow, status: planned}
+  - {id: mach_number, kind: definition, topic: compressible_flow, status: done}

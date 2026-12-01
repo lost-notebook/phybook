@@ -1,0 +1,28 @@
+id: mach_number
+title: Mach number
+kind: definition
+sector: fluid_dynamics
+topic: compressible_flow
+also_in: []
+fields: [aerodynamics, ballistics]
+
+formula: "Ma = v / c"
+unit_check: automatic
+symbols:
+  Ma: {meaning: Mach number, unit: '1'}
+  v: {meaning: speed relative to the air, unit: m/s}
+  c: {meaning: speed of sound in the same air, unit: m/s}
+constraints: [v >= 0, c > 0]
+assumes: [both speeds are for the same air]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [air_drag]
+
+lean_status: stated
+sources:
+  - {supports: Mach number as speed divided by the speed of sound, url: 'https://www.grc.nasa.gov/www/k-12/airplane/mach.html'}
+review:
+  physics: pending
+  lean_meaning: pending
