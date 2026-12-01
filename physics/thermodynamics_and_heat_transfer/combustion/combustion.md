@@ -9,6 +9,7 @@ tags: [topic]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Air needed to burn a hydrocarbon](hydrocarbon_air_need/hydrocarbon_air_need.md) | `AF_st = (1 + r) * (x + y / 4) * M_a / M_f` | Derived formula | Proved from its stated assumptions |
 | [Air–fuel ratio](air_fuel_ratio/air_fuel_ratio.md) | `AF = m_a / m_f` | Definition | Stated, not proved |
 | [Equivalence ratio](equivalence_ratio/equivalence_ratio.md) | `phi = AF_st / AF` | Definition | Stated, not proved |
 <!-- END GENERATED: links -->

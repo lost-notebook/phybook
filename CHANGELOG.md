@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add air needed to burn a hydrocarbon rule
+
+- **Changed:** `hydrocarbon_air_need`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Combustion, Propulsion and Biomechanics.
+
 ## 2026-12-01: Add equivalence ratio rule
 
 - **Changed:** `equivalence_ratio`

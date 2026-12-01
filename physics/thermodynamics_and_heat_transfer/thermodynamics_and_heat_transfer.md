@@ -5,7 +5,7 @@ tags: [sector]
 # Thermodynamics and heat transfer
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 30 of 35 rules done. **Reviewed by a person:** 0 of 30.
+**Core checklist:** 31 of 35 rules done. **Reviewed by a person:** 0 of 31.
 
 ## Topics
 
@@ -18,11 +18,10 @@ tags: [sector]
 - [Conduction](conduction/conduction.md): 4 rules
 - [Convection](convection/convection.md): 5 rules
 - [Thermal radiation](thermal_radiation/thermal_radiation.md): 2 rules
-- [Combustion](combustion/combustion.md): 2 rules
+- [Combustion](combustion/combustion.md): 3 rules
 
 ## Not done yet
 
-- `hydrocarbon_air_need` (planned)
 - `combustion_heat` (planned)
 - `combustion_efficiency` (planned)
 - `simple_flame_temperature` (planned)

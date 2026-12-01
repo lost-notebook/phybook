@@ -1,0 +1,31 @@
+id: hydrocarbon_air_need
+title: Air needed to burn a hydrocarbon
+kind: derived
+sector: thermodynamics_and_heat_transfer
+topic: combustion
+also_in: []
+fields: [combustion_physics]
+
+formula: "AF_st = (1 + r) * (x + y / 4) * M_a / M_f"
+unit_check: automatic
+symbols:
+  AF_st: {meaning: air–fuel ratio by mass for exactly enough air, unit: '1'}
+  r: {meaning: 'moles of other gases in air for each mole of oxygen, about 3.76', unit: '1'}
+  x: {meaning: carbon atoms in each fuel molecule, unit: '1'}
+  y: {meaning: hydrogen atoms in each fuel molecule, unit: '1'}
+  M_a: {meaning: average mass of one mole of air, unit: kg/mol}
+  M_f: {meaning: mass of one mole of fuel, unit: kg/mol}
+constraints: [r > 0, x >= 0, y >= 0, M_a > 0, M_f > 0]
+assumes: [fuel contains only carbon and hydrogen, all carbon becomes carbon dioxide and all hydrogen becomes water, other gases in the air don't react]
+does_not_apply_to: [fuels that contain oxygen, incomplete burning, adjusting real gas equipment]
+
+derived_from: [air_fuel_ratio]
+same_effect_as: []
+related: [equivalence_ratio]
+
+lean_status: proved
+sources:
+  - {supports: Balancing atoms and finding the ratio for exactly enough air, url: 'https://ocw.mit.edu/courses/2-60j-fundamentals-of-advanced-energy-conversion-spring-2020/14a05eef6de3152e00ec832f9d72e903_MIT2_60s20_lec5.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

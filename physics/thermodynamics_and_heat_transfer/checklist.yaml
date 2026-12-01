@@ -31,7 +31,7 @@ rules:
   - {id: heat_exchanger_rate, kind: experimental, topic: convection, status: done}
   - {id: air_fuel_ratio, kind: definition, topic: combustion, status: done}
   - {id: equivalence_ratio, kind: definition, topic: combustion, status: done}
-  - {id: hydrocarbon_air_need, kind: derived, topic: combustion, status: planned}
+  - {id: hydrocarbon_air_need, kind: derived, topic: combustion, status: done}
   - {id: combustion_heat, kind: experimental, topic: combustion, status: planned}
   - {id: combustion_efficiency, kind: definition, topic: combustion, status: planned}
   - {id: simple_flame_temperature, kind: derived, topic: combustion, status: planned}
