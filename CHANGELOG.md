@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add the yielding condition to crack growth
+
+- **Changed:** `paris_crack_growth`
+- **What:** Says the yielded zone at the crack tip must be small, and adds a NASA source. Both reviews stay pending.
+- **Why:** Stress intensity describes the crack under this condition. No other entry depends on this rule.
+
 ## 2026-12-01: Add the light condition to the LED light
 
 - **Changed:** `led_light_on`

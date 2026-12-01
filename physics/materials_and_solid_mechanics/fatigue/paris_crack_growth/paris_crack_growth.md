@@ -19,8 +19,8 @@ da_dN = C_p * dK**m_p
 | `m_p` | measured exponent | none |
 
 - **Conditions:** `C_p > 0`; `dK > 0`; `m_p > 0`
-- **Assumes:** steady crack growth; material, load ratio and surroundings match the tests
-- **Doesn't apply to:** very small cracks; growth just before failure; safety decisions
+- **Assumes:** steady crack growth; material, load ratio and surroundings match the tests; the yielded zone at the crack tip is small compared with the crack and the part's relevant dimensions (small-scale yielding)
+- **Doesn't apply to:** very small cracks; growth just before failure; safety decisions; large-scale yielding
 - **Lean:** Stated, not proved ([Formula.lean](Formula.lean))
 - **Units:** need checking by a person
 - **Human review:** physics pending, Lean meaning pending
@@ -36,7 +36,7 @@ If `m_p = 3.0`, doubling the change in stress intensity makes the crack grow `2^
 
 ## When it works
 
-Use it only for the steady part of crack growth. Very small cracks and cracks close to failure behave differently. `C_p` works only with the units used to measure it. **Don't use this alone for safety decisions.**
+Use it only for the steady part of crack growth, when the yielded zone at the crack tip is **small** compared with the crack and the part's relevant dimensions. Very small cracks and cracks close to failure behave differently. `C_p` works only with the units used to measure it. **Don't use this alone for safety decisions.**
 
 ## Common mistakes
 
@@ -53,4 +53,5 @@ Use it only for the steady part of crack growth. Very small cracks and cracks cl
 ## Sources
 
 - <https://ocw.mit.edu/courses/16-01-unified-engineering-i-ii-iii-iv-fall-2005-spring-2006/f46ab73b31f6a4622ba62ab4e5366e95_gm19_20notes2.pdf>: Fatigue crack growth
+- <https://ntrs.nasa.gov/api/citations/19990063917/downloads/19990063917.pdf>: Small-scale yielding, and its link to Paris's law (page 30 of the PDF)
 <!-- END GENERATED: links -->
