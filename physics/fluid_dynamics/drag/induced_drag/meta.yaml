@@ -1,0 +1,29 @@
+id: induced_drag
+title: Induced drag coefficient
+kind: experimental
+sector: fluid_dynamics
+topic: drag
+also_in: []
+fields: [aerodynamics]
+
+formula: "C_Di = C_L**2 / (pi * AR * e)"
+unit_check: automatic
+symbols:
+  C_Di: {meaning: induced drag coefficient, unit: '1'}
+  C_L: {meaning: lift coefficient, unit: '1'}
+  AR: {meaning: 'aspect ratio, which is wingspan squared divided by wing area', unit: '1'}
+  e: {meaning: wing efficiency factor, unit: '1'}
+constraints: [AR > 0, e > 0]
+assumes: [wing with a tip at each end, e is known for this wing in matching conditions]
+does_not_apply_to: [stalled wings, flight near the ground, speeds near or above the speed of sound]
+
+derived_from: []
+same_effect_as: []
+related: [air_drag, lift_force]
+
+lean_status: stated
+sources:
+  - {supports: 'Induced drag coefficient, aspect ratio and wing efficiency', url: 'https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/'}
+review:
+  physics: pending
+  lean_meaning: pending

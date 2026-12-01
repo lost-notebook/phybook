@@ -22,6 +22,7 @@ tags: [field]
 | [Air drag](../physics/fluid_dynamics/drag/air_drag/air_drag.md) | `F_d = C_d * rho * A_b * v**2 / 2` | Experimental formula | Stated, not proved |
 | [Bernoulli's equation](../physics/fluid_dynamics/fluid_flow/bernoulli_equation/bernoulli_equation.md) | `p_1 + rho * v_1**2 / 2 + rho * g * y_1 = p_2 + rho * v_2**2 / 2 + rho * g * y_2` | Derived formula | Proved from its stated assumptions |
 | [Dynamic pressure](../physics/fluid_dynamics/lift/dynamic_pressure/dynamic_pressure.md) | `q = rho * v**2 / 2` | Definition | Stated, not proved |
+| [Induced drag coefficient](../physics/fluid_dynamics/drag/induced_drag/induced_drag.md) | `C_Di = C_L**2 / (pi * AR * e)` | Experimental formula | Stated, not proved |
 | [Lift](../physics/fluid_dynamics/lift/lift_force/lift_force.md) | `L = C_L * rho * S * v**2 / 2` | Experimental formula | Stated, not proved |
 | [Lift-to-drag ratio](../physics/fluid_dynamics/lift/lift_to_drag_ratio/lift_to_drag_ratio.md) | `r_LD = L / F_d` | Definition | Stated, not proved |
 | [Propeller thrust](../physics/fluid_dynamics/propellers/propeller_thrust/propeller_thrust.md) | `T = C_T * rho * n**2 * D**4` | Experimental formula | Stated, not proved |

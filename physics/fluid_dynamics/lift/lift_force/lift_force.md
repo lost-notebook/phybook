@@ -51,7 +51,7 @@ Use a `C_L` measured for the same shape, angle and similar conditions, and the s
 - **Topic:** [Lift](../lift.md)
 - **Fields:** [Aerodynamics](../../../../fields/field_aerodynamics.md)
 - **Used to derive:** [Stall speed in level flight](../stall_speed/stall_speed.md)
-- **Related:** [Dynamic pressure](../dynamic_pressure/dynamic_pressure.md), [Air drag](../../drag/air_drag/air_drag.md), [Lift-to-drag ratio](../lift_to_drag_ratio/lift_to_drag_ratio.md)
+- **Related:** [Dynamic pressure](../dynamic_pressure/dynamic_pressure.md), [Air drag](../../drag/air_drag/air_drag.md), [Induced drag coefficient](../../drag/induced_drag/induced_drag.md), [Lift-to-drag ratio](../lift_to_drag_ratio/lift_to_drag_ratio.md)
 
 ## Sources
 
