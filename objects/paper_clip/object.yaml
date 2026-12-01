@@ -13,6 +13,24 @@ properties:
     meaning: radius of the bend, measured to the centre of the wire
     unit: m
 rules: []
-situations: []
+situations:
+- id: paper_clip_bending
+  title: Being bent back and forth
+  conditions:
+  - even bend
+  - centre of the wire keeps its length
+  effects:
+  - name: hands bending the wire
+    direction: one way, then the other
+    calculate_with: bending_strain
+  other_rules:
+  - normal_strain
+  - youngs_modulus
+  - hall_petch
+  - paris_crack_growth
+  results: []
+  missing_rules:
+  - fatigue life with large permanent strains
+  - how metal gets harder as it bends
 results: []
 missing_rules: []

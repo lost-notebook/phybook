@@ -49,6 +49,8 @@ Use it only for the steady part of crack growth. Very small cracks and cracks cl
 - **Topic:** [Fatigue](../fatigue.md)
 - **Fields:** [Materials Physics](../../../../fields/field_materials_physics.md), [Mechanics of Materials](../../../../fields/field_mechanics_of_materials.md)
 - **Related:** [Griffith's fracture stress](../../fracture/griffith_fracture/griffith_fracture.md), [Fatigue life (Basquin)](../basquin_fatigue/basquin_fatigue.md)
+- **Situations:** [Paper clip: Being bent back and forth](../../../../objects/paper_clip/situations/paper_clip_bending.md)
+- **Objects:** [Paper clip](../../../../objects/paper_clip/paper_clip.md)
 
 ## Sources
 

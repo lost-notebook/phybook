@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add situation: Paper clip, being bent back and forth
+
+- **Changed:** `paper_clip_bending`
+- **What:** Added what acts on the object in this situation, and the rules that apply.
+- **Why:** Needed for Mechanics of Materials, Materials Physics and Solid-State Physics.
+
 ## 2026-12-01: Add paper clip object
 
 - **Changed:** `paper_clip`

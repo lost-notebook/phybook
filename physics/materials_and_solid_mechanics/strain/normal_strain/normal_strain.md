@@ -48,6 +48,8 @@ Use it for small, even changes in length. Large changes often use a different de
 - **Topic:** [Strain](../strain.md)
 - **Fields:** [Mechanics of Materials](../../../../fields/field_mechanics_of_materials.md)
 - **Used to derive:** [Bending strain](../../bending/bending_strain/bending_strain.md), [Stretch of a rod](../../elasticity/rod_extension/rod_extension.md), [Thermal stress in a fixed bar](../../thermal_expansion/thermal_stress/thermal_stress.md)
+- **Situations:** [Paper clip: Being bent back and forth](../../../../objects/paper_clip/situations/paper_clip_bending.md)
+- **Objects:** [Paper clip](../../../../objects/paper_clip/paper_clip.md)
 
 ## Sources
 

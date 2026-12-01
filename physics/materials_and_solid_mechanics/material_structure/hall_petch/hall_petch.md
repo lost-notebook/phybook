@@ -48,6 +48,8 @@ NASA says the relation works for grains from about 1 mm down to 1 µm. For extre
 
 - **Topic:** [Material structure](../material_structure.md)
 - **Fields:** [Materials Physics](../../../../fields/field_materials_physics.md)
+- **Situations:** [Paper clip: Being bent back and forth](../../../../objects/paper_clip/situations/paper_clip_bending.md)
+- **Objects:** [Paper clip](../../../../objects/paper_clip/paper_clip.md)
 
 ## Sources
 
