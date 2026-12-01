@@ -1,0 +1,28 @@
+id: lift_to_drag_ratio
+title: Lift-to-drag ratio
+kind: definition
+sector: fluid_dynamics
+topic: lift
+also_in: []
+fields: [aerodynamics]
+
+formula: "r_LD = L / F_d"
+unit_check: automatic
+symbols:
+  r_LD: {meaning: lift-to-drag ratio, unit: '1'}
+  L: {meaning: size of the lift, unit: N}
+  F_d: {meaning: size of the total drag, unit: N}
+constraints: [F_d > 0]
+assumes: [lift and drag are measured in the same flight conditions]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [lift_force, air_drag]
+
+lean_status: stated
+sources:
+  - {supports: Lift-to-drag ratio as a measure of efficiency, url: 'https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/'}
+review:
+  physics: pending
+  lean_meaning: pending

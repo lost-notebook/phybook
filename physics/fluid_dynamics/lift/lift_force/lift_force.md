@@ -50,7 +50,7 @@ Use a `C_L` measured for the same shape, angle and similar conditions, and the s
 
 - **Topic:** [Lift](../lift.md)
 - **Fields:** [Aerodynamics](../../../../fields/field_aerodynamics.md)
-- **Related:** [Dynamic pressure](../dynamic_pressure/dynamic_pressure.md), [Air drag](../../drag/air_drag/air_drag.md)
+- **Related:** [Dynamic pressure](../dynamic_pressure/dynamic_pressure.md), [Air drag](../../drag/air_drag/air_drag.md), [Lift-to-drag ratio](../lift_to_drag_ratio/lift_to_drag_ratio.md)
 
 ## Sources
 
