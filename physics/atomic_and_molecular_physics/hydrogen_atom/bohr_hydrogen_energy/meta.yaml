@@ -1,0 +1,31 @@
+id: bohr_hydrogen_energy
+title: Hydrogen energy levels (Bohr model)
+kind: derived
+sector: atomic_and_molecular_physics
+topic: hydrogen_atom
+also_in: [quantum_mechanics]
+fields: [atomic_and_molecular_physics, quantum_mechanics]
+
+formula: "E_n = -m_e * k**2 * e**4 / (2 * n**2 * hbar**2)"
+unit_check: automatic
+symbols:
+  E_n: {meaning: 'energy of level n, compared with a free electron and proton at rest', unit: J}
+  m_e: {meaning: electron mass, unit: kg}
+  k: {meaning: Coulomb constant, unit: N*m^2/C^2}
+  e: {meaning: size of an electron's charge, unit: C}
+  n: {meaning: 'level number: 1, 2, 3, ...', unit: '1'}
+  hbar: {meaning: reduced Planck constant, unit: J*s}
+constraints: [m_e > 0, k > 0, e > 0, n is a whole number from 1, hbar > 0]
+assumes: [one electron and a much heavier proton, Bohr model, fine details and relativity are ignored]
+does_not_apply_to: [atoms with several electrons, very accurate energy levels]
+
+derived_from: [coulombs_law, centripetal_force, kinetic_energy]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Bohr's model and hydrogen energies, url: 'https://openstax.org/books/university-physics-volume-3/pages/6-4-bohrs-model-of-the-hydrogen-atom'}
+review:
+  physics: pending
+  lean_meaning: pending

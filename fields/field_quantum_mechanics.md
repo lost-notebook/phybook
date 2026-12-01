@@ -21,6 +21,12 @@ tags: [field]
 | [Quantum harmonic oscillator](../physics/quantum_mechanics/quantum_systems/quantum_oscillator/quantum_oscillator.md) | `E_n = (n + 1/2) * hbar * omega` | Law | Stated, not proved |
 | [Time-independent Schrödinger equation](../physics/quantum_mechanics/schrodinger_equation/schrodinger_time_independent/schrodinger_time_independent.md) | `-hbar**2 * psi_xx(x) / (2 * m) + U(x) * psi(x) = E * psi(x)` | Law | Stated, not proved |
 
+### [Atomic and molecular physics](../physics/atomic_and_molecular_physics/atomic_and_molecular_physics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Hydrogen energy levels (Bohr model)](../physics/atomic_and_molecular_physics/hydrogen_atom/bohr_hydrogen_energy/bohr_hydrogen_energy.md) | `E_n = -m_e * k**2 * e**4 / (2 * n**2 * hbar**2)` | Derived formula | Proved from its stated assumptions |
+
 ## Objects
 
 No objects yet.

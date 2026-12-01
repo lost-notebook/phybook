@@ -15,6 +15,12 @@ tags: [field]
 |---|---|---|---|
 | [Electron spin component](../physics/quantum_mechanics/angular_momentum_and_spin/electron_spin/electron_spin.md) | `S_z = m_s * hbar` | Law | Stated, not proved |
 
+### [Atomic and molecular physics](../physics/atomic_and_molecular_physics/atomic_and_molecular_physics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Hydrogen energy levels (Bohr model)](../physics/atomic_and_molecular_physics/hydrogen_atom/bohr_hydrogen_energy/bohr_hydrogen_energy.md) | `E_n = -m_e * k**2 * e**4 / (2 * n**2 * hbar**2)` | Derived formula | Proved from its stated assumptions |
+
 ## Objects
 
 No objects yet.

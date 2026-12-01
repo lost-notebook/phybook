@@ -23,4 +23,5 @@ tags: [sector]
 - [Compton scattering](../nuclear_physics/radiation_and_matter/compton_shift/compton_shift.md)
 - [Fermi energy of free electrons](../condensed_matter/electron_bands/fermi_energy/fermi_energy.md)
 - [Fermi–Dirac distribution](../statistical_mechanics/quantum_statistics/fermi_dirac_distribution/fermi_dirac_distribution.md)
+- [Hydrogen energy levels (Bohr model)](../atomic_and_molecular_physics/hydrogen_atom/bohr_hydrogen_energy/bohr_hydrogen_energy.md)
 <!-- END GENERATED: links -->

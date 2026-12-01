@@ -1,6 +1,6 @@
 # Core rules for this sector. Status: planned, in_progress or done.
 status: agreed
 rules:
-  - {id: bohr_hydrogen_energy, kind: derived, topic: hydrogen_atom, status: planned}
+  - {id: bohr_hydrogen_energy, kind: derived, topic: hydrogen_atom, status: done}
   - {id: hydrogen_spectrum, kind: derived, topic: spectra, status: planned}
   - {id: molecular_rotation, kind: law, topic: molecular_motion, status: planned}
