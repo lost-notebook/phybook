@@ -5,7 +5,7 @@ tags: [sector]
 # Fluid dynamics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 12 of 14 rules done. **Reviewed by a person:** 0 of 12.
+**Core checklist:** 13 of 14 rules done. **Reviewed by a person:** 0 of 13.
 
 ## Topics
 
@@ -13,7 +13,7 @@ tags: [sector]
 - Buoyancy: no rules yet
 - [Fluid flow](fluid_flow/fluid_flow.md): 1 rule
 - Viscosity: no rules yet
-- Drag: no rules yet
+- [Drag](drag/drag.md): 1 rule
 - Lift: no rules yet
 - [Propellers](propellers/propellers.md): 4 rules
 - [Rotor momentum theory](rotor_momentum_theory/rotor_momentum_theory.md): 7 rules
@@ -24,7 +24,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `air_drag` (planned)
 - `airflow_on_body` (planned)
 
 ## Related rules stored elsewhere

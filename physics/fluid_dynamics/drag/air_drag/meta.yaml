@@ -1,0 +1,30 @@
+id: air_drag
+title: Air drag
+kind: experimental
+sector: fluid_dynamics
+topic: drag
+also_in: []
+fields: [aerodynamics, vehicle_dynamics, ballistics]
+
+formula: "F_d = C_d * rho * A_b * v**2 / 2"
+unit_check: automatic
+symbols:
+  F_d: {meaning: size of the air drag, unit: N}
+  C_d: {meaning: measured drag coefficient, unit: '1'}
+  rho: {meaning: air density, unit: kg/m^3}
+  A_b: {meaning: reference area used to measure C_d, unit: m^2}
+  v: {meaning: speed relative to the air, unit: m/s}
+constraints: [C_d >= 0, rho > 0, A_b > 0, v >= 0]
+assumes: [C_d was measured for this shape in matching conditions]
+does_not_apply_to: [conditions where C_d wasn't measured]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: 'The drag equation, how drag coefficients are measured and why the reference area matters', url: 'https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/'}
+review:
+  physics: pending
+  lean_meaning: pending
