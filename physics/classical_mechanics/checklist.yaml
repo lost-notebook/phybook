@@ -34,7 +34,7 @@ rules:
   - {id: work_energy_theorem, kind: derived, topic: energy, status: done}
   - {id: gravitational_potential_energy, kind: definition, topic: energy, status: done}
   - {id: spring_potential_energy, kind: definition, topic: energy, status: done}
-  - {id: conservative_work, kind: definition, topic: energy, status: planned}
+  - {id: conservative_work, kind: definition, topic: energy, status: done}
   - {id: mechanical_energy_conservation, kind: derived, topic: energy, status: planned}
   - {id: mechanical_power, kind: definition, topic: energy, status: planned}
   - {id: linear_momentum, kind: definition, topic: momentum, status: planned}

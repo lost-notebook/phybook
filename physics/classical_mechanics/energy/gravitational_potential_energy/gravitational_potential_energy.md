@@ -48,7 +48,7 @@ Use it for changes in height that are small compared with the Earth's radius. Fo
 
 - **Topic:** [Energy](../energy.md)
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
-- **Related:** [Weight](../../forces/weight/weight.md)
+- **Related:** [Weight](../../forces/weight/weight.md), [Work and potential energy](../conservative_work/conservative_work.md)
 
 ## Sources
 

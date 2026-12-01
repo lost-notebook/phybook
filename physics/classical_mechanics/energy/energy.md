@@ -13,5 +13,6 @@ tags: [topic]
 | [Gravitational energy near the Earth's surface](gravitational_potential_energy/gravitational_potential_energy.md) | `U = m * g * h` | Definition | Stated, not proved |
 | [Kinetic energy](kinetic_energy/kinetic_energy.md) | `K = m * v**2 / 2` | Definition | Stated, not proved |
 | [Work](work/work.md) | `W_F = F * d * cos(theta)` | Definition | Stated, not proved |
+| [Work and potential energy](conservative_work/conservative_work.md) | `W_c = -(U_f - U_i)` | Definition | Stated, not proved |
 | [Work–energy theorem](work_energy_theorem/work_energy_theorem.md) | `W_net = K_f - K_i` | Derived formula | Proved from its stated assumptions |
 <!-- END GENERATED: links -->

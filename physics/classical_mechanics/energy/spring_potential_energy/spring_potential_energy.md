@@ -47,7 +47,7 @@ Use it within the spring's linear range. Real springs lose a little energy as he
 
 - **Topic:** [Energy](../energy.md)
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md), [Vibrations and Oscillations](../../../../fields/field_vibrations_and_oscillations.md)
-- **Related:** [Hooke's law for a spring](../../forces/spring_force/spring_force.md)
+- **Related:** [Hooke's law for a spring](../../forces/spring_force/spring_force.md), [Work and potential energy](../conservative_work/conservative_work.md)
 
 ## Sources
 

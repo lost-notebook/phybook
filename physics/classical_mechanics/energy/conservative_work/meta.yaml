@@ -1,0 +1,28 @@
+id: conservative_work
+title: Work and potential energy
+kind: definition
+sector: classical_mechanics
+topic: energy
+also_in: []
+fields: [classical_mechanics]
+
+formula: "W_c = -(U_f - U_i)"
+unit_check: automatic
+symbols:
+  W_c: {meaning: work done by the conservative force, unit: J}
+  U_f: {meaning: final potential energy, unit: J}
+  U_i: {meaning: starting potential energy, unit: J}
+constraints: []
+assumes: ['the force is conservative, so its work doesn''t depend on the path']
+does_not_apply_to: ['friction, air drag and other non-conservative forces']
+
+derived_from: []
+same_effect_as: []
+related: [work, gravitational_potential_energy, spring_potential_energy]
+
+lean_status: stated
+sources:
+  - {supports: Change in potential energy as the negative of the work done, url: 'https://openstax.org/books/university-physics-volume-1/pages/8-1-potential-energy-of-a-system'}
+review:
+  physics: pending
+  lean_meaning: pending
