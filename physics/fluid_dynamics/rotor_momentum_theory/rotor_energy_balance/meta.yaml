@@ -1,0 +1,29 @@
+id: rotor_energy_balance
+title: Rotor energy balance
+kind: law
+sector: fluid_dynamics
+topic: rotor_momentum_theory
+also_in: []
+fields: [propulsion_physics]
+
+formula: "T * v_i = m_dot * w**2 / 2"
+unit_check: automatic
+symbols:
+  T: {meaning: thrust, unit: N}
+  v_i: {meaning: air speed through the rotor disk, unit: m/s}
+  m_dot: {meaning: mass of air passing through the rotor each second, unit: kg/s}
+  w: {meaning: air speed far below the rotor, unit: m/s}
+constraints: [T > 0, v_i > 0, m_dot > 0, w > 0]
+assumes: [steady hover in still air, ideal uniform airflow without swirl, constant air density, away from the ground, no friction or other energy losses]
+does_not_apply_to: [climbing, descending, forward flight, close to the ground, real rotors with losses]
+
+derived_from: []
+same_effect_as: []
+related: [rotor_momentum_balance]
+
+lean_status: stated
+sources:
+  - {supports: 'Ideal power, thrust and the air speed at the disk. In hover, with no incoming air speed, these give this energy balance', url: 'https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node86.html'}
+review:
+  physics: pending
+  lean_meaning: pending
