@@ -27,6 +27,7 @@ tags: [field]
 |---|---|---|---|
 | [Muscle force at a joint](../physics/biophysics/body_mechanics/muscle_force_at_joint/muscle_force_at_joint.md) | `F_m = (W_l * d_l + W_b * d_b) / d_m` | Derived formula | Proved from its stated assumptions |
 | [Push from the ground on a moving body](../physics/biophysics/body_mechanics/ground_reaction_force/ground_reaction_force.md) | `N_g = m * (g + a)` | Derived formula | Proved from its stated assumptions |
+| [Simple walking speed limit](../physics/biophysics/body_mechanics/walking_speed_limit/walking_speed_limit.md) | `v_w = sqrt(g * L)` | Derived formula | Proved from its stated assumptions |
 | [Walking Froude number](../physics/biophysics/body_mechanics/walking_froude_number/walking_froude_number.md) | `Fr = v**2 / (g * L)` | Definition | Stated, not proved |
 
 ## Objects

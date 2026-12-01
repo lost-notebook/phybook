@@ -47,6 +47,7 @@ Other fields define Froude numbers differently. Some use the square root of this
 
 - **Topic:** [Body mechanics](../body_mechanics.md)
 - **Fields:** [Biomechanics](../../../../fields/field_biomechanics.md)
+- **Related:** [Simple walking speed limit](../walking_speed_limit/walking_speed_limit.md)
 
 ## Sources
 
