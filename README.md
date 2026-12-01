@@ -7,7 +7,7 @@ A physics library made of **two connected rule books**:
 | **Physics** | What are the laws and formulas in each sector of physics? |
 | **Objects** | What acts on an object in a given situation, and which formulas describe it? |
 
-For example, the [**motor with propeller**](objects/motor_with_propeller/motor_with_propeller.md) page is being built to show what acts on it on the ground, while hovering, while climbing and while descending. It links to the formulas that apply and lists any rules that are missing.
+For example, the [**motor with propeller**](objects/motor_with_propeller/motor_with_propeller.md) page shows what acts on it on the ground, while hovering, while climbing and while descending. It links to the formulas that apply, works out how much extra mass it can hover with if you know its maximum thrust, and lists any missing rules.
 
 > **Status:** Phybook is being built one rule at a time. Open [`home.md`](home.md) for the latest totals, or a sector page to see its progress. Fields and sectors without entries say so.
 >

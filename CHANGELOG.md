@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Update the README's example
+
+- **Changed:** `README.md`
+- **What:** Described the finished motor-with-propeller page.
+- **Why:** Its situations and results are now in the library.
+
 ## 2026-12-01: Add motor with propeller: guide torque result
 
 - **Changed:** `motor_with_propeller_guide_torque`
