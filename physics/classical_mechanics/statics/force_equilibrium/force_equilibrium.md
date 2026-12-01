@@ -47,6 +47,8 @@ Check each direction separately. Balanced forces alone don't stop an object from
 - **Builds on:** [Newton's second law](../../dynamics/newton_second_law/newton_second_law.md)
 - **Used to derive:** [Ideal pulley system](../ideal_pulley/ideal_pulley.md), [Two equal bars holding a load](../truss_joint/truss_joint.md)
 - **Related:** [Balanced torques](../torque_equilibrium/torque_equilibrium.md)
+- **Situations:** [Ladder against a wall: At rest](../../../../objects/ladder/situations/ladder_at_rest.md)
+- **Objects:** [Ladder against a wall](../../../../objects/ladder/ladder.md)
 
 ## Sources
 

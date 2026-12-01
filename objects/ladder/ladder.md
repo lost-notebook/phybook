@@ -20,4 +20,12 @@ A uniform ladder at rest, with **no friction at the wall** and nobody on it. A p
 ## Connections
 
 - **Fields:** [Statics](../../fields/field_statics.md), [Tribology](../../fields/field_tribology.md)
+
+### Situations
+
+- [At rest](situations/ladder_at_rest.md): [Weight](../../physics/classical_mechanics/forces/weight/weight.md), [Balanced forces](../../physics/classical_mechanics/statics/force_equilibrium/force_equilibrium.md), [Balanced torques](../../physics/classical_mechanics/statics/torque_equilibrium/torque_equilibrium.md), [Maximum static friction](../../physics/classical_mechanics/friction/static_friction_limit/static_friction_limit.md), [Centre of gravity](../../physics/classical_mechanics/statics/center_of_gravity/center_of_gravity.md), [Torque](../../physics/classical_mechanics/rotational_motion/torque/torque.md), [Evenly spread load](../../physics/classical_mechanics/statics/uniform_load/uniform_load.md)
+
+### Physics by sector
+
+- **[Classical mechanics](../../physics/classical_mechanics/classical_mechanics.md):** [Weight](../../physics/classical_mechanics/forces/weight/weight.md), [Balanced forces](../../physics/classical_mechanics/statics/force_equilibrium/force_equilibrium.md), [Balanced torques](../../physics/classical_mechanics/statics/torque_equilibrium/torque_equilibrium.md), [Maximum static friction](../../physics/classical_mechanics/friction/static_friction_limit/static_friction_limit.md), [Centre of gravity](../../physics/classical_mechanics/statics/center_of_gravity/center_of_gravity.md), [Torque](../../physics/classical_mechanics/rotational_motion/torque/torque.md), [Evenly spread load](../../physics/classical_mechanics/statics/uniform_load/uniform_load.md)
 <!-- END GENERATED: links -->

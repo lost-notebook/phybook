@@ -16,6 +16,31 @@ properties:
     meaning: angle between the ladder and the ground
     unit: rad
 rules: []
-situations: []
+situations:
+- id: ladder_at_rest
+  title: At rest
+  conditions:
+  - level ground
+  - no friction at the wall
+  - uniform ladder with nobody on it
+  effects:
+  - name: weight
+    direction: down, at the middle
+    calculate_with: weight
+  - name: push from the ground
+    direction: up
+    calculate_with: force_equilibrium
+  - name: push from the wall
+    direction: away from the wall
+    calculate_with: torque_equilibrium
+  - name: static friction from the ground
+    direction: toward the wall
+    calculate_with: static_friction_limit
+  other_rules:
+  - center_of_gravity
+  - torque
+  - uniform_load
+  results: []
+  missing_rules: []
 results: []
 missing_rules: []

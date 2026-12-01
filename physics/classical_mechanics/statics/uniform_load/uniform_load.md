@@ -49,6 +49,8 @@ Use it to work out support forces. **Don't use it to find bending inside the loa
 
 - **Topic:** [Statics](../statics.md)
 - **Fields:** [Statics](../../../../fields/field_statics.md), [Mechanics of Materials](../../../../fields/field_mechanics_of_materials.md)
+- **Situations:** [Ladder against a wall: At rest](../../../../objects/ladder/situations/ladder_at_rest.md)
+- **Objects:** [Ladder against a wall](../../../../objects/ladder/ladder.md)
 
 ## Sources
 

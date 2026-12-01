@@ -49,6 +49,8 @@ This gives the size of the torque. Choose one direction of turning as positive w
 - **Topic:** [Rotational motion](../rotational_motion.md)
 - **Fields:** [Rotational Dynamics](../../../../fields/field_rotational_dynamics.md), [Statics](../../../../fields/field_statics.md)
 - **Related:** [Newton's second law for rotation](../rotational_second_law/rotational_second_law.md), [Balanced torques](../../statics/torque_equilibrium/torque_equilibrium.md)
+- **Situations:** [Ladder against a wall: At rest](../../../../objects/ladder/situations/ladder_at_rest.md)
+- **Objects:** [Ladder against a wall](../../../../objects/ladder/ladder.md)
 
 ## Sources
 

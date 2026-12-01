@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add situation: Ladder against a wall, at rest
+
+- **Changed:** `ladder_at_rest`
+- **What:** Added what acts on the object in this situation, and the rules that apply.
+- **Why:** Needed for Statics, Tribology, Vehicle Dynamics and Vibrations.
+
 ## 2026-12-01: Add ladder against a wall object
 
 - **Changed:** `ladder`

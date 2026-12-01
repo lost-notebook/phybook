@@ -45,6 +45,8 @@ It works for everyday objects. In very large structures in space, gravity can va
 - **Topic:** [Statics](../statics.md)
 - **Fields:** [Statics](../../../../fields/field_statics.md)
 - **Builds on:** [Weight](../../forces/weight/weight.md), [Centre of mass of two objects](../../momentum/center_of_mass/center_of_mass.md)
+- **Situations:** [Ladder against a wall: At rest](../../../../objects/ladder/situations/ladder_at_rest.md)
+- **Objects:** [Ladder against a wall](../../../../objects/ladder/ladder.md)
 
 ## Sources
 
