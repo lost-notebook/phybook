@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add air–fuel ratio rule
+
+- **Changed:** `air_fuel_ratio`
+- **What:** Added this definition, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for Combustion, Propulsion and Biomechanics.
+
 ## 2026-12-01: Add Combustion, Propulsion and Biomechanics rules to the checklists
 
 - **Changed:** `physics/*/checklist.yaml`

@@ -1,0 +1,28 @@
+id: air_fuel_ratio
+title: Air–fuel ratio
+kind: definition
+sector: thermodynamics_and_heat_transfer
+topic: combustion
+also_in: []
+fields: [combustion_physics]
+
+formula: "AF = m_a / m_f"
+unit_check: automatic
+symbols:
+  AF: {meaning: air–fuel ratio by mass, unit: '1'}
+  m_a: {meaning: mass of air, unit: kg}
+  m_f: {meaning: mass of fuel, unit: kg}
+constraints: [m_a >= 0, m_f > 0]
+assumes: [both masses are for the same mixture]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Air–fuel ratios by mass and by moles, url: 'https://ocw.mit.edu/courses/2-60j-fundamentals-of-advanced-energy-conversion-spring-2020/14a05eef6de3152e00ec832f9d72e903_MIT2_60s20_lec5.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
