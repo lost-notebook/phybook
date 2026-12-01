@@ -1,0 +1,29 @@
+id: walking_froude_number
+title: Walking Froude number
+kind: definition
+sector: biophysics
+topic: body_mechanics
+also_in: []
+fields: [biomechanics]
+
+formula: "Fr = v**2 / (g * L)"
+unit_check: automatic
+symbols:
+  Fr: {meaning: Froude number for walking, unit: '1'}
+  v: {meaning: walking speed, unit: m/s}
+  g: {meaning: strength of gravity, unit: m/s^2}
+  L: {meaning: leg length, unit: m}
+constraints: [v >= 0, g > 0, L > 0]
+assumes: [average walking speed, leg length is measured in the same way for each comparison]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: 'Froude number for walking and running, including in lower gravity', url: 'https://web.mit.edu/aeroastro/www/people/dnewman/pdf2/Exoskeleton%20Energetics_2017.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

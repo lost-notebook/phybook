@@ -3,7 +3,7 @@ status: agreed
 rules:
   - {id: muscle_force_at_joint, kind: derived, topic: body_mechanics, status: done}
   - {id: ground_reaction_force, kind: derived, topic: body_mechanics, status: done}
-  - {id: walking_froude_number, kind: definition, topic: body_mechanics, status: planned}
+  - {id: walking_froude_number, kind: definition, topic: body_mechanics, status: done}
   - {id: walking_speed_limit, kind: derived, topic: body_mechanics, status: planned}
   - {id: hill_muscle, kind: experimental, topic: muscles, status: planned}
   - {id: vessel_wall_tension, kind: derived, topic: blood_flow, status: planned}
