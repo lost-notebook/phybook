@@ -13,6 +13,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Angle where an object tips](../physics/classical_mechanics/statics/tipping_angle/tipping_angle.md) | `tan(theta) = b / h` | Derived formula | Proved from its stated assumptions |
 | [Angle where sliding starts](../physics/classical_mechanics/friction/sliding_angle/sliding_angle.md) | `tan(theta) = mu_s` | Derived formula | Proved from its stated assumptions |
 | [Balanced forces](../physics/classical_mechanics/statics/force_equilibrium/force_equilibrium.md) | `sum of all outside forces along a direction = 0` | Derived formula | Proved from its stated assumptions |
 | [Balanced torques](../physics/classical_mechanics/statics/torque_equilibrium/torque_equilibrium.md) | `sum of all outside torques about an axis = 0` | Derived formula | Proved from its stated assumptions |

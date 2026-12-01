@@ -47,6 +47,7 @@ Use it for a still object on a flat, dry slope when nothing else pushes or pulls
 - **Topic:** [Friction](../friction.md)
 - **Fields:** [Dynamics](../../../../fields/field_dynamics.md), [Tribology](../../../../fields/field_tribology.md), [Statics](../../../../fields/field_statics.md)
 - **Builds on:** [Weight on a slope](../../forces/weight_on_slope/weight_on_slope.md), [Normal force on a slope](../../forces/slope_normal_force/slope_normal_force.md), [Maximum static friction](../static_friction_limit/static_friction_limit.md), [Newton's second law](../../dynamics/newton_second_law/newton_second_law.md)
+- **Related:** [Angle where an object tips](../../statics/tipping_angle/tipping_angle.md)
 - **Situations:** [Box on a ramp: At rest](../../../../objects/box_on_ramp/situations/box_on_ramp_at_rest.md)
 - **Objects:** [Box on a ramp](../../../../objects/box_on_ramp/box_on_ramp.md)
 

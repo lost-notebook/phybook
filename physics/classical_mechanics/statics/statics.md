@@ -9,6 +9,7 @@ tags: [topic]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Angle where an object tips](tipping_angle/tipping_angle.md) | `tan(theta) = b / h` | Derived formula | Proved from its stated assumptions |
 | [Balanced forces](force_equilibrium/force_equilibrium.md) | `sum of all outside forces along a direction = 0` | Derived formula | Proved from its stated assumptions |
 | [Balanced torques](torque_equilibrium/torque_equilibrium.md) | `sum of all outside torques about an axis = 0` | Derived formula | Proved from its stated assumptions |
 | [Centre of gravity](center_of_gravity/center_of_gravity.md) | `x_cg = x_cm` | Derived formula | Proved from its stated assumptions |
