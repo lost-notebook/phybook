@@ -48,6 +48,7 @@ It doesn't include rotation, vibration or forces between molecules. Quantum effe
 - **Topic:** [Kinetic theory](../kinetic_theory.md)
 - **Fields:** [Statistical Mechanics](../../../../fields/field_statistical_mechanics.md), [Thermodynamics](../../../../fields/field_thermodynamics.md)
 - **Builds on:** [Ideal gas law](../../../thermodynamics_and_heat_transfer/gases/ideal_gas_law/ideal_gas_law.md), [Gas pressure from moving molecules](../kinetic_gas_pressure/kinetic_gas_pressure.md)
+- **Used to derive:** [Root-mean-square speed of gas molecules](../rms_molecular_speed/rms_molecular_speed.md)
 
 ## Sources
 
