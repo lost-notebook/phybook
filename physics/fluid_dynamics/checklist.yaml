@@ -40,7 +40,7 @@ rules:
   - {id: general_thrust, kind: law, topic: jet_and_rocket_propulsion, status: done}
   - {id: propulsive_efficiency, kind: derived, topic: jet_and_rocket_propulsion, status: done}
   - {id: figure_of_merit, kind: definition, topic: rotor_momentum_theory, status: done}
-  - {id: advance_ratio, kind: definition, topic: propellers, status: planned}
+  - {id: advance_ratio, kind: definition, topic: propellers, status: done}
   - {id: propeller_efficiency, kind: derived, topic: propellers, status: planned}
   - {id: specific_impulse, kind: definition, topic: jet_and_rocket_propulsion, status: planned}
   - {id: rocket_equation, kind: derived, topic: jet_and_rocket_propulsion, status: planned}

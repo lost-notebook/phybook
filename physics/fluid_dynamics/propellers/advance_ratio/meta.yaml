@@ -1,0 +1,29 @@
+id: advance_ratio
+title: Propeller advance ratio
+kind: definition
+sector: fluid_dynamics
+topic: propellers
+also_in: []
+fields: [propulsion_physics]
+
+formula: "J_p = v / (n * D)"
+unit_check: automatic
+symbols:
+  J_p: {meaning: advance ratio, unit: '1'}
+  v: {meaning: airspeed along the propeller shaft, unit: m/s}
+  n: {meaning: 'spin speed, in turns per second', unit: rev/s}
+  D: {meaning: propeller diameter, unit: m}
+constraints: [n > 0, D > 0]
+assumes: [air arrives straight along the shaft]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [propeller_thrust, propeller_torque]
+
+lean_status: stated
+sources:
+  - {supports: Advance ratio for propeller data, url: 'https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node86.html'}
+review:
+  physics: pending
+  lean_meaning: pending
