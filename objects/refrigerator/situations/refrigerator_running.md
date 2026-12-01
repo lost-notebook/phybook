@@ -17,6 +17,8 @@ tags: [situation]
 
 **Other rules:** [First law of thermodynamics](../../../physics/thermodynamics_and_heat_transfer/laws_of_thermodynamics/first_law_thermodynamics/first_law_thermodynamics.md), [Second law of thermodynamics](../../../physics/thermodynamics_and_heat_transfer/laws_of_thermodynamics/second_law_thermodynamics/second_law_thermodynamics.md), [Carnot limit for a refrigerator](../../../physics/thermodynamics_and_heat_transfer/heat_engines/refrigerator_limit/refrigerator_limit.md), [Entropy change at constant temperature](../../../physics/thermodynamics_and_heat_transfer/entropy/entropy_change/entropy_change.md), [Celsius to kelvin](../../../physics/thermodynamics_and_heat_transfer/temperature/celsius_to_kelvin/celsius_to_kelvin.md), [Latent heat](../../../physics/thermodynamics_and_heat_transfer/phase_changes/latent_heat/latent_heat.md), [Heat needed to change temperature](../../../physics/thermodynamics_and_heat_transfer/temperature/specific_heat/specific_heat.md), [Thermal resistance](../../../physics/thermodynamics_and_heat_transfer/conduction/thermal_resistance/thermal_resistance.md), [Fourier's law for a flat wall](../../../physics/thermodynamics_and_heat_transfer/conduction/fourier_conduction/fourier_conduction.md), [Convection (Newton's law of cooling)](../../../physics/thermodynamics_and_heat_transfer/convection/newton_convection/newton_convection.md)
 
+**Results:** [Refrigerator: heat released to the room](../results/refrigerator_heat_to_room/refrigerator_heat_to_room.md)
+
 **Missing rules:** how the refrigerant changes through each part of the cycle
 <!-- END GENERATED: links -->
 

@@ -48,8 +48,10 @@ situations:
   - thermal_resistance
   - fourier_conduction
   - newton_convection
-  results: []
+  results:
+  - refrigerator_heat_to_room
   missing_rules:
   - how the refrigerant changes through each part of the cycle
-results: []
+results:
+- refrigerator_heat_to_room
 missing_rules: []

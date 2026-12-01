@@ -49,6 +49,7 @@ Use it for complete cycles. All three values are amounts, so none is negative. H
 - **Fields:** [Thermodynamics](../../../../fields/field_thermodynamics.md)
 - **Builds on:** [First law of thermodynamics](../../laws_of_thermodynamics/first_law_thermodynamics/first_law_thermodynamics.md)
 - **Used to derive:** [Carnot limit for a refrigerator](../refrigerator_limit/refrigerator_limit.md)
+- **Used in results:** [Refrigerator: heat released to the room](../../../../objects/refrigerator/results/refrigerator_heat_to_room/refrigerator_heat_to_room.md)
 - **Related:** [Heat engine energy balance](../heat_engine_balance/heat_engine_balance.md), [Refrigerator performance (COP)](../refrigerator_performance/refrigerator_performance.md)
 - **Situations:** [Refrigerator: Running steadily](../../../../objects/refrigerator/situations/refrigerator_running.md)
 - **Objects:** [Refrigerator](../../../../objects/refrigerator/refrigerator.md)
