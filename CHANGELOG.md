@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add LED light: series resistor result
+
+- **Changed:** `led_light_resistor`
+- **What:** Added this object result, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Electromagnetism and Electronics.
+
 ## 2026-12-01: Add situation: Battery-powered LED light, on
 
 - **Changed:** `led_light_on`

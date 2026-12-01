@@ -41,9 +41,11 @@ situations:
   - electric_current
   - electrical_power
   - resistive_heating
-  results: []
+  results:
+  - led_light_resistor
   missing_rules: []
-results: []
+results:
+- led_light_resistor
 missing_rules:
 - LED brightness
 - battery life

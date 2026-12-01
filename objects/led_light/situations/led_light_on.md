@@ -16,6 +16,8 @@ tags: [situation]
 | battery | voltage rise in the direction of the current | [Battery voltage under load](../../../physics/electromagnetism/batteries/battery_terminal_voltage/battery_terminal_voltage.md) | – |
 
 **Other rules:** [Kirchhoff's voltage law](../../../physics/electromagnetism/circuits/kirchhoff_voltage_law/kirchhoff_voltage_law.md), [Resistors in series](../../../physics/electromagnetism/circuits/series_resistors/series_resistors.md), [Electric current](../../../physics/electromagnetism/circuits/electric_current/electric_current.md), [Electrical power](../../../physics/electromagnetism/circuits/electrical_power/electrical_power.md), [Resistive heating](../../../physics/electromagnetism/circuits/resistive_heating/resistive_heating.md)
+
+**Results:** [LED light: series resistor](../results/led_light_resistor/led_light_resistor.md)
 <!-- END GENERATED: links -->
 
 The same current flows through every part. The battery's voltage is shared by the resistor and LED. The resistor turns some energy into heat.

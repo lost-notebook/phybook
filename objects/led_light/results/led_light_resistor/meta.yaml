@@ -1,0 +1,28 @@
+id: led_light_resistor
+title: 'LED light: series resistor'
+kind: derived
+object: led_light
+fields: [electronics]
+
+formula: "R = (V_s - V_led) / i"
+unit_check: automatic
+symbols:
+  R: {meaning: series resistance needed, unit: ohm}
+  V_s: {meaning: battery voltage while the light is on, unit: V}
+  V_led: {meaning: LED voltage at the chosen current, unit: V}
+  i: {meaning: chosen LED current, unit: A}
+constraints: [i > 0, V_s > V_led]
+assumes: [one LED and one resistor in series, steady current, V_s and V_led apply at current i, the resistor follows Ohm's law]
+does_not_apply_to: [LEDs in parallel sharing one resistor]
+
+derived_from: [ohms_law, kirchhoff_voltage_law]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Adding voltages around a loop, url: 'https://openstax.org/books/university-physics-volume-2/pages/10-3-kirchhoffs-rules'}
+  - {supports: Ohm's law for a resistor, url: 'https://openstax.org/books/university-physics-volume-2/pages/9-4-ohms-law'}
+review:
+  physics: pending
+  lean_meaning: pending
