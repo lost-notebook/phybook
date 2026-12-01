@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Set up Lean and both books
+
+- **Changed:** `lean-toolchain`, `lakefile.toml`, `lake-manifest.json`, `physics/physics.md`, `objects/objects.md`
+- **What:** Set up Lean and Mathlib v4.36.0, and added a short introduction to each book. A temporary test with two formulas and a proof compiled successfully.
+- **Why:** So formulas can be written and proved in Lean. Lean's build needs both book folders.
+
 ## 2026-12-01: Add approved sources
 
 - **Changed:** `sources.yaml`
