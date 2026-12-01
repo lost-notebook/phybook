@@ -48,6 +48,7 @@ It also works for a vertical spring if you measure from where the mass hangs at 
 - **Topic:** [Oscillations](../oscillations.md)
 - **Fields:** [Vibrations and Oscillations](../../../../fields/field_vibrations_and_oscillations.md)
 - **Builds on:** [Simple harmonic motion](../simple_harmonic_motion/simple_harmonic_motion.md), [Hooke's law for a spring](../../forces/spring_force/spring_force.md), [Newton's second law](../../dynamics/newton_second_law/newton_second_law.md), [Period and angular frequency](../oscillation_period/oscillation_period.md)
+- **Related:** [Damped oscillation](../damped_frequency/damped_frequency.md)
 
 ## Sources
 
