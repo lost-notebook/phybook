@@ -16,7 +16,68 @@ properties:
     meaning: disk area of one propeller
     unit: m^2
 rules: []
-situations: []
+situations:
+- id: drone_hovering
+  title: Hovering away from the ground
+  conditions:
+  - level in still air
+  - steady height and spin speeds
+  - four matching rotors
+  - away from the ground and other surfaces
+  - propellers don't affect each other
+  effects:
+  - name: weight
+    direction: down
+    calculate_with: weight
+  - name: thrust from propeller 1
+    direction: up
+    calculate_with: propeller_thrust
+    also_described_by:
+    - hover_thrust
+  - name: thrust from propeller 2
+    direction: up
+    calculate_with: propeller_thrust
+    also_described_by:
+    - hover_thrust
+  - name: thrust from propeller 3
+    direction: up
+    calculate_with: propeller_thrust
+    also_described_by:
+    - hover_thrust
+  - name: thrust from propeller 4
+    direction: up
+    calculate_with: propeller_thrust
+    also_described_by:
+    - hover_thrust
+  - name: airflow on the body
+    direction: down
+    calculate_with: airflow_on_body
+  - name: torque on the body from motor and propeller 1
+    direction: anticlockwise
+    calculate_with: propeller_torque
+  - name: torque on the body from motor and propeller 2
+    direction: clockwise
+    calculate_with: propeller_torque
+  - name: torque on the body from motor and propeller 3
+    direction: anticlockwise
+    calculate_with: propeller_torque
+  - name: torque on the body from motor and propeller 4
+    direction: clockwise
+    calculate_with: propeller_torque
+  other_rules:
+  - force_equilibrium
+  - torque_equilibrium
+  - newton_second_law
+  - load_factor
+  - figure_of_merit
+  - hover_air_speed
+  - ideal_hover_power
+  - dc_motor_torque
+  - battery_terminal_voltage
+  results: []
+  missing_rules:
+  - how propellers affect each other
+  - flight controller and stability
 results: []
 missing_rules:
 - flight controller and sensors

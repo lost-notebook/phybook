@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add situation: Drone with four propellers, hovering away from the ground
+
+- **Changed:** `drone_hovering`
+- **What:** Added what acts on the object in this situation, and the rules that apply.
+- **Why:** Needed for Combustion, Propulsion and Biomechanics.
+
 ## 2026-12-01: Add drone with four propellers object
 
 - **Changed:** `drone`

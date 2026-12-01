@@ -48,6 +48,8 @@ Compare rotors carrying similar loads, because the value changes with thrust. Do
 - **Topic:** [Rotor momentum theory](../rotor_momentum_theory.md)
 - **Fields:** [Propulsion Physics](../../../../fields/field_propulsion_physics.md), [Aerodynamics](../../../../fields/field_aerodynamics.md)
 - **Related:** [Ideal hover power](../ideal_hover_power/ideal_hover_power.md), [Propeller efficiency](../../propellers/propeller_efficiency/propeller_efficiency.md)
+- **Situations:** [Drone with four propellers: Hovering away from the ground](../../../../objects/drone/situations/drone_hovering.md)
+- **Objects:** [Drone with four propellers](../../../../objects/drone/drone.md)
 
 ## Sources
 

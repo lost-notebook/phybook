@@ -52,8 +52,8 @@ Use it for an ideal rotor hovering steadily in still air, away from the ground. 
 - **Builds on:** [Ideal hover thrust](../hover_thrust/hover_thrust.md)
 - **Used to derive:** [Ideal hover power](../ideal_hover_power/ideal_hover_power.md)
 - **Related:** [Rotor airflow on the body](../../drag/airflow_on_body/airflow_on_body.md)
-- **Situations:** [Motor with propeller: Hovering away from the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_hovering.md)
-- **Objects:** [Motor with propeller](../../../../objects/motor_with_propeller/motor_with_propeller.md)
+- **Situations:** [Drone with four propellers: Hovering away from the ground](../../../../objects/drone/situations/drone_hovering.md), [Motor with propeller: Hovering away from the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_hovering.md)
+- **Objects:** [Drone with four propellers](../../../../objects/drone/drone.md), [Motor with propeller](../../../../objects/motor_with_propeller/motor_with_propeller.md)
 
 ## Sources
 

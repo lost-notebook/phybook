@@ -53,8 +53,8 @@ Use it for a body below a rotor hovering away from the ground. Use the airflow s
 - **Topic:** [Drag](../drag.md)
 - **Fields:** [Aerodynamics](../../../../fields/field_aerodynamics.md), [Propulsion Physics](../../../../fields/field_propulsion_physics.md)
 - **Related:** [Air drag](../air_drag/air_drag.md), [Ideal hover air speed](../../rotor_momentum_theory/hover_air_speed/hover_air_speed.md)
-- **Situations:** [Motor with propeller: Hovering away from the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_hovering.md)
-- **Objects:** [Motor with propeller](../../../../objects/motor_with_propeller/motor_with_propeller.md)
+- **Situations:** [Drone with four propellers: Hovering away from the ground](../../../../objects/drone/situations/drone_hovering.md), [Motor with propeller: Hovering away from the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_hovering.md)
+- **Objects:** [Drone with four propellers](../../../../objects/drone/drone.md), [Motor with propeller](../../../../objects/motor_with_propeller/motor_with_propeller.md)
 
 ## Sources
 

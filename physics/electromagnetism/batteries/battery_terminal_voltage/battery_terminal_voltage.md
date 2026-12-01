@@ -50,8 +50,8 @@ This is a simple model. Both values can change as the battery drains, warms up o
 - **Fields:** [Electronics](../../../../fields/field_electronics.md), [Electromagnetism](../../../../fields/field_electromagnetism.md)
 - **Used in results:** [Motor with propeller: full-power thrust](../../../../objects/motor_with_propeller/results/motor_with_propeller_full_power_thrust/motor_with_propeller_full_power_thrust.md)
 - **Related:** [Ohm's law](../../circuits/ohms_law/ohms_law.md)
-- **Situations:** [Battery-powered LED light: On](../../../../objects/led_light/situations/led_light_on.md)
-- **Objects:** [Battery-powered LED light](../../../../objects/led_light/led_light.md), [Motor with propeller](../../../../objects/motor_with_propeller/motor_with_propeller.md)
+- **Situations:** [Drone with four propellers: Hovering away from the ground](../../../../objects/drone/situations/drone_hovering.md), [Battery-powered LED light: On](../../../../objects/led_light/situations/led_light_on.md)
+- **Objects:** [Drone with four propellers](../../../../objects/drone/drone.md), [Battery-powered LED light](../../../../objects/led_light/led_light.md), [Motor with propeller](../../../../objects/motor_with_propeller/motor_with_propeller.md)
 
 ## Sources
 

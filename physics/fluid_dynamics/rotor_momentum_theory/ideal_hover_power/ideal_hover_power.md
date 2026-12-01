@@ -51,8 +51,8 @@ Use it as an ideal minimum for steady hover in still air, away from the ground. 
 - **Builds on:** [Ideal rotor power](../rotor_disk_power/rotor_disk_power.md), [Ideal hover air speed](../hover_air_speed/hover_air_speed.md)
 - **Used in results:** [Motor with propeller: ideal hover power](../../../../objects/motor_with_propeller/results/motor_with_propeller_hover_power/motor_with_propeller_hover_power.md)
 - **Related:** [Rotor figure of merit](../figure_of_merit/figure_of_merit.md)
-- **Situations:** [Motor with propeller: Hovering away from the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_hovering.md)
-- **Objects:** [Motor with propeller](../../../../objects/motor_with_propeller/motor_with_propeller.md)
+- **Situations:** [Drone with four propellers: Hovering away from the ground](../../../../objects/drone/situations/drone_hovering.md), [Motor with propeller: Hovering away from the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_hovering.md)
+- **Objects:** [Drone with four propellers](../../../../objects/drone/drone.md), [Motor with propeller](../../../../objects/motor_with_propeller/motor_with_propeller.md)
 
 ## Sources
 
