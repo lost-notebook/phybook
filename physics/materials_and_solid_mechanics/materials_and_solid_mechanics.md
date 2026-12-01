@@ -5,12 +5,12 @@ tags: [sector]
 # Materials and solid mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 5 of 28 rules done. **Reviewed by a person:** 0 of 5.
+**Core checklist:** 6 of 28 rules done. **Reviewed by a person:** 0 of 6.
 
 ## Topics
 
 - [Stress](stress/stress.md): 1 rule
-- Strain: no rules yet
+- [Strain](strain/strain.md): 1 rule
 - Elasticity: no rules yet
 - Bending: no rules yet
 - Torsion: no rules yet
@@ -26,7 +26,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `normal_strain` (planned)
 - `youngs_modulus` (planned)
 - `poisson_ratio` (planned)
 - `shear_modulus` (planned)

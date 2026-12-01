@@ -6,7 +6,7 @@ rules:
   - {id: petrov_bearing_torque, kind: derived, topic: wear_and_lubrication, status: done}
   - {id: film_parameter, kind: definition, topic: wear_and_lubrication, status: done}
   - {id: normal_stress, kind: definition, topic: stress, status: done}
-  - {id: normal_strain, kind: definition, topic: strain, status: planned}
+  - {id: normal_strain, kind: definition, topic: strain, status: done}
   - {id: youngs_modulus, kind: experimental, topic: elasticity, status: planned}
   - {id: poisson_ratio, kind: definition, topic: elasticity, status: planned}
   - {id: shear_modulus, kind: experimental, topic: elasticity, status: planned}

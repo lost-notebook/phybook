@@ -1,0 +1,28 @@
+id: normal_strain
+title: Normal strain
+kind: definition
+sector: materials_and_solid_mechanics
+topic: strain
+also_in: []
+fields: [mechanics_of_materials]
+
+formula: "eps = dL / L_0"
+unit_check: automatic
+symbols:
+  eps: {meaning: 'strain, positive when stretched', unit: '1'}
+  dL: {meaning: change in length, unit: m}
+  L_0: {meaning: original length, unit: m}
+constraints: [L_0 > 0]
+assumes: ['small, even stretch']
+does_not_apply_to: [large strains]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: 'Stress, strain and elastic moduli', url: 'https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus'}
+review:
+  physics: pending
+  lean_meaning: pending
