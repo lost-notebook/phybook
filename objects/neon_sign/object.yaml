@@ -33,14 +33,13 @@ situations:
   - voltage
   - uniform_field_voltage
   - photon_energy
-  - debye_length
-  - plasma_parameter
-  - plasma_frequency
   results: []
   missing_rules:
   - colours of light from each gas
   - brightness and electrical power
+  - collisions with gas atoms, including drag, ionisation and light
 results: []
 missing_rules:
 - colours of light from each gas
 - brightness and electrical power
+- collisions with gas atoms, including drag, ionisation and light

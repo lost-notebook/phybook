@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Remove plasma rules from starting neon sign
+
+- **Changed:** `neon_sign_starting`
+- **What:** Removes three plasma rules and lists collisions with gas atoms as missing.
+- **Why:** These rules need an established plasma, but the gas is only starting to conduct. Collisions also affect its charges.
+
 ## 2026-12-01: Remove unsuitable rules from forming rain cloud
 
 - **Changed:** `rain_cloud_forming`

@@ -51,8 +51,6 @@ If ions also move fast enough to shield charges, include their effect. Some sour
 - **Topic:** [Plasma properties](../plasma_properties.md)
 - **Fields:** [Plasma Physics](../../../../fields/field_plasma_physics.md)
 - **Related:** [Electrons in a Debye sphere](../plasma_parameter/plasma_parameter.md), [Electron plasma frequency](../../plasma_waves/plasma_frequency/plasma_frequency.md)
-- **Situations:** [Neon sign: Starting to glow](../../../../objects/neon_sign/situations/neon_sign_starting.md)
-- **Objects:** [Neon sign](../../../../objects/neon_sign/neon_sign.md)
 
 ## Sources
 
