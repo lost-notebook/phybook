@@ -40,6 +40,7 @@ tags: [field]
 | [Boltzmann probability ratio](../physics/statistical_mechanics/ensembles/boltzmann_ratio/boltzmann_ratio.md) | `P_2 / P_1 = exp(-(E_2 - E_1) / (k_B * T))` | Law | Stated, not proved |
 | [Boltzmann's entropy formula](../physics/statistical_mechanics/microstates/boltzmann_entropy/boltzmann_entropy.md) | `S = k_B * log(W_m)` | Law | Stated, not proved |
 | [Gas pressure from moving molecules](../physics/statistical_mechanics/kinetic_theory/kinetic_gas_pressure/kinetic_gas_pressure.md) | `p * V = N * m * v2 / 3` | Derived formula | Proved from its stated assumptions |
+| [Molecular kinetic energy and temperature](../physics/statistical_mechanics/kinetic_theory/molecular_energy/molecular_energy.md) | `K_av = 3 * k_B * T / 2` | Derived formula | Proved from its stated assumptions |
 
 ### [Earth and environmental physics](../physics/earth_and_environmental_physics/earth_and_environmental_physics.md)
 

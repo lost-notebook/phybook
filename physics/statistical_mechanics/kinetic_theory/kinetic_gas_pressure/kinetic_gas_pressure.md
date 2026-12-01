@@ -49,6 +49,7 @@ It works for an ideal gas in equilibrium and any container shape. The proof uses
 - **Topic:** [Kinetic theory](../kinetic_theory.md)
 - **Fields:** [Statistical Mechanics](../../../../fields/field_statistical_mechanics.md), [Thermodynamics](../../../../fields/field_thermodynamics.md)
 - **Builds on:** [Pressure](../../../fluid_dynamics/pressure/fluid_pressure/fluid_pressure.md)
+- **Used to derive:** [Molecular kinetic energy and temperature](../molecular_energy/molecular_energy.md)
 
 ## Sources
 

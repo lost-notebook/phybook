@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add molecular kinetic energy and temperature rule
+
+- **Changed:** `molecular_energy`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for the Low-priority areas.
+
 ## 2026-12-01: Add gas pressure from moving molecules rule
 
 - **Changed:** `kinetic_gas_pressure`
