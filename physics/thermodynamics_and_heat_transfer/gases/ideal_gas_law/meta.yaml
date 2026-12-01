@@ -1,0 +1,30 @@
+id: ideal_gas_law
+title: Ideal gas law
+kind: experimental
+sector: thermodynamics_and_heat_transfer
+topic: gases
+also_in: []
+fields: [thermodynamics]
+
+formula: "p * V = n * R * T"
+unit_check: automatic
+symbols:
+  p: {meaning: absolute pressure, unit: Pa}
+  V: {meaning: volume, unit: m^3}
+  n: {meaning: amount of gas, unit: mol}
+  R: {meaning: gas constant, unit: J/(mol*K)}
+  T: {meaning: absolute temperature, unit: K}
+constraints: [p > 0, V > 0, n > 0, R > 0, T > 0]
+assumes: [gas in equilibrium, molecules far enough apart to ignore their size and the forces between them]
+does_not_apply_to: [gases close to becoming liquid, very high pressures]
+
+derived_from: []
+same_effect_as: []
+related: [celsius_to_kelvin]
+
+lean_status: stated
+sources:
+  - {supports: 'The ideal gas law, and when real gases follow it', url: 'https://openstax.org/books/university-physics-volume-2/pages/2-1-molecular-model-of-an-ideal-gas'}
+review:
+  physics: pending
+  lean_meaning: pending
