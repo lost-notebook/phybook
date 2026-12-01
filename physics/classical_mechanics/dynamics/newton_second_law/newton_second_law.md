@@ -48,6 +48,7 @@ It works for everyday objects with constant mass. Add up **every** outside force
 
 - **Topic:** [Dynamics](../dynamics.md)
 - **Fields:** [Dynamics](../../../../fields/field_dynamics.md)
+- **Used to derive:** [Ground support](../../forces/ground_support/ground_support.md)
 - **Related:** [Newton's third law](../newton_third_law/newton_third_law.md)
 
 ## Sources

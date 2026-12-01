@@ -4,6 +4,6 @@ rules:
   - {id: newton_second_law, kind: law, topic: dynamics, status: done}
   - {id: newton_third_law, kind: law, topic: dynamics, status: done}
   - {id: weight, kind: definition, topic: forces, status: done}
-  - {id: ground_support, kind: derived, topic: forces, status: planned}
+  - {id: ground_support, kind: derived, topic: forces, status: done}
   - {id: load_factor, kind: definition, topic: forces, status: done}
   - {id: rotational_second_law, kind: law, topic: rotational_motion, status: planned}

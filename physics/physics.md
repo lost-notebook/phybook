@@ -9,7 +9,7 @@ This book holds the laws, definitions and formulas. Each rule is stored once, un
 <!-- BEGIN GENERATED: links -->
 | Sector | Core checklist |
 |---|---|
-| [Classical mechanics](classical_mechanics/classical_mechanics.md) | 4 of 6 done |
+| [Classical mechanics](classical_mechanics/classical_mechanics.md) | 5 of 6 done |
 | [Materials and solid mechanics](materials_and_solid_mechanics/materials_and_solid_mechanics.md) | not agreed yet |
 | [Fluid dynamics](fluid_dynamics/fluid_dynamics.md) | 0 of 14 done |
 | [Thermodynamics and heat transfer](thermodynamics_and_heat_transfer/thermodynamics_and_heat_transfer.md) | not agreed yet |

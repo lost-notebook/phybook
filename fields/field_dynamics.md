@@ -13,6 +13,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Ground support](../physics/classical_mechanics/forces/ground_support/ground_support.md) | `N = W - T` | Derived formula | Proved from its stated assumptions |
 | [Load factor (g-force)](../physics/classical_mechanics/forces/load_factor/load_factor.md) | `n_z = F_up / W` | Definition | Stated, not proved |
 | [Newton's second law](../physics/classical_mechanics/dynamics/newton_second_law/newton_second_law.md) | `F_net = m * a` | Law | Stated, not proved |
 | [Newton's third law](../physics/classical_mechanics/dynamics/newton_third_law/newton_third_law.md) | `F_AB = -F_BA` | Law | Stated, not proved |

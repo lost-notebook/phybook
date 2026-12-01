@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add ground support rule
+
+- **Changed:** `ground_support`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for the motor-with-propeller example.
+
 ## 2026-12-01: Add load factor (g-force) rule
 
 - **Changed:** `load_factor`
