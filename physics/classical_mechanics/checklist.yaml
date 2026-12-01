@@ -62,7 +62,7 @@ rules:
   - {id: force_equilibrium, kind: derived, topic: statics, status: done}
   - {id: torque_equilibrium, kind: derived, topic: statics, status: done}
   - {id: lever, kind: derived, topic: statics, status: done}
-  - {id: ideal_pulley, kind: derived, topic: statics, status: planned}
+  - {id: ideal_pulley, kind: derived, topic: statics, status: done}
   - {id: center_of_gravity, kind: derived, topic: statics, status: planned}
   - {id: uniform_load, kind: derived, topic: statics, status: planned}
   - {id: truss_joint, kind: derived, topic: statics, status: planned}

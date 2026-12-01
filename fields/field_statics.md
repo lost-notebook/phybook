@@ -19,6 +19,7 @@ tags: [field]
 | [Centre of mass of two objects](../physics/classical_mechanics/momentum/center_of_mass/center_of_mass.md) | `x_cm = (m_1 * x_1 + m_2 * x_2) / (m_1 + m_2)` | Definition | Stated, not proved |
 | [Ground support](../physics/classical_mechanics/forces/ground_support/ground_support.md) | `N = W - T` | Derived formula | Proved from its stated assumptions |
 | [Ideal lever](../physics/classical_mechanics/statics/lever/lever.md) | `F_e * d_e = F_l * d_l` | Derived formula | Proved from its stated assumptions |
+| [Ideal pulley system](../physics/classical_mechanics/statics/ideal_pulley/ideal_pulley.md) | `F = W / n` | Derived formula | Proved from its stated assumptions |
 | [Maximum static friction](../physics/classical_mechanics/friction/static_friction_limit/static_friction_limit.md) | `f_max = mu_s * N` | Experimental formula | Stated, not proved |
 | [Normal force on a slope](../physics/classical_mechanics/forces/slope_normal_force/slope_normal_force.md) | `N = W * cos(theta)` | Derived formula | Proved from its stated assumptions |
 | [Torque](../physics/classical_mechanics/rotational_motion/torque/torque.md) | `tau = r * F * sin(theta)` | Definition | Stated, not proved |

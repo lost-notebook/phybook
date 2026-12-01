@@ -12,4 +12,5 @@ tags: [topic]
 | [Balanced forces](force_equilibrium/force_equilibrium.md) | `sum of all outside forces along a direction = 0` | Derived formula | Proved from its stated assumptions |
 | [Balanced torques](torque_equilibrium/torque_equilibrium.md) | `sum of all outside torques about an axis = 0` | Derived formula | Proved from its stated assumptions |
 | [Ideal lever](lever/lever.md) | `F_e * d_e = F_l * d_l` | Derived formula | Proved from its stated assumptions |
+| [Ideal pulley system](ideal_pulley/ideal_pulley.md) | `F = W / n` | Derived formula | Proved from its stated assumptions |
 <!-- END GENERATED: links -->

@@ -1,0 +1,28 @@
+id: ideal_pulley
+title: Ideal pulley system
+kind: derived
+sector: classical_mechanics
+topic: statics
+also_in: []
+fields: [statics]
+
+formula: "F = W / n"
+unit_check: automatic
+symbols:
+  F: {meaning: pull on the rope, unit: N}
+  W: {meaning: 'load, including the moving pulley', unit: N}
+  n: {meaning: number of rope sections supporting the load, unit: '1'}
+constraints: [W > 0, n >= 1]
+assumes: [light rope and pulleys that turn freely, all supporting rope sections are vertical, load at rest or moving at a steady speed]
+does_not_apply_to: [safe lifting limits]
+
+derived_from: [force_equilibrium]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Using force and torque balances, url: 'https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium'}
+review:
+  physics: pending
+  lean_meaning: pending
