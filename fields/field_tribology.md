@@ -25,6 +25,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Highest pressure in a round Hertz contact](../physics/materials_and_solid_mechanics/contact/hertz_peak_pressure/hertz_peak_pressure.md) | `p_max = 3 * F / (2 * pi * a**2)` | Derived formula | Proved from its stated assumptions |
+| [Sliding wear (Archard)](../physics/materials_and_solid_mechanics/wear_and_lubrication/archard_wear/archard_wear.md) | `V_w = K_w * N * s / (3 * H)` | Experimental formula | Stated, not proved |
 
 ### [Fluid dynamics](../physics/fluid_dynamics/fluid_dynamics.md)
 

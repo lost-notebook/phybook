@@ -1,0 +1,30 @@
+id: archard_wear
+title: Sliding wear (Archard)
+kind: experimental
+sector: materials_and_solid_mechanics
+topic: wear_and_lubrication
+also_in: []
+fields: [tribology]
+
+formula: "V_w = K_w * N * s / (3 * H)"
+unit_check: automatic
+symbols:
+  V_w: {meaning: volume worn away, unit: m^3}
+  K_w: {meaning: measured wear coefficient, unit: '1'}
+  N: {meaning: normal force, unit: N}
+  s: {meaning: sliding distance, unit: m}
+  H: {meaning: hardness of the surface being worn, unit: Pa}
+constraints: [K_w >= 0, N >= 0, s >= 0, H > 0]
+assumes: [steady sliding wear, K_w was measured in matching conditions, hardness is given as a pressure]
+does_not_apply_to: [conditions where K_w wasn't measured, new surfaces that are still wearing in]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: 'Slide 3: the wear coefficient, K = 3VH / (normal load × sliding distance)', url: 'https://ocw.mit.edu/courses/2-800-tribology-fall-2004/82f5d26bac44fb5122a5818d56163da5_ch4a_wear_intro.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
