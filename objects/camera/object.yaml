@@ -1,0 +1,17 @@
+id: camera
+title: Camera
+fields:
+- optics
+directions: Object and real-image distances are positive.
+parts: []
+properties:
+  f:
+    meaning: focal length
+    unit: m
+  D:
+    meaning: diameter of the lens opening
+    unit: m
+rules: []
+situations: []
+results: []
+missing_rules: []

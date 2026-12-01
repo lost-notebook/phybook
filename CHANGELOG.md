@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add camera object
+
+- **Changed:** `camera`
+- **What:** Added its parts, properties, directions and signs, and links to rules.
+- **Why:** Needed for Wave Physics, Acoustics and Optics.
+
 ## 2026-12-01: Add Malus's law rule
 
 - **Changed:** `malus_law`

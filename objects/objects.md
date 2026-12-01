@@ -10,6 +10,7 @@ This book shows what acts on an object in each situation, and links to the rules
 - [Ball](ball/ball.md)
 - [Bicycle wheel](bicycle_wheel/bicycle_wheel.md)
 - [Box on a ramp](box_on_ramp/box_on_ramp.md)
+- [Camera](camera/camera.md)
 - [Car](car/car.md)
 - [Cup of tea](cup_of_tea/cup_of_tea.md)
 - [Brake pad and disc](disc_brake/disc_brake.md)

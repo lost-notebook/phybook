@@ -39,5 +39,5 @@ tags: [field]
 
 ## Objects
 
-No objects yet.
+- [Camera](../objects/camera/camera.md)
 <!-- END GENERATED: links -->
