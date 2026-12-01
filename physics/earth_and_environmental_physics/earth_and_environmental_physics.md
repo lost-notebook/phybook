@@ -5,11 +5,11 @@ tags: [sector]
 # Earth and environmental physics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 0 of 13 rules done. **Reviewed by a person:** 0 of 0.
+**Core checklist:** 1 of 13 rules done. **Reviewed by a person:** 0 of 1.
 
 ## Topics
 
-- Atmosphere: no rules yet
+- [Atmosphere](atmosphere/atmosphere.md): 1 rule
 - Weather: no rules yet
 - Climate and energy balance: no rules yet
 - Pollution: no rules yet
@@ -18,7 +18,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `barometric_formula` (planned)
 - `relative_humidity` (planned)
 - `clausius_clapeyron` (planned)
 - `dry_lapse_rate` (planned)

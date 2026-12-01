@@ -29,6 +29,12 @@ tags: [field]
 | [Torricelli's law](../physics/fluid_dynamics/fluid_flow/torricelli_law/torricelli_law.md) | `v = sqrt(2 * g * h)` | Derived formula | Proved from its stated assumptions |
 | [Volume flow rate](../physics/fluid_dynamics/fluid_flow/volume_flow_rate/volume_flow_rate.md) | `Q = A * v` | Definition | Stated, not proved |
 
+### [Earth and environmental physics](../physics/earth_and_environmental_physics/earth_and_environmental_physics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Air pressure with height (constant temperature)](../physics/earth_and_environmental_physics/atmosphere/barometric_formula/barometric_formula.md) | `p = p_0 * exp(-M * g * h / (R * T))` | Derived formula | Proved from its stated assumptions |
+
 ### [Biophysics](../physics/biophysics/biophysics.md)
 
 | Rule | Formula | Kind | Lean |

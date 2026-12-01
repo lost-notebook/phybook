@@ -1,7 +1,7 @@
 # Core rules for this sector. Status: planned, in_progress or done.
 status: agreed
 rules:
-  - {id: barometric_formula, kind: derived, topic: atmosphere, status: planned}
+  - {id: barometric_formula, kind: derived, topic: atmosphere, status: done}
   - {id: relative_humidity, kind: definition, topic: weather, status: planned}
   - {id: clausius_clapeyron, kind: derived, topic: weather, status: planned}
   - {id: dry_lapse_rate, kind: derived, topic: atmosphere, status: planned}
