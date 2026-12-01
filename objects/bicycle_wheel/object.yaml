@@ -39,7 +39,9 @@ situations:
   - rotational_kinetic_energy
   - angular_momentum
   - newton_first_law
-  results: []
+  results:
+  - bicycle_wheel_rolling_energy
   missing_rules: []
-results: []
+results:
+- bicycle_wheel_rolling_energy
 missing_rules: []

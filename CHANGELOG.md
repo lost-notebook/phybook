@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add bicycle wheel: total rolling energy result
+
+- **Changed:** `bicycle_wheel_rolling_energy`
+- **What:** Added this object result, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Classical Mechanics and Rotational Dynamics.
+
 ## 2026-12-01: Add situation: Bicycle wheel, rolling at a steady speed
 
 - **Changed:** `bicycle_wheel_rolling`

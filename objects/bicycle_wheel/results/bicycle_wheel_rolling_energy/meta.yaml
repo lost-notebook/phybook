@@ -1,0 +1,28 @@
+id: bicycle_wheel_rolling_energy
+title: 'Bicycle wheel: total rolling energy'
+kind: derived
+object: bicycle_wheel
+fields: [rotational_dynamics]
+
+formula: "K_total = (m + I / R**2) * v**2 / 2"
+unit_check: automatic
+symbols:
+  K_total: {meaning: total kinetic energy, unit: J}
+  m: {meaning: mass of the wheel, unit: kg}
+  I: {meaning: moment of inertia about its axle, unit: kg*m^2}
+  R: {meaning: wheel radius, unit: m}
+  v: {meaning: speed of the wheel's centre, unit: m/s}
+constraints: [m > 0, I > 0, R > 0]
+assumes: ['rigid, round wheel', rolling without slipping, its centre of mass is on the axle]
+does_not_apply_to: [a slipping or skidding wheel]
+
+derived_from: [kinetic_energy, rotational_kinetic_energy, rolling_without_slipping]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: A rolling object has kinetic energy from moving forward and from spinning, url: 'https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion'}
+review:
+  physics: pending
+  lean_meaning: pending
