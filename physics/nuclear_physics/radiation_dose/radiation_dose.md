@@ -10,4 +10,5 @@ tags: [topic]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Absorbed dose](absorbed_dose/absorbed_dose.md) | `D_a = E_a / m` | Definition | Stated, not proved |
+| [Equivalent dose](equivalent_dose/equivalent_dose.md) | `H_T = w_R * D_T` | Definition | Stated, not proved |
 <!-- END GENERATED: links -->

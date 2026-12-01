@@ -47,6 +47,7 @@ Different parts of the body can have very different doses. Absorbed dose alone d
 
 - **Topic:** [Radiation dose](../radiation_dose.md)
 - **Fields:** [Radiation Physics](../../../../fields/field_radiation_physics.md)
+- **Related:** [Equivalent dose](../equivalent_dose/equivalent_dose.md)
 
 ## Sources
 

@@ -1,0 +1,28 @@
+id: equivalent_dose
+title: Equivalent dose
+kind: definition
+sector: nuclear_physics
+topic: radiation_dose
+also_in: []
+fields: [radiation_physics]
+
+formula: "H_T = w_R * D_T"
+unit_check: automatic
+symbols:
+  H_T: {meaning: equivalent dose to a tissue, unit: Sv}
+  w_R: {meaning: radiation weighting factor, unit: '1'}
+  D_T: {meaning: average absorbed dose in the tissue, unit: Gy}
+constraints: [w_R > 0, D_T >= 0]
+assumes: [one type and energy range of radiation, weighting factor comes from the standard being used]
+does_not_apply_to: [medical diagnosis or high-dose injuries]
+
+derived_from: []
+same_effect_as: []
+related: [absorbed_dose]
+
+lean_status: stated
+sources:
+  - {supports: Equivalent dose and radiation weighting factors, url: 'https://ntrs.nasa.gov/api/citations/20170000821/downloads/20170000821.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
