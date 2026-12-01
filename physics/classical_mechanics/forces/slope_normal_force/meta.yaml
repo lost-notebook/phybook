@@ -1,0 +1,28 @@
+id: slope_normal_force
+title: Normal force on a slope
+kind: derived
+sector: classical_mechanics
+topic: forces
+also_in: []
+fields: [dynamics, statics]
+
+formula: "N = W * cos(theta)"
+unit_check: automatic
+symbols:
+  N: {meaning: push from the slope, unit: N}
+  W: {meaning: size of the weight, unit: N}
+  theta: {meaning: slope angle from horizontal, unit: rad}
+constraints: [W > 0, theta >= 0, theta < pi/2]
+assumes: [the object stays on the slope, the slope is flat and isn't accelerating, no other force acts into or away from the slope]
+does_not_apply_to: []
+
+derived_from: [newton_second_law, weight_on_slope]
+same_effect_as: []
+related: [ground_support]
+
+lean_status: proved
+sources:
+  - {supports: Normal force on an object on a slope, url: 'https://openstax.org/books/university-physics-volume-1/pages/5-6-common-forces'}
+review:
+  physics: pending
+  lean_meaning: pending

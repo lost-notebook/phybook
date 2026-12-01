@@ -49,7 +49,7 @@ Use it only while the object is at rest on level ground and `T ≤ W`. The groun
 - **Topic:** [Forces](../forces.md)
 - **Fields:** [Dynamics](../../../../fields/field_dynamics.md), [Statics](../../../../fields/field_statics.md)
 - **Builds on:** [Newton's second law](../../dynamics/newton_second_law/newton_second_law.md)
-- **Related:** [Weight](../weight/weight.md)
+- **Related:** [Weight](../weight/weight.md), [Normal force on a slope](../slope_normal_force/slope_normal_force.md)
 - **Situations:** [Motor with propeller: On the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_on_ground.md)
 - **Objects:** [Motor with propeller](../../../../objects/motor_with_propeller/motor_with_propeller.md)
 

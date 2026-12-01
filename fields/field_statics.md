@@ -14,6 +14,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Ground support](../physics/classical_mechanics/forces/ground_support/ground_support.md) | `N = W - T` | Derived formula | Proved from its stated assumptions |
+| [Normal force on a slope](../physics/classical_mechanics/forces/slope_normal_force/slope_normal_force.md) | `N = W * cos(theta)` | Derived formula | Proved from its stated assumptions |
 | [Weight on a slope](../physics/classical_mechanics/forces/weight_on_slope/weight_on_slope.md) | `W_par = W * sin(theta); W_perp = W * cos(theta)` | Definition | Stated, not proved |
 
 ## Objects
