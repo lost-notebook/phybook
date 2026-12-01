@@ -49,7 +49,7 @@ Use it after the circuit settles, with one AC frequency. For supplies with sever
 
 - **Topic:** [Circuits](../circuits.md)
 - **Fields:** [Electronics](../../../../fields/field_electronics.md), [Electromagnetism](../../../../fields/field_electromagnetism.md)
-- **Related:** [Ohm's law](../ohms_law/ohms_law.md), [Inductance](../../induction/inductance/inductance.md), [Capacitance](../../electrostatics/capacitance/capacitance.md), [RLC resonance](../rlc_resonance/rlc_resonance.md)
+- **Related:** [Ohm's law](../ohms_law/ohms_law.md), [Inductance](../../induction/inductance/inductance.md), [Capacitance](../../electrostatics/capacitance/capacitance.md), [Forced vibration](../../../classical_mechanics/oscillations/forced_amplitude/forced_amplitude.md), [RLC resonance](../rlc_resonance/rlc_resonance.md)
 
 ## Sources
 

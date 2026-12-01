@@ -1,0 +1,31 @@
+id: forced_amplitude
+title: Forced vibration
+kind: derived
+sector: classical_mechanics
+topic: oscillations
+also_in: []
+fields: [vibrations_and_oscillations]
+
+formula: "A = F_0 / sqrt((k - m * omega**2)**2 + (b * omega)**2)"
+unit_check: automatic
+symbols:
+  A: {meaning: 'size of the steady vibration, from the balance point', unit: m}
+  F_0: {meaning: largest driving force, unit: N}
+  k: {meaning: spring constant, unit: N/m}
+  m: {meaning: mass, unit: kg}
+  omega: {meaning: driving angular frequency, unit: rad/s}
+  b: {meaning: damping coefficient, unit: kg/s}
+constraints: [F_0 >= 0, k > 0, m > 0, omega > 0, b > 0]
+assumes: [ideal spring with damping proportional to speed, driving force follows a sine wave, starting movement has died away]
+does_not_apply_to: [the moments just after the force starts, movement beyond the spring's linear range]
+
+derived_from: []
+same_effect_as: []
+related: [damped_frequency, rlc_impedance]
+
+lean_status: proved
+sources:
+  - {supports: 'Amplitude of a forced oscillation, and resonance', url: 'https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations'}
+review:
+  physics: pending
+  lean_meaning: pending
