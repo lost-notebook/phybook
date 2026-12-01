@@ -5,7 +5,7 @@ rules:
   - {id: time_dilation, kind: derived, topic: time_dilation_and_length_contraction, status: done}
   - {id: length_contraction, kind: derived, topic: time_dilation_and_length_contraction, status: done}
   - {id: lorentz_transformation, kind: law, topic: spacetime, status: done}
-  - {id: relativistic_velocity_addition, kind: derived, topic: spacetime, status: planned}
+  - {id: relativistic_velocity_addition, kind: derived, topic: spacetime, status: done}
   - {id: spacetime_interval, kind: derived, topic: spacetime, status: planned}
   - {id: relativistic_momentum, kind: definition, topic: relativistic_energy_and_momentum, status: planned}
   - {id: relativistic_energy, kind: definition, topic: relativistic_energy_and_momentum, status: planned}

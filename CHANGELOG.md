@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add relativistic velocity addition rule
+
+- **Changed:** `relativistic_velocity_addition`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for the Low-priority areas.
+
 ## 2026-12-01: Add Lorentz transformation rule
 
 - **Changed:** `lorentz_transformation`

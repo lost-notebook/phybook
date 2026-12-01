@@ -1,0 +1,29 @@
+id: relativistic_velocity_addition
+title: Relativistic velocity addition
+kind: derived
+sector: relativity
+topic: spacetime
+also_in: []
+fields: [relativity]
+
+formula: "u = (u_p + v) / (1 + u_p * v / c_0**2)"
+unit_check: automatic
+symbols:
+  u: {meaning: object's velocity in frame S, unit: m/s}
+  u_p: {meaning: object's velocity in frame S', unit: m/s}
+  v: {meaning: velocity of S' relative to S, unit: m/s}
+  c_0: {meaning: speed of light in empty space, unit: m/s}
+constraints: [c_0 > 0, abs(u_p) <= c_0, abs(v) < c_0]
+assumes: [all velocities are constant and along one line, object starts at the matching origins, gravity can be ignored]
+does_not_apply_to: [velocities at an angle, strong gravity]
+
+derived_from: [lorentz_transformation]
+same_effect_as: []
+related: [relative_velocity]
+
+lean_status: proved
+sources:
+  - {supports: Adding velocities in relativity, url: 'https://openstax.org/books/university-physics-volume-3/pages/5-6-relativistic-velocity-transformation'}
+review:
+  physics: pending
+  lean_meaning: pending

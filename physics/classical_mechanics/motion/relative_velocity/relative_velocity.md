@@ -46,7 +46,7 @@ It works at everyday speeds. In two or three dimensions, add each direction sepa
 
 - **Topic:** [Motion](../motion.md)
 - **Fields:** [Kinematics](../../../../fields/field_kinematics.md)
-- **Related:** [Lorentz transformation](../../../relativity/spacetime/lorentz_transformation/lorentz_transformation.md)
+- **Related:** [Lorentz transformation](../../../relativity/spacetime/lorentz_transformation/lorentz_transformation.md), [Relativistic velocity addition](../../../relativity/spacetime/relativistic_velocity_addition/relativistic_velocity_addition.md)
 - **Situations:** [Football: Spinning through the air](../../../../objects/football/situations/football_in_flight.md)
 - **Objects:** [Football](../../../../objects/football/football.md)
 
