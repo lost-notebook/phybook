@@ -13,6 +13,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Archimedes' principle](../physics/fluid_dynamics/buoyancy/buoyant_force/buoyant_force.md) | `F_b = rho * V * g` | Derived formula | Proved from its stated assumptions |
 | [Density](../physics/fluid_dynamics/pressure/mass_density/mass_density.md) | `rho = m / V` | Definition | Stated, not proved |
 | [Hydraulic press](../physics/fluid_dynamics/pressure/hydraulic_press/hydraulic_press.md) | `F_2 = F_1 * A_2 / A_1` | Derived formula | Proved from its stated assumptions |
 | [Mass flow rate](../physics/fluid_dynamics/fluid_flow/mass_flow_rate/mass_flow_rate.md) | `m_dot = rho * A * v` | Definition | Stated, not proved |

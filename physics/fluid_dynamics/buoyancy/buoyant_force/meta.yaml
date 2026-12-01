@@ -1,0 +1,29 @@
+id: buoyant_force
+title: Archimedes' principle
+kind: derived
+sector: fluid_dynamics
+topic: buoyancy
+also_in: []
+fields: [fluid_mechanics]
+
+formula: "F_b = rho * V * g"
+unit_check: automatic
+symbols:
+  F_b: {meaning: upward buoyant force, unit: N}
+  rho: {meaning: density of the fluid, unit: kg/m^3}
+  V: {meaning: volume of fluid pushed aside, unit: m^3}
+  g: {meaning: strength of gravity, unit: m/s^2}
+constraints: [rho > 0, V > 0, g > 0]
+assumes: [still fluid with constant density, constant gravity, 'fully submerged upright block, for this proof']
+does_not_apply_to: [objects sealed to the bottom]
+
+derived_from: [hydrostatic_pressure, fluid_pressure]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Archimedes' principle and why fluids push objects up, url: 'https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy'}
+review:
+  physics: pending
+  lean_meaning: pending
