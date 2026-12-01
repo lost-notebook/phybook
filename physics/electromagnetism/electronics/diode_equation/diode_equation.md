@@ -53,8 +53,8 @@ Many real diodes need an extra number, called an ideality factor, and their inte
 - **Also in:** [Condensed matter](../../../condensed_matter/condensed_matter.md)
 - **Fields:** [Electronics](../../../../fields/field_electronics.md), [Solid-State Physics](../../../../fields/field_solid_state_physics.md)
 - **Related:** [Built-in voltage of a p–n junction](../../../condensed_matter/semiconductors/built_in_voltage/built_in_voltage.md)
-- **Situations:** [Battery-powered LED light: On](../../../../objects/led_light/situations/led_light_on.md)
-- **Objects:** [Battery-powered LED light](../../../../objects/led_light/led_light.md)
+- **Situations:** [Battery-powered LED light: On](../../../../objects/led_light/situations/led_light_on.md), [Silicon solar cell: In sunlight](../../../../objects/solar_cell/situations/solar_cell_in_sunlight.md)
+- **Objects:** [Battery-powered LED light](../../../../objects/led_light/led_light.md), [Silicon solar cell](../../../../objects/solar_cell/solar_cell.md)
 
 ## Sources
 

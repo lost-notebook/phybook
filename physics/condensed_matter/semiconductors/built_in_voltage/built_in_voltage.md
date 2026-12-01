@@ -54,6 +54,8 @@ Use it when no voltage, light or temperature difference is applied. You can't po
 - **Topic:** [Semiconductors](../semiconductors.md)
 - **Fields:** [Solid-State Physics](../../../../fields/field_solid_state_physics.md), [Electronics](../../../../fields/field_electronics.md)
 - **Related:** [Ideal diode equation](../../../electromagnetism/electronics/diode_equation/diode_equation.md), [Carriers in an n-type semiconductor](../doped_carriers/doped_carriers.md)
+- **Situations:** [Silicon solar cell: In sunlight](../../../../objects/solar_cell/situations/solar_cell_in_sunlight.md)
+- **Objects:** [Silicon solar cell](../../../../objects/solar_cell/solar_cell.md)
 
 ## Sources
 

@@ -19,6 +19,17 @@ A silicon p–n junction that turns light into electrical power. This page cover
 
 - **Fields:** [Solid-State Physics](../../fields/field_solid_state_physics.md), [Electronics](../../fields/field_electronics.md), [Photonics](../../fields/field_photonics.md)
 
+### Situations
+
+- [In sunlight](situations/solar_cell_in_sunlight.md): [Photon energy](../../physics/quantum_mechanics/quantum_states/photon_energy/photon_energy.md), [Wave speed, frequency and wavelength](../../physics/waves_and_acoustics/wave_motion/wave_speed/wave_speed.md), [Ideal diode equation](../../physics/electromagnetism/electronics/diode_equation/diode_equation.md), [Built-in voltage of a p–n junction](../../physics/condensed_matter/semiconductors/built_in_voltage/built_in_voltage.md)
+
+### Physics by sector
+
+- **[Waves and acoustics](../../physics/waves_and_acoustics/waves_and_acoustics.md):** [Wave speed, frequency and wavelength](../../physics/waves_and_acoustics/wave_motion/wave_speed/wave_speed.md)
+- **[Electromagnetism](../../physics/electromagnetism/electromagnetism.md):** [Ideal diode equation](../../physics/electromagnetism/electronics/diode_equation/diode_equation.md)
+- **[Quantum mechanics](../../physics/quantum_mechanics/quantum_mechanics.md):** [Photon energy](../../physics/quantum_mechanics/quantum_states/photon_energy/photon_energy.md)
+- **[Condensed matter](../../physics/condensed_matter/condensed_matter.md):** [Built-in voltage of a p–n junction](../../physics/condensed_matter/semiconductors/built_in_voltage/built_in_voltage.md)
+
 ### Missing rules
 
 - current, power and efficiency in sunlight

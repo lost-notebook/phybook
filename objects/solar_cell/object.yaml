@@ -11,7 +11,23 @@ properties:
     meaning: band gap of silicon
     unit: J
 rules: []
-situations: []
+situations:
+- id: solar_cell_in_sunlight
+  title: In sunlight
+  conditions:
+  - steady light
+  - cell temperature stays the same
+  effects:
+  - name: light absorbed
+    direction: into the cell
+    calculate_with: photon_energy
+  other_rules:
+  - wave_speed
+  - diode_equation
+  - built_in_voltage
+  results: []
+  missing_rules:
+  - current, power and efficiency in sunlight
 results: []
 missing_rules:
 - current, power and efficiency in sunlight
