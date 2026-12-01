@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add templates for new entries
+
+- **Changed:** `templates/`
+- **What:** Added starting files for rules, results, objects and situations.
+- **Why:** So every entry follows the same format.
+
 ## 2026-12-01: Add a checklist for each sector
 
 - **Changed:** `physics/*/checklist.yaml`

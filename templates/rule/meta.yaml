@@ -1,0 +1,28 @@
+# Replace every <placeholder>. Use the ids and values in taxonomy.yaml.
+# For an object's result, replace sector, topic and also_in with `object: <object_id>`.
+id: <rule_id>                # must match the folder name; never change it
+title: <Title>
+kind: <kind>                 # law | definition | derived | experimental
+sector: <sector_id>
+topic: <topic_id>
+also_in: []                  # other related sectors
+fields: [<field_id>]         # field pages that link to this entry
+
+formula: "<y = a * x>"       # separate several formulas with ";"
+unit_check: automatic        # use manual if scripts/units.py can't read the formula
+symbols:
+  <y>: {meaning: <meaning>, unit: "<SI unit, or 1 for none>"}
+constraints: []              # such as "m > 0"
+assumes: [<assumption>]
+does_not_apply_to: []
+
+derived_from: []             # must match the entries its Lean files import
+same_effect_as: []           # other ways to describe the same effect
+related: []
+
+lean_status: <status>        # stated | proved | not_proved_yet
+sources:
+  - {url: "<https://...>", supports: <what the page supports>}
+review:                      # only a person may approve these
+  physics: pending
+  lean_meaning: pending

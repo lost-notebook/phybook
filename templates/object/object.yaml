@@ -1,0 +1,23 @@
+# Replace every <placeholder>. List each physical effect only once per situation.
+id: <object_id>              # must match the folder name; never change it
+title: <Title>
+fields: [<field_id>]
+directions: <Up is positive.>
+parts: []                    # ids of other objects
+properties:
+  <m>: {meaning: <meaning>, unit: "<SI unit, or 1 for none>"}
+rules: []                    # rules that apply whatever the situation
+situations:
+  - id: <object_id>_<situation>
+    title: <Title>
+    conditions: [<condition>]
+    effects:
+      - name: <effect>
+        direction: <direction>
+        calculate_with: <rule_id>
+        also_described_by: []  # other rules for the same effect; don't add them again
+    other_rules: []
+    results: []
+    missing_rules: []
+results: []
+missing_rules: []
