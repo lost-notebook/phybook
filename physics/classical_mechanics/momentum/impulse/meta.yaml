@@ -1,0 +1,28 @@
+id: impulse
+title: Impulse
+kind: definition
+sector: classical_mechanics
+topic: momentum
+also_in: []
+fields: [classical_mechanics]
+
+formula: "J = F_avg * dt"
+unit_check: automatic
+symbols:
+  J: {meaning: impulse along one direction, unit: N*s}
+  F_avg: {meaning: average force along the same direction, unit: N}
+  dt: {meaning: time the force acts for, unit: s}
+constraints: [dt > 0]
+assumes: [F_avg is the average force over that time]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Impulse from average force and time, url: 'https://openstax.org/books/university-physics-volume-1/pages/9-2-impulse-and-collisions'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -16,6 +16,7 @@ tags: [field]
 | [Conservation of mechanical energy](../physics/classical_mechanics/energy/mechanical_energy_conservation/mechanical_energy_conservation.md) | `K_i + U_i = K_f + U_f` | Derived formula | Proved from its stated assumptions |
 | [Energy stored in a spring](../physics/classical_mechanics/energy/spring_potential_energy/spring_potential_energy.md) | `U = k * x**2 / 2` | Definition | Stated, not proved |
 | [Gravitational energy near the Earth's surface](../physics/classical_mechanics/energy/gravitational_potential_energy/gravitational_potential_energy.md) | `U = m * g * h` | Definition | Stated, not proved |
+| [Impulse](../physics/classical_mechanics/momentum/impulse/impulse.md) | `J = F_avg * dt` | Definition | Stated, not proved |
 | [Kinetic energy](../physics/classical_mechanics/energy/kinetic_energy/kinetic_energy.md) | `K = m * v**2 / 2` | Definition | Stated, not proved |
 | [Momentum](../physics/classical_mechanics/momentum/linear_momentum/linear_momentum.md) | `p = m * v` | Definition | Stated, not proved |
 | [Newton's law of gravitation](../physics/classical_mechanics/gravity/universal_gravitation/universal_gravitation.md) | `F = G * m_1 * m_2 / r**2` | Law | Stated, not proved |

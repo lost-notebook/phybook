@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add impulse rule
+
+- **Changed:** `impulse`
+- **What:** Added this definition, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for Classical Mechanics and Rotational Dynamics.
+
 ## 2026-12-01: Add momentum rule
 
 - **Changed:** `linear_momentum`
