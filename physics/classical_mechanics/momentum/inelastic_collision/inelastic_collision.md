@@ -50,6 +50,7 @@ Use it for a collision along one line when outside forces have almost no effect.
 - **Topic:** [Momentum](../momentum.md)
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
 - **Builds on:** [Momentum](../linear_momentum/linear_momentum.md), [Conservation of momentum for two objects](../momentum_conservation/momentum_conservation.md)
+- **Related:** [Coefficient of restitution](../coefficient_of_restitution/coefficient_of_restitution.md)
 
 ## Sources
 

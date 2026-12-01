@@ -26,6 +26,7 @@ tags: [sector]
 
 ## Related rules stored elsewhere
 
+- [Coefficient of restitution](../classical_mechanics/momentum/coefficient_of_restitution/coefficient_of_restitution.md)
 - [Hooke's law for a spring](../classical_mechanics/forces/spring_force/spring_force.md)
 - [Kinetic friction](../classical_mechanics/friction/kinetic_friction/kinetic_friction.md)
 - [Maximum static friction](../classical_mechanics/friction/static_friction_limit/static_friction_limit.md)

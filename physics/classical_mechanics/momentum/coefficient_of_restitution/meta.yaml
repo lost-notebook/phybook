@@ -1,0 +1,28 @@
+id: coefficient_of_restitution
+title: Coefficient of restitution
+kind: experimental
+sector: classical_mechanics
+topic: momentum
+also_in: [materials_and_solid_mechanics]
+fields: [classical_mechanics, ballistics]
+
+formula: "e = v_after / v_before"
+unit_check: automatic
+symbols:
+  e: {meaning: coefficient of restitution, unit: '1'}
+  v_after: {meaning: relative speed just after the collision, unit: m/s}
+  v_before: {meaning: relative speed just before the collision, unit: m/s}
+constraints: [v_before > 0, v_after >= 0]
+assumes: [e was measured for these objects in similar conditions, motion along the line of impact]
+does_not_apply_to: [conditions where e wasn't measured]
+
+derived_from: []
+same_effect_as: []
+related: [elastic_collision, inelastic_collision]
+
+lean_status: stated
+sources:
+  - {supports: 'Section 15.3, equation 15.3.1: the definition, and what e = 1 and e < 1 mean', url: 'https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/mit8_01scs22_chapter15.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -43,7 +43,7 @@ rules:
   - {id: momentum_conservation, kind: derived, topic: momentum, status: done}
   - {id: inelastic_collision, kind: derived, topic: momentum, status: done}
   - {id: elastic_collision, kind: derived, topic: momentum, status: done}
-  - {id: coefficient_of_restitution, kind: experimental, topic: momentum, status: planned}
+  - {id: coefficient_of_restitution, kind: experimental, topic: momentum, status: done}
   - {id: center_of_mass, kind: definition, topic: momentum, status: planned}
   - {id: angular_velocity, kind: definition, topic: rotational_motion, status: planned}
   - {id: angular_acceleration, kind: definition, topic: rotational_motion, status: planned}

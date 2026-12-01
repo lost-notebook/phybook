@@ -52,6 +52,7 @@ Use it for head-on elastic collisions. Real collisions lose some kinetic energy,
 - **Topic:** [Momentum](../momentum.md)
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
 - **Builds on:** [Momentum](../linear_momentum/linear_momentum.md), [Conservation of momentum for two objects](../momentum_conservation/momentum_conservation.md), [Kinetic energy](../../energy/kinetic_energy/kinetic_energy.md)
+- **Related:** [Coefficient of restitution](../coefficient_of_restitution/coefficient_of_restitution.md)
 
 ## Sources
 
