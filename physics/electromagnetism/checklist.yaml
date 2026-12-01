@@ -40,4 +40,4 @@ rules:
   - {id: mosfet_saturation, kind: experimental, topic: electronics, status: done}
   - {id: op_amp_gain, kind: derived, topic: electronics, status: done}
   - {id: motor_voltage_balance, kind: derived, topic: electric_motors, status: done}
-  - {id: electromagnetic_wave_speed, kind: derived, topic: electromagnetic_waves, status: planned}
+  - {id: electromagnetic_wave_speed, kind: derived, topic: electromagnetic_waves, status: done}

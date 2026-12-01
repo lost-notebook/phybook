@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add speed of electromagnetic waves rule
+
+- **Changed:** `electromagnetic_wave_speed`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for the Low-priority areas.
+
 ## 2026-12-01: Add Newton's law from a Lagrangian rule
 
 - **Changed:** `lagrangian_particle`

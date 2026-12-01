@@ -23,4 +23,5 @@ tags: [sector]
 
 - [Bragg's law](../condensed_matter/crystals/bragg_law/bragg_law.md)
 - [Photon energy](../quantum_mechanics/quantum_states/photon_energy/photon_energy.md)
+- [Speed of electromagnetic waves](../electromagnetism/electromagnetic_waves/electromagnetic_wave_speed/electromagnetic_wave_speed.md)
 <!-- END GENERATED: links -->

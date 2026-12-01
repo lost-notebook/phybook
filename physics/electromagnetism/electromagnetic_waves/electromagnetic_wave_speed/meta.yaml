@@ -1,0 +1,28 @@
+id: electromagnetic_wave_speed
+title: Speed of electromagnetic waves
+kind: derived
+sector: electromagnetism
+topic: electromagnetic_waves
+also_in: [optics]
+fields: [electromagnetism, optics]
+
+formula: "c_0 = 1 / sqrt(eps_0 * mu_0)"
+unit_check: automatic
+symbols:
+  c_0: {meaning: speed of light in empty space, unit: m/s}
+  eps_0: {meaning: permittivity of empty space, unit: F/m}
+  mu_0: {meaning: permeability of empty space, unit: T*m/A}
+constraints: [eps_0 > 0, mu_0 > 0]
+assumes: [plane wave in empty space, classical physics]
+does_not_apply_to: [light in materials]
+
+derived_from: []
+same_effect_as: []
+related: [maxwell_equations, wave_equation, refractive_index]
+
+lean_status: proved
+sources:
+  - {supports: Electromagnetic waves and the speed of light, url: 'https://openstax.org/books/university-physics-volume-2/pages/16-2-plane-electromagnetic-waves'}
+review:
+  physics: pending
+  lean_meaning: pending
