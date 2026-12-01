@@ -1,0 +1,21 @@
+id: rain_cloud
+title: Rain cloud
+fields:
+- atmospheric_physics
+- thermodynamics
+directions: Up is positive. Temperature drop is positive when rising air cools.
+parts: []
+properties:
+  T_0:
+    meaning: starting air temperature
+    unit: K
+  T_b:
+    meaning: temperature at the cloud base
+    unit: K
+rules: []
+situations: []
+results: []
+missing_rules:
+- moist-air lapse rate
+- how raindrops grow
+- full forecast of cloud height

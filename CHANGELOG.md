@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add rain cloud object
+
+- **Changed:** `rain_cloud`
+- **What:** Added its parts, properties, directions and signs, and links to rules.
+- **Why:** Needed for the Medium-priority fields.
+
 ## 2026-12-01: Add geostrophic wind rule
 
 - **Changed:** `geostrophic_wind`

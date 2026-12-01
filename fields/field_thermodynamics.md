@@ -42,5 +42,6 @@ tags: [field]
 ## Objects
 
 - [Cup of tea](../objects/cup_of_tea/cup_of_tea.md)
+- [Rain cloud](../objects/rain_cloud/rain_cloud.md)
 - [Refrigerator](../objects/refrigerator/refrigerator.md)
 <!-- END GENERATED: links -->

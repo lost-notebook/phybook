@@ -29,6 +29,7 @@ This book shows what acts on an object in each situation, and links to the rules
 - [Paper plane](paper_plane/paper_plane.md)
 - [Playground swing](playground_swing/playground_swing.md)
 - [Propeller](propeller/propeller.md)
+- [Rain cloud](rain_cloud/rain_cloud.md)
 - [Refrigerator](refrigerator/refrigerator.md)
 - [Silicon solar cell](solar_cell/solar_cell.md)
 - [Water tank and tap](water_tank_and_tap/water_tank_and_tap.md)

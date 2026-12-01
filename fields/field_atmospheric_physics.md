@@ -29,5 +29,5 @@ tags: [field]
 
 ## Objects
 
-No objects yet.
+- [Rain cloud](../objects/rain_cloud/rain_cloud.md)
 <!-- END GENERATED: links -->
