@@ -49,6 +49,7 @@ Use it outdoors, away from surfaces, for sound sent out equally in all direction
 - **Fields:** [Acoustics](../../../../fields/field_acoustics.md), [Radiation Physics](../../../../fields/field_radiation_physics.md)
 - **Builds on:** [Sound intensity](../sound_intensity/sound_intensity.md)
 - **Used in results:** [Loudspeaker: level change with distance](../../../../objects/loudspeaker/results/loudspeaker_level_change/loudspeaker_level_change.md)
+- **Related:** [Radiation passing through a material](../../../nuclear_physics/radiation_and_matter/radiation_attenuation/radiation_attenuation.md)
 - **Situations:** [Loudspeaker: Playing in an open space](../../../../objects/loudspeaker/situations/loudspeaker_open_space.md)
 - **Objects:** [Loudspeaker](../../../../objects/loudspeaker/loudspeaker.md)
 
