@@ -5,7 +5,7 @@ tags: [sector]
 # Optics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 18 of 19 rules done. **Reviewed by a person:** 0 of 18.
+**Core checklist:** 19 of 19 rules done. **Reviewed by a person:** 0 of 19.
 
 ## Topics
 
@@ -17,11 +17,7 @@ tags: [sector]
 - [Polarisation](polarisation/polarisation.md): 1 rule
 - [Lasers](lasers/lasers.md): 1 rule
 - [Optical fibres](optical_fibres/optical_fibres.md): 3 rules
-- [Light sources and detectors](light_sources_and_detectors/light_sources_and_detectors.md): 1 rule
-
-## Not done yet
-
-- `led_wavelength` (planned)
+- [Light sources and detectors](light_sources_and_detectors/light_sources_and_detectors.md): 2 rules
 
 ## Related rules stored elsewhere
 

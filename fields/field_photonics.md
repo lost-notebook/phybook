@@ -13,6 +13,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Approximate LED wavelength](../physics/optics/light_sources_and_detectors/led_wavelength/led_wavelength.md) | `lam = h * c_0 / E_g` | Derived formula | Proved from its stated assumptions |
 | [Critical angle](../physics/optics/reflection/critical_angle/critical_angle.md) | `sin(theta_c) = n_2 / n_1` | Derived formula | Proved from its stated assumptions |
 | [Fibre V number](../physics/optics/optical_fibres/fibre_v_number/fibre_v_number.md) | `V_f = 2 * pi * a * NA / lam` | Definition | Stated, not proved |
 | [Laser gain needed to start](../physics/optics/lasers/laser_threshold/laser_threshold.md) | `g_th = a_l - log(R_1 * R_2) / (2 * L)` | Derived formula | Proved from its stated assumptions |

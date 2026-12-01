@@ -1,0 +1,30 @@
+id: led_wavelength
+title: Approximate LED wavelength
+kind: derived
+sector: optics
+topic: light_sources_and_detectors
+also_in: [condensed_matter]
+fields: [photonics, solid_state_physics, electronics]
+
+formula: "lam = h * c_0 / E_g"
+unit_check: automatic
+symbols:
+  lam: {meaning: approximate wavelength in empty space, unit: m}
+  h: {meaning: Planck constant, unit: J*s}
+  c_0: {meaning: speed of light in empty space, unit: m/s}
+  E_g: {meaning: band gap, unit: J}
+constraints: [h > 0, c_0 > 0, E_g > 0]
+assumes: [photon energy is close to the band gap, light comes mainly from electrons and holes recombining across the gap]
+does_not_apply_to: [an exact LED colour, white LEDs that use extra materials]
+
+derived_from: [photon_energy, wave_speed]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Photon energy, url: 'https://openstax.org/books/university-physics-volume-3/pages/6-2-photoelectric-effect'}
+  - {supports: Band gaps, url: 'https://openstax.org/books/university-physics-volume-3/pages/9-5-band-theory-of-solids'}
+review:
+  physics: pending
+  lean_meaning: pending

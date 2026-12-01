@@ -15,6 +15,12 @@ tags: [field]
 |---|---|---|---|
 | [Ideal diode equation](../physics/electromagnetism/electronics/diode_equation/diode_equation.md) | `I = I_0 * (exp(e_q * V / (k_B * T)) - 1)` | Experimental formula | Stated, not proved |
 
+### [Optics](../physics/optics/optics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Approximate LED wavelength](../physics/optics/light_sources_and_detectors/led_wavelength/led_wavelength.md) | `lam = h * c_0 / E_g` | Derived formula | Proved from its stated assumptions |
+
 ### [Quantum mechanics](../physics/quantum_mechanics/quantum_mechanics.md)
 
 | Rule | Formula | Kind | Lean |

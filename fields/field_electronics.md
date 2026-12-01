@@ -53,6 +53,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Approximate LED wavelength](../physics/optics/light_sources_and_detectors/led_wavelength/led_wavelength.md) | `lam = h * c_0 / E_g` | Derived formula | Proved from its stated assumptions |
 | [Photodiode response](../physics/optics/light_sources_and_detectors/photodiode_response/photodiode_response.md) | `R_p = eta_q * e * lam / (h * c_0)` | Derived formula | Proved from its stated assumptions |
 
 ### [Condensed matter](../physics/condensed_matter/condensed_matter.md)
