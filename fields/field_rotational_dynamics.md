@@ -19,6 +19,7 @@ tags: [field]
 | [Angular velocity](../physics/classical_mechanics/rotational_motion/angular_velocity/angular_velocity.md) | `omega(t) = d(theta)/dt` | Definition | Stated, not proved |
 | [Centripetal acceleration](../physics/classical_mechanics/motion/centripetal_acceleration/centripetal_acceleration.md) | `a_c = v**2 / r` | Derived formula | Proved from its stated assumptions |
 | [Centripetal force](../physics/classical_mechanics/dynamics/centripetal_force/centripetal_force.md) | `F_c = m * v**2 / r` | Derived formula | Proved from its stated assumptions |
+| [Conservation of angular momentum](../physics/classical_mechanics/rotational_motion/angular_momentum_conservation/angular_momentum_conservation.md) | `L_i = L_f` | Law | Stated, not proved |
 | [Moment of inertia](../physics/classical_mechanics/rotational_motion/moment_of_inertia/moment_of_inertia.md) | `I = sum of m_j * r_j**2 over all particles j` | Definition | Stated, not proved |
 | [Moment of inertia of a solid disk](../physics/classical_mechanics/rotational_motion/disk_moment_of_inertia/disk_moment_of_inertia.md) | `I = M * R**2 / 2` | Derived formula | Proved from its stated assumptions |
 | [Newton's second law for rotation](../physics/classical_mechanics/rotational_motion/rotational_second_law/rotational_second_law.md) | `tau_net = I * alpha` | Law | Stated, not proved |

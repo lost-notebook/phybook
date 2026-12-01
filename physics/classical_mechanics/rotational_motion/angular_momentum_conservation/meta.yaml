@@ -1,0 +1,27 @@
+id: angular_momentum_conservation
+title: Conservation of angular momentum
+kind: law
+sector: classical_mechanics
+topic: rotational_motion
+also_in: []
+fields: [rotational_dynamics]
+
+formula: "L_i = L_f"
+unit_check: automatic
+symbols:
+  L_i: {meaning: starting angular momentum about the axis, unit: kg*m^2/s}
+  L_f: {meaning: final angular momentum about the same axis, unit: kg*m^2/s}
+constraints: []
+assumes: [no net outside torque about the axis]
+does_not_apply_to: [a significant net outside torque]
+
+derived_from: []
+same_effect_as: []
+related: [angular_momentum, momentum_conservation, rotational_kinetic_energy]
+
+lean_status: stated
+sources:
+  - {supports: Angular momentum conservation with no net outside torque, url: 'https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -47,6 +47,7 @@ Use it for a rigid object turning about a fixed axis. For a rolling object, add 
 - **Topic:** [Rotational motion](../rotational_motion.md)
 - **Fields:** [Rotational Dynamics](../../../../fields/field_rotational_dynamics.md), [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
 - **Builds on:** [Kinetic energy](../../energy/kinetic_energy/kinetic_energy.md), [Speed of a point on a spinning object](../tangential_speed/tangential_speed.md), [Moment of inertia](../moment_of_inertia/moment_of_inertia.md)
+- **Related:** [Conservation of angular momentum](../angular_momentum_conservation/angular_momentum_conservation.md)
 
 ## Sources
 
