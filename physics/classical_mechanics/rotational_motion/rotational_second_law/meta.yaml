@@ -1,0 +1,28 @@
+id: rotational_second_law
+title: Newton's second law for rotation
+kind: law
+sector: classical_mechanics
+topic: rotational_motion
+also_in: []
+fields: [rotational_dynamics]
+
+formula: "tau_net = I * alpha"
+unit_check: automatic
+symbols:
+  tau_net: {meaning: net outside torque about the axis, unit: N*m}
+  I: {meaning: moment of inertia about the same axis, unit: kg*m^2}
+  alpha: {meaning: angular acceleration, unit: rad/s^2}
+constraints: [I > 0]
+assumes: [rigid body turning about a fixed axis, constant moment of inertia]
+does_not_apply_to: [changing shape, an axis that changes direction]
+
+derived_from: []
+same_effect_as: []
+related: [newton_second_law]
+
+lean_status: stated
+sources:
+  - {supports: The law for a rigid body turning about a fixed axis, url: 'https://openstax.org/books/university-physics-volume-1/pages/10-7-newtons-second-law-for-rotation'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -9,7 +9,11 @@ tags: [field]
 
 ## Rules
 
-No rules yet.
+### [Classical mechanics](../physics/classical_mechanics/classical_mechanics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Newton's second law for rotation](../physics/classical_mechanics/rotational_motion/rotational_second_law/rotational_second_law.md) | `tau_net = I * alpha` | Law | Stated, not proved |
 
 ## Objects
 

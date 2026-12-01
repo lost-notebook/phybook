@@ -1,0 +1,56 @@
+---
+tags: [rule, law]
+---
+
+# Newton's second law for rotation
+
+<!-- BEGIN GENERATED: facts -->
+**Law**
+
+```text
+tau_net = I * alpha
+```
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| `tau_net` | net outside torque about the axis | `N*m` |
+| `I` | moment of inertia about the same axis | `kg*m^2` |
+| `alpha` | angular acceleration | `rad/s^2` |
+
+- **Conditions:** `I > 0`
+- **Assumes:** rigid body turning about a fixed axis; constant moment of inertia
+- **Doesn't apply to:** changing shape; an axis that changes direction
+- **Lean:** Stated, not proved ([Formula.lean](Formula.lean))
+- **Units:** checked automatically
+- **Human review:** physics pending, Lean meaning pending
+<!-- END GENERATED: facts -->
+
+## What it means
+
+Net torque changes how fast an object spins, just as net force changes how fast it moves. Moment of inertia measures how hard that change is. It depends on both the mass and how far it is from the axis.
+
+## Worked example
+
+A net torque of 0.010 N·m acts on a rotor with `I = 0.0020 kg·m²` (made-up values). Its angular acceleration is `0.010 / 0.0020 = 5.0 rad/s²`.
+
+## When it works
+
+It works for rigid objects turning about a fixed axis. Measure every torque and the moment of inertia about **that same axis**, and use one sign convention. At a steady spin, the net torque is zero.
+
+## Common mistakes
+
+- Using degrees or turns per second squared instead of radians per second squared.
+- Using a moment of inertia for a different axis.
+- Leaving out drag or friction torque.
+
+<!-- BEGIN GENERATED: links -->
+## Connections
+
+- **Topic:** [Rotational motion](../rotational_motion.md)
+- **Fields:** [Rotational Dynamics](../../../../fields/field_rotational_dynamics.md)
+- **Related:** [Newton's second law](../../dynamics/newton_second_law/newton_second_law.md)
+
+## Sources
+
+- <https://openstax.org/books/university-physics-volume-1/pages/10-7-newtons-second-law-for-rotation>: The law for a rigid body turning about a fixed axis
+<!-- END GENERATED: links -->
