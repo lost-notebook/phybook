@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Describe the project in the README
+
+- **Changed:** `README.md`
+- **What:** Explained the two rule books, current status, planned features, project files and licences.
+- **Why:** So visitors can see what Phybook is and that the library hasn't been built yet.
+
 ## 2026-12-01: Add the changelog
 
 - **Changed:** `CHANGELOG.md`
