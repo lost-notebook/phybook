@@ -5,11 +5,11 @@ tags: [sector]
 # Thermodynamics and heat transfer
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 0 of 28 rules done. **Reviewed by a person:** 0 of 0.
+**Core checklist:** 1 of 28 rules done. **Reviewed by a person:** 0 of 1.
 
 ## Topics
 
-- Temperature: no rules yet
+- [Temperature](temperature/temperature.md): 1 rule
 - Laws of thermodynamics: no rules yet
 - Gases: no rules yet
 - Entropy: no rules yet
@@ -22,7 +22,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `celsius_to_kelvin` (planned)
 - `zeroth_law` (planned)
 - `ideal_gas_law` (planned)
 - `specific_heat` (planned)

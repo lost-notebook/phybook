@@ -9,7 +9,11 @@ tags: [field]
 
 ## Rules
 
-No rules yet.
+### [Thermodynamics and heat transfer](../physics/thermodynamics_and_heat_transfer/thermodynamics_and_heat_transfer.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Celsius to kelvin](../physics/thermodynamics_and_heat_transfer/temperature/celsius_to_kelvin/celsius_to_kelvin.md) | `T_K = T_C + 273.15` | Definition | Stated, not proved |
 
 ## Objects
 

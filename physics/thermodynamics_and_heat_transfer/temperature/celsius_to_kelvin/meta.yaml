@@ -1,0 +1,27 @@
+id: celsius_to_kelvin
+title: Celsius to kelvin
+kind: definition
+sector: thermodynamics_and_heat_transfer
+topic: temperature
+also_in: []
+fields: [thermodynamics, heat_transfer]
+
+formula: "T_K = T_C + 273.15"
+unit_check: manual
+symbols:
+  T_K: {meaning: temperature in kelvin, unit: K}
+  T_C: {meaning: temperature in degrees Celsius, unit: degC}
+constraints: [T_K > 0]
+assumes: [both describe the same temperature]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Converting between Celsius and kelvin, url: 'https://openstax.org/books/university-physics-volume-2/pages/1-2-thermometers-and-temperature-scales'}
+review:
+  physics: pending
+  lean_meaning: pending

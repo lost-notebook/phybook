@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add celsius to kelvin rule
+
+- **Changed:** `celsius_to_kelvin`
+- **What:** Added this definition, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for Thermodynamics and Heat Transfer.
+
 ## 2026-12-01: Add Thermodynamics and Heat Transfer rules to the checklists
 
 - **Changed:** `physics/*/checklist.yaml`

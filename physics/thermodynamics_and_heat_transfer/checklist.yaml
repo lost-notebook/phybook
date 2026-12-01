@@ -1,7 +1,7 @@
 # Core rules for this sector. Status: planned, in_progress or done.
 status: agreed
 rules:
-  - {id: celsius_to_kelvin, kind: definition, topic: temperature, status: planned}
+  - {id: celsius_to_kelvin, kind: definition, topic: temperature, status: done}
   - {id: zeroth_law, kind: law, topic: laws_of_thermodynamics, status: planned}
   - {id: ideal_gas_law, kind: experimental, topic: gases, status: planned}
   - {id: specific_heat, kind: experimental, topic: temperature, status: planned}
