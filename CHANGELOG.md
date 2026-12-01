@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add wave speed on a string rule
+
+- **Changed:** `string_wave_speed`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Wave Physics, Acoustics and Optics.
+
 ## 2026-12-01: Add wave equation rule
 
 - **Changed:** `wave_equation`

@@ -3,7 +3,7 @@ status: agreed
 rules:
   - {id: wave_speed, kind: derived, topic: wave_motion, status: done}
   - {id: wave_equation, kind: derived, topic: wave_motion, status: done}
-  - {id: string_wave_speed, kind: derived, topic: wave_motion, status: planned}
+  - {id: string_wave_speed, kind: derived, topic: wave_motion, status: done}
   - {id: wave_superposition, kind: law, topic: wave_interference, status: planned}
   - {id: two_wave_interference, kind: derived, topic: wave_interference, status: planned}
   - {id: beat_frequency, kind: derived, topic: wave_interference, status: planned}
