@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add bicycle wheel object
+
+- **Changed:** `bicycle_wheel`
+- **What:** Added its parts, properties, directions and signs, and links to rules.
+- **Why:** Needed for Classical Mechanics and Rotational Dynamics.
+
 ## 2026-12-01: Add ball: bounce height without air drag result
 
 - **Changed:** `ball_bounce_height`

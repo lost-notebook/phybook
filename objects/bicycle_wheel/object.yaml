@@ -1,0 +1,22 @@
+id: bicycle_wheel
+title: Bicycle wheel
+fields:
+- rotational_dynamics
+- vehicle_dynamics
+directions: The direction of travel is positive. The spin that rolls the wheel that way is positive too.
+parts: []
+properties:
+  m:
+    meaning: mass of the wheel
+    unit: kg
+  R:
+    meaning: wheel radius
+    unit: m
+  I:
+    meaning: moment of inertia about its axle
+    unit: kg*m^2
+rules:
+- moment_of_inertia
+situations: []
+results: []
+missing_rules: []

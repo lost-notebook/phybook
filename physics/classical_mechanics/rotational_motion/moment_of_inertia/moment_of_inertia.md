@@ -48,6 +48,7 @@ Use it for separate masses that are small compared with their distance from the 
 - **Fields:** [Rotational Dynamics](../../../../fields/field_rotational_dynamics.md)
 - **Used to derive:** [Parallel-axis theorem](../parallel_axis_theorem/parallel_axis_theorem.md), [Rotational kinetic energy](../rotational_kinetic_energy/rotational_kinetic_energy.md)
 - **Related:** [Moment of inertia of a solid disk](../disk_moment_of_inertia/disk_moment_of_inertia.md)
+- **Objects:** [Bicycle wheel](../../../../objects/bicycle_wheel/bicycle_wheel.md)
 
 ## Sources
 
