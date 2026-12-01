@@ -48,10 +48,11 @@ situations:
   - lift_to_drag_ratio
   - glide_ratio
   - induced_drag
-  - reynolds_number
   results:
   - paper_plane_glide_distance
-  missing_rules: []
+  missing_rules:
+  - Reynolds number for a wing
 results:
 - paper_plane_glide_distance
-missing_rules: []
+missing_rules:
+- Reynolds number for a wing

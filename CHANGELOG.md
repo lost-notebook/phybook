@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Remove pipe rule from paper plane
+
+- **Changed:** `paper_plane_gliding`
+- **What:** Removes the pipe Reynolds number rule and lists the missing rule for a wing.
+- **Why:** The existing rule is only for flow in round pipes.
+
 ## 2026-12-01: Remove unsuitable rules from football flight
 
 - **Changed:** `football_in_flight`

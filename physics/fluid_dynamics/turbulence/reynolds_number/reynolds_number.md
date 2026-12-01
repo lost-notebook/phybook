@@ -50,8 +50,6 @@ Use this version for full, round pipes. Other shapes use a different length, and
 - **Topic:** [Turbulence](../turbulence.md)
 - **Fields:** [Fluid Mechanics](../../../../fields/field_fluid_mechanics.md), [Aerodynamics](../../../../fields/field_aerodynamics.md)
 - **Related:** [Newton's law of viscosity](../../viscosity/newton_viscosity/newton_viscosity.md), [Pressure loss in a pipe (Darcy–Weisbach)](../../fluid_flow/pipe_pressure_loss/pipe_pressure_loss.md), [Poiseuille's law](../../viscosity/poiseuille_flow/poiseuille_flow.md)
-- **Situations:** [Paper plane: Steady glide](../../../../objects/paper_plane/situations/paper_plane_gliding.md)
-- **Objects:** [Paper plane](../../../../objects/paper_plane/paper_plane.md)
 
 ## Sources
 
