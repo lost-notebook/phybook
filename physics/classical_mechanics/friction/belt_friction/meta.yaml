@@ -1,0 +1,29 @@
+id: belt_friction
+title: Rope or belt around a drum
+kind: derived
+sector: classical_mechanics
+topic: friction
+also_in: []
+fields: [tribology]
+
+formula: "T_2 = T_1 * exp(mu * phi)"
+unit_check: automatic
+symbols:
+  T_2: {meaning: 'larger tension, just before it slips', unit: N}
+  T_1: {meaning: smaller tension, unit: N}
+  mu: {meaning: coefficient of static friction, unit: '1'}
+  phi: {meaning: angle in contact with the drum, unit: rad}
+constraints: [T_1 > 0, mu >= 0, phi >= 0]
+assumes: [about to slip, 'light, thin, flexible rope or belt', 'still, round drum', constant coefficient of friction]
+does_not_apply_to: ['climbing, rescue or lifting safety', thick or stiff ropes, fast belts]
+
+derived_from: []
+same_effect_as: []
+related: [static_friction_limit]
+
+lean_status: proved
+sources:
+  - {supports: 'The capstan friction formula, its assumptions and why the angle is in radians', url: 'https://web.mit.edu/sp255/www/reference_vault/Friction%20Large%20Format.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

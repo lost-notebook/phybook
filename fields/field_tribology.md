@@ -18,6 +18,7 @@ tags: [field]
 | [Maximum static friction](../physics/classical_mechanics/friction/static_friction_limit/static_friction_limit.md) | `f_max = mu_s * N` | Experimental formula | Stated, not proved |
 | [Rolling resistance](../physics/classical_mechanics/friction/rolling_resistance/rolling_resistance.md) | `F_rr = C_rr * N` | Experimental formula | Stated, not proved |
 | [Rolling without slipping](../physics/classical_mechanics/rotational_motion/rolling_without_slipping/rolling_without_slipping.md) | `v = R * omega` | Definition | Stated, not proved |
+| [Rope or belt around a drum](../physics/classical_mechanics/friction/belt_friction/belt_friction.md) | `T_2 = T_1 * exp(mu * phi)` | Derived formula | Proved from its stated assumptions |
 
 ### [Fluid dynamics](../physics/fluid_dynamics/fluid_dynamics.md)
 
