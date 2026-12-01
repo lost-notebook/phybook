@@ -1,0 +1,28 @@
+id: average_acceleration
+title: Average acceleration
+kind: definition
+sector: classical_mechanics
+topic: motion
+also_in: []
+fields: [kinematics]
+
+formula: "a_avg = dv / dt"
+unit_check: automatic
+symbols:
+  a_avg: {meaning: average acceleration, unit: m/s^2}
+  dv: {meaning: change in velocity, unit: m/s}
+  dt: {meaning: time taken, unit: s}
+constraints: [dt > 0]
+assumes: [motion along one direction]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [average_velocity]
+
+lean_status: stated
+sources:
+  - {supports: Average acceleration as the change in velocity divided by time, url: 'https://openstax.org/books/university-physics-volume-1/pages/3-3-average-and-instantaneous-acceleration'}
+review:
+  physics: pending
+  lean_meaning: pending

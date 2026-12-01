@@ -46,7 +46,7 @@ Use it over any time interval longer than zero. For the velocity at one moment, 
 
 - **Topic:** [Motion](../motion.md)
 - **Fields:** [Kinematics](../../../../fields/field_kinematics.md)
-- **Related:** [Displacement](../displacement/displacement.md), [Instantaneous velocity](../instantaneous_velocity/instantaneous_velocity.md)
+- **Related:** [Displacement](../displacement/displacement.md), [Average acceleration](../average_acceleration/average_acceleration.md), [Instantaneous velocity](../instantaneous_velocity/instantaneous_velocity.md)
 
 ## Sources
 
