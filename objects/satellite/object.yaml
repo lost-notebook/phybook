@@ -13,6 +13,27 @@ properties:
     meaning: distance from the planet's centre
     unit: m
 rules: []
-situations: []
+situations:
+- id: satellite_orbiting
+  title: In a circular orbit
+  conditions:
+  - no drag or thrust
+  - planet is much heavier and has evenly balanced mass
+  - other objects' gravity can be ignored
+  effects:
+  - name: gravity from the planet
+    direction: toward the planet
+    calculate_with: universal_gravitation
+  other_rules:
+  - circular_orbit_speed
+  - kepler_third_law
+  - escape_speed
+  - load_factor
+  - gravitational_potential_energy_general
+  - centripetal_force
+  results: []
+  missing_rules:
+  - air drag on satellites
+  - changing orbits
 results: []
 missing_rules: []

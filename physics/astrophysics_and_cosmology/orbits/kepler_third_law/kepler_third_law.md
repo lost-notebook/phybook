@@ -49,6 +49,8 @@ If the masses are similar, use their combined mass and the size of their relativ
 - **Topic:** [Orbits](../orbits.md)
 - **Fields:** [Astrophysics and Cosmology](../../../../fields/field_astrophysics_and_cosmology.md), [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
 - **Builds on:** [Circular orbit speed](../circular_orbit_speed/circular_orbit_speed.md), [Speed of a point on a spinning object](../../../classical_mechanics/rotational_motion/tangential_speed/tangential_speed.md), [Period and angular frequency](../../../classical_mechanics/oscillations/oscillation_period/oscillation_period.md)
+- **Situations:** [Satellite: In a circular orbit](../../../../objects/satellite/situations/satellite_orbiting.md)
+- **Objects:** [Satellite](../../../../objects/satellite/satellite.md)
 
 ## Sources
 

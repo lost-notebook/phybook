@@ -50,6 +50,8 @@ Rockets can continue using their engines, so they don't need to reach this speed
 - **Fields:** [Astrophysics and Cosmology](../../../../fields/field_astrophysics_and_cosmology.md), [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
 - **Builds on:** [Kinetic energy](../../../classical_mechanics/energy/kinetic_energy/kinetic_energy.md), [Gravitational energy of two objects](../../../classical_mechanics/gravity/gravitational_potential_energy_general/gravitational_potential_energy_general.md), [Conservation of mechanical energy](../../../classical_mechanics/energy/mechanical_energy_conservation/mechanical_energy_conservation.md)
 - **Related:** [Circular orbit speed](../circular_orbit_speed/circular_orbit_speed.md)
+- **Situations:** [Satellite: In a circular orbit](../../../../objects/satellite/situations/satellite_orbiting.md)
+- **Objects:** [Satellite](../../../../objects/satellite/satellite.md)
 
 ## Sources
 

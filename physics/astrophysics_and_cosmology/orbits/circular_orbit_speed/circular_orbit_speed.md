@@ -51,6 +51,8 @@ Measure from the planet's centre. Oval orbits change speed, and low satellites c
 - **Builds on:** [Newton's law of gravitation](../../../classical_mechanics/gravity/universal_gravitation/universal_gravitation.md), [Centripetal force](../../../classical_mechanics/dynamics/centripetal_force/centripetal_force.md)
 - **Used to derive:** [Kepler's third law for a circular orbit](../kepler_third_law/kepler_third_law.md)
 - **Related:** [Escape speed](../escape_speed/escape_speed.md)
+- **Situations:** [Satellite: In a circular orbit](../../../../objects/satellite/situations/satellite_orbiting.md)
+- **Objects:** [Satellite](../../../../objects/satellite/satellite.md)
 
 ## Sources
 

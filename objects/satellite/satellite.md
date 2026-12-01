@@ -19,4 +19,18 @@ A satellite much lighter than the planet it orbits. This page covers a simple ci
 ## Connections
 
 - **Fields:** [Astrophysics and Cosmology](../../fields/field_astrophysics_and_cosmology.md), [Classical Mechanics](../../fields/field_classical_mechanics.md)
+
+### Situations
+
+- [In a circular orbit](situations/satellite_orbiting.md): [Newton's law of gravitation](../../physics/classical_mechanics/gravity/universal_gravitation/universal_gravitation.md), [Circular orbit speed](../../physics/astrophysics_and_cosmology/orbits/circular_orbit_speed/circular_orbit_speed.md), [Kepler's third law for a circular orbit](../../physics/astrophysics_and_cosmology/orbits/kepler_third_law/kepler_third_law.md), [Escape speed](../../physics/astrophysics_and_cosmology/orbits/escape_speed/escape_speed.md), [Load factor (g-force)](../../physics/classical_mechanics/forces/load_factor/load_factor.md), [Gravitational energy of two objects](../../physics/classical_mechanics/gravity/gravitational_potential_energy_general/gravitational_potential_energy_general.md), [Centripetal force](../../physics/classical_mechanics/dynamics/centripetal_force/centripetal_force.md)
+
+### Physics by sector
+
+- **[Classical mechanics](../../physics/classical_mechanics/classical_mechanics.md):** [Newton's law of gravitation](../../physics/classical_mechanics/gravity/universal_gravitation/universal_gravitation.md), [Load factor (g-force)](../../physics/classical_mechanics/forces/load_factor/load_factor.md), [Gravitational energy of two objects](../../physics/classical_mechanics/gravity/gravitational_potential_energy_general/gravitational_potential_energy_general.md), [Centripetal force](../../physics/classical_mechanics/dynamics/centripetal_force/centripetal_force.md)
+- **[Astrophysics and cosmology](../../physics/astrophysics_and_cosmology/astrophysics_and_cosmology.md):** [Circular orbit speed](../../physics/astrophysics_and_cosmology/orbits/circular_orbit_speed/circular_orbit_speed.md), [Kepler's third law for a circular orbit](../../physics/astrophysics_and_cosmology/orbits/kepler_third_law/kepler_third_law.md), [Escape speed](../../physics/astrophysics_and_cosmology/orbits/escape_speed/escape_speed.md)
+
+### Missing rules
+
+- air drag on satellites
+- changing orbits
 <!-- END GENERATED: links -->

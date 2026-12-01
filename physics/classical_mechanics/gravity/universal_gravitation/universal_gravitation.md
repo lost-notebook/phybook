@@ -52,6 +52,8 @@ It works for small objects far apart, and for spheres that don't overlap. Very s
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
 - **Used to derive:** [Circular orbit speed](../../../astrophysics_and_cosmology/orbits/circular_orbit_speed/circular_orbit_speed.md), [Strength of gravity from a sphere](../surface_gravity/surface_gravity.md)
 - **Related:** [Newton's third law](../../dynamics/newton_third_law/newton_third_law.md), [Gravitational energy of two objects](../gravitational_potential_energy_general/gravitational_potential_energy_general.md), [Coulomb's law](../../../electromagnetism/electrostatics/coulombs_law/coulombs_law.md)
+- **Situations:** [Satellite: In a circular orbit](../../../../objects/satellite/situations/satellite_orbiting.md)
+- **Objects:** [Satellite](../../../../objects/satellite/satellite.md)
 
 ## Sources
 
