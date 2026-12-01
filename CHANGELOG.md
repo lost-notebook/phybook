@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Replace the source for the mass-action law
+
+- **Changed:** `mass_action`
+- **What:** Uses an MIT OpenCourseWare source with the full formula and its starting equations. Both reviews stay pending.
+- **Why:** The old source didn't include the full formula. The rule is unchanged.
+
 ## 2026-12-01: Explain the friction limit for the ladder
 
 - **Changed:** `ladder_at_rest` and `ladder_friction`

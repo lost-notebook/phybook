@@ -26,7 +26,7 @@ related: []
 
 lean_status: proved
 sources:
-  - {supports: The mass-action law in semiconductors, url: 'https://web.mit.edu/6.012/www/SP07-L14.pdf'}
+  - {supports: 'The mass-action law, and the electron and hole formulas it starts from (slides on PDF pages 7 and 8, where N_v is written P_v)', url: 'https://ocw.mit.edu/courses/3-23-electrical-optical-and-magnetic-properties-of-materials-fall-2007/8431866a074746163c599abc9f3d6512_lec13.pdf'}
   - {supports: Band gaps and occupied energy states, url: 'https://openstax.org/books/university-physics-volume-3/pages/9-5-band-theory-of-solids'}
 review:
   physics: pending

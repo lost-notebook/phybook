@@ -58,6 +58,6 @@ Use it in equilibrium. Light or an applied voltage can change the product. Very 
 
 ## Sources
 
-- <https://web.mit.edu/6.012/www/SP07-L14.pdf>: The mass-action law in semiconductors
+- <https://ocw.mit.edu/courses/3-23-electrical-optical-and-magnetic-properties-of-materials-fall-2007/8431866a074746163c599abc9f3d6512_lec13.pdf>: The mass-action law, and the electron and hole formulas it starts from (slides on PDF pages 7 and 8, where N_v is written P_v)
 - <https://openstax.org/books/university-physics-volume-3/pages/9-5-band-theory-of-solids>: Band gaps and occupied energy states
 <!-- END GENERATED: links -->
