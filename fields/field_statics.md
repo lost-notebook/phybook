@@ -29,6 +29,12 @@ tags: [field]
 | [Two equal bars holding a load](../physics/classical_mechanics/statics/truss_joint/truss_joint.md) | `F = W / (2 * sin(theta))` | Derived formula | Proved from its stated assumptions |
 | [Weight on a slope](../physics/classical_mechanics/forces/weight_on_slope/weight_on_slope.md) | `W_par = W * sin(theta); W_perp = W * cos(theta)` | Definition | Stated, not proved |
 
+### [Biophysics](../physics/biophysics/biophysics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Muscle force at a joint](../physics/biophysics/body_mechanics/muscle_force_at_joint/muscle_force_at_joint.md) | `F_m = (W_l * d_l + W_b * d_b) / d_m` | Derived formula | Proved from its stated assumptions |
+
 ## Objects
 
 - [Box on a ramp](../objects/box_on_ramp/box_on_ramp.md)

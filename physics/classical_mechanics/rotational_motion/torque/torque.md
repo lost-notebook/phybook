@@ -50,7 +50,7 @@ This gives the size of the torque. Choose one direction of turning as positive w
 - **Fields:** [Rotational Dynamics](../../../../fields/field_rotational_dynamics.md), [Statics](../../../../fields/field_statics.md)
 - **Used to derive:** [Bearing friction (Petrov)](../../../materials_and_solid_mechanics/wear_and_lubrication/petrov_bearing_torque/petrov_bearing_torque.md)
 - **Used in results:** [Disc brake: braking torque](../../../../objects/disc_brake/results/disc_brake_torque/disc_brake_torque.md)
-- **Related:** [Newton's second law for rotation](../rotational_second_law/rotational_second_law.md), [Balanced torques](../../statics/torque_equilibrium/torque_equilibrium.md)
+- **Related:** [Newton's second law for rotation](../rotational_second_law/rotational_second_law.md), [Muscle force at a joint](../../../biophysics/body_mechanics/muscle_force_at_joint/muscle_force_at_joint.md), [Balanced torques](../../statics/torque_equilibrium/torque_equilibrium.md)
 - **Situations:** [Brake pad and disc: Braking](../../../../objects/disc_brake/situations/disc_brake_braking.md), [Ladder against a wall: At rest](../../../../objects/ladder/situations/ladder_at_rest.md)
 - **Objects:** [Brake pad and disc](../../../../objects/disc_brake/disc_brake.md), [Ladder against a wall](../../../../objects/ladder/ladder.md)
 

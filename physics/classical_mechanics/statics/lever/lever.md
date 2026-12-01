@@ -48,6 +48,7 @@ Measure both distances at right angles to the line of each force. If the lever i
 - **Topic:** [Statics](../statics.md)
 - **Fields:** [Statics](../../../../fields/field_statics.md), [Biomechanics](../../../../fields/field_biomechanics.md)
 - **Builds on:** [Balanced torques](../torque_equilibrium/torque_equilibrium.md)
+- **Related:** [Muscle force at a joint](../../../biophysics/body_mechanics/muscle_force_at_joint/muscle_force_at_joint.md)
 
 ## Sources
 

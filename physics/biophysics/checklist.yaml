@@ -1,7 +1,7 @@
 # Core rules for this sector. Status: planned, in_progress or done.
 status: agreed
 rules:
-  - {id: muscle_force_at_joint, kind: derived, topic: body_mechanics, status: planned}
+  - {id: muscle_force_at_joint, kind: derived, topic: body_mechanics, status: done}
   - {id: ground_reaction_force, kind: derived, topic: body_mechanics, status: planned}
   - {id: walking_froude_number, kind: definition, topic: body_mechanics, status: planned}
   - {id: walking_speed_limit, kind: derived, topic: body_mechanics, status: planned}

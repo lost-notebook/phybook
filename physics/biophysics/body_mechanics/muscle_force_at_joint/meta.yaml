@@ -1,0 +1,31 @@
+id: muscle_force_at_joint
+title: Muscle force at a joint
+kind: derived
+sector: biophysics
+topic: body_mechanics
+also_in: []
+fields: [biomechanics, statics]
+
+formula: "F_m = (W_l * d_l + W_b * d_b) / d_m"
+unit_check: automatic
+symbols:
+  F_m: {meaning: muscle force, unit: N}
+  W_l: {meaning: load being held, unit: N}
+  d_l: {meaning: 'distance from the joint to the load''s line of force, measured at right angles', unit: m}
+  W_b: {meaning: weight of the body part, unit: N}
+  d_b: {meaning: 'distance from the joint to the body part''s line of weight, measured at right angles', unit: m}
+  d_m: {meaning: 'distance from the joint to the muscle''s line of pull, measured at right angles', unit: m}
+constraints: [W_l >= 0, W_b >= 0, d_l >= 0, d_b >= 0, d_m > 0]
+assumes: [body part isn't moving, 'one muscle acts, and no other torque matters', the muscle turns the joint the opposite way to the load and body part]
+does_not_apply_to: [several muscles sharing the load, medical or training advice]
+
+derived_from: [torque_equilibrium]
+same_effect_as: []
+related: [lever, torque]
+
+lean_status: proved
+sources:
+  - {supports: 'Balancing torques, including a forearm held by a muscle', url: 'https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium'}
+review:
+  physics: pending
+  lean_meaning: pending

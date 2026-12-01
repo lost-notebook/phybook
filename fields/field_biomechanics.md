@@ -21,6 +21,12 @@ tags: [field]
 |---|---|---|---|
 | [Poiseuille's law](../physics/fluid_dynamics/viscosity/poiseuille_flow/poiseuille_flow.md) | `Q = pi * dp * R**4 / (8 * mu * L)` | Derived formula | Proved from its stated assumptions |
 
+### [Biophysics](../physics/biophysics/biophysics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Muscle force at a joint](../physics/biophysics/body_mechanics/muscle_force_at_joint/muscle_force_at_joint.md) | `F_m = (W_l * d_l + W_b * d_b) / d_m` | Derived formula | Proved from its stated assumptions |
+
 ## Objects
 
 No objects yet.
