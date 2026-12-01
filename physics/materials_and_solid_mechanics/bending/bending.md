@@ -1,0 +1,13 @@
+---
+tags: [topic]
+---
+
+# Bending
+
+<!-- BEGIN GENERATED: links -->
+**Sector:** [Materials and solid mechanics](../materials_and_solid_mechanics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Second moment of area of a rectangle](rectangle_second_moment/rectangle_second_moment.md) | `I = b * h**3 / 12` | Derived formula | Proved from its stated assumptions |
+<!-- END GENERATED: links -->
