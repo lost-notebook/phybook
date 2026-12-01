@@ -5,11 +5,11 @@ tags: [sector]
 # Electromagnetism
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 9 of 39 rules done. **Reviewed by a person:** 0 of 9.
+**Core checklist:** 10 of 39 rules done. **Reviewed by a person:** 0 of 10.
 
 ## Topics
 
-- [Electrostatics](electrostatics/electrostatics.md): 5 rules
+- [Electrostatics](electrostatics/electrostatics.md): 6 rules
 - [Circuits](circuits/circuits.md): 3 rules
 - Magnetism: no rules yet
 - Induction: no rules yet
@@ -21,7 +21,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `capacitance` (planned)
 - `parallel_plate_capacitor` (planned)
 - `capacitor_energy` (planned)
 - `electric_current` (planned)
