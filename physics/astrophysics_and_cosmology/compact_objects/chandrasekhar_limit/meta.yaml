@@ -1,0 +1,28 @@
+id: chandrasekhar_limit
+title: Chandrasekhar white-dwarf mass limit
+kind: law
+sector: astrophysics_and_cosmology
+topic: compact_objects
+also_in: []
+fields: [astrophysics_and_cosmology, quantum_mechanics]
+
+formula: "M_ch = k_ch * M_s"
+unit_check: automatic
+symbols:
+  M_ch: {meaning: approximate mass limit, unit: kg}
+  k_ch: {meaning: 'numerical factor, about 1.4 for this model', unit: '1'}
+  M_s: {meaning: mass of the Sun, unit: kg}
+constraints: [k_ch > 0, M_s > 0]
+assumes: [carbon–oxygen-like white dwarf that doesn't spin, cold electrons support the star, small corrections are ignored]
+does_not_apply_to: [an exact limit for every white dwarf]
+
+derived_from: []
+same_effect_as: []
+related: [fermi_energy]
+
+lean_status: stated
+sources:
+  - {supports: White dwarfs and the Chandrasekhar limit, url: 'https://openstax.org/books/astronomy-2e/pages/23-1-the-death-of-low-mass-stars'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -39,6 +39,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Chandrasekhar white-dwarf mass limit](../physics/astrophysics_and_cosmology/compact_objects/chandrasekhar_limit/chandrasekhar_limit.md) | `M_ch = k_ch * M_s` | Law | Stated, not proved |
 | [Circular orbit speed](../physics/astrophysics_and_cosmology/orbits/circular_orbit_speed/circular_orbit_speed.md) | `v_o = sqrt(G * M / r)` | Derived formula | Proved from its stated assumptions |
 | [Cosmological redshift](../physics/astrophysics_and_cosmology/expansion_of_the_universe/cosmological_redshift/cosmological_redshift.md) | `z = (lam_o - lam_e) / lam_e` | Definition | Stated, not proved |
 | [Escape speed](../physics/astrophysics_and_cosmology/orbits/escape_speed/escape_speed.md) | `v_e = sqrt(2 * G * M / r)` | Derived formula | Proved from its stated assumptions |

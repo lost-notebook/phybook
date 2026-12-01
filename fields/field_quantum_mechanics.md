@@ -36,6 +36,12 @@ tags: [field]
 |---|---|---|---|
 | [Klein–Gordon frequency of a free field](../physics/particle_physics_and_quantum_fields/quantum_fields/klein_gordon_dispersion/klein_gordon_dispersion.md) | `omega**2 = (c_0 * k)**2 + (m * c_0**2 / hbar)**2` | Derived formula | Proved from its stated assumptions |
 
+### [Astrophysics and cosmology](../physics/astrophysics_and_cosmology/astrophysics_and_cosmology.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Chandrasekhar white-dwarf mass limit](../physics/astrophysics_and_cosmology/compact_objects/chandrasekhar_limit/chandrasekhar_limit.md) | `M_ch = k_ch * M_s` | Law | Stated, not proved |
+
 ## Objects
 
 No objects yet.

@@ -49,6 +49,7 @@ It's a good starting point for simple metals. The atoms in real crystals change 
 - **Topic:** [Electron bands](../electron_bands.md)
 - **Also in:** [Quantum mechanics](../../../quantum_mechanics/quantum_mechanics.md), [Statistical mechanics](../../../statistical_mechanics/statistical_mechanics.md)
 - **Fields:** [Solid-State Physics](../../../../fields/field_solid_state_physics.md)
+- **Related:** [Chandrasekhar white-dwarf mass limit](../../../astrophysics_and_cosmology/compact_objects/chandrasekhar_limit/chandrasekhar_limit.md)
 
 ## Sources
 
