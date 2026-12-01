@@ -1,0 +1,31 @@
+id: schrodinger_time_independent
+title: Time-independent Schrödinger equation
+kind: law
+sector: quantum_mechanics
+topic: schrodinger_equation
+also_in: []
+fields: [quantum_mechanics]
+
+formula: "-hbar**2 * psi_xx(x) / (2 * m) + U(x) * psi(x) = E * psi(x)"
+unit_check: manual
+symbols:
+  hbar: {meaning: reduced Planck constant, unit: J*s}
+  psi_xx: {meaning: second derivative of the wave function, unit: 1/m^2.5}
+  m: {meaning: particle mass, unit: kg}
+  U: {meaning: potential energy, unit: J}
+  psi: {meaning: real wave function, unit: 1/m^0.5}
+  E: {meaning: state's energy, unit: J}
+constraints: [hbar > 0, m > 0]
+assumes: [one particle moves in one direction, potential energy doesn't change over time, speed is much lower than light, smooth real wave function in this Lean version]
+does_not_apply_to: [states that change over time, particles close to the speed of light, sharp boundaries without boundary conditions]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: The Schrödinger equation for a particle in a box, url: 'https://openstax.org/books/university-physics-volume-3/pages/7-4-the-quantum-particle-in-a-box'}
+review:
+  physics: pending
+  lean_meaning: pending
