@@ -47,6 +47,7 @@ At everyday speeds, it's almost `mv`. Photons have momentum but no rest mass, so
 
 - **Topic:** [Relativistic energy and momentum](../relativistic_energy_and_momentum.md)
 - **Fields:** [Relativity](../../../../fields/field_relativity.md), [Particle Physics and Quantum Fields](../../../../fields/field_particle_physics_and_quantum_fields.md)
+- **Used to derive:** [Energy–momentum relation](../energy_momentum_relation/energy_momentum_relation.md)
 - **Related:** [Lorentz factor](../../spacetime/lorentz_factor/lorentz_factor.md), [Momentum](../../../classical_mechanics/momentum/linear_momentum/linear_momentum.md), [Relativistic energy](../relativistic_energy/relativistic_energy.md)
 
 ## Sources

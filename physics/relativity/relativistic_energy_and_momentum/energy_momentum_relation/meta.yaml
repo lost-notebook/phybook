@@ -1,0 +1,29 @@
+id: energy_momentum_relation
+title: Energy–momentum relation
+kind: derived
+sector: relativity
+topic: relativistic_energy_and_momentum
+also_in: []
+fields: [relativity, particle_physics_and_quantum_fields]
+
+formula: "E**2 = (p * c_0)**2 + (m * c_0**2)**2"
+unit_check: automatic
+symbols:
+  E: {meaning: total energy, unit: J}
+  p: {meaning: momentum, unit: kg*m/s}
+  c_0: {meaning: speed of light in empty space, unit: m/s}
+  m: {meaning: rest mass, unit: kg}
+constraints: [c_0 > 0, m >= 0]
+assumes: [free particle, 'particle with mass, for this proof']
+does_not_apply_to: []
+
+derived_from: [lorentz_factor, relativistic_momentum, relativistic_energy]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: 'Energy, momentum and rest mass', url: 'https://openstax.org/books/university-physics-volume-3/pages/5-9-relativistic-energy'}
+review:
+  physics: pending
+  lean_meaning: pending

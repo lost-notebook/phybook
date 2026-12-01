@@ -47,6 +47,7 @@ At low speeds, kinetic energy is close to `mv²/2`. Add other kinds of energy se
 
 - **Topic:** [Relativistic energy and momentum](../relativistic_energy_and_momentum.md)
 - **Fields:** [Relativity](../../../../fields/field_relativity.md), [Particle Physics and Quantum Fields](../../../../fields/field_particle_physics_and_quantum_fields.md), [Nuclear Physics](../../../../fields/field_nuclear_physics.md)
+- **Used to derive:** [Energy–momentum relation](../energy_momentum_relation/energy_momentum_relation.md)
 - **Related:** [Relativistic momentum](../relativistic_momentum/relativistic_momentum.md), [Kinetic energy](../../../classical_mechanics/energy/kinetic_energy/kinetic_energy.md)
 
 ## Sources
