@@ -47,7 +47,7 @@ Use it at everyday speeds. In two or three dimensions, work out each direction s
 
 - **Topic:** [Momentum](../momentum.md)
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
-- **Used to derive:** [Impulse–momentum theorem](../impulse_momentum_theorem/impulse_momentum_theorem.md)
+- **Used to derive:** [Impulse–momentum theorem](../impulse_momentum_theorem/impulse_momentum_theorem.md), [Collision where objects stick together](../inelastic_collision/inelastic_collision.md)
 - **Related:** [Kinetic energy](../../energy/kinetic_energy/kinetic_energy.md)
 
 ## Sources

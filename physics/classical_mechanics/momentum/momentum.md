@@ -9,6 +9,7 @@ tags: [topic]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Collision where objects stick together](inelastic_collision/inelastic_collision.md) | `v_f = (m_1 * v_1 + m_2 * v_2) / (m_1 + m_2)` | Derived formula | Proved from its stated assumptions |
 | [Conservation of momentum for two objects](momentum_conservation/momentum_conservation.md) | `p_1i + p_2i = p_1f + p_2f` | Derived formula | Proved from its stated assumptions |
 | [Impulse](impulse/impulse.md) | `J = F_avg * dt` | Definition | Stated, not proved |
 | [Impulse–momentum theorem](impulse_momentum_theorem/impulse_momentum_theorem.md) | `J = p_f - p_i` | Derived formula | Proved from its stated assumptions |

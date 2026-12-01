@@ -41,7 +41,7 @@ rules:
   - {id: impulse, kind: definition, topic: momentum, status: done}
   - {id: impulse_momentum_theorem, kind: derived, topic: momentum, status: done}
   - {id: momentum_conservation, kind: derived, topic: momentum, status: done}
-  - {id: inelastic_collision, kind: derived, topic: momentum, status: planned}
+  - {id: inelastic_collision, kind: derived, topic: momentum, status: done}
   - {id: elastic_collision, kind: derived, topic: momentum, status: planned}
   - {id: coefficient_of_restitution, kind: experimental, topic: momentum, status: planned}
   - {id: center_of_mass, kind: definition, topic: momentum, status: planned}
