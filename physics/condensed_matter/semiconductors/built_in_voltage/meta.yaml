@@ -1,0 +1,33 @@
+id: built_in_voltage
+title: Built-in voltage of a p–n junction
+kind: derived
+sector: condensed_matter
+topic: semiconductors
+also_in: []
+fields: [solid_state_physics, electronics]
+
+formula: "V_bi = (k_B * T / q) * log(N_A * N_D / n_i**2)"
+unit_check: automatic
+symbols:
+  V_bi: {meaning: built-in voltage, unit: V}
+  k_B: {meaning: Boltzmann constant, unit: J/K}
+  T: {meaning: absolute temperature, unit: K}
+  q: {meaning: size of an electron's charge, unit: C}
+  N_A: {meaning: acceptor atoms on the p side, unit: 1/m^3}
+  N_D: {meaning: donor atoms on the n side, unit: 1/m^3}
+  n_i: {meaning: undoped carrier concentration, unit: 1/m^3}
+constraints: [k_B > 0, T > 0, q > 0, N_A > 0, N_D > 0, n_i > 0]
+assumes: [thermal equilibrium with no applied voltage, 'all dopants are ionised, with much more doping than n_i', doping isn't extremely heavy, same semiconductor and temperature throughout]
+does_not_apply_to: [junctions with a voltage or light applied, very heavy doping]
+
+derived_from: []
+same_effect_as: []
+related: [diode_equation, doped_carriers]
+
+lean_status: proved
+sources:
+  - {supports: Carrier concentrations in p–n junctions, url: 'https://web.mit.edu/6.012/www/SP07-L14.pdf'}
+  - {supports: The p–n junction and its internal voltage, url: 'https://openstax.org/books/university-physics-volume-3/pages/9-7-semiconductor-devices'}
+review:
+  physics: pending
+  lean_meaning: pending

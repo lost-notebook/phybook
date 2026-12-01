@@ -50,7 +50,7 @@ Use it near room temperature in common doped silicon. When very cold, some donor
 - **Topic:** [Semiconductors](../semiconductors.md)
 - **Fields:** [Solid-State Physics](../../../../fields/field_solid_state_physics.md), [Electronics](../../../../fields/field_electronics.md)
 - **Builds on:** [Electrons and holes in a semiconductor](../mass_action/mass_action.md)
-- **Related:** [Carriers in an undoped semiconductor](../intrinsic_concentration/intrinsic_concentration.md)
+- **Related:** [Carriers in an undoped semiconductor](../intrinsic_concentration/intrinsic_concentration.md), [Built-in voltage of a p–n junction](../built_in_voltage/built_in_voltage.md)
 
 ## Sources
 
