@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Cover waves in both directions in the wave equation
+
+- **Changed:** `wave_equation`
+- **What:** Proves the equation for waves travelling both ways, including standing waves. Uses v > 0 on the page and in Lean. Both reviews stay pending.
+- **Why:** The old limits wrongly excluded standing waves, and the page and Lean had different speed conditions. No other Lean file imports this rule.
+
 ## 2026-12-01: Allow quark charges in charge conservation
 
 - **Changed:** `electric_charge_conservation`

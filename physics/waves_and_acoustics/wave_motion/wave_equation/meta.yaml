@@ -12,9 +12,9 @@ symbols:
   y_tt: {meaning: second rate of change of y over time, unit: m/s^2}
   v: {meaning: wave speed, unit: m/s}
   y_xx: {meaning: second rate of change of y along the wave, unit: 1/m}
-constraints: [v != 0]
-assumes: [shape keeps moving at a constant speed without changing, smooth shape]
-does_not_apply_to: [waves that change shape as they travel]
+constraints: [v > 0]
+assumes: [one dimension, sum of two smooth shapes moving in opposite directions at the same constant speed, either shape can be zero]
+does_not_apply_to: [waves whose speed depends on frequency, waves that lose energy or are driven, large waves, changing wave speed, waves spreading in two or three dimensions]
 
 derived_from: []
 same_effect_as: []
@@ -22,7 +22,8 @@ related: []
 
 lean_status: proved
 sources:
-  - {supports: The linear wave equation, url: 'https://openstax.org/books/university-physics-volume-1/pages/16-2-mathematics-of-waves'}
+  - {supports: The linear wave equation and adding its solutions, url: 'https://openstax.org/books/university-physics-volume-1/pages/16-2-mathematics-of-waves'}
+  - {supports: A standing wave as the sum of two waves moving in opposite directions, url: 'https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance'}
 review:
   physics: pending
   lean_meaning: pending

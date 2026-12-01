@@ -17,9 +17,9 @@ y_tt = v**2 * y_xx
 | `v` | wave speed | `m/s` |
 | `y_xx` | second rate of change of y along the wave | `1/m` |
 
-- **Conditions:** `v != 0`
-- **Assumes:** shape keeps moving at a constant speed without changing; smooth shape
-- **Doesn't apply to:** waves that change shape as they travel
+- **Conditions:** `v > 0`
+- **Assumes:** one dimension; sum of two smooth shapes moving in opposite directions at the same constant speed; either shape can be zero
+- **Doesn't apply to:** waves whose speed depends on frequency; waves that lose energy or are driven; large waves; changing wave speed; waves spreading in two or three dimensions
 - **Lean:** Proved from its stated assumptions ([Formula.lean](Formula.lean), [Proof.lean](Proof.lean))
 - **Units:** checked automatically
 - **Human review:** physics pending, Lean meaning pending
@@ -27,7 +27,7 @@ y_tt = v**2 * y_xx
 
 ## What it means
 
-Any smooth shape that moves at speed `v` without changing follows this equation. Lean proves it for **any** smooth shape, `y = g(x − v t)`, using derivatives.
+Smooth shapes moving at speed `v` in either direction follow this equation, and so does their sum. That includes **standing waves**, even though their shape changes. Lean proves this for `y = g(x − v t) + h(x + v t)`, where `g` and `h` can be differentiated twice. It doesn't prove that every solution has this form.
 
 ## Worked example
 
@@ -35,7 +35,7 @@ For `y = 0.10 sin(2x − 6t)` in SI units, `v = 6 / 2 = 3.0 m/s`. Also, `y_tt = 
 
 ## When it works
 
-Use it for small waves on an ideal string, sound in still air and light in empty space. Waves that spread out or change shape can need other equations.
+Use it for small waves on an ideal string, sound in still air and light in empty space. A shape with a sharp corner isn't smooth enough for this proof. If wave speed depends on frequency, a whole group of waves needs another equation.
 
 ## Common mistakes
 
@@ -53,5 +53,6 @@ Use it for small waves on an ideal string, sound in still air and light in empty
 
 ## Sources
 
-- <https://openstax.org/books/university-physics-volume-1/pages/16-2-mathematics-of-waves>: The linear wave equation
+- <https://openstax.org/books/university-physics-volume-1/pages/16-2-mathematics-of-waves>: The linear wave equation and adding its solutions
+- <https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance>: A standing wave as the sum of two waves moving in opposite directions
 <!-- END GENERATED: links -->
