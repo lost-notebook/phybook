@@ -5,7 +5,7 @@ tags: [sector]
 # Optics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 9 of 13 rules done. **Reviewed by a person:** 0 of 9.
+**Core checklist:** 10 of 13 rules done. **Reviewed by a person:** 0 of 10.
 
 ## Topics
 
@@ -13,7 +13,7 @@ tags: [sector]
 - [Refraction](refraction/refraction.md): 2 rules
 - [Lenses and mirrors](lenses_and_mirrors/lenses_and_mirrors.md): 4 rules
 - [Interference](optical_interference/optical_interference.md): 1 rule
-- Diffraction: no rules yet
+- [Diffraction](diffraction/diffraction.md): 1 rule
 - Polarisation: no rules yet
 - Lasers: no rules yet
 - Optical fibres: no rules yet
@@ -21,7 +21,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `diffraction_grating_maxima` (planned)
 - `single_slit_minima` (planned)
 - `rayleigh_criterion` (planned)
 - `malus_law` (planned)

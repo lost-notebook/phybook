@@ -1,0 +1,29 @@
+id: diffraction_grating_maxima
+title: Bright lines from a diffraction grating
+kind: derived
+sector: optics
+topic: diffraction
+also_in: []
+fields: [optics]
+
+formula: "d * sin(theta) = m * lam"
+unit_check: automatic
+symbols:
+  d: {meaning: distance between the middles of neighbouring slits, unit: m}
+  theta: {meaning: angle from straight ahead, unit: rad}
+  m: {meaning: 'line number: 0, ±1, ±2, ...', unit: '1'}
+  lam: {meaning: wavelength, unit: m}
+constraints: [d > 0, lam > 0, m is a whole number]
+assumes: [light with one wavelength hits the slits straight on, pattern is viewed far away, waves at the slits are in step]
+does_not_apply_to: [patterns close to the slits, light arriving at an angle]
+
+derived_from: []
+same_effect_as: []
+related: [double_slit_maxima]
+
+lean_status: proved
+sources:
+  - {supports: Where the bright lines appear, url: 'https://openstax.org/books/university-physics-volume-3/pages/4-4-diffraction-gratings'}
+review:
+  physics: pending
+  lean_meaning: pending

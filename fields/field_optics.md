@@ -23,6 +23,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Bright lines from a diffraction grating](../physics/optics/diffraction/diffraction_grating_maxima/diffraction_grating_maxima.md) | `d * sin(theta) = m * lam` | Derived formula | Proved from its stated assumptions |
 | [Bright lines from a double slit](../physics/optics/optical_interference/double_slit_maxima/double_slit_maxima.md) | `d * sin(theta) = m * lam` | Derived formula | Proved from its stated assumptions |
 | [Critical angle](../physics/optics/reflection/critical_angle/critical_angle.md) | `sin(theta_c) = n_2 / n_1` | Derived formula | Proved from its stated assumptions |
 | [Curved mirror equation](../physics/optics/lenses_and_mirrors/mirror_equation/mirror_equation.md) | `1 / d_o + 1 / d_i = 2 / R` | Derived formula | Proved from its stated assumptions |

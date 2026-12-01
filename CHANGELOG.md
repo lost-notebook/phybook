@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add bright lines from a diffraction grating rule
+
+- **Changed:** `diffraction_grating_maxima`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Wave Physics, Acoustics and Optics.
+
 ## 2026-12-01: Add bright lines from a double slit rule
 
 - **Changed:** `double_slit_maxima`
