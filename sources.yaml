@@ -1,7 +1,8 @@
-# The only websites that entries may cite.
+# The only websites and exact pages that entries may cite.
 # Open every page before citing it, and check that it supports the entry.
 # Cite sources, but never copy their text. Ask the owner before adding a site.
-# A URL is allowed if its host is listed here or is a subdomain of a listed host.
+# Under `sources`, a URL is allowed if its host is listed or is a subdomain of a listed host.
+# Under `pages`, only the exact URL is allowed, not the rest of its site.
 
 sources:
   - {name: OpenStax, host: openstax.org, use: Textbook physics}
@@ -10,4 +11,34 @@ sources:
   - {name: BIPM, host: bipm.org, use: The SI system of units}
   - {name: The Feynman Lectures on Physics, host: feynmanlectures.caltech.edu, use: Textbook physics}
   - {name: MIT OpenCourseWare, host: ocw.mit.edu, use: University courses}
-  - {name: MIT course notes, host: web.mit.edu, use: University course notes published by MIT}
+
+# These pages can stay for now, but will be replaced over time. Don't add more.
+# A page being listed here doesn't mean that it supports an entry.
+pages:
+  - "https://web.mit.edu/1.63/www/Lec-notes/chap6_porous/6-1darcy-Emp.pdf"
+  - "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node117.html"
+  - "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node118.html"
+  - "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node121.html"
+  - "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node123.html"
+  - "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node129.html"
+  - "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node131.html"
+  - "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node134.html"
+  - "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node135.html"
+  - "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node64.html"
+  - "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node86.html"
+  - "https://web.mit.edu/16.unified/www/SPRING/materials/Lectures/M4.7-Unified09.pdf"
+  - "https://web.mit.edu/2.016/www/handouts/2005Reading7.pdf"
+  - "https://web.mit.edu/6.012/www/SP07-L14.pdf"
+  - "https://web.mit.edu/6.014/www/handouts/lecture24_notes.pdf"
+  - "https://web.mit.edu/6.101/www/reference/Photodiode_Characteristics.pdf"
+  - "https://web.mit.edu/aeroastro/www/people/dnewman/pdf2/Exoskeleton%20Energetics_2017.pdf"
+  - "https://web.mit.edu/course/22/22.09/ClassHandouts/Charged%20Particle%20Accel/CHAP09.PDF"
+  - "https://web.mit.edu/course/3/3.11/www/modules/bdisp.pdf"
+  - "https://web.mit.edu/course/3/3.11/www/modules/bstress.pdf"
+  - "https://web.mit.edu/course/3/3.11/www/modules/frac.pdf"
+  - "https://web.mit.edu/course/3/3.11/www/modules/pv.pdf"
+  - "https://web.mit.edu/course/3/3.11/www/modules/torsion.pdf"
+  - "https://web.mit.edu/course/3/3.11/www/modules/yield.pdf"
+  - "https://web.mit.edu/drela/Public/web/qprop/motor1_theory.pdf"
+  - "https://web.mit.edu/snively/www/2_006%20Coursenotes.pdf"
+  - "https://web.mit.edu/sp255/www/reference_vault/Friction%20Large%20Format.pdf"

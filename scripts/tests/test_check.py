@@ -78,6 +78,23 @@ class CheckTests(unittest.TestCase):
                 self.expect(message)
                 (self.root / PUSH / "meta.yaml").write_text(original)
 
+    def test_listed_pages_are_exact(self):
+        def use(url):
+            self.edit(PUSH + "meta.yaml", lambda d: d["sources"][0].update(url=url))
+
+        page = "https://notes.example.edu/course/a.pdf"
+        use(page)
+        self.assertEqual(check(self.root), [])
+        for url in ("https://notes.example.edu/", "https://notes.example.edu/course/b.pdf",
+                    page + "/more", page + "?x=1", page + "#page=2",
+                    "http://notes.example.edu/course/a.pdf",
+                    "http://notes.example.edu/insecure.pdf",
+                    "https://www.notes.example.edu/course/a.pdf",
+                    "https://notes.example.edu.evil.com/course/a.pdf"):
+            with self.subTest(url=url):
+                use(url)
+                self.expect("isn't approved")
+
     def test_manual_units_are_not_checked(self):
         self.edit(PUSH + "meta.yaml", lambda d: d.update(formula="F = dp/dt of x",
                                                          unit_check="manual"))

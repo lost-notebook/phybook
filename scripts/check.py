@@ -148,7 +148,8 @@ class Checker:
         for source in m["sources"]:
             if not isinstance(source, dict) or not source.get("supports"):
                 self.err(where, "each source needs a url and what it supports")
-            elif not source_allowed(source.get("url", ""), self.lib.source_hosts):
+            elif not source_allowed(source.get("url", ""), self.lib.source_hosts,
+                                    self.lib.source_pages):
                 self.err(where, f"source `{source.get('url')}` isn't approved")
 
     def lean(self, where: str, e: Entry) -> None:

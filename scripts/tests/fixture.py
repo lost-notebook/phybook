@@ -77,7 +77,9 @@ def build(root: Path) -> None:
         "checklist_statuses": ["planned", "in_progress", "done"],
         "unit_checks": ["automatic", "manual"],
     })
-    dump(root / "sources.yaml", {"sources": [{"name": "OpenStax", "host": "openstax.org"}]})
+    dump(root / "sources.yaml", {"sources": [{"name": "OpenStax", "host": "openstax.org"}],
+                                  "pages": ["https://notes.example.edu/course/a.pdf",
+                                            "http://notes.example.edu/insecure.pdf"]})
     forces = root / "physics/mech/forces"
     for rule in ("push", "pull"):
         dump(forces / rule / "meta.yaml", meta(rule))

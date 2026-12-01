@@ -90,6 +90,7 @@ class Library:
     root: Path
     taxonomy: dict
     source_hosts: list[str]
+    source_pages: list[str] = field(default_factory=list)
     entries: dict[str, Entry] = field(default_factory=dict)
     objects: dict[str, Object] = field(default_factory=dict)
     checklists: dict[str, dict] = field(default_factory=dict)
@@ -118,8 +119,10 @@ class Library:
 
 
 def load(root: Path = ROOT) -> Library:
-    sources = load_yaml(root / "sources.yaml").get("sources") or []
-    lib = Library(root, load_yaml(root / "taxonomy.yaml"), [s["host"] for s in sources])
+    approved = load_yaml(root / "sources.yaml")
+    sources = approved.get("sources") or []
+    lib = Library(root, load_yaml(root / "taxonomy.yaml"), [s["host"] for s in sources],
+                  approved.get("pages") or [])
 
     def add(entry: Entry) -> None:
         if entry.id in lib.entries:
@@ -146,11 +149,12 @@ def notes(root: Path) -> list[Path]:
     return found
 
 
-def source_allowed(url: str, hosts: list[str]) -> bool:
+def source_allowed(url: str, hosts: list[str], pages: list[str]) -> bool:
+    """Allow any HTTPS page on a listed host, or an exact listed page."""
     parsed = urlparse(str(url))
     host = parsed.hostname or ""
-    return parsed.scheme == "https" and any(
-        host == h or host.endswith("." + h) for h in hosts)
+    return parsed.scheme == "https" and (
+        url in pages or any(host == h or host.endswith("." + h) for h in hosts))
 
 
 IMPORT = re.compile(r"^\s*(?:public\s+)?(?:meta\s+)?import\s+(?:all\s+)?(\S+)", re.M)

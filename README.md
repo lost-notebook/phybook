@@ -55,7 +55,7 @@ Connections between notes are written in YAML files. After changing one, run `py
 | [`objects/`](objects/objects.md) | Book 2: objects and their situations |
 | `fields/` | Pages for 30 everyday fields and 7 other fields |
 | [`taxonomy.yaml`](taxonomy.yaml) | Allowed sectors, topics, fields, kinds and statuses |
-| [`sources.yaml`](sources.yaml) | Websites that entries may cite |
+| [`sources.yaml`](sources.yaml) | Websites and exact pages that entries may cite |
 | `templates/` | Starting files for new entries |
 | `scripts/` | Scripts that update and check the library |
 | [`CHANGELOG.md`](CHANGELOG.md) | What changed and why |

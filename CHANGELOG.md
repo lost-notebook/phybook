@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Allow only listed pages from web.mit.edu
+
+- **Changed:** `sources.yaml`, `scripts/library.py`, `scripts/check.py`, script tests and `README.md`
+- **What:** Allows the 27 web.mit.edu pages still cited, instead of the whole site. Adds tests for other pages, subdomains, similar-looking URLs and URLs without HTTPS.
+- **Why:** The site also hosts personal files and work from outside MIT. These pages can stay while they're replaced over time, but being listed doesn't mean they support an entry.
+
 ## 2026-12-01: Correct the source description for belt friction
 
 - **Changed:** `belt_friction`
