@@ -45,7 +45,7 @@ Use kelvin in gas laws, radiation, entropy and efficiency limits. For temperatur
 
 - **Topic:** [Temperature](../temperature.md)
 - **Fields:** [Thermodynamics](../../../../fields/field_thermodynamics.md), [Heat Transfer](../../../../fields/field_heat_transfer.md)
-- **Related:** [Ideal gas law](../../gases/ideal_gas_law/ideal_gas_law.md)
+- **Related:** [Entropy change at constant temperature](../../entropy/entropy_change/entropy_change.md), [Ideal gas law](../../gases/ideal_gas_law/ideal_gas_law.md)
 
 ## Sources
 

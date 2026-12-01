@@ -10,7 +10,7 @@ rules:
   - {id: constant_pressure_work, kind: derived, topic: gases, status: done}
   - {id: isothermal_work, kind: derived, topic: gases, status: done}
   - {id: adiabatic_process, kind: derived, topic: gases, status: done}
-  - {id: entropy_change, kind: definition, topic: entropy, status: planned}
+  - {id: entropy_change, kind: definition, topic: entropy, status: done}
   - {id: second_law_thermodynamics, kind: law, topic: laws_of_thermodynamics, status: planned}
   - {id: heat_engine_balance, kind: derived, topic: heat_engines, status: planned}
   - {id: engine_efficiency, kind: definition, topic: heat_engines, status: planned}

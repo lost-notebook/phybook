@@ -1,0 +1,55 @@
+---
+tags: [rule, definition]
+---
+
+# Entropy change at constant temperature
+
+<!-- BEGIN GENERATED: facts -->
+**Definition**
+
+```text
+dS = Q / T
+```
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| `dS` | entropy change of the system | `J/K` |
+| `Q` | heat added to the system reversibly | `J` |
+| `T` | constant absolute temperature | `K` |
+
+- **Conditions:** `T > 0`
+- **Assumes:** constant temperature; reversible heat transfer, or a large heat source that stays at one temperature
+- **Doesn't apply to:** changing temperature without an integral
+- **Lean:** Stated, not proved ([Formula.lean](Formula.lean))
+- **Units:** checked automatically
+- **Human review:** physics pending, Lean meaning pending
+<!-- END GENERATED: facts -->
+
+## What it means
+
+This gives the entropy change when heat is added at constant temperature. The same heat changes entropy more at a lower temperature. When heat leaves, `Q` is negative.
+
+## Worked example
+
+A large water bath stays at 300 K as it takes in 600 J (made-up values). Its entropy rises by `600 / 300 = 2.0 J/K`.
+
+## When it works
+
+Use it for a large heat source or a reversible change at constant temperature. If temperature changes, use an integral along a reversible path between the same two states.
+
+## Common mistakes
+
+- Using Celsius instead of kelvin.
+- Using the actual heat from an irreversible change for an object whose temperature changes.
+
+<!-- BEGIN GENERATED: links -->
+## Connections
+
+- **Topic:** [Entropy](../entropy.md)
+- **Fields:** [Thermodynamics](../../../../fields/field_thermodynamics.md)
+- **Related:** [Celsius to kelvin](../../temperature/celsius_to_kelvin/celsius_to_kelvin.md)
+
+## Sources
+
+- <https://openstax.org/books/university-physics-volume-2/pages/4-6-entropy>: Entropy change for reversible heat transfer
+<!-- END GENERATED: links -->
