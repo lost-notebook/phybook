@@ -23,6 +23,12 @@ tags: [field]
 |---|---|---|---|
 | [Energy released in a nuclear reaction](../physics/nuclear_physics/nuclear_reactions/nuclear_reaction_energy/nuclear_reaction_energy.md) | `Q = (m_i - m_f) * c_0**2` | Derived formula | Proved from its stated assumptions |
 
+### [Particle physics and quantum fields](../physics/particle_physics_and_quantum_fields/particle_physics_and_quantum_fields.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Conservation of electric charge](../physics/particle_physics_and_quantum_fields/particles_and_conservation_laws/electric_charge_conservation/electric_charge_conservation.md) | `sum of q_j over starting particles = sum of q_j over final particles` | Law | Stated, not proved |
+
 ## Objects
 
 No objects yet.

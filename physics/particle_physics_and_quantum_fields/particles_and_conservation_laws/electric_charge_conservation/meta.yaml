@@ -1,0 +1,26 @@
+id: electric_charge_conservation
+title: Conservation of electric charge
+kind: law
+sector: particle_physics_and_quantum_fields
+topic: particles_and_conservation_laws
+also_in: []
+fields: [particle_physics_and_quantum_fields]
+
+formula: "sum of q_j over starting particles = sum of q_j over final particles"
+unit_check: manual
+symbols:
+  q_j: {meaning: 'electric charge, using units of proton charge of particle j', unit: '1'}
+constraints: []
+assumes: [isolated reaction, all starting and final particles are included]
+does_not_apply_to: [proving a reaction can happen by itself]
+
+derived_from: []
+same_effect_as: []
+related: [nuclear_reaction_energy]
+
+lean_status: stated
+sources:
+  - {supports: Conserved quantities in particle reactions, url: 'https://openstax.org/books/university-physics-volume-3/pages/11-2-particle-conservation-laws'}
+review:
+  physics: pending
+  lean_meaning: pending
