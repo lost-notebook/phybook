@@ -12,6 +12,7 @@ tags: [situation]
 | Effect | Direction | Calculate with | Also described by (don't add again) |
 |---|---|---|---|
 | heat taken from the cold space | from the cold space into the refrigerant | [Refrigerator performance (COP)](../../../physics/thermodynamics_and_heat_transfer/heat_engines/refrigerator_performance/refrigerator_performance.md) | – |
+| work put in | into the refrigerant | [Refrigerator performance (COP)](../../../physics/thermodynamics_and_heat_transfer/heat_engines/refrigerator_performance/refrigerator_performance.md) | – |
 | heat released to the room | from the refrigerant into the room | [Refrigerator energy balance](../../../physics/thermodynamics_and_heat_transfer/heat_engines/refrigerator_balance/refrigerator_balance.md) | – |
 | heat leaking in through the walls | from the room into the cold space | [Thermal resistances in series](../../../physics/thermodynamics_and_heat_transfer/conduction/series_thermal_resistance/series_thermal_resistance.md) | – |
 

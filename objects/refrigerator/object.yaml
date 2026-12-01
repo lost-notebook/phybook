@@ -31,6 +31,9 @@ situations:
   - name: heat taken from the cold space
     direction: from the cold space into the refrigerant
     calculate_with: refrigerator_performance
+  - name: work put in
+    direction: into the refrigerant
+    calculate_with: refrigerator_performance
   - name: heat released to the room
     direction: from the refrigerant into the room
     calculate_with: refrigerator_balance

@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add work to the running refrigerator
+
+- **Changed:** `refrigerator_running`
+- **What:** Adds the work put into the refrigerant.
+- **Why:** The listed energy flows couldn't balance without it. The heat leak still isn't counted twice.
+
 ## 2026-12-01: Remove unsuitable rules from solar cell in sunlight
 
 - **Changed:** `solar_cell_in_sunlight`
