@@ -1,0 +1,27 @@
+id: paper_plane_glide_distance
+title: 'Paper plane: steady glide distance'
+kind: derived
+object: paper_plane
+fields: [aerodynamics]
+
+formula: "d = r_LD * h"
+unit_check: automatic
+symbols:
+  d: {meaning: horizontal distance, unit: m}
+  r_LD: {meaning: lift-to-drag ratio, unit: '1'}
+  h: {meaning: height lost during the steady glide, unit: m}
+constraints: [h > 0, r_LD > 0]
+assumes: [still air, steady glide the whole way down, constant lift-to-drag ratio]
+does_not_apply_to: [the throw, 'turns, loops or stalls', wind]
+
+derived_from: [lift_to_drag_ratio, glide_ratio]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: How the glide angle relates to lift and drag, url: 'https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/glide-angle/'}
+  - {supports: How the lift-to-drag ratio affects gliding, url: 'https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-to-drag-ratio/'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -49,6 +49,7 @@ Use it in still air, once the speed and direction are steady. Wind and rising or
 - **Topic:** [Lift](../lift.md)
 - **Fields:** [Aerodynamics](../../../../fields/field_aerodynamics.md)
 - **Builds on:** [Weight on a slope](../../../classical_mechanics/forces/weight_on_slope/weight_on_slope.md), [Newton's second law](../../../classical_mechanics/dynamics/newton_second_law/newton_second_law.md)
+- **Used in results:** [Paper plane: steady glide distance](../../../../objects/paper_plane/results/paper_plane_glide_distance/paper_plane_glide_distance.md)
 - **Related:** [Lift-to-drag ratio](../lift_to_drag_ratio/lift_to_drag_ratio.md)
 - **Situations:** [Paper plane: Steady glide](../../../../objects/paper_plane/situations/paper_plane_gliding.md)
 - **Objects:** [Paper plane](../../../../objects/paper_plane/paper_plane.md)

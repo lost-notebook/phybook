@@ -46,6 +46,7 @@ The ratio changes with speed and the wing's angle. Use the drag of the **whole a
 
 - **Topic:** [Lift](../lift.md)
 - **Fields:** [Aerodynamics](../../../../fields/field_aerodynamics.md)
+- **Used in results:** [Paper plane: steady glide distance](../../../../objects/paper_plane/results/paper_plane_glide_distance/paper_plane_glide_distance.md)
 - **Related:** [Lift](../lift_force/lift_force.md), [Air drag](../../drag/air_drag/air_drag.md), [Steady glide](../glide_ratio/glide_ratio.md)
 - **Situations:** [Paper plane: Steady glide](../../../../objects/paper_plane/situations/paper_plane_gliding.md)
 - **Objects:** [Paper plane](../../../../objects/paper_plane/paper_plane.md)

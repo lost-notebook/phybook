@@ -49,7 +49,9 @@ situations:
   - glide_ratio
   - induced_drag
   - reynolds_number
-  results: []
+  results:
+  - paper_plane_glide_distance
   missing_rules: []
-results: []
+results:
+- paper_plane_glide_distance
 missing_rules: []

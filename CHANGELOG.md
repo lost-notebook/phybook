@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add paper plane: steady glide distance result
+
+- **Changed:** `paper_plane_glide_distance`
+- **What:** Added this object result, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Fluid Mechanics and Aerodynamics.
+
 ## 2026-12-01: Add situation: Paper plane, steady glide
 
 - **Changed:** `paper_plane_gliding`
