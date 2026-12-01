@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Remove the size limit from normal strain
+
+- **Changed:** `normal_strain`
+- **What:** Describes average engineering strain at any size, and keeps the final length above zero. Both reviews stay pending.
+- **Why:** Its source gives the definition without a size limit. Rules that need small strain already say so. The formula is unchanged.
+
 ## 2026-12-01: Explain the smooth shape limit for a guitar string
 
 - **Changed:** `guitar_string_plucked`

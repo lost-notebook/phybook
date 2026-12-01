@@ -6,8 +6,8 @@ public import Mathlib
 
 namespace Phybook.normal_strain
 
-/-- Normal strain: `eps = dL / L_0`. `eps`: strain, positive when stretched; `dL`: change in length
-(m); `L_0`: original length (m). -/
+/-- Normal strain: `eps = dL / L_0`. `eps`: average engineering strain along the
+original length, positive when stretched; `dL`: change in length (m); `L_0`: original length (m). -/
 def formula (ε ΔL L_0 : ℝ) : Prop :=
   ε = ΔL / L_0
 

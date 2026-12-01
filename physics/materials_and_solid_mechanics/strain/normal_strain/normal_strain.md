@@ -13,13 +13,13 @@ eps = dL / L_0
 
 | Symbol | Meaning | Unit |
 |---|---|---|
-| `eps` | strain, positive when stretched | none |
+| `eps` | average engineering strain along the original length, positive when stretched | none |
 | `dL` | change in length | `m` |
 | `L_0` | original length | `m` |
 
-- **Conditions:** `L_0 > 0`
-- **Assumes:** small, even stretch
-- **Doesn't apply to:** large strains
+- **Conditions:** `L_0 > 0`; `dL > -L_0`
+- **Assumes:** both lengths are measured along the same line in the material
+- **Doesn't apply to:** true strain; strain at one point when the stretch is uneven
 - **Lean:** Stated, not proved ([Formula.lean](Formula.lean))
 - **Units:** checked automatically
 - **Human review:** physics pending, Lean meaning pending
@@ -27,7 +27,7 @@ eps = dL / L_0
 
 ## What it means
 
-Strain is the change in length compared with the original length, so it has no unit.
+This is **average engineering strain**: the change in length divided by the original length. It has no unit. It equals the strain at each point only if the stretch is even along that length.
 
 ## Worked example
 
@@ -35,11 +35,12 @@ A 2.0 m wire stretches by 0.0010 m (made-up values). Its strain is `0.0010 / 2.0
 
 ## When it works
 
-Use it for small, even changes in length. Large changes often use a different definition, called true strain.
+This definition works for any size of change, as long as the final length is more than zero. **Other formulas that use strain may only work when it's small**, so check their limits. True strain has a different definition.
 
 ## Common mistakes
 
 - Dividing by the new length when using this definition.
+- Treating an average as the strain at every point.
 - Mixing millimetres and metres.
 
 <!-- BEGIN GENERATED: links -->
