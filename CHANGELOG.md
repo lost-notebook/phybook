@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add the library loader
+
+- **Changed:** `scripts/library.py`
+- **What:** Added shared code that finds and reads rules, objects, results, checklists and Lean imports.
+- **Why:** So every script reads the library in the same way.
+
 ## 2026-12-01: Add unit checks for formulas
 
 - **Changed:** `scripts/units.py`, `scripts/tests/`
