@@ -1,0 +1,28 @@
+id: youngs_modulus
+title: Hooke's law for materials
+kind: experimental
+sector: materials_and_solid_mechanics
+topic: elasticity
+also_in: []
+fields: [mechanics_of_materials]
+
+formula: "sigma = E * eps"
+unit_check: automatic
+symbols:
+  sigma: {meaning: normal stress, unit: Pa}
+  E: {meaning: measured Young's modulus, unit: Pa}
+  eps: {meaning: strain in the same direction, unit: '1'}
+constraints: [E > 0]
+assumes: [pulled or squashed in one direction only, 'small strains, within the linear elastic range', constant temperature]
+does_not_apply_to: [after yielding, stress in several directions]
+
+derived_from: []
+same_effect_as: []
+related: [spring_force]
+
+lean_status: stated
+sources:
+  - {supports: 'Stress, strain and elastic moduli', url: 'https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus'}
+review:
+  physics: pending
+  lean_meaning: pending

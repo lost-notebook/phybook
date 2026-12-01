@@ -7,7 +7,7 @@ rules:
   - {id: film_parameter, kind: definition, topic: wear_and_lubrication, status: done}
   - {id: normal_stress, kind: definition, topic: stress, status: done}
   - {id: normal_strain, kind: definition, topic: strain, status: done}
-  - {id: youngs_modulus, kind: experimental, topic: elasticity, status: planned}
+  - {id: youngs_modulus, kind: experimental, topic: elasticity, status: done}
   - {id: poisson_ratio, kind: definition, topic: elasticity, status: planned}
   - {id: shear_modulus, kind: experimental, topic: elasticity, status: planned}
   - {id: rod_extension, kind: derived, topic: elasticity, status: planned}
