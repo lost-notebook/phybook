@@ -53,7 +53,7 @@ Use it for a well-insulated gas, or a change quick enough for little heat to tra
 - **Topic:** [Gases](../gases.md)
 - **Fields:** [Thermodynamics](../../../../fields/field_thermodynamics.md)
 - **Builds on:** [Ideal gas law](../ideal_gas_law/ideal_gas_law.md)
-- **Related:** [First law of thermodynamics](../../laws_of_thermodynamics/first_law_thermodynamics/first_law_thermodynamics.md), [Work by a gas at constant temperature](../isothermal_work/isothermal_work.md)
+- **Related:** [First law of thermodynamics](../../laws_of_thermodynamics/first_law_thermodynamics/first_law_thermodynamics.md), [Work by a gas at constant temperature](../isothermal_work/isothermal_work.md), [Cooling of rising dry air](../../../earth_and_environmental_physics/atmosphere/dry_lapse_rate/dry_lapse_rate.md)
 
 ## Sources
 

@@ -1,0 +1,29 @@
+id: dry_lapse_rate
+title: Cooling of rising dry air
+kind: derived
+sector: earth_and_environmental_physics
+topic: atmosphere
+also_in: []
+fields: [atmospheric_physics, thermodynamics]
+
+formula: "Gam = g / c_p"
+unit_check: automatic
+symbols:
+  Gam: {meaning: temperature drop for each metre the air rises, unit: K/m}
+  g: {meaning: strength of gravity, unit: m/s^2}
+  c_p: {meaning: specific heat of air at constant pressure, unit: J/(kg*K)}
+constraints: [g > 0, c_p > 0]
+assumes: [rising air doesn't mix or exchange heat, no water vapour condenses, its pressure matches the air around it, surrounding air has balanced pressure and almost the same density]
+does_not_apply_to: [air inside clouds, the temperature of still air]
+
+derived_from: []
+same_effect_as: []
+related: [adiabatic_process, first_law_thermodynamics, barometric_formula]
+
+lean_status: proved
+sources:
+  - {supports: Cooling when a gas expands without heat transfer, url: 'https://openstax.org/books/university-physics-volume-2/pages/3-6-adiabatic-processes-for-an-ideal-gas'}
+  - {supports: Pressure balance in a still fluid, url: 'https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure'}
+review:
+  physics: pending
+  lean_meaning: pending
