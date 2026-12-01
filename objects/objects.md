@@ -8,6 +8,7 @@ This book shows what acts on an object in each situation, and links to the rules
 
 <!-- BEGIN GENERATED: links -->
 - [Ball](ball/ball.md)
+- [Box on a ramp](box_on_ramp/box_on_ramp.md)
 - [Motor](motor/motor.md)
 - [Motor with propeller](motor_with_propeller/motor_with_propeller.md)
 - [Propeller](propeller/propeller.md)

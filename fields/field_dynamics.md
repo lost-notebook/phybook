@@ -30,5 +30,6 @@ tags: [field]
 ## Objects
 
 - [Ball](../objects/ball/ball.md)
+- [Box on a ramp](../objects/box_on_ramp/box_on_ramp.md)
 - [Motor with propeller](../objects/motor_with_propeller/motor_with_propeller.md)
 <!-- END GENERATED: links -->

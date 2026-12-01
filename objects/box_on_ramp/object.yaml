@@ -1,0 +1,25 @@
+id: box_on_ramp
+title: Box on a ramp
+fields:
+- dynamics
+- statics
+- tribology
+directions: Down the ramp is positive for motion. The normal force points away from the ramp.
+parts: []
+properties:
+  m:
+    meaning: mass of the box
+    unit: kg
+  theta:
+    meaning: ramp angle from horizontal
+    unit: rad
+  mu_s:
+    meaning: coefficient of static friction
+    unit: '1'
+  mu_k:
+    meaning: coefficient of kinetic friction
+    unit: '1'
+rules: []
+situations: []
+results: []
+missing_rules: []

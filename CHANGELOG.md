@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add box on a ramp object
+
+- **Changed:** `box_on_ramp`
+- **What:** Added its parts, properties, directions and signs, and links to rules.
+- **Why:** Needed for Kinematics and Dynamics.
+
 ## 2026-12-01: Add ball: maximum height without air drag result
 
 - **Changed:** `ball_maximum_height`
