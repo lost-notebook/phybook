@@ -8,7 +8,7 @@ namespace Phybook.bending_strain
 
 /-- Compare the length of each layer's arc. -/
 theorem proof : statement := by
-  rintro ε y R_b θ ΔL ⟨hR, hθ, h1, h2⟩
+  rintro ε y R_b θ ΔL ⟨hR, _, hθ, h1, h2⟩
   simp only [Phybook.normal_strain.formula] at *
   unfold formula
   rw [h2, h1]

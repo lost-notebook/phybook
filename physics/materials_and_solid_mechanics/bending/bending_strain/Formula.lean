@@ -15,7 +15,7 @@ def formula (ε y R_b : ℝ) : Prop :=
 
 /-- Everything the result needs. -/
 def assumptions (ε y R_b θ ΔL : ℝ) : Prop :=
-  0 < R_b ∧ 0 < θ ∧ ΔL = (R_b + y) * θ - R_b * θ ∧ Phybook.normal_strain.formula ε ΔL (R_b * θ)
+  0 < R_b ∧ -R_b < y ∧ 0 < θ ∧ ΔL = (R_b + y) * θ - R_b * θ ∧ Phybook.normal_strain.formula ε ΔL (R_b * θ)
 
 /-- The assumptions lead to the formula. -/
 abbrev statement : Prop :=

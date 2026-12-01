@@ -17,7 +17,7 @@ eps = y / R_b
 | `y` | distance from the unstretched layer, toward the outside of the bend | `m` |
 | `R_b` | radius of the bend, measured to the unstretched layer | `m` |
 
-- **Conditions:** `R_b > 0`
+- **Conditions:** `R_b > 0`; `y > -R_b`
 - **Assumes:** flat cross-sections stay flat; even bend
 - **Doesn't apply to:** very sharp bends
 - **Lean:** Proved from its stated assumptions ([Formula.lean](Formula.lean), [Proof.lean](Proof.lean))

@@ -12,7 +12,7 @@ symbols:
   eps: {meaning: 'strain, positive when stretched', unit: '1'}
   y: {meaning: 'distance from the unstretched layer, toward the outside of the bend', unit: m}
   R_b: {meaning: 'radius of the bend, measured to the unstretched layer', unit: m}
-constraints: [R_b > 0]
+constraints: [R_b > 0, y > -R_b]
 assumes: [flat cross-sections stay flat, even bend]
 does_not_apply_to: [very sharp bends]
 

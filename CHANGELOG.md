@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Keep layer lengths above zero in bending strain
+
+- **Changed:** `bending_strain`
+- **What:** Adds y > -R_b to the page and Lean. Both reviews stay pending.
+- **Why:** Without this limit, a layer on the inside of a bend could have zero or negative length. Bending stress is updated separately, and the paper clip result has its own limit.
+
 ## 2026-12-01: Remove the size limit from normal strain
 
 - **Changed:** `normal_strain`
