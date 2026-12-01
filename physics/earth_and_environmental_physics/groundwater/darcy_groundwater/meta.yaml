@@ -1,0 +1,30 @@
+id: darcy_groundwater
+title: Darcy's law for groundwater
+kind: experimental
+sector: earth_and_environmental_physics
+topic: groundwater
+also_in: [fluid_dynamics]
+fields: [environmental_physics, fluid_mechanics]
+
+formula: "Q = K * A * dh / L"
+unit_check: automatic
+symbols:
+  Q: {meaning: volume flow rate, unit: m^3/s}
+  K: {meaning: measured hydraulic conductivity, unit: m/s}
+  A: {meaning: 'whole area, including solid material', unit: m^2}
+  dh: {meaning: drop in water level (hydraulic head), unit: m}
+  L: {meaning: distance along the flow, unit: m}
+constraints: [K > 0, A > 0, L > 0]
+assumes: ['slow, smooth and steady flow', all the spaces are filled with water, uniform material and one direction of flow]
+does_not_apply_to: [fast flow or large cracks, ground that isn't full of water, water safety decisions]
+
+derived_from: []
+same_effect_as: []
+related: [volume_flow_rate, fourier_conduction]
+
+lean_status: stated
+sources:
+  - {supports: Darcy's experiments and law, url: 'https://web.mit.edu/1.63/www/Lec-notes/chap6_porous/6-1darcy-Emp.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

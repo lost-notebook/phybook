@@ -34,6 +34,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Air pressure with height (constant temperature)](../physics/earth_and_environmental_physics/atmosphere/barometric_formula/barometric_formula.md) | `p = p_0 * exp(-M * g * h / (R * T))` | Derived formula | Proved from its stated assumptions |
+| [Darcy's law for groundwater](../physics/earth_and_environmental_physics/groundwater/darcy_groundwater/darcy_groundwater.md) | `Q = K * A * dh / L` | Experimental formula | Stated, not proved |
 
 ### [Biophysics](../physics/biophysics/biophysics.md)
 

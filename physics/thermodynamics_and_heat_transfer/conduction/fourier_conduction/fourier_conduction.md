@@ -51,7 +51,7 @@ Use it after temperatures stop changing, and when little heat flows out through 
 - **Topic:** [Conduction](../conduction.md)
 - **Fields:** [Heat Transfer](../../../../fields/field_heat_transfer.md)
 - **Used to derive:** [Thermal resistance of a flat wall](../wall_thermal_resistance/wall_thermal_resistance.md)
-- **Related:** [Fick's first law](../../../materials_and_solid_mechanics/diffusion/fick_first_law/fick_first_law.md), [Biot number](../../convection/biot_number/biot_number.md)
+- **Related:** [Darcy's law for groundwater](../../../earth_and_environmental_physics/groundwater/darcy_groundwater/darcy_groundwater.md), [Fick's first law](../../../materials_and_solid_mechanics/diffusion/fick_first_law/fick_first_law.md), [Biot number](../../convection/biot_number/biot_number.md)
 - **Situations:** [Refrigerator: Running steadily](../../../../objects/refrigerator/situations/refrigerator_running.md)
 - **Objects:** [Refrigerator](../../../../objects/refrigerator/refrigerator.md)
 

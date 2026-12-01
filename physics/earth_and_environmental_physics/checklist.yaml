@@ -11,6 +11,6 @@ rules:
   - {id: planet_temperature, kind: derived, topic: climate_and_energy_balance, status: done}
   - {id: simple_greenhouse, kind: derived, topic: climate_and_energy_balance, status: done}
   - {id: gaussian_plume, kind: experimental, topic: pollution, status: done}
-  - {id: darcy_groundwater, kind: experimental, topic: groundwater, status: planned}
+  - {id: darcy_groundwater, kind: experimental, topic: groundwater, status: done}
   - {id: wind_power, kind: derived, topic: renewable_energy, status: planned}
   - {id: betz_limit, kind: derived, topic: renewable_energy, status: planned}

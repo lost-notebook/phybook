@@ -24,5 +24,6 @@ tags: [sector]
 
 ## Related rules stored elsewhere
 
+- [Darcy's law for groundwater](../earth_and_environmental_physics/groundwater/darcy_groundwater/darcy_groundwater.md)
 - [Load factor (g-force)](../classical_mechanics/forces/load_factor/load_factor.md)
 <!-- END GENERATED: links -->

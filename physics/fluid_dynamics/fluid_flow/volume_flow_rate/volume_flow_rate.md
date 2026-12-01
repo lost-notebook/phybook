@@ -47,7 +47,7 @@ Use the average speed **straight through** the area. The speed is usually higher
 - **Topic:** [Fluid flow](../fluid_flow.md)
 - **Fields:** [Fluid Mechanics](../../../../fields/field_fluid_mechanics.md)
 - **Used in results:** [Water tank and tap: ideal flow rate](../../../../objects/water_tank_and_tap/results/water_tank_and_tap_flow_rate/water_tank_and_tap_flow_rate.md)
-- **Related:** [Mass flow rate](../mass_flow_rate/mass_flow_rate.md), [Poiseuille's law](../../viscosity/poiseuille_flow/poiseuille_flow.md)
+- **Related:** [Mass flow rate](../mass_flow_rate/mass_flow_rate.md), [Darcy's law for groundwater](../../../earth_and_environmental_physics/groundwater/darcy_groundwater/darcy_groundwater.md), [Poiseuille's law](../../viscosity/poiseuille_flow/poiseuille_flow.md)
 - **Situations:** [Water tank and tap: Open, with friction ignored](../../../../objects/water_tank_and_tap/situations/water_tank_and_tap_flowing.md)
 - **Objects:** [Water tank and tap](../../../../objects/water_tank_and_tap/water_tank_and_tap.md)
 
