@@ -18,6 +18,7 @@ tags: [field]
 | [Equivalence ratio](../physics/thermodynamics_and_heat_transfer/combustion/equivalence_ratio/equivalence_ratio.md) | `phi = AF_st / AF` | Definition | Stated, not proved |
 | [Heat engine efficiency](../physics/thermodynamics_and_heat_transfer/heat_engines/engine_efficiency/engine_efficiency.md) | `e = W / Q_h` | Definition | Stated, not proved |
 | [Heat engine energy balance](../physics/thermodynamics_and_heat_transfer/heat_engines/heat_engine_balance/heat_engine_balance.md) | `W = Q_h - Q_c` | Derived formula | Proved from its stated assumptions |
+| [Heat from burning fuel](../physics/thermodynamics_and_heat_transfer/combustion/combustion_heat/combustion_heat.md) | `Q = m_f * q_f` | Experimental formula | Stated, not proved |
 
 ## Objects
 

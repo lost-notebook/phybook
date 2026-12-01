@@ -20,6 +20,7 @@ tags: [field]
 | [First law of thermodynamics](../physics/thermodynamics_and_heat_transfer/laws_of_thermodynamics/first_law_thermodynamics/first_law_thermodynamics.md) | `dU = Q - W` | Law | Stated, not proved |
 | [Heat engine efficiency](../physics/thermodynamics_and_heat_transfer/heat_engines/engine_efficiency/engine_efficiency.md) | `e = W / Q_h` | Definition | Stated, not proved |
 | [Heat engine energy balance](../physics/thermodynamics_and_heat_transfer/heat_engines/heat_engine_balance/heat_engine_balance.md) | `W = Q_h - Q_c` | Derived formula | Proved from its stated assumptions |
+| [Heat from burning fuel](../physics/thermodynamics_and_heat_transfer/combustion/combustion_heat/combustion_heat.md) | `Q = m_f * q_f` | Experimental formula | Stated, not proved |
 | [Heat needed to change temperature](../physics/thermodynamics_and_heat_transfer/temperature/specific_heat/specific_heat.md) | `Q = m * c * dT` | Experimental formula | Stated, not proved |
 | [Ideal gas law](../physics/thermodynamics_and_heat_transfer/gases/ideal_gas_law/ideal_gas_law.md) | `p * V = n * R * T` | Experimental formula | Stated, not proved |
 | [Ideal gas with no heat transfer](../physics/thermodynamics_and_heat_transfer/gases/adiabatic_process/adiabatic_process.md) | `p_1 * V_1**gamma = p_2 * V_2**gamma` | Derived formula | Proved from its stated assumptions |
