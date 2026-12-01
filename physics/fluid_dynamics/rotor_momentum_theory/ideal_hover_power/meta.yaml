@@ -1,0 +1,30 @@
+id: ideal_hover_power
+title: Ideal hover power
+kind: derived
+sector: fluid_dynamics
+topic: rotor_momentum_theory
+also_in: []
+fields: [propulsion_physics]
+
+formula: "P = T * sqrt(T / (2 * rho * A))"
+unit_check: automatic
+symbols:
+  P: {meaning: ideal power given to the air, unit: W}
+  T: {meaning: thrust, unit: N}
+  rho: {meaning: air density, unit: kg/m^3}
+  A: {meaning: rotor disk area, unit: m^2}
+constraints: [T > 0, rho > 0, A > 0]
+assumes: [steady hover in still air, ideal uniform airflow without swirl, constant air density, away from the ground, no energy losses]
+does_not_apply_to: [climbing, descending, forward flight, close to the ground, motor or battery power]
+
+derived_from: [rotor_disk_power, hover_air_speed]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: 'Ideal power as thrust times the air speed at the disk, and why real power is higher', url: 'https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node86.html'}
+  - {supports: 'Equation 2.9 on page 38, which gives the air speed', url: 'https://ntrs.nasa.gov/api/citations/19790009640/downloads/19790009640.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

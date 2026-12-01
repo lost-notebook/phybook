@@ -47,6 +47,7 @@ It gives the ideal power in hover. Real power is higher because of losses in the
 
 - **Topic:** [Rotor momentum theory](../rotor_momentum_theory.md)
 - **Fields:** [Propulsion Physics](../../../../fields/field_propulsion_physics.md)
+- **Used to derive:** [Ideal hover power](../ideal_hover_power/ideal_hover_power.md)
 - **Related:** [Rotor energy balance](../rotor_energy_balance/rotor_energy_balance.md)
 
 ## Sources
