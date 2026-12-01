@@ -1,0 +1,29 @@
+id: continuity_equation
+title: Continuity equation
+kind: derived
+sector: fluid_dynamics
+topic: fluid_flow
+also_in: []
+fields: [fluid_mechanics]
+
+formula: "A_1 * v_1 = A_2 * v_2"
+unit_check: automatic
+symbols:
+  A_1: {meaning: area at point 1, unit: m^2}
+  v_1: {meaning: average speed at point 1, unit: m/s}
+  A_2: {meaning: area at point 2, unit: m^2}
+  v_2: {meaning: average speed at point 2, unit: m/s}
+constraints: [A_1 > 0, A_2 > 0]
+assumes: [steady flow, same density at both points, nothing enters or leaves between them]
+does_not_apply_to: [changing density, 'pipes that split, unless every branch is included']
+
+derived_from: [mass_flow_rate]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: 'Equal mass flow at two points, and the version for constant density', url: 'https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics'}
+review:
+  physics: pending
+  lean_meaning: pending
