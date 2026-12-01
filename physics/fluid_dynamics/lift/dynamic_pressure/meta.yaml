@@ -1,0 +1,28 @@
+id: dynamic_pressure
+title: Dynamic pressure
+kind: definition
+sector: fluid_dynamics
+topic: lift
+also_in: []
+fields: [aerodynamics]
+
+formula: "q = rho * v**2 / 2"
+unit_check: automatic
+symbols:
+  q: {meaning: dynamic pressure, unit: Pa}
+  rho: {meaning: air density, unit: kg/m^3}
+  v: {meaning: speed relative to the air, unit: m/s}
+constraints: [rho > 0]
+assumes: [density and speed are for the undisturbed air ahead of the object]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Dynamic pressure from density and speed, url: 'https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/dynamic-pressure/'}
+review:
+  physics: pending
+  lean_meaning: pending

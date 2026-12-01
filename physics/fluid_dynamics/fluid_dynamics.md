@@ -5,7 +5,7 @@ tags: [sector]
 # Fluid dynamics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 28 of 36 rules done. **Reviewed by a person:** 0 of 28.
+**Core checklist:** 29 of 36 rules done. **Reviewed by a person:** 0 of 29.
 
 ## Topics
 
@@ -14,7 +14,7 @@ tags: [sector]
 - [Fluid flow](fluid_flow/fluid_flow.md): 6 rules
 - [Viscosity](viscosity/viscosity.md): 2 rules
 - [Drag](drag/drag.md): 2 rules
-- Lift: no rules yet
+- [Lift](lift/lift.md): 1 rule
 - [Propellers](propellers/propellers.md): 4 rules
 - [Rotor momentum theory](rotor_momentum_theory/rotor_momentum_theory.md): 7 rules
 - [Turbulence](turbulence/turbulence.md): 1 rule
@@ -24,7 +24,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `dynamic_pressure` (planned)
 - `lift_force` (planned)
 - `lift_to_drag_ratio` (planned)
 - `glide_ratio` (planned)
