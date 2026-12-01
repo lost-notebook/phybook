@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: List missing rules as planned
+
+- **Changed:** checklists for classical mechanics, fluid dynamics, optics, and thermodynamics and heat transfer
+- **What:** Adds six missing rules as planned: flame speed, flammability limits of mixed fuels, wind drift, drag coefficient and Mach number, peak blast overpressure, and number of fibre modes.
+- **Why:** These rules still need a suitable approved source or a choice between versions, so the checklists shouldn't look complete.
+
 ## 2026-12-01: Update missing rules for the rain cloud
 
 - **Changed:** `rain_cloud`

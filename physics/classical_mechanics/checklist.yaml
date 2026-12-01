@@ -91,3 +91,5 @@ rules:
   - {id: spinning_ball_lift, kind: law, topic: ballistics, status: done}
   - {id: gravitational_potential_energy_general, kind: definition, topic: gravity, status: done}
   - {id: lagrangian_particle, kind: derived, topic: lagrangian_and_hamiltonian_mechanics, status: done}
+  - {id: wind_drift, kind: law, topic: ballistics, status: planned}
+  - {id: drag_coefficient_mach, kind: experimental, topic: ballistics, status: planned}

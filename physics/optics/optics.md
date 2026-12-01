@@ -5,7 +5,7 @@ tags: [sector]
 # Optics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 19 of 19 rules done. **Reviewed by a person:** 0 of 19.
+**Core checklist:** 19 of 20 rules done. **Reviewed by a person:** 0 of 19.
 
 ## Topics
 
@@ -18,6 +18,10 @@ tags: [sector]
 - [Lasers](lasers/lasers.md): 1 rule
 - [Optical fibres](optical_fibres/optical_fibres.md): 3 rules
 - [Light sources and detectors](light_sources_and_detectors/light_sources_and_detectors.md): 2 rules
+
+## Not done yet
+
+- `fibre_mode_count` (planned)
 
 ## Related rules stored elsewhere
 

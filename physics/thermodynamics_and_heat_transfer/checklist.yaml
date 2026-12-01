@@ -38,3 +38,5 @@ rules:
   - {id: reaction_rate_constant, kind: experimental, topic: combustion, status: done}
   - {id: compressed_gas_energy, kind: derived, topic: gases, status: done}
   - {id: wien_law, kind: law, topic: thermal_radiation, status: done}
+  - {id: laminar_flame_speed, kind: experimental, topic: combustion, status: planned}
+  - {id: mixture_flammability_limit, kind: experimental, topic: combustion, status: planned}

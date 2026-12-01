@@ -9,14 +9,14 @@ This book holds the laws, definitions and formulas. Each rule is stored once, un
 <!-- BEGIN GENERATED: links -->
 | Sector | Core checklist |
 |---|---|
-| [Classical mechanics](classical_mechanics/classical_mechanics.md) | 90 of 90 done |
+| [Classical mechanics](classical_mechanics/classical_mechanics.md) | 90 of 92 done |
 | [Materials and solid mechanics](materials_and_solid_mechanics/materials_and_solid_mechanics.md) | 28 of 28 done |
-| [Fluid dynamics](fluid_dynamics/fluid_dynamics.md) | 48 of 48 done |
-| [Thermodynamics and heat transfer](thermodynamics_and_heat_transfer/thermodynamics_and_heat_transfer.md) | 37 of 37 done |
+| [Fluid dynamics](fluid_dynamics/fluid_dynamics.md) | 48 of 49 done |
+| [Thermodynamics and heat transfer](thermodynamics_and_heat_transfer/thermodynamics_and_heat_transfer.md) | 37 of 39 done |
 | [Statistical mechanics](statistical_mechanics/statistical_mechanics.md) | 9 of 9 done |
 | [Waves and acoustics](waves_and_acoustics/waves_and_acoustics.md) | 22 of 22 done |
 | [Electromagnetism](electromagnetism/electromagnetism.md) | 40 of 40 done |
-| [Optics](optics/optics.md) | 19 of 19 done |
+| [Optics](optics/optics.md) | 19 of 20 done |
 | [Relativity](relativity/relativity.md) | 12 of 12 done |
 | [Quantum mechanics](quantum_mechanics/quantum_mechanics.md) | 10 of 10 done |
 | [Atomic and molecular physics](atomic_and_molecular_physics/atomic_and_molecular_physics.md) | 6 of 6 done |

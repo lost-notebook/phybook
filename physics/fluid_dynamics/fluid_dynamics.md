@@ -5,7 +5,7 @@ tags: [sector]
 # Fluid dynamics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 48 of 48 rules done. **Reviewed by a person:** 0 of 48.
+**Core checklist:** 48 of 49 rules done. **Reviewed by a person:** 0 of 48.
 
 ## Topics
 
@@ -21,6 +21,10 @@ tags: [sector]
 - [Compressible flow](compressible_flow/compressible_flow.md): 1 rule
 - [Jet and rocket propulsion](jet_and_rocket_propulsion/jet_and_rocket_propulsion.md): 5 rules
 - [Explosions and blast waves](explosions_and_blast_waves/explosions_and_blast_waves.md): 4 rules
+
+## Not done yet
+
+- `blast_peak_overpressure` (planned)
 
 ## Related rules stored elsewhere
 
