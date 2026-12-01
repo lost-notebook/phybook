@@ -22,7 +22,7 @@ tags: [situation]
 
 **Results:** [Motor with propeller: climb acceleration](../results/motor_with_propeller_climb_acceleration/motor_with_propeller_climb_acceleration.md), [Motor with propeller: guide torque](../results/motor_with_propeller_guide_torque/motor_with_propeller_guide_torque.md)
 
-**Missing rules:** airflow on the body while climbing
+**Missing rules:** airflow on the body while climbing; torque from air on the motor body
 <!-- END GENERATED: links -->
 
 Air drag acts **down** because the unit is moving up. It speeds up only if thrust is greater than all the downward forces together. A steady climb has no acceleration, so its load factor is 1.
@@ -30,3 +30,5 @@ Air drag acts **down** because the unit is moving up. It speeds up only if thrus
 Use thrust and torque coefficients measured at this climb speed, as hover values may be wrong. Don't use the ideal hover formulas.
 
 The propeller also pushes air over the body, and Phybook doesn't have a rule for this during a climb yet. If you use test data for the combined airflow on the body, it replaces the separate air drag. Don't count both.
+
+Air can also twist the motor body. **Use the guide torque result only if this torque, about the propeller's axis, is small enough to ignore.** Phybook doesn't have a rule for it yet.

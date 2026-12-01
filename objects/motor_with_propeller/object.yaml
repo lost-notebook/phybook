@@ -66,6 +66,7 @@ situations:
   - motor_with_propeller_guide_torque
   missing_rules:
   - airflow on the body near the ground
+  - torque from air on the motor body
 - id: motor_with_propeller_hovering
   title: Hovering away from the ground
   conditions:
@@ -108,7 +109,8 @@ situations:
   - motor_with_propeller_hover_power
   - motor_with_propeller_guide_torque
   - motor_with_propeller_full_power_thrust
-  missing_rules: []
+  missing_rules:
+  - torque from air on the motor body
 - id: motor_with_propeller_hovering_near_ground
   title: Hovering near the ground
   conditions:
@@ -144,6 +146,7 @@ situations:
   - motor_with_propeller_guide_torque
   missing_rules:
   - airflow on the body near the ground
+  - torque from air on the motor body
 - id: motor_with_propeller_climbing
   title: Climbing
   conditions:
@@ -180,6 +183,7 @@ situations:
   - motor_with_propeller_guide_torque
   missing_rules:
   - airflow on the body while climbing
+  - torque from air on the motor body
 - id: motor_with_propeller_descending
   title: Descending
   conditions:
@@ -218,6 +222,7 @@ situations:
   missing_rules:
   - airflow on the body while descending
   - propeller in vortex ring state
+  - torque from air on the motor body
 results:
 - motor_with_propeller_hover_condition
 - motor_with_propeller_climb_acceleration

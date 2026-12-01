@@ -61,6 +61,7 @@ Here, `m` is the mass of everything being lifted, including any extra load.
 
 - speed controller
 - airflow on the body near the ground
+- torque from air on the motor body
 - airflow on the body while climbing
 - airflow on the body while descending
 - propeller in vortex ring state

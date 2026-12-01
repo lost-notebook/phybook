@@ -21,7 +21,7 @@ tags: [situation]
 
 **Results:** [Motor with propeller: guide torque](../results/motor_with_propeller_guide_torque/motor_with_propeller_guide_torque.md)
 
-**Missing rules:** airflow on the body near the ground
+**Missing rules:** airflow on the body near the ground; torque from air on the motor body
 <!-- END GENERATED: links -->
 
 The ground supports whatever part of the weight the thrust doesn't. If thrust becomes greater than weight, the unit starts to rise, and this situation no longer applies.
@@ -29,3 +29,5 @@ The ground supports whatever part of the weight the thrust doesn't. If thrust be
 Use thrust and torque data measured this close to the ground. The ideal hover formulas don't apply here. The ground-effect rule might not either, because the propeller may be too low. Air can also push on the body, but Phybook doesn't have a rule for that near the ground yet. If it matters, the ground support formula alone isn't enough.
 
 If the propeller isn't spinning, thrust and both torques are zero.
+
+Air can also twist the motor body. **Use the guide torque result only if this torque, about the propeller's axis, is small enough to ignore.** Phybook doesn't have a rule for it yet.

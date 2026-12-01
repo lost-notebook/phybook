@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: List the missing air torque on the motor body
+
+- **Changed:** all five `motor_with_propeller` situations
+- **What:** Each situation now says that the guide torque result works only if air puts very little torque on the motor body. The rule for this torque is listed as missing. The result itself is unchanged.
+- **Why:** The result ignores this torque, but the situations didn't say so. It may matter in some of them.
+
 ## 2026-12-01: Explain when the LED diode conditions apply
 
 - **Changed:** `led_light_on`

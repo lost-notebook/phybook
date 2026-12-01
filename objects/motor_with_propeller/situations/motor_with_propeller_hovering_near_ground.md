@@ -21,7 +21,7 @@ tags: [situation]
 
 **Results:** [Motor with propeller: hover condition](../results/motor_with_propeller_hover_condition/motor_with_propeller_hover_condition.md), [Motor with propeller: guide torque](../results/motor_with_propeller_guide_torque/motor_with_propeller_guide_torque.md)
 
-**Missing rules:** airflow on the body near the ground
+**Missing rules:** airflow on the body near the ground; torque from air on the motor body
 <!-- END GENERATED: links -->
 
 The ground slows the air moving through the propeller, so the same power can make more thrust. The ground-effect rule gives the **total** thrust near the ground, not an extra force.
@@ -31,3 +31,5 @@ You can find the thrust in one of two ways, but never use both together:
 2. Use the propeller thrust rule with data measured at this height. It already includes ground effect.
 
 Don't use the ideal hover formulas. They're for hovering away from the ground. Use a torque coefficient measured at this height too. The airflow also pushes on the body differently here, and Phybook doesn't have a rule for that yet.
+
+Air can also twist the motor body. **Use the guide torque result only if this torque, about the propeller's axis, is small enough to ignore.** Phybook doesn't have a rule for it yet.

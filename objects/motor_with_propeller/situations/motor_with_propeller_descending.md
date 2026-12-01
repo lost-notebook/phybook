@@ -22,7 +22,7 @@ tags: [situation]
 
 **Results:** [Motor with propeller: descent acceleration](../results/motor_with_propeller_descent_acceleration/motor_with_propeller_descent_acceleration.md), [Motor with propeller: guide torque](../results/motor_with_propeller_guide_torque/motor_with_propeller_guide_torque.md)
 
-**Missing rules:** airflow on the body while descending; propeller in vortex ring state
+**Missing rules:** airflow on the body while descending; propeller in vortex ring state; torque from air on the motor body
 <!-- END GENERATED: links -->
 
 Air drag acts **up** because the unit is moving down. A steady descent has no acceleration, so its load factor is 1.
@@ -30,3 +30,5 @@ Air drag acts **up** because the unit is moving down. A steady descent has no ac
 Use coefficients measured at this descent speed. While descending, a propeller can enter its own disturbed air, known as **vortex ring state**. Its thrust can then become unsteady. The rules here don't cover that, and neither do the ideal hover formulas.
 
 Phybook doesn't have a rule yet for the propeller's airflow over the body during a descent. If you use test data for the combined airflow on the body, don't add separate air drag.
+
+Air can also twist the motor body. **Use the guide torque result only if this torque, about the propeller's axis, is small enough to ignore.** Phybook doesn't have a rule for it yet.
