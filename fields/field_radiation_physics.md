@@ -27,6 +27,7 @@ tags: [field]
 |---|---|---|---|
 | [Absorbed dose](../physics/nuclear_physics/radiation_dose/absorbed_dose/absorbed_dose.md) | `D_a = E_a / m` | Definition | Stated, not proved |
 | [Compton scattering](../physics/nuclear_physics/radiation_and_matter/compton_shift/compton_shift.md) | `lam_2 - lam_1 = h * (1 - cos(theta)) / (m_e * c_0)` | Derived formula | Proved from its stated assumptions |
+| [Effective dose](../physics/nuclear_physics/radiation_dose/effective_dose/effective_dose.md) | `E = sum of w_j * H_j over all tissues j` | Definition | Stated, not proved |
 | [Equivalent dose](../physics/nuclear_physics/radiation_dose/equivalent_dose/equivalent_dose.md) | `H_T = w_R * D_T` | Definition | Stated, not proved |
 | [Half-life](../physics/nuclear_physics/radioactivity/half_life/half_life.md) | `t_h = log(2) / lam` | Derived formula | Proved from its stated assumptions |
 | [Half-value layer](../physics/nuclear_physics/radiation_and_matter/half_value_layer/half_value_layer.md) | `x_h = log(2) / mu` | Derived formula | Proved from its stated assumptions |

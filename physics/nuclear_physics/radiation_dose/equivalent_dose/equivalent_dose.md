@@ -47,7 +47,7 @@ If there are several kinds of radiation, add the result for each. Use current of
 
 - **Topic:** [Radiation dose](../radiation_dose.md)
 - **Fields:** [Radiation Physics](../../../../fields/field_radiation_physics.md)
-- **Related:** [Absorbed dose](../absorbed_dose/absorbed_dose.md)
+- **Related:** [Absorbed dose](../absorbed_dose/absorbed_dose.md), [Effective dose](../effective_dose/effective_dose.md)
 
 ## Sources
 

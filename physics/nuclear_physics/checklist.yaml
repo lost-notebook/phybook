@@ -9,4 +9,4 @@ rules:
   - {id: compton_shift, kind: derived, topic: radiation_and_matter, status: done}
   - {id: absorbed_dose, kind: definition, topic: radiation_dose, status: done}
   - {id: equivalent_dose, kind: definition, topic: radiation_dose, status: done}
-  - {id: effective_dose, kind: definition, topic: radiation_dose, status: planned}
+  - {id: effective_dose, kind: definition, topic: radiation_dose, status: done}

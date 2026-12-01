@@ -1,0 +1,29 @@
+id: effective_dose
+title: Effective dose
+kind: definition
+sector: nuclear_physics
+topic: radiation_dose
+also_in: []
+fields: [radiation_physics]
+
+formula: "E = sum of w_j * H_j over all tissues j"
+unit_check: manual
+symbols:
+  E: {meaning: effective dose, unit: Sv}
+  w_j: {meaning: tissue weighting factor for tissue j, unit: '1'}
+  H_j: {meaning: equivalent dose to tissue j, unit: Sv}
+constraints: [w_j >= 0, H_j >= 0]
+assumes: [all weighting factors come from the same standard, all tissues required by the standard are included]
+does_not_apply_to: [personal medical decisions, injuries from very high doses]
+
+derived_from: []
+same_effect_as: []
+related: [equivalent_dose]
+
+lean_status: stated
+sources:
+  - {supports: 'Equation 11: effective dose as a weighted sum of organ dose equivalents', url: 'https://ntrs.nasa.gov/api/citations/20070010704/downloads/20070010704.pdf'}
+  - {supports: Equivalent dose in radiation protection, url: 'https://ntrs.nasa.gov/api/citations/20170000821/downloads/20170000821.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
