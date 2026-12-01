@@ -47,6 +47,7 @@ The whole probability must add up to 1. The chance of finding a particle at one 
 
 - **Topic:** [Quantum states](../quantum_states.md)
 - **Fields:** [Quantum Mechanics](../../../../fields/field_quantum_mechanics.md)
+- **Related:** [Particle in an infinite box](../../quantum_systems/particle_in_box/particle_in_box.md)
 
 ## Sources
 

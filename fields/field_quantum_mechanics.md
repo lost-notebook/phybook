@@ -15,6 +15,7 @@ tags: [field]
 |---|---|---|---|
 | [De Broglie wavelength](../physics/quantum_mechanics/quantum_states/de_broglie_wavelength/de_broglie_wavelength.md) | `lam = h / p` | Law | Stated, not proved |
 | [Heisenberg uncertainty principle](../physics/quantum_mechanics/operators_and_measurement/uncertainty_principle/uncertainty_principle.md) | `dx * dp >= hbar / 2` | Law | Stated, not proved |
+| [Particle in an infinite box](../physics/quantum_mechanics/quantum_systems/particle_in_box/particle_in_box.md) | `E_n = n**2 * pi**2 * hbar**2 / (2 * m * L**2)` | Derived formula | Proved from its stated assumptions |
 | [Probability of finding a particle](../physics/quantum_mechanics/quantum_states/position_probability/position_probability.md) | `P = integral of abs(psi)**2 from x_1 to x_2` | Definition | Stated, not proved |
 | [Time-independent Schrödinger equation](../physics/quantum_mechanics/schrodinger_equation/schrodinger_time_independent/schrodinger_time_independent.md) | `-hbar**2 * psi_xx(x) / (2 * m) + U(x) * psi(x) = E * psi(x)` | Law | Stated, not proved |
 

@@ -6,6 +6,6 @@ rules:
   - {id: uncertainty_principle, kind: law, topic: operators_and_measurement, status: done}
   - {id: position_probability, kind: definition, topic: quantum_states, status: done}
   - {id: schrodinger_time_independent, kind: law, topic: schrodinger_equation, status: done}
-  - {id: particle_in_box, kind: derived, topic: quantum_systems, status: planned}
+  - {id: particle_in_box, kind: derived, topic: quantum_systems, status: done}
   - {id: quantum_oscillator, kind: law, topic: quantum_systems, status: planned}
   - {id: electron_spin, kind: law, topic: angular_momentum_and_spin, status: planned}
