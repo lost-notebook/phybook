@@ -31,6 +31,7 @@ tags: [field]
 | [Ohm's law](../physics/electromagnetism/circuits/ohms_law/ohms_law.md) | `V = i * R` | Experimental formula | Stated, not proved |
 | [Parallel-plate capacitor](../physics/electromagnetism/electrostatics/parallel_plate_capacitor/parallel_plate_capacitor.md) | `C = eps * A / d` | Derived formula | Proved from its stated assumptions |
 | [Resistive heating](../physics/electromagnetism/circuits/resistive_heating/resistive_heating.md) | `P = i**2 * R` | Derived formula | Proved from its stated assumptions |
+| [Size of the magnetic force on a charge](../physics/electromagnetism/magnetism/magnetic_force_on_charge/magnetic_force_on_charge.md) | `F = q * v * B * sin(theta)` | Law | Stated, not proved |
 | [Voltage](../physics/electromagnetism/electrostatics/voltage/voltage.md) | `V_ab = W_ab / q` | Definition | Stated, not proved |
 | [Voltage in a uniform electric field](../physics/electromagnetism/electrostatics/uniform_field_voltage/uniform_field_voltage.md) | `V_ab = E * d` | Derived formula | Proved from its stated assumptions |
 

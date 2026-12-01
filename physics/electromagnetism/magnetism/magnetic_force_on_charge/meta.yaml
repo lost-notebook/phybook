@@ -1,0 +1,30 @@
+id: magnetic_force_on_charge
+title: Size of the magnetic force on a charge
+kind: law
+sector: electromagnetism
+topic: magnetism
+also_in: []
+fields: [electromagnetism]
+
+formula: "F = q * v * B * sin(theta)"
+unit_check: automatic
+symbols:
+  F: {meaning: size of the magnetic force, unit: N}
+  q: {meaning: size of the charge, unit: C}
+  v: {meaning: speed, unit: m/s}
+  B: {meaning: size of the magnetic field, unit: T}
+  theta: {meaning: angle between the velocity and the magnetic field, unit: rad}
+constraints: [q >= 0, v >= 0, B >= 0, theta >= 0, theta <= pi]
+assumes: [point charge, only the magnetic force is included]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: [lorentz_force]
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Size of the magnetic force on a moving charge, url: 'https://openstax.org/books/university-physics-volume-2/pages/11-2-magnetic-fields-and-lines'}
+review:
+  physics: pending
+  lean_meaning: pending
