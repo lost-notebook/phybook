@@ -5,12 +5,12 @@ tags: [sector]
 # Astrophysics and cosmology
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 3 of 6 rules done. **Reviewed by a person:** 0 of 3.
+**Core checklist:** 4 of 6 rules done. **Reviewed by a person:** 0 of 4.
 
 ## Topics
 
 - [Orbits](orbits/orbits.md): 3 rules
-- Stars: no rules yet
+- [Stars](stars/stars.md): 1 rule
 - Stellar evolution: no rules yet
 - Compact objects: no rules yet
 - Galaxies: no rules yet
@@ -19,7 +19,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `star_luminosity` (planned)
 - `hubble_law` (planned)
 - `cosmological_redshift` (planned)
 

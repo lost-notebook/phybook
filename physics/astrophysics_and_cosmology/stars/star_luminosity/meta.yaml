@@ -1,0 +1,29 @@
+id: star_luminosity
+title: Simple star luminosity
+kind: derived
+sector: astrophysics_and_cosmology
+topic: stars
+also_in: []
+fields: [astrophysics_and_cosmology]
+
+formula: "Lum = 4 * pi * sigma * R**2 * T**4"
+unit_check: automatic
+symbols:
+  Lum: {meaning: power sent out as light and other radiation, unit: W}
+  sigma: {meaning: Stefan–Boltzmann constant, unit: W/(m^2*K^4)}
+  R: {meaning: star's radius, unit: m}
+  T: {meaning: effective surface temperature, unit: K}
+constraints: [sigma > 0, R > 0, T > 0]
+assumes: [round star with one effective surface temperature]
+does_not_apply_to: [power carried by particles from a star]
+
+derived_from: [stefan_boltzmann_law]
+same_effect_as: []
+related: [planet_temperature]
+
+lean_status: proved
+sources:
+  - {supports: The Stefan–Boltzmann law, url: 'https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer'}
+review:
+  physics: pending
+  lean_meaning: pending
