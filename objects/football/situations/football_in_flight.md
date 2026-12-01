@@ -17,6 +17,8 @@ tags: [situation]
 
 **Other rules:** [Newton's second law](../../../physics/classical_mechanics/dynamics/newton_second_law/newton_second_law.md), [Relative velocity](../../../physics/classical_mechanics/motion/relative_velocity/relative_velocity.md), [Ballistic coefficient and drag](../../../physics/classical_mechanics/ballistics/drag_deceleration/drag_deceleration.md), [Speed lost to drag over distance](../../../physics/classical_mechanics/ballistics/drag_speed_loss/drag_speed_loss.md), [Reynolds number for a pipe](../../../physics/fluid_dynamics/turbulence/reynolds_number/reynolds_number.md), [Projectile motion without air drag](../../../physics/classical_mechanics/motion/projectile_motion/projectile_motion.md)
 
+**Results:** [Football: distance to slow down](../results/football_slowing_distance/football_slowing_distance.md)
+
 **Missing rules:** full path with changing drag, lift and wind
 <!-- END GENERATED: links -->
 

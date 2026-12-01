@@ -46,9 +46,11 @@ situations:
   - drag_speed_loss
   - reynolds_number
   - projectile_motion
-  results: []
+  results:
+  - football_slowing_distance
   missing_rules:
   - full path with changing drag, lift and wind
-results: []
+results:
+- football_slowing_distance
 missing_rules:
 - full path with changing drag, lift and wind

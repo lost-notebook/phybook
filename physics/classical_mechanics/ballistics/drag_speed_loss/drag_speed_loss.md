@@ -49,6 +49,7 @@ Use it as a rough estimate for short, nearly straight flights. A full path also 
 
 - **Topic:** [Ballistics](../ballistics.md)
 - **Fields:** [Ballistics](../../../../fields/field_ballistics.md), [Aerodynamics](../../../../fields/field_aerodynamics.md)
+- **Used in results:** [Football: distance to slow down](../../../../objects/football/results/football_slowing_distance/football_slowing_distance.md)
 - **Related:** [Ballistic coefficient and drag](../drag_deceleration/drag_deceleration.md)
 - **Situations:** [Football: Spinning through the air](../../../../objects/football/situations/football_in_flight.md)
 - **Objects:** [Football](../../../../objects/football/football.md)

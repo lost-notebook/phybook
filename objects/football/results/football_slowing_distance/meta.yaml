@@ -1,0 +1,28 @@
+id: football_slowing_distance
+title: 'Football: distance to slow down'
+kind: derived
+object: football
+fields: [ballistics]
+
+formula: "x = (2 * B / rho) * log(v_0 / v)"
+unit_check: automatic
+symbols:
+  x: {meaning: distance through the air, unit: m}
+  B: {meaning: ballistic coefficient, unit: kg/m^2}
+  rho: {meaning: air density, unit: kg/m^3}
+  v_0: {meaning: starting speed, unit: m/s}
+  v: {meaning: final speed, unit: m/s}
+constraints: [B > 0, rho > 0, v_0 >= v, v > 0]
+assumes: [drag is the only force along a straight path, constant ballistic coefficient and air density, still air]
+does_not_apply_to: [a full curved path]
+
+derived_from: [drag_speed_loss]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: The drag equation, url: 'https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/'}
+review:
+  physics: pending
+  lean_meaning: pending
