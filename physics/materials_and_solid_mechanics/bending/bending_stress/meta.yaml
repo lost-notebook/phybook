@@ -14,7 +14,7 @@ symbols:
   y: {meaning: 'distance from the unstretched layer, with its sign', unit: m}
   I: {meaning: second moment of area, unit: m^4}
 constraints: [I > 0]
-assumes: ['small strains, within the elastic range', uniform material with the same properties in every direction, 'long, slender, straight beam', flat cross-sections stay flat and at right angles to the beam, bending about a main axis of the cross-section, no stretching force along the beam]
+assumes: ['small strains, within the elastic range', uniform material with the same properties in every direction, 'long, slender, straight beam', flat cross-sections stay flat and at right angles to the beam, bending about a main axis of the cross-section, no stretching force along the beam, constant temperature]
 does_not_apply_to: ['short, deep beams', after yielding]
 
 derived_from: [bending_strain, youngs_modulus]

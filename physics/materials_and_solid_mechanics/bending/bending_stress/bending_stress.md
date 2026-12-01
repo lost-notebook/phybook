@@ -19,7 +19,7 @@ sigma = M * y / I
 | `I` | second moment of area | `m^4` |
 
 - **Conditions:** `I > 0`
-- **Assumes:** small strains, within the elastic range; uniform material with the same properties in every direction; long, slender, straight beam; flat cross-sections stay flat and at right angles to the beam; bending about a main axis of the cross-section; no stretching force along the beam
+- **Assumes:** small strains, within the elastic range; uniform material with the same properties in every direction; long, slender, straight beam; flat cross-sections stay flat and at right angles to the beam; bending about a main axis of the cross-section; no stretching force along the beam; constant temperature
 - **Doesn't apply to:** short, deep beams; after yielding
 - **Lean:** Proved from its stated assumptions ([Formula.lean](Formula.lean), [Proof.lean](Proof.lean))
 - **Units:** checked automatically

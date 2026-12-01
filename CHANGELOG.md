@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add the temperature condition to bending stress
+
+- **Changed:** `bending_stress`
+- **What:** Says the temperature must be constant. Both reviews stay pending.
+- **Why:** The Young's modulus rule it uses already needs this condition.
+
 ## 2026-12-01: Cover both bending directions in bending stress
 
 - **Changed:** `bending_stress`
