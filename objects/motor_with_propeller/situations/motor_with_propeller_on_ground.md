@@ -7,7 +7,7 @@ tags: [situation]
 <!-- BEGIN GENERATED: links -->
 **Object:** [Motor with propeller](../motor_with_propeller.md)
 
-**Conditions:** at rest on level ground; propeller still or spinning steadily; thrust no greater than weight; no wind
+**Conditions:** at rest on level ground; propeller still or spinning steadily; thrust no greater than weight; no wind; the ground puts no torque on the motor body about the propeller's axis
 
 | Effect | Direction | Calculate with | Also described by (don't add again) |
 |---|---|---|---|

@@ -39,6 +39,7 @@ situations:
   - propeller still or spinning steadily
   - thrust no greater than weight
   - no wind
+  - the ground puts no torque on the motor body about the propeller's axis
   effects:
   - name: weight
     direction: down

@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Exclude ground torque for the motor with propeller
+
+- **Changed:** `motor_with_propeller_on_ground`
+- **What:** Says the ground puts no torque on the motor body about the propeller's axis.
+- **Why:** The guide torque result already excludes other outside torques, but friction with the ground could add one. The flight situations are unchanged.
+
 ## 2026-12-01: Require a load above zero for the shelf
 
 - **Changed:** `loaded_shelf_sag`
