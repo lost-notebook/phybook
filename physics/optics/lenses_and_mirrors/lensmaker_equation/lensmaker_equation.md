@@ -18,9 +18,9 @@ tags: [rule, derived]
 | `R_1` | radius of the first surface, positive if its centre is on the far side | `m` |
 | `R_2` | radius of the second surface, using the same sign rule | `m` |
 
-- **Conditions:** `n > 0`; `R_1 != 0`; `R_2 != 0`
+- **Conditions:** `f != 0`; `n > 0`; `n != 1`; `R_1 != 0`; `R_2 != 0`; `R_1 != R_2`
 - **Assumes:** thin lens with the same material on both sides; rays stay close to the lens axis at small angles
-- **Doesn't apply to:** thick lenses
+- **Doesn't apply to:** thick lenses; lenses with no finite focal length; flat surfaces (this proof needs finite radii)
 - **Lean:** Proved from its stated assumptions ([Formula.lean](Formula.lean), [Proof.lean](Proof.lean))
 - **Units:** checked automatically
 - **Human review:** physics pending, Lean meaning pending
@@ -36,7 +36,7 @@ With `n = 1.5`, `R_1 = 0.10 m` and `R_2 = −0.10 m`, `1/f = (1.5 − 1) × (1 /
 
 ## When it works
 
-Use it for thin lenses. For a lens in water, divide its index by water's index. The focal length changes slightly with colour.
+Use it for thin lenses with two curved surfaces and a finite focal length. This proof doesn't cover flat surfaces, so **never enter 0 as a flat surface's radius**. For a lens in water, divide its index by water's index. The focal length changes slightly with colour.
 
 ## Common mistakes
 

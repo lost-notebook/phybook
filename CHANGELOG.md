@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add the missing limits to the lensmaker's equation
+
+- **Changed:** `lensmaker_equation`
+- **What:** Excludes lenses with no finite focal length and says the proof doesn't cover flat surfaces. Both reviews stay pending.
+- **Why:** The Lean proof already needed these limits, but the page left them out. The formula and proof are unchanged.
+
 ## 2026-12-01: Add the yielding condition to crack growth
 
 - **Changed:** `paris_crack_growth`

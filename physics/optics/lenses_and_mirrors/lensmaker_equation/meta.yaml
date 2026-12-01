@@ -13,9 +13,9 @@ symbols:
   n: {meaning: lens index divided by the surrounding material's index, unit: '1'}
   R_1: {meaning: 'radius of the first surface, positive if its centre is on the far side', unit: m}
   R_2: {meaning: 'radius of the second surface, using the same sign rule', unit: m}
-constraints: [n > 0, R_1 != 0, R_2 != 0]
+constraints: [f != 0, n > 0, n != 1, R_1 != 0, R_2 != 0, R_1 != R_2]
 assumes: [thin lens with the same material on both sides, rays stay close to the lens axis at small angles]
-does_not_apply_to: [thick lenses]
+does_not_apply_to: [thick lenses, lenses with no finite focal length, flat surfaces (this proof needs finite radii)]
 
 derived_from: []
 same_effect_as: []
