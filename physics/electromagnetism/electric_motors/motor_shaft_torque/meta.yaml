@@ -1,0 +1,28 @@
+id: motor_shaft_torque
+title: Motor shaft torque
+kind: experimental
+sector: electromagnetism
+topic: electric_motors
+also_in: []
+fields: [electromagnetism, electronics, rotational_dynamics]
+
+formula: "tau_s = tau - tau_f"
+unit_check: automatic
+symbols:
+  tau_s: {meaning: torque available at the shaft, unit: N*m}
+  tau: {meaning: torque made inside the motor, unit: N*m}
+  tau_f: {meaning: measured friction torque, unit: N*m}
+constraints: [tau_f >= 0]
+assumes: [the motor is spinning in the direction of its torque, 'spin speed is steady, or the torque needed to speed up the rotor is handled separately', tau_f was measured in similar conditions]
+does_not_apply_to: [a motor that isn't spinning]
+
+derived_from: []
+same_effect_as: []
+related: [dc_motor_torque]
+
+lean_status: stated
+sources:
+  - {supports: A simple motor model that uses the no-load current to represent friction, url: 'https://web.mit.edu/drela/Public/web/qprop/motor1_theory.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -29,6 +29,7 @@ tags: [field]
 | [Ideal transformer](../physics/electromagnetism/induction/transformer/transformer.md) | `V_s / V_p = N_s / N_p` | Derived formula | Proved from its stated assumptions |
 | [Inductance](../physics/electromagnetism/induction/inductance/inductance.md) | `V = L * di_dt` | Definition | Stated, not proved |
 | [Motor back-EMF](../physics/electromagnetism/electric_motors/motor_back_emf/motor_back_emf.md) | `E_b = K_t * omega` | Derived formula | Proved from its stated assumptions |
+| [Motor shaft torque](../physics/electromagnetism/electric_motors/motor_shaft_torque/motor_shaft_torque.md) | `tau_s = tau - tau_f` | Experimental formula | Stated, not proved |
 | [Ohm's law](../physics/electromagnetism/circuits/ohms_law/ohms_law.md) | `V = i * R` | Experimental formula | Stated, not proved |
 | [Parallel-plate capacitor](../physics/electromagnetism/electrostatics/parallel_plate_capacitor/parallel_plate_capacitor.md) | `C = eps * A / d` | Derived formula | Proved from its stated assumptions |
 | [Resistive heating](../physics/electromagnetism/circuits/resistive_heating/resistive_heating.md) | `P = i**2 * R` | Derived formula | Proved from its stated assumptions |
