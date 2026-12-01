@@ -1,0 +1,31 @@
+id: lorentz_force
+title: Lorentz force
+kind: law
+sector: electromagnetism
+topic: magnetism
+also_in: []
+fields: [electromagnetism]
+
+formula: "F = q * (E + v x B)"
+unit_check: manual
+symbols:
+  F: {meaning: force vector on the charge, unit: N}
+  q: {meaning: charge, unit: C}
+  E: {meaning: electric field vector, unit: V/m}
+  v: {meaning: velocity vector, unit: m/s}
+  B: {meaning: magnetic field vector, unit: T}
+constraints: []
+assumes: [point charge, energy lost as radiation can be ignored]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [electric_field]
+
+lean_status: stated
+sources:
+  - {supports: Magnetic force on a moving charge, url: 'https://openstax.org/books/university-physics-volume-2/pages/11-2-magnetic-fields-and-lines'}
+  - {supports: The Lorentz force with electric and magnetic fields, url: 'https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves'}
+review:
+  physics: pending
+  lean_meaning: pending

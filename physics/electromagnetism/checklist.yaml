@@ -14,7 +14,7 @@ rules:
   - {id: parallel_plate_capacitor, kind: derived, topic: electrostatics, status: done}
   - {id: capacitor_energy, kind: derived, topic: electrostatics, status: done}
   - {id: electric_current, kind: definition, topic: circuits, status: done}
-  - {id: lorentz_force, kind: law, topic: magnetism, status: planned}
+  - {id: lorentz_force, kind: law, topic: magnetism, status: done}
   - {id: magnetic_force_on_charge, kind: law, topic: magnetism, status: planned}
   - {id: magnetic_force_on_wire, kind: derived, topic: magnetism, status: planned}
   - {id: maxwell_equations, kind: law, topic: maxwells_equations, status: planned}
