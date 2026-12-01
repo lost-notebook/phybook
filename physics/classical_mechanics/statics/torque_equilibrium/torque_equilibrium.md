@@ -45,6 +45,7 @@ Measure every torque about the same axis. The proof is for a fixed axis. Use any
 - **Topic:** [Statics](../statics.md)
 - **Fields:** [Statics](../../../../fields/field_statics.md)
 - **Builds on:** [Newton's second law for rotation](../../rotational_motion/rotational_second_law/rotational_second_law.md)
+- **Used to derive:** [Ideal lever](../lever/lever.md)
 - **Related:** [Torque](../../rotational_motion/torque/torque.md), [Balanced forces](../force_equilibrium/force_equilibrium.md)
 
 ## Sources

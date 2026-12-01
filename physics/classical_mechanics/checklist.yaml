@@ -61,7 +61,7 @@ rules:
   - {id: rolling_without_slipping, kind: definition, topic: rotational_motion, status: done}
   - {id: force_equilibrium, kind: derived, topic: statics, status: done}
   - {id: torque_equilibrium, kind: derived, topic: statics, status: done}
-  - {id: lever, kind: derived, topic: statics, status: planned}
+  - {id: lever, kind: derived, topic: statics, status: done}
   - {id: ideal_pulley, kind: derived, topic: statics, status: planned}
   - {id: center_of_gravity, kind: derived, topic: statics, status: planned}
   - {id: uniform_load, kind: derived, topic: statics, status: planned}

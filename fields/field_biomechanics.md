@@ -9,6 +9,12 @@ tags: [field]
 
 ## Rules
 
+### [Classical mechanics](../physics/classical_mechanics/classical_mechanics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Ideal lever](../physics/classical_mechanics/statics/lever/lever.md) | `F_e * d_e = F_l * d_l` | Derived formula | Proved from its stated assumptions |
+
 ### [Fluid dynamics](../physics/fluid_dynamics/fluid_dynamics.md)
 
 | Rule | Formula | Kind | Lean |

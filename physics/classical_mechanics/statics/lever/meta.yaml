@@ -1,0 +1,29 @@
+id: lever
+title: Ideal lever
+kind: derived
+sector: classical_mechanics
+topic: statics
+also_in: []
+fields: [statics, biomechanics]
+
+formula: "F_e * d_e = F_l * d_l"
+unit_check: automatic
+symbols:
+  F_e: {meaning: force you apply, unit: N}
+  d_e: {meaning: 'distance from the pivot to the line of your force, measured at right angles', unit: m}
+  F_l: {meaning: load, unit: N}
+  d_l: {meaning: 'distance from the pivot to the line of the load, measured at right angles', unit: m}
+constraints: [d_e > 0, d_l > 0]
+assumes: [balanced lever, no friction at the pivot, the lever's own weight has no effect, the force and load try to turn it in opposite directions]
+does_not_apply_to: []
+
+derived_from: [torque_equilibrium]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Balancing forces and torques, url: 'https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium'}
+review:
+  physics: pending
+  lean_meaning: pending
