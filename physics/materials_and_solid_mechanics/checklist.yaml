@@ -4,4 +4,4 @@ rules:
   - {id: hertz_peak_pressure, kind: derived, topic: contact, status: done}
   - {id: archard_wear, kind: experimental, topic: wear_and_lubrication, status: done}
   - {id: petrov_bearing_torque, kind: derived, topic: wear_and_lubrication, status: done}
-  - {id: film_parameter, kind: definition, topic: wear_and_lubrication, status: planned}
+  - {id: film_parameter, kind: definition, topic: wear_and_lubrication, status: done}

@@ -51,6 +51,7 @@ Use it for a lightly loaded bearing. A heavy load pushes the shaft off-centre an
 - **Topic:** [Wear and lubrication](../wear_and_lubrication.md)
 - **Fields:** [Tribology](../../../../fields/field_tribology.md), [Rotational Dynamics](../../../../fields/field_rotational_dynamics.md)
 - **Builds on:** [Speed of a point on a spinning object](../../../classical_mechanics/rotational_motion/tangential_speed/tangential_speed.md), [Newton's law of viscosity](../../../fluid_dynamics/viscosity/newton_viscosity/newton_viscosity.md), [Torque](../../../classical_mechanics/rotational_motion/torque/torque.md)
+- **Related:** [Lubrication film parameter](../film_parameter/film_parameter.md)
 
 ## Sources
 

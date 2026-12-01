@@ -5,7 +5,7 @@ tags: [sector]
 # Materials and solid mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 3 of 4 rules done. **Reviewed by a person:** 0 of 3.
+**Core checklist:** 4 of 4 rules done. **Reviewed by a person:** 0 of 4.
 
 ## Topics
 
@@ -18,15 +18,11 @@ tags: [sector]
 - Fatigue: no rules yet
 - Fracture: no rules yet
 - [Contact](contact/contact.md): 1 rule
-- [Wear and lubrication](wear_and_lubrication/wear_and_lubrication.md): 2 rules
+- [Wear and lubrication](wear_and_lubrication/wear_and_lubrication.md): 3 rules
 - Material structure: no rules yet
 - Diffusion: no rules yet
 - Thermal expansion: no rules yet
 - Creep: no rules yet
-
-## Not done yet
-
-- `film_parameter` (planned)
 
 ## Related rules stored elsewhere
 

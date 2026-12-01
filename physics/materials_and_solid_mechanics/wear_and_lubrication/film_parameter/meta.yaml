@@ -1,0 +1,29 @@
+id: film_parameter
+title: Lubrication film parameter
+kind: definition
+sector: materials_and_solid_mechanics
+topic: wear_and_lubrication
+also_in: []
+fields: [tribology]
+
+formula: "Lambda = h_min / sqrt(s_a**2 + s_b**2)"
+unit_check: automatic
+symbols:
+  Lambda: {meaning: film parameter, unit: '1'}
+  h_min: {meaning: smallest oil film thickness, unit: m}
+  s_a: {meaning: RMS roughness of surface a, unit: m}
+  s_b: {meaning: RMS roughness of surface b, unit: m}
+constraints: [h_min >= 0, s_a > 0, s_b > 0]
+assumes: [both roughness values are measured in the same way]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [petrov_bearing_torque]
+
+lean_status: stated
+sources:
+  - {supports: The film parameter and lubrication regimes, url: 'https://ntrs.nasa.gov/api/citations/19910021217/downloads/19910021217.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
