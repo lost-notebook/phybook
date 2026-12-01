@@ -1,0 +1,28 @@
+id: voltage
+title: Voltage
+kind: definition
+sector: electromagnetism
+topic: electrostatics
+also_in: []
+fields: [electromagnetism, electronics]
+
+formula: "V_ab = W_ab / q"
+unit_check: automatic
+symbols:
+  V_ab: {meaning: voltage from a to b, unit: V}
+  W_ab: {meaning: work done by the electric force as the charge moves from a to b, unit: J}
+  q: {meaning: charge that moves, unit: C}
+constraints: [q != 0]
+assumes: [the work doesn't depend on the path]
+does_not_apply_to: [paths around changing magnetic fields]
+
+derived_from: []
+same_effect_as: []
+related: [work]
+
+lean_status: stated
+sources:
+  - {supports: Potential difference as energy per unit of charge, url: 'https://openstax.org/books/university-physics-volume-2/pages/7-2-electric-potential-and-potential-difference'}
+review:
+  physics: pending
+  lean_meaning: pending
