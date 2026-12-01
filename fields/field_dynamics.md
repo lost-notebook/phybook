@@ -14,6 +14,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Ground support](../physics/classical_mechanics/forces/ground_support/ground_support.md) | `N = W - T` | Derived formula | Proved from its stated assumptions |
+| [Kinetic friction](../physics/classical_mechanics/friction/kinetic_friction/kinetic_friction.md) | `f_k = mu_k * N` | Experimental formula | Stated, not proved |
 | [Load factor (g-force)](../physics/classical_mechanics/forces/load_factor/load_factor.md) | `n_z = F_up / W` | Definition | Stated, not proved |
 | [Maximum static friction](../physics/classical_mechanics/friction/static_friction_limit/static_friction_limit.md) | `f_max = mu_s * N` | Experimental formula | Stated, not proved |
 | [Newton's first law](../physics/classical_mechanics/dynamics/newton_first_law/newton_first_law.md) | `if F_net(t) = 0 at all times, then v is constant` | Law | Stated, not proved |

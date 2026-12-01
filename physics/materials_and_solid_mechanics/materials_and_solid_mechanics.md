@@ -26,5 +26,6 @@ tags: [sector]
 
 ## Related rules stored elsewhere
 
+- [Kinetic friction](../classical_mechanics/friction/kinetic_friction/kinetic_friction.md)
 - [Maximum static friction](../classical_mechanics/friction/static_friction_limit/static_friction_limit.md)
 <!-- END GENERATED: links -->
