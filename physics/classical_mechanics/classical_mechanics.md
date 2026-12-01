@@ -26,5 +26,6 @@ tags: [sector]
 ## Related rules stored elsewhere
 
 - [Bernoulli's equation](../fluid_dynamics/fluid_flow/bernoulli_equation/bernoulli_equation.md)
+- [Momentum from space symmetry](../particle_physics_and_quantum_fields/symmetries/translation_symmetry/translation_symmetry.md)
 - [Propeller torque](../fluid_dynamics/propellers/propeller_torque/propeller_torque.md)
 <!-- END GENERATED: links -->

@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add momentum from space symmetry rule
+
+- **Changed:** `translation_symmetry`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for the remaining topics.
+
 ## 2026-12-01: Add electric barrier to nuclear fusion rule
 
 - **Changed:** `fusion_coulomb_barrier`

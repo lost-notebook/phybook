@@ -47,7 +47,7 @@ It's useful for systems with constraints. This proof covers one particle and a p
 
 - **Topic:** [Lagrangian and Hamiltonian mechanics](../lagrangian_and_hamiltonian_mechanics.md)
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
-- **Related:** [Newton's second law](../../dynamics/newton_second_law/newton_second_law.md), [Work and potential energy](../../energy/conservative_work/conservative_work.md)
+- **Related:** [Newton's second law](../../dynamics/newton_second_law/newton_second_law.md), [Work and potential energy](../../energy/conservative_work/conservative_work.md), [Momentum from space symmetry](../../../particle_physics_and_quantum_fields/symmetries/translation_symmetry/translation_symmetry.md)
 
 ## Sources
 

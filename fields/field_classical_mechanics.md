@@ -35,6 +35,12 @@ tags: [field]
 | [Work and potential energy](../physics/classical_mechanics/energy/conservative_work/conservative_work.md) | `W_c = -(U_f - U_i)` | Definition | Stated, not proved |
 | [Work–energy theorem](../physics/classical_mechanics/energy/work_energy_theorem/work_energy_theorem.md) | `W_net = K_f - K_i` | Derived formula | Proved from its stated assumptions |
 
+### [Particle physics and quantum fields](../physics/particle_physics_and_quantum_fields/particle_physics_and_quantum_fields.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Momentum from space symmetry](../physics/particle_physics_and_quantum_fields/symmetries/translation_symmetry/translation_symmetry.md) | `p_1 = p_2` | Derived formula | Proved from its stated assumptions |
+
 ### [Astrophysics and cosmology](../physics/astrophysics_and_cosmology/astrophysics_and_cosmology.md)
 
 | Rule | Formula | Kind | Lean |
