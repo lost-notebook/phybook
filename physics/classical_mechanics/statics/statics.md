@@ -1,0 +1,13 @@
+---
+tags: [topic]
+---
+
+# Statics
+
+<!-- BEGIN GENERATED: links -->
+**Sector:** [Classical mechanics](../classical_mechanics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Balanced forces](force_equilibrium/force_equilibrium.md) | `sum of all outside forces along a direction = 0` | Derived formula | Proved from its stated assumptions |
+<!-- END GENERATED: links -->

@@ -59,7 +59,7 @@ rules:
   - {id: angular_momentum, kind: definition, topic: rotational_motion, status: done}
   - {id: angular_momentum_conservation, kind: law, topic: rotational_motion, status: done}
   - {id: rolling_without_slipping, kind: definition, topic: rotational_motion, status: done}
-  - {id: force_equilibrium, kind: derived, topic: statics, status: planned}
+  - {id: force_equilibrium, kind: derived, topic: statics, status: done}
   - {id: torque_equilibrium, kind: derived, topic: statics, status: planned}
   - {id: lever, kind: derived, topic: statics, status: planned}
   - {id: ideal_pulley, kind: derived, topic: statics, status: planned}

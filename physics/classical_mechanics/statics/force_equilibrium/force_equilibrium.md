@@ -1,0 +1,52 @@
+---
+tags: [rule, derived]
+---
+
+# Balanced forces
+
+<!-- BEGIN GENERATED: facts -->
+**Derived formula**
+
+```text
+sum of all outside forces along a direction = 0
+```
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| `F_j` | outside force j along the direction, with its sign | `N` |
+
+- **Assumes:** at rest, or moving without acceleration; non-accelerating reference frame; constant mass
+- **Doesn't apply to:** accelerating objects
+- **Lean:** Proved from its stated assumptions ([Formula.lean](Formula.lean), [Proof.lean](Proof.lean))
+- **Units:** need checking by a person
+- **Human review:** physics pending, Lean meaning pending
+<!-- END GENERATED: facts -->
+
+## What it means
+
+If an object's centre of mass isn't accelerating, the outside forces on it balance in every direction.
+
+## Worked example
+
+Two ropes each pull up on a still 20 N sign with 10 N (made-up values). The forces add up to `10 + 10 − 20 = 0 N`.
+
+## When it works
+
+Check each direction separately. Balanced forces alone don't stop an object from turning, so check torques too.
+
+## Common mistakes
+
+- Forgetting a force, such as the push from a wall.
+- Assuming balanced forces also mean balanced torques.
+
+<!-- BEGIN GENERATED: links -->
+## Connections
+
+- **Topic:** [Statics](../statics.md)
+- **Fields:** [Statics](../../../../fields/field_statics.md)
+- **Builds on:** [Newton's second law](../../dynamics/newton_second_law/newton_second_law.md)
+
+## Sources
+
+- <https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium>: Balancing forces and torques
+<!-- END GENERATED: links -->
