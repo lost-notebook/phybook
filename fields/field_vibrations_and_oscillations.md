@@ -16,6 +16,7 @@ tags: [field]
 | [Energy stored in a spring](../physics/classical_mechanics/energy/spring_potential_energy/spring_potential_energy.md) | `U = k * x**2 / 2` | Definition | Stated, not proved |
 | [Hooke's law for a spring](../physics/classical_mechanics/forces/spring_force/spring_force.md) | `F = -k * x` | Experimental formula | Stated, not proved |
 | [Period and angular frequency](../physics/classical_mechanics/oscillations/oscillation_period/oscillation_period.md) | `T = 2 * pi / omega` | Definition | Stated, not proved |
+| [Simple harmonic motion](../physics/classical_mechanics/oscillations/simple_harmonic_motion/simple_harmonic_motion.md) | `a(t) = -omega**2 * x(t)` | Derived formula | Proved from its stated assumptions |
 
 ### [Electromagnetism](../physics/electromagnetism/electromagnetism.md)
 

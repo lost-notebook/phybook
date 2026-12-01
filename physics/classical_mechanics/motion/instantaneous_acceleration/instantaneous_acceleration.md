@@ -45,7 +45,7 @@ Use it when velocity changes smoothly. In the Lean formula, velocity must have t
 
 - **Topic:** [Motion](../motion.md)
 - **Fields:** [Kinematics](../../../../fields/field_kinematics.md)
-- **Used to derive:** [Centripetal acceleration](../centripetal_acceleration/centripetal_acceleration.md), [Velocity with constant acceleration](../constant_acceleration_velocity/constant_acceleration_velocity.md)
+- **Used to derive:** [Centripetal acceleration](../centripetal_acceleration/centripetal_acceleration.md), [Velocity with constant acceleration](../constant_acceleration_velocity/constant_acceleration_velocity.md), [Simple harmonic motion](../../oscillations/simple_harmonic_motion/simple_harmonic_motion.md)
 - **Related:** [Average acceleration](../average_acceleration/average_acceleration.md), [Instantaneous velocity](../instantaneous_velocity/instantaneous_velocity.md), [Angular acceleration](../../rotational_motion/angular_acceleration/angular_acceleration.md)
 
 ## Sources

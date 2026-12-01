@@ -46,7 +46,7 @@ Use it when position changes smoothly. In the Lean formula, position must have t
 
 - **Topic:** [Motion](../motion.md)
 - **Fields:** [Kinematics](../../../../fields/field_kinematics.md)
-- **Used to derive:** [Centripetal acceleration](../centripetal_acceleration/centripetal_acceleration.md), [Position with constant acceleration](../constant_acceleration_position/constant_acceleration_position.md), [Speed of a point on a spinning object](../../rotational_motion/tangential_speed/tangential_speed.md)
+- **Used to derive:** [Centripetal acceleration](../centripetal_acceleration/centripetal_acceleration.md), [Position with constant acceleration](../constant_acceleration_position/constant_acceleration_position.md), [Simple harmonic motion](../../oscillations/simple_harmonic_motion/simple_harmonic_motion.md), [Speed of a point on a spinning object](../../rotational_motion/tangential_speed/tangential_speed.md)
 - **Related:** [Average velocity](../average_velocity/average_velocity.md), [Instantaneous acceleration](../instantaneous_acceleration/instantaneous_acceleration.md), [Angular velocity](../../rotational_motion/angular_velocity/angular_velocity.md)
 
 ## Sources

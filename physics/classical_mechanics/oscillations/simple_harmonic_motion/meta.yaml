@@ -1,0 +1,28 @@
+id: simple_harmonic_motion
+title: Simple harmonic motion
+kind: derived
+sector: classical_mechanics
+topic: oscillations
+also_in: []
+fields: [vibrations_and_oscillations]
+
+formula: "a(t) = -omega**2 * x(t)"
+unit_check: manual
+symbols:
+  a: {meaning: acceleration, unit: m/s^2}
+  omega: {meaning: angular frequency, unit: rad/s}
+  x: {meaning: position measured from the balance point, unit: m}
+constraints: [omega > 0]
+assumes: [position follows x = A cos(ωt + φ), no damping]
+does_not_apply_to: [damped motion]
+
+derived_from: [instantaneous_velocity, instantaneous_acceleration]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Position and acceleration in simple harmonic motion, url: 'https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion'}
+review:
+  physics: pending
+  lean_meaning: pending
