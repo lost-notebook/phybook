@@ -11,7 +11,38 @@ properties:
     meaning: area swept by the blades
     unit: m^2
 rules: []
-situations: []
+situations:
+- id: wind_turbine_running
+  title: Running in steady wind
+  conditions:
+  - facing straight into steady, uniform wind
+  - open rotor
+  - turbine is running
+  effects:
+  - name: wind pushing on the rotor
+    direction: in the wind direction
+    calculate_with: newton_second_law
+  - name: wind torque on the blades
+    direction: turns the rotor
+    calculate_with: torque
+  - name: generator torque
+    direction: against the spin
+    calculate_with: rotational_second_law
+  - name: friction in the turbine
+    direction: against the spin
+    calculate_with: rotational_second_law
+  other_rules:
+  - wind_power
+  - betz_limit
+  - mass_flow_rate
+  - mechanical_power
+  - rotational_power
+  - lift_force
+  - air_drag
+  results: []
+  missing_rules:
+  - full electrical output
+  - blade strength and fatigue
 results: []
 missing_rules:
 - full electrical output

@@ -19,6 +19,16 @@ An ideal open wind turbine facing steady wind. This page covers **mechanical pow
 
 - **Fields:** [Environmental Physics](../../fields/field_environmental_physics.md), [Aerodynamics](../../fields/field_aerodynamics.md), [Rotational Dynamics](../../fields/field_rotational_dynamics.md)
 
+### Situations
+
+- [Running in steady wind](situations/wind_turbine_running.md): [Newton's second law](../../physics/classical_mechanics/dynamics/newton_second_law/newton_second_law.md), [Torque](../../physics/classical_mechanics/rotational_motion/torque/torque.md), [Newton's second law for rotation](../../physics/classical_mechanics/rotational_motion/rotational_second_law/rotational_second_law.md), [Power carried by wind](../../physics/earth_and_environmental_physics/renewable_energy/wind_power/wind_power.md), [Betz limit](../../physics/earth_and_environmental_physics/renewable_energy/betz_limit/betz_limit.md), [Mass flow rate](../../physics/fluid_dynamics/fluid_flow/mass_flow_rate/mass_flow_rate.md), [Power from a moving force](../../physics/classical_mechanics/energy/mechanical_power/mechanical_power.md), [Rotational power](../../physics/classical_mechanics/rotational_motion/rotational_power/rotational_power.md), [Lift](../../physics/fluid_dynamics/lift/lift_force/lift_force.md), [Air drag](../../physics/fluid_dynamics/drag/air_drag/air_drag.md)
+
+### Physics by sector
+
+- **[Classical mechanics](../../physics/classical_mechanics/classical_mechanics.md):** [Newton's second law](../../physics/classical_mechanics/dynamics/newton_second_law/newton_second_law.md), [Torque](../../physics/classical_mechanics/rotational_motion/torque/torque.md), [Newton's second law for rotation](../../physics/classical_mechanics/rotational_motion/rotational_second_law/rotational_second_law.md), [Power from a moving force](../../physics/classical_mechanics/energy/mechanical_power/mechanical_power.md), [Rotational power](../../physics/classical_mechanics/rotational_motion/rotational_power/rotational_power.md)
+- **[Fluid dynamics](../../physics/fluid_dynamics/fluid_dynamics.md):** [Mass flow rate](../../physics/fluid_dynamics/fluid_flow/mass_flow_rate/mass_flow_rate.md), [Lift](../../physics/fluid_dynamics/lift/lift_force/lift_force.md), [Air drag](../../physics/fluid_dynamics/drag/air_drag/air_drag.md)
+- **[Earth and environmental physics](../../physics/earth_and_environmental_physics/earth_and_environmental_physics.md):** [Power carried by wind](../../physics/earth_and_environmental_physics/renewable_energy/wind_power/wind_power.md), [Betz limit](../../physics/earth_and_environmental_physics/renewable_energy/betz_limit/betz_limit.md)
+
 ### Missing rules
 
 - full electrical output

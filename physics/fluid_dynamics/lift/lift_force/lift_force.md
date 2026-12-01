@@ -53,8 +53,8 @@ Use a `C_L` measured for the same shape, angle and similar conditions, and the s
 - **Used to derive:** [Stall speed in level flight](../stall_speed/stall_speed.md)
 - **Describes the same effect as:** [Ideal lift of a spinning ball](../../../classical_mechanics/ballistics/spinning_ball_lift/spinning_ball_lift.md)
 - **Related:** [Dynamic pressure](../dynamic_pressure/dynamic_pressure.md), [Air drag](../../drag/air_drag/air_drag.md), [Induced drag coefficient](../../drag/induced_drag/induced_drag.md), [Lift-to-drag ratio](../lift_to_drag_ratio/lift_to_drag_ratio.md)
-- **Situations:** [Football: Spinning through the air](../../../../objects/football/situations/football_in_flight.md), [Paper plane: Steady glide](../../../../objects/paper_plane/situations/paper_plane_gliding.md)
-- **Objects:** [Football](../../../../objects/football/football.md), [Paper plane](../../../../objects/paper_plane/paper_plane.md)
+- **Situations:** [Football: Spinning through the air](../../../../objects/football/situations/football_in_flight.md), [Paper plane: Steady glide](../../../../objects/paper_plane/situations/paper_plane_gliding.md), [Wind turbine: Running in steady wind](../../../../objects/wind_turbine/situations/wind_turbine_running.md)
+- **Objects:** [Football](../../../../objects/football/football.md), [Paper plane](../../../../objects/paper_plane/paper_plane.md), [Wind turbine](../../../../objects/wind_turbine/wind_turbine.md)
 
 ## Sources
 

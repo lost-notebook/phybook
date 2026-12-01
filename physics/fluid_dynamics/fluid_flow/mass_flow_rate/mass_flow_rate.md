@@ -50,8 +50,8 @@ Use it when the density and speed are the same across the area, and the fluid fl
 - **Fields:** [Fluid Mechanics](../../../../fields/field_fluid_mechanics.md), [Propulsion Physics](../../../../fields/field_propulsion_physics.md)
 - **Used to derive:** [Power carried by wind](../../../earth_and_environmental_physics/renewable_energy/wind_power/wind_power.md), [Continuity equation](../continuity_equation/continuity_equation.md), [Ideal hover thrust](../../rotor_momentum_theory/hover_thrust/hover_thrust.md)
 - **Related:** [Volume flow rate](../volume_flow_rate/volume_flow_rate.md), [General thrust equation](../../jet_and_rocket_propulsion/general_thrust/general_thrust.md), [Rotor momentum balance](../../rotor_momentum_theory/rotor_momentum_balance/rotor_momentum_balance.md)
-- **Situations:** [Motor with propeller: Hovering away from the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_hovering.md)
-- **Objects:** [Motor with propeller](../../../../objects/motor_with_propeller/motor_with_propeller.md)
+- **Situations:** [Motor with propeller: Hovering away from the ground](../../../../objects/motor_with_propeller/situations/motor_with_propeller_hovering.md), [Wind turbine: Running in steady wind](../../../../objects/wind_turbine/situations/wind_turbine_running.md)
+- **Objects:** [Motor with propeller](../../../../objects/motor_with_propeller/motor_with_propeller.md), [Wind turbine](../../../../objects/wind_turbine/wind_turbine.md)
 
 ## Sources
 
