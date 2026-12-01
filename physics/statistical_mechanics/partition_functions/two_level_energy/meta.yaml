@@ -1,0 +1,29 @@
+id: two_level_energy
+title: Average energy of a two-level system
+kind: derived
+sector: statistical_mechanics
+topic: partition_functions
+also_in: []
+fields: [statistical_mechanics]
+
+formula: "U = eps_l / (exp(eps_l / (k_B * T)) + 1)"
+unit_check: automatic
+symbols:
+  U: {meaning: average energy, unit: J}
+  eps_l: {meaning: energy of the upper state above the lower state, unit: J}
+  k_B: {meaning: Boltzmann constant, unit: J/K}
+  T: {meaning: absolute temperature, unit: K}
+constraints: [eps_l >= 0, k_B > 0, T > 0]
+assumes: [one state at each level, lower energy is zero, thermal equilibrium at fixed temperature]
+does_not_apply_to: [levels with several states]
+
+derived_from: [boltzmann_ratio]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Maxwell–Boltzmann distribution, url: 'https://openstax.org/books/university-physics-volume-2/pages/2-4-distribution-of-molecular-speeds'}
+review:
+  physics: pending
+  lean_meaning: pending

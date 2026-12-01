@@ -49,6 +49,7 @@ Use it for individual states of a system in thermal equilibrium. Systems that ca
 
 - **Topic:** [Ensembles](../ensembles.md)
 - **Fields:** [Statistical Mechanics](../../../../fields/field_statistical_mechanics.md), [Thermodynamics](../../../../fields/field_thermodynamics.md)
+- **Used to derive:** [Average energy of a two-level system](../../partition_functions/two_level_energy/two_level_energy.md)
 
 ## Sources
 

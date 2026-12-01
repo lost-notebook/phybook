@@ -5,20 +5,19 @@ tags: [sector]
 # Statistical mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 2 of 8 rules done. **Reviewed by a person:** 0 of 2.
+**Core checklist:** 3 of 8 rules done. **Reviewed by a person:** 0 of 3.
 
 ## Topics
 
 - [Microstates](microstates/microstates.md): 1 rule
 - [Ensembles](ensembles/ensembles.md): 1 rule
-- Partition functions: no rules yet
+- [Partition functions](partition_functions/partition_functions.md): 1 rule
 - Kinetic theory: no rules yet
 - Quantum statistics: no rules yet
 - Phase transitions: no rules yet
 
 ## Not done yet
 
-- `two_level_energy` (planned)
 - `kinetic_gas_pressure` (planned)
 - `molecular_energy` (planned)
 - `rms_molecular_speed` (planned)
