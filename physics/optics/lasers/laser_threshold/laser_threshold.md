@@ -54,5 +54,5 @@ Use power gain, not field gain, which is half as large. Gain usually falls as th
 
 ## Sources
 
-- <https://web.mit.edu/6.014/www/handouts/lecture19_notes.pdf>: Laser gain and round trips between mirrors
+- <https://ocw.mit.edu/courses/6-772-compound-semiconductor-devices-spring-2003/defa5780efb00b9a838f9d6ef85cee0e_lecture20.pdf>: The round trip between two mirrors and the threshold gain (slides 11 and 12)
 <!-- END GENERATED: links -->

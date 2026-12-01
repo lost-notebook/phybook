@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Replace the source for laser threshold
+
+- **Changed:** `laser_threshold`
+- **What:** Uses an MIT OpenCourseWare source with both mirrors and the threshold formula. Both reviews stay pending.
+- **Why:** The old source only covered one partly transmitting mirror. The rule is unchanged.
+
 ## 2026-12-01: Replace the source for the mass-action law
 
 - **Changed:** `mass_action`

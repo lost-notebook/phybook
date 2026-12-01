@@ -24,7 +24,7 @@ related: []
 
 lean_status: proved
 sources:
-  - {supports: Laser gain and round trips between mirrors, url: 'https://web.mit.edu/6.014/www/handouts/lecture19_notes.pdf'}
+  - {supports: The round trip between two mirrors and the threshold gain (slides 11 and 12), url: 'https://ocw.mit.edu/courses/6-772-compound-semiconductor-devices-spring-2003/defa5780efb00b9a838f9d6ef85cee0e_lecture20.pdf'}
 review:
   physics: pending
   lean_meaning: pending
