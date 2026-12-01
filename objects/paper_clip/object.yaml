@@ -17,6 +17,8 @@ situations:
 - id: paper_clip_bending
   title: Being bent back and forth
   conditions:
+  - a straight part of the wire
+  - small rotations and strains
   - even bend
   - centre of the wire keeps its length
   effects:
@@ -29,6 +31,7 @@ situations:
   results:
   - paper_clip_surface_strain
   missing_rules:
+  - strain in large bends
   - fatigue life with large permanent strains
   - how metal gets harder as it bends
   - crack growth with large permanent strains

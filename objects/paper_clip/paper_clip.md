@@ -13,7 +13,7 @@ tags: [object]
 | `R_b` | radius of the bend, measured to the centre of the wire | `m` |
 <!-- END GENERATED: facts -->
 
-A thin, round metal wire being bent. This page covers strain during an even bend, not exactly how many bends it takes to break.
+A thin, round metal wire being bent. This page covers strain during a **small, even bend** in a straight part of the wire. It doesn't cover large bends or how many bends it takes to break.
 
 <!-- BEGIN GENERATED: links -->
 ## Connections
@@ -34,6 +34,7 @@ A thin, round metal wire being bent. This page covers strain during an even bend
 
 ### Missing rules
 
+- strain in large bends
 - fatigue life with large permanent strains
 - how metal gets harder as it bends
 - crack growth with large permanent strains

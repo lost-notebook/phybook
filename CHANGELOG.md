@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Limit paper clip strain to small bends
+
+- **Changed:** `paper_clip`, `paper_clip_bending`, `paper_clip_surface_strain`
+- **What:** The strain result and its situation now cover only small bends in a straight part of the wire. Strain in large bends is listed as missing. A 0.10% strain example replaces the 10% one. The result's formula and Lean files are unchanged, and its reviews were already pending.
+- **Why:** The result uses `bending_strain`, which covers only small bends. The old page said it also worked after the wire started to bend permanently, but its source doesn't support that.
+
 ## 2026-12-01: Limit bending strain to small bends
 
 - **Changed:** `bending_strain`

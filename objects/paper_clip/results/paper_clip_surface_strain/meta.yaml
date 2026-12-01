@@ -11,8 +11,8 @@ symbols:
   d_w: {meaning: wire diameter, unit: m}
   R_b: {meaning: 'radius of the bend, measured to the centre of the wire', unit: m}
 constraints: [d_w > 0, R_b > 0, d_w < 2*R_b]
-assumes: [round wire, even bend, centre of the wire keeps its length]
-does_not_apply_to: [very sharp bends]
+assumes: [round wire that starts straight, small rotations and strains, even bend, centre of the wire keeps its length]
+does_not_apply_to: ['large bends, including large permanent bends']
 
 derived_from: [bending_strain]
 same_effect_as: []
@@ -20,7 +20,7 @@ related: []
 
 lean_status: proved
 sources:
-  - {supports: Strain and curvature in a bent beam, url: 'https://web.mit.edu/course/3/3.11/www/modules/bstress.pdf'}
+  - {supports: Strain and curvature in a bent beam with small rotations (pages 1–2), url: 'https://web.mit.edu/course/3/3.11/www/modules/bstress.pdf'}
 review:
   physics: pending
   lean_meaning: pending
