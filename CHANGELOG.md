@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Update the motor pages with the new rules
+
+- **Changed:** `motor`, `motor_with_propeller`, `README.md`
+- **What:** Linked back-EMF, voltage balance and shaft torque to the motor. Removed the rules we've added from the missing lists, and listed the speed controller as missing. Explained how to use the full-power thrust result.
+- **Why:** The motor pages and README were out of date.
+
 ## 2026-12-01: Add LED light: series resistor result
 
 - **Changed:** `led_light_resistor`

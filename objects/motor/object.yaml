@@ -20,6 +20,9 @@ rules:
 - dc_motor_torque
 - resistive_heating
 - rotational_second_law
+- motor_back_emf
+- motor_voltage_balance
+- motor_shaft_torque
 situations:
 - id: motor_running_steadily
   title: Running at a steady speed
@@ -52,6 +55,4 @@ situations:
 results:
 - motor_steady_current
 missing_rules:
-- motor back-EMF
-- motor friction torque
 - how hot the motor gets

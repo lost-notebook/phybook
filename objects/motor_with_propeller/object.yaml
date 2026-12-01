@@ -226,4 +226,4 @@ results:
 - motor_with_propeller_guide_torque
 - motor_with_propeller_full_power_thrust
 missing_rules:
-- maximum thrust from the battery and motor
+- speed controller

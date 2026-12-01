@@ -24,7 +24,7 @@ Here, `m` is the mass of everything being lifted, including any extra load.
 - **Thrust and the air pushed down are the same effect.** Count it only once.
 - **Gravity always acts**, on the ground and in the air. G-force is different: it's how heavy the unit feels.
 - **Ideal hover power isn't battery power.** The battery must supply more.
-- To find the maximum extra mass, you must provide the maximum thrust. Phybook can't yet work it out from the battery and motor.
+- To find the maximum extra mass, use a measured maximum thrust or the **full-power thrust** result. That result works out thrust from the battery, motor and propeller. It's for a simple DC motor connected directly to a battery, and it **doesn't check whether the parts are within safe limits**.
 
 <!-- BEGIN GENERATED: links -->
 ## Connections
@@ -58,7 +58,7 @@ Here, `m` is the mass of everything being lifted, including any extra load.
 
 ### Missing rules
 
-- maximum thrust from the battery and motor
+- speed controller
 - airflow on the body near the ground
 - airflow on the body while climbing
 - airflow on the body while descending
