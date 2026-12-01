@@ -1,0 +1,29 @@
+id: relativistic_energy
+title: Relativistic energy
+kind: definition
+sector: relativity
+topic: relativistic_energy_and_momentum
+also_in: []
+fields: [relativity, particle_physics_and_quantum_fields, nuclear_physics]
+
+formula: "E = gam * m * c_0**2"
+unit_check: automatic
+symbols:
+  E: {meaning: total energy of a free particle, unit: J}
+  gam: {meaning: Lorentz factor, unit: '1'}
+  m: {meaning: rest mass, unit: kg}
+  c_0: {meaning: speed of light in empty space, unit: m/s}
+constraints: [gam >= 1, m > 0, c_0 > 0]
+assumes: [particle has mass and moves slower than light, potential energy isn't included]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [relativistic_momentum, kinetic_energy]
+
+lean_status: stated
+sources:
+  - {supports: Total and rest energy, url: 'https://openstax.org/books/university-physics-volume-3/pages/5-9-relativistic-energy'}
+review:
+  physics: pending
+  lean_meaning: pending
