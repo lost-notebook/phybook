@@ -44,6 +44,7 @@ Include **everything** that changes. One object's entropy can go down if another
 
 - **Topic:** [Laws of thermodynamics](../laws_of_thermodynamics.md)
 - **Fields:** [Thermodynamics](../../../../fields/field_thermodynamics.md)
+- **Used to derive:** [Carnot limit on efficiency](../../heat_engines/carnot_limit/carnot_limit.md)
 - **Related:** [Entropy change at constant temperature](../../entropy/entropy_change/entropy_change.md)
 
 ## Sources

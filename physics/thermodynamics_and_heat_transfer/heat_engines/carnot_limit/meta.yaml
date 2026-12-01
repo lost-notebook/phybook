@@ -1,0 +1,28 @@
+id: carnot_limit
+title: Carnot limit on efficiency
+kind: derived
+sector: thermodynamics_and_heat_transfer
+topic: heat_engines
+also_in: []
+fields: [thermodynamics]
+
+formula: "e <= 1 - T_c / T_h"
+unit_check: manual
+symbols:
+  e: {meaning: 'engine efficiency, where 1 is 100%', unit: '1'}
+  T_c: {meaning: absolute temperature of the cold side, unit: K}
+  T_h: {meaning: absolute temperature of the hot source, unit: K}
+constraints: [T_c > 0, T_h > T_c]
+assumes: [heat moves only to or from one hot source and one cold side, both stay at a constant temperature, complete cycle]
+does_not_apply_to: ['devices that aren''t heat engines, such as fuel cells']
+
+derived_from: [engine_efficiency, heat_engine_balance, entropy_change, second_law_thermodynamics]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: The Carnot engine and the limit on efficiency, url: 'https://openstax.org/books/university-physics-volume-2/pages/4-5-the-carnot-cycle'}
+review:
+  physics: pending
+  lean_meaning: pending

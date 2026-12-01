@@ -46,6 +46,7 @@ Use work and heat from the same complete cycles. When comparing engines, check w
 
 - **Topic:** [Heat engines](../heat_engines.md)
 - **Fields:** [Thermodynamics](../../../../fields/field_thermodynamics.md), [Combustion Physics](../../../../fields/field_combustion_physics.md), [Vehicle Dynamics](../../../../fields/field_vehicle_dynamics.md)
+- **Used to derive:** [Carnot limit on efficiency](../carnot_limit/carnot_limit.md)
 - **Related:** [Heat engine energy balance](../heat_engine_balance/heat_engine_balance.md)
 
 ## Sources

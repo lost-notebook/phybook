@@ -48,6 +48,7 @@ Use it for **complete cycles**. `Q_h` and `Q_c` are both amounts, so neither is 
 - **Topic:** [Heat engines](../heat_engines.md)
 - **Fields:** [Thermodynamics](../../../../fields/field_thermodynamics.md), [Combustion Physics](../../../../fields/field_combustion_physics.md)
 - **Builds on:** [First law of thermodynamics](../../laws_of_thermodynamics/first_law_thermodynamics/first_law_thermodynamics.md)
+- **Used to derive:** [Carnot limit on efficiency](../carnot_limit/carnot_limit.md)
 - **Related:** [Heat engine efficiency](../engine_efficiency/engine_efficiency.md)
 
 ## Sources
