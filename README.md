@@ -9,11 +9,19 @@ A physics library made of **two connected rule books**:
 
 For example, the planned **motor with propeller** entry will show what acts on it on the ground, while hovering and while climbing. It will link to the formulas for weight, thrust, air drag and motor torque, and work out how much extra mass it can lift.
 
-> **Status:** the project is planned, but the library hasn't been built yet. There are no physics entries, Lean proofs, scripts or Obsidian settings so far.
+> **Status:** the library is set up, but there are no physics rules or objects yet. There are pages for 18 sectors and 30 everyday fields, along with Lean, scripts and Obsidian settings. Open [`home.md`](home.md) for the latest totals.
+>
+> No entry has been reviewed by a person yet.
 
-## Planned features
+## How it's organised
 
-- **16 sectors of physics**, from classical mechanics to cosmology. Each will have its own checklist of core rules.
+- **Sectors and topics** are where rules are stored, such as Fluid dynamics → Drag. Each rule is stored once.
+- **Fields** are 30 pages for browsing everyday physics, such as Aerodynamics. One rule can appear on several field pages without being copied.
+- **Objects** link each situation to the rules that apply.
+
+## Planned content
+
+- **Rules for 18 sectors of physics**, from classical mechanics to cosmology. Each sector will have its own checklist of core rules.
 - **Clear formulas**, with explanations, units, conditions, limits and sources.
 - **Lean 4 formulas** that can be reused in later proofs. Derived formulas will be proved from stated assumptions. Lean can't prove that a formula matches the real world, so people will also review each entry.
 - **Object pages** that link each situation to the rules that apply, without copying them.
@@ -21,10 +29,35 @@ For example, the planned **motor with propeller** entry will show what acts on i
 
 Phybook is a library, not a simulator. It won't contain every physics formula, but its checklists will show what's done and what's missing.
 
+## Getting started
+
+**To read it:** open `home.md` on GitHub, or open the whole project folder in Obsidian. Obsidian's local graph is best for exploring one note.
+
+**To check it:** install [elan](https://github.com/leanprover/elan), Python 3 and PyYAML, then run:
+
+```bash
+lake exe cache get                          # download Mathlib's prebuilt files (several GB)
+lake build                                  # compile every Lean file
+python3 scripts/check_proofs.py             # check the proofs
+python3 scripts/check.py                    # check files, units, links and more
+python3 scripts/generate.py --check         # check that the notes are up to date
+python3 -m unittest discover scripts/tests  # test the scripts
+```
+
+Connections between notes are written in YAML files. After changing one, run `python3 scripts/generate.py` to update the notes. Don't edit the parts marked `GENERATED`.
+
 ## Project files
 
 | File | What it's for |
 |---|---|
+| [`home.md`](home.md) | Start here |
+| [`physics/`](physics/physics.md) | Book 1: rules by sector and topic |
+| [`objects/`](objects/objects.md) | Book 2: objects and their situations |
+| `fields/` | Pages for the 30 everyday fields |
+| [`taxonomy.yaml`](taxonomy.yaml) | Allowed sectors, topics, fields, kinds and statuses |
+| [`sources.yaml`](sources.yaml) | Websites that entries may cite |
+| `templates/` | Starting files for new entries |
+| `scripts/` | Scripts that update and check the library |
 | [`CHANGELOG.md`](CHANGELOG.md) | What changed and why |
 | [`NOTICE`](NOTICE) | Copyright and which licence covers what |
 

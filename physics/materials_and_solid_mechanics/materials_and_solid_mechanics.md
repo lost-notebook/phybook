@@ -1,0 +1,26 @@
+---
+tags: [sector]
+---
+
+# Materials and solid mechanics
+
+<!-- BEGIN GENERATED: links -->
+**Core checklist:** not agreed yet.
+
+## Topics
+
+- Stress: no rules yet
+- Strain: no rules yet
+- Elasticity: no rules yet
+- Bending: no rules yet
+- Torsion: no rules yet
+- Buckling: no rules yet
+- Fatigue: no rules yet
+- Fracture: no rules yet
+- Contact: no rules yet
+- Wear and lubrication: no rules yet
+- Material structure: no rules yet
+- Diffusion: no rules yet
+- Thermal expansion: no rules yet
+- Creep: no rules yet
+<!-- END GENERATED: links -->

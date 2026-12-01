@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add sector, field and home pages
+
+- **Changed:** `home.md`, `fields/`, `physics/`, `objects/objects.md`, `README.md`
+- **What:** Added the home page, 18 sector pages and 30 field pages. Updated the README with the library's status, structure and commands.
+- **Why:** So people can browse the library before the rules are added.
+
 ## 2026-12-01: Add templates for new entries
 
 - **Changed:** `templates/`
