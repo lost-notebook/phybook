@@ -1,0 +1,29 @@
+id: propeller_efficiency
+title: Propeller efficiency
+kind: derived
+sector: fluid_dynamics
+topic: propellers
+also_in: []
+fields: [propulsion_physics]
+
+formula: "eta = J_p * C_T / (2 * pi * C_Q)"
+unit_check: automatic
+symbols:
+  eta: {meaning: propeller efficiency, unit: '1'}
+  J_p: {meaning: advance ratio, unit: '1'}
+  C_T: {meaning: thrust coefficient at this advance ratio, unit: '1'}
+  C_Q: {meaning: torque coefficient at this advance ratio, unit: '1'}
+constraints: [J_p > 0, C_T > 0, C_Q > 0]
+assumes: ['moving forward, with air arriving straight along the shaft', positive thrust, all values match the same conditions]
+does_not_apply_to: [hover]
+
+derived_from: [advance_ratio, propeller_thrust, propeller_torque, spin_rate, mechanical_power, rotational_power]
+same_effect_as: []
+related: [figure_of_merit]
+
+lean_status: proved
+sources:
+  - {supports: Propeller efficiency from the advance ratio and coefficients, url: 'https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node86.html'}
+review:
+  physics: pending
+  lean_meaning: pending

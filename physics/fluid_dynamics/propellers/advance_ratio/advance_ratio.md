@@ -47,6 +47,7 @@ It's 0 in hover or when stationary in still air. Some sources define it using an
 
 - **Topic:** [Propellers](../propellers.md)
 - **Fields:** [Propulsion Physics](../../../../fields/field_propulsion_physics.md)
+- **Used to derive:** [Propeller efficiency](../propeller_efficiency/propeller_efficiency.md)
 - **Related:** [Propeller thrust](../propeller_thrust/propeller_thrust.md), [Propeller torque](../propeller_torque/propeller_torque.md)
 
 ## Sources

@@ -29,6 +29,7 @@ tags: [field]
 | [Mass flow rate](../physics/fluid_dynamics/fluid_flow/mass_flow_rate/mass_flow_rate.md) | `m_dot = rho * A * v` | Definition | Stated, not proved |
 | [Propeller advance ratio](../physics/fluid_dynamics/propellers/advance_ratio/advance_ratio.md) | `J_p = v / (n * D)` | Definition | Stated, not proved |
 | [Propeller disk area](../physics/fluid_dynamics/propellers/propeller_disk_area/propeller_disk_area.md) | `A = pi * D**2 / 4` | Definition | Stated, not proved |
+| [Propeller efficiency](../physics/fluid_dynamics/propellers/propeller_efficiency/propeller_efficiency.md) | `eta = J_p * C_T / (2 * pi * C_Q)` | Derived formula | Proved from its stated assumptions |
 | [Propeller thrust](../physics/fluid_dynamics/propellers/propeller_thrust/propeller_thrust.md) | `T = C_T * rho * n**2 * D**4` | Experimental formula | Stated, not proved |
 | [Propeller torque](../physics/fluid_dynamics/propellers/propeller_torque/propeller_torque.md) | `Q = C_Q * rho * n**2 * D**5` | Experimental formula | Stated, not proved |
 | [Propulsive efficiency](../physics/fluid_dynamics/jet_and_rocket_propulsion/propulsive_efficiency/propulsive_efficiency.md) | `eta_p = 2 / (1 + v_e / v_0)` | Derived formula | Proved from its stated assumptions |

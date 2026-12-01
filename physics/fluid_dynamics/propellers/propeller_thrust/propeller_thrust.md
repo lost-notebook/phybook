@@ -53,6 +53,7 @@ Use a `C_T` measured for the same propeller in similar conditions. Hover data ma
 
 - **Topic:** [Propellers](../propellers.md)
 - **Fields:** [Propulsion Physics](../../../../fields/field_propulsion_physics.md), [Aerodynamics](../../../../fields/field_aerodynamics.md)
+- **Used to derive:** [Propeller efficiency](../propeller_efficiency/propeller_efficiency.md)
 - **Used in results:** [Motor with propeller: full-power thrust](../../../../objects/motor_with_propeller/results/motor_with_propeller_full_power_thrust/motor_with_propeller_full_power_thrust.md)
 - **Describes the same effect as:** [Ideal hover thrust](../../rotor_momentum_theory/hover_thrust/hover_thrust.md)
 - **Related:** [Propeller disk area](../propeller_disk_area/propeller_disk_area.md), [Angular speed from turns per second](../../../classical_mechanics/rotational_motion/spin_rate/spin_rate.md), [Propeller advance ratio](../advance_ratio/advance_ratio.md), [Rotor ground effect (Cheeseman–Bennett)](../ground_effect/ground_effect.md), [Propeller torque](../propeller_torque/propeller_torque.md)
