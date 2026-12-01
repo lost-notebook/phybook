@@ -48,7 +48,7 @@ Check each direction separately. Balanced forces alone don't stop an object from
 - **Used to derive:** [Ideal pulley system](../ideal_pulley/ideal_pulley.md), [Two equal bars holding a load](../truss_joint/truss_joint.md), [Banked turn without friction](../../vehicle_dynamics/banked_turn/banked_turn.md), [Force needed at a steady speed](../../vehicle_dynamics/road_load/road_load.md), [Rollover limit on a flat turn](../../vehicle_dynamics/rollover_limit/rollover_limit.md), [Weight transfer while braking](../../vehicle_dynamics/weight_transfer/weight_transfer.md)
 - **Used in results:** [Ladder: friction needed](../../../../objects/ladder/results/ladder_friction/ladder_friction.md)
 - **Related:** [Balanced torques](../torque_equilibrium/torque_equilibrium.md)
-- **Situations:** [Car: Driving at a steady speed](../../../../objects/car/situations/car_steady_speed.md), [Ladder against a wall: At rest](../../../../objects/ladder/situations/ladder_at_rest.md)
+- **Situations:** [Car: Driving at a steady speed](../../../../objects/car/situations/car_steady_speed.md), [Car: Braking](../../../../objects/car/situations/car_braking.md), [Ladder against a wall: At rest](../../../../objects/ladder/situations/ladder_at_rest.md)
 - **Objects:** [Car](../../../../objects/car/car.md), [Ladder against a wall](../../../../objects/ladder/ladder.md)
 
 ## Sources

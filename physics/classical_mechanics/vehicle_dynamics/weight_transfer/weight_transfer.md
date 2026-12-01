@@ -50,6 +50,8 @@ Use it during steady braking. Just after braking starts, the suspension is still
 - **Topic:** [Vehicle dynamics](../vehicle_dynamics.md)
 - **Fields:** [Vehicle Dynamics](../../../../fields/field_vehicle_dynamics.md)
 - **Builds on:** [Newton's second law](../../dynamics/newton_second_law/newton_second_law.md), [Balanced forces](../../statics/force_equilibrium/force_equilibrium.md), [Balanced torques](../../statics/torque_equilibrium/torque_equilibrium.md)
+- **Situations:** [Car: Braking](../../../../objects/car/situations/car_braking.md)
+- **Objects:** [Car](../../../../objects/car/car.md)
 
 ## Sources
 
