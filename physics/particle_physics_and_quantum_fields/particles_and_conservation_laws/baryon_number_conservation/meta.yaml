@@ -21,6 +21,7 @@ related: [electric_charge_conservation]
 lean_status: stated
 sources:
   - {supports: Conserved quantities in particle reactions, url: 'https://openstax.org/books/university-physics-volume-3/pages/11-2-particle-conservation-laws'}
+  - {supports: Baryon numbers of quarks and antiquarks, url: 'https://openstax.org/books/university-physics-volume-3/pages/11-3-quarks'}
 review:
   physics: pending
   lean_meaning: pending

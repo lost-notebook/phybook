@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Include quarks in baryon number conservation
+
+- **Changed:** `baryon_number_conservation`
+- **What:** The rule now uses fractions, so it includes quarks (+1/3) and antiquarks (−1/3). It has quark examples and an OpenStax source. Its reviews were already pending, and no Lean file imports it.
+- **Why:** The old Lean formula allowed only whole numbers, so it left out quarks. Adding up the quarks gives the usual values for whole particles.
+
 ## 2026-12-01: Allow only listed pages from web.mit.edu
 
 - **Changed:** `sources.yaml`, `scripts/library.py`, `scripts/check.py`, script tests and `README.md`
