@@ -1,0 +1,28 @@
+id: motor_back_emf
+title: Motor back-EMF
+kind: derived
+sector: electromagnetism
+topic: electric_motors
+also_in: []
+fields: [electromagnetism, electronics, rotational_dynamics]
+
+formula: "E_b = K_t * omega"
+unit_check: automatic
+symbols:
+  E_b: {meaning: 'back-EMF, the opposing voltage made by the motor', unit: V}
+  K_t: {meaning: torque constant, unit: N*m/A}
+  omega: {meaning: angular speed, unit: rad/s}
+constraints: [K_t > 0]
+assumes: [simple DC motor, constant K_t, 'electrical power E_b × i all becomes mechanical power, before friction']
+does_not_apply_to: [motors without a constant K_t]
+
+derived_from: [dc_motor_torque, electrical_power, rotational_power]
+same_effect_as: []
+related: [spin_rate]
+
+lean_status: proved
+sources:
+  - {supports: 'Equations 2.1.1–2.1.3: torque, power balance and back-EMF', url: 'https://ocw.mit.edu/courses/2-12-introduction-to-robotics-fall-2005/9158f91fc935aae58345446fc110f6e7_chapter2.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

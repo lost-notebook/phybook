@@ -37,6 +37,12 @@ tags: [field]
 |---|---|---|---|
 | [Propeller torque](../physics/fluid_dynamics/propellers/propeller_torque/propeller_torque.md) | `Q = C_Q * rho * n**2 * D**5` | Experimental formula | Stated, not proved |
 
+### [Electromagnetism](../physics/electromagnetism/electromagnetism.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Motor back-EMF](../physics/electromagnetism/electric_motors/motor_back_emf/motor_back_emf.md) | `E_b = K_t * omega` | Derived formula | Proved from its stated assumptions |
+
 ## Objects
 
 - [Bicycle wheel](../objects/bicycle_wheel/bicycle_wheel.md)
