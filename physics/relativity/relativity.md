@@ -5,11 +5,11 @@ tags: [sector]
 # Relativity
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 3 of 10 rules done. **Reviewed by a person:** 0 of 3.
+**Core checklist:** 4 of 10 rules done. **Reviewed by a person:** 0 of 4.
 
 ## Topics
 
-- [Spacetime](spacetime/spacetime.md): 1 rule
+- [Spacetime](spacetime/spacetime.md): 2 rules
 - [Time dilation and length contraction](time_dilation_and_length_contraction/time_dilation_and_length_contraction.md): 2 rules
 - Relativistic energy and momentum: no rules yet
 - Curved spacetime: no rules yet
@@ -18,7 +18,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `lorentz_transformation` (planned)
 - `relativistic_velocity_addition` (planned)
 - `spacetime_interval` (planned)
 - `relativistic_momentum` (planned)

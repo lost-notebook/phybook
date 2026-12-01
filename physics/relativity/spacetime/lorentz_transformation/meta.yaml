@@ -1,0 +1,32 @@
+id: lorentz_transformation
+title: Lorentz transformation
+kind: law
+sector: relativity
+topic: spacetime
+also_in: []
+fields: [relativity]
+
+formula: "x = gam * (x_p + v * t_p); t = gam * (t_p + v * x_p / c_0**2)"
+unit_check: automatic
+symbols:
+  x: {meaning: position in frame S, unit: m}
+  gam: {meaning: Lorentz factor, unit: '1'}
+  x_p: {meaning: position in moving frame S', unit: m}
+  v: {meaning: velocity of S' relative to S, unit: m/s}
+  t_p: {meaning: time in moving frame S', unit: s}
+  t: {meaning: time in frame S, unit: s}
+  c_0: {meaning: speed of light in empty space, unit: m/s}
+constraints: [gam >= 1, c_0 > 0, abs(v) < c_0]
+assumes: [frames move at constant velocity along x, their starting points and times match, gravity can be ignored]
+does_not_apply_to: [strong gravity]
+
+derived_from: []
+same_effect_as: []
+related: [lorentz_factor, relative_velocity]
+
+lean_status: stated
+sources:
+  - {supports: Lorentz transformation, url: 'https://openstax.org/books/university-physics-volume-3/pages/5-5-the-lorentz-transformation'}
+review:
+  physics: pending
+  lean_meaning: pending
