@@ -5,7 +5,7 @@ tags: [sector]
 # Classical mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 71 of 85 rules done. **Reviewed by a person:** 0 of 71.
+**Core checklist:** 72 of 85 rules done. **Reviewed by a person:** 0 of 72.
 
 ## Topics
 
@@ -20,12 +20,11 @@ tags: [sector]
 - Oscillations: no rules yet
 - Lagrangian and Hamiltonian mechanics: no rules yet
 - [Statics](statics/statics.md): 8 rules
-- [Vehicle dynamics](vehicle_dynamics/vehicle_dynamics.md): 3 rules
+- [Vehicle dynamics](vehicle_dynamics/vehicle_dynamics.md): 4 rules
 - Ballistics: no rules yet
 
 ## Not done yet
 
-- `weight_transfer` (planned)
 - `cornering_limit` (planned)
 - `banked_turn` (planned)
 - `rollover_limit` (planned)

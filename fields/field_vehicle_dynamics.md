@@ -22,6 +22,7 @@ tags: [field]
 | [Rolling resistance](../physics/classical_mechanics/friction/rolling_resistance/rolling_resistance.md) | `F_rr = C_rr * N` | Experimental formula | Stated, not proved |
 | [Rolling without slipping](../physics/classical_mechanics/rotational_motion/rolling_without_slipping/rolling_without_slipping.md) | `v = R * omega` | Definition | Stated, not proved |
 | [Rotational power](../physics/classical_mechanics/rotational_motion/rotational_power/rotational_power.md) | `P = tau * omega` | Definition | Stated, not proved |
+| [Weight transfer while braking](../physics/classical_mechanics/vehicle_dynamics/weight_transfer/weight_transfer.md) | `dN = m * a_b * h / L` | Derived formula | Proved from its stated assumptions |
 
 ### [Fluid dynamics](../physics/fluid_dynamics/fluid_dynamics.md)
 
