@@ -13,7 +13,7 @@ rules:
   - {id: average_acceleration, kind: definition, topic: motion, status: done}
   - {id: instantaneous_acceleration, kind: definition, topic: motion, status: done}
   - {id: constant_acceleration_velocity, kind: derived, topic: motion, status: done}
-  - {id: constant_acceleration_position, kind: derived, topic: motion, status: planned}
+  - {id: constant_acceleration_position, kind: derived, topic: motion, status: done}
   - {id: constant_acceleration_speed, kind: derived, topic: motion, status: planned}
   - {id: relative_velocity, kind: law, topic: motion, status: planned}
   - {id: projectile_motion, kind: derived, topic: motion, status: planned}

@@ -48,6 +48,7 @@ Use it only while acceleration stays constant. If it changes, split the motion i
 - **Topic:** [Motion](../motion.md)
 - **Fields:** [Kinematics](../../../../fields/field_kinematics.md)
 - **Builds on:** [Instantaneous acceleration](../instantaneous_acceleration/instantaneous_acceleration.md)
+- **Used to derive:** [Position with constant acceleration](../constant_acceleration_position/constant_acceleration_position.md)
 
 ## Sources
 
