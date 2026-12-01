@@ -31,6 +31,10 @@ An electric motor turns electrical power into rotation. This page covers a **sim
 - **[Classical mechanics](../../physics/classical_mechanics/classical_mechanics.md):** [Newton's second law for rotation](../../physics/classical_mechanics/rotational_motion/rotational_second_law/rotational_second_law.md), [Rotational power](../../physics/classical_mechanics/rotational_motion/rotational_power/rotational_power.md), [Angular speed from turns per second](../../physics/classical_mechanics/rotational_motion/spin_rate/spin_rate.md)
 - **[Electromagnetism](../../physics/electromagnetism/electromagnetism.md):** [DC motor torque](../../physics/electromagnetism/electric_motors/dc_motor_torque/dc_motor_torque.md), [Resistive heating](../../physics/electromagnetism/circuits/resistive_heating/resistive_heating.md), [Motor shaft torque](../../physics/electromagnetism/electric_motors/motor_shaft_torque/motor_shaft_torque.md), [DC motor voltage at steady current](../../physics/electromagnetism/electric_motors/motor_voltage_balance/motor_voltage_balance.md), [Motor back-EMF](../../physics/electromagnetism/electric_motors/motor_back_emf/motor_back_emf.md), [Electrical power](../../physics/electromagnetism/circuits/electrical_power/electrical_power.md), [Magnetic force on a wire](../../physics/electromagnetism/magnetism/magnetic_force_on_wire/magnetic_force_on_wire.md)
 
+### Results
+
+- [Motor: steady current](results/motor_steady_current/motor_steady_current.md) (Proved from its stated assumptions)
+
 ### Missing rules
 
 - motor back-EMF

@@ -45,10 +45,12 @@ situations:
   - rotational_power
   - magnetic_force_on_wire
   - spin_rate
-  results: []
+  results:
+  - motor_steady_current
   missing_rules:
   - how hot the motor gets
-results: []
+results:
+- motor_steady_current
 missing_rules:
 - motor back-EMF
 - motor friction torque

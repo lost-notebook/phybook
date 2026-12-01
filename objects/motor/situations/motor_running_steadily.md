@@ -17,6 +17,8 @@ tags: [situation]
 
 **Other rules:** [DC motor voltage at steady current](../../../physics/electromagnetism/electric_motors/motor_voltage_balance/motor_voltage_balance.md), [Motor back-EMF](../../../physics/electromagnetism/electric_motors/motor_back_emf/motor_back_emf.md), [Resistive heating](../../../physics/electromagnetism/circuits/resistive_heating/resistive_heating.md), [Electrical power](../../../physics/electromagnetism/circuits/electrical_power/electrical_power.md), [Rotational power](../../../physics/classical_mechanics/rotational_motion/rotational_power/rotational_power.md), [Magnetic force on a wire](../../../physics/electromagnetism/magnetism/magnetic_force_on_wire/magnetic_force_on_wire.md), [Angular speed from turns per second](../../../physics/classical_mechanics/rotational_motion/spin_rate/spin_rate.md)
 
+**Results:** [Motor: steady current](../results/motor_steady_current/motor_steady_current.md)
+
 **Missing rules:** how hot the motor gets
 <!-- END GENERATED: links -->
 
