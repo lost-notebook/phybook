@@ -46,6 +46,7 @@ Use it over any time interval longer than zero. For the velocity at one moment, 
 
 - **Topic:** [Motion](../motion.md)
 - **Fields:** [Kinematics](../../../../fields/field_kinematics.md)
+- **Used to derive:** [Wave speed, frequency and wavelength](../../../waves_and_acoustics/wave_motion/wave_speed/wave_speed.md)
 - **Related:** [Displacement](../displacement/displacement.md), [Average acceleration](../average_acceleration/average_acceleration.md), [Instantaneous velocity](../instantaneous_velocity/instantaneous_velocity.md)
 
 ## Sources

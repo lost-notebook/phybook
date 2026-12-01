@@ -1,0 +1,54 @@
+---
+tags: [rule, derived]
+---
+
+# Wave speed, frequency and wavelength
+
+<!-- BEGIN GENERATED: facts -->
+**Derived formula**
+
+```text
+v = f * lam
+```
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| `v` | wave speed | `m/s` |
+| `f` | frequency | `Hz` |
+| `lam` | wavelength | `m` |
+
+- **Conditions:** `f > 0`; `lam > 0`
+- **Assumes:** steady wave with one frequency; constant wave speed
+- **Lean:** Proved from its stated assumptions ([Formula.lean](Formula.lean), [Proof.lean](Proof.lean))
+- **Units:** checked automatically
+- **Human review:** physics pending, Lean meaning pending
+<!-- END GENERATED: facts -->
+
+## What it means
+
+A wave moves one wavelength in each cycle. **The source usually sets the frequency, and the material sets the speed.** Together they set the wavelength.
+
+## Worked example
+
+A 440 Hz sound travels at 343 m/s (made-up values). Its wavelength is `343 / 440 ≈ 0.78 m`.
+
+## When it works
+
+Use it for a wave with one frequency. When the wave enters a still material, its frequency stays the same, but its speed and wavelength can change.
+
+## Common mistakes
+
+- Thinking a higher frequency always makes a wave travel faster.
+- Assuming the wavelength stays the same when the wave enters another material.
+
+<!-- BEGIN GENERATED: links -->
+## Connections
+
+- **Topic:** [Wave motion](../wave_motion.md)
+- **Fields:** [Wave Physics](../../../../fields/field_wave_physics.md), [Acoustics](../../../../fields/field_acoustics.md), [Optics](../../../../fields/field_optics.md)
+- **Builds on:** [Average velocity](../../../classical_mechanics/motion/average_velocity/average_velocity.md)
+
+## Sources
+
+- <https://openstax.org/books/university-physics-volume-1/pages/16-1-traveling-waves>: Wave speed, wavelength and frequency
+<!-- END GENERATED: links -->

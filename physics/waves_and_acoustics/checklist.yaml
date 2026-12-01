@@ -1,7 +1,7 @@
 # Core rules for this sector. Status: planned, in_progress or done.
 status: agreed
 rules:
-  - {id: wave_speed, kind: derived, topic: wave_motion, status: planned}
+  - {id: wave_speed, kind: derived, topic: wave_motion, status: done}
   - {id: wave_equation, kind: derived, topic: wave_motion, status: planned}
   - {id: string_wave_speed, kind: derived, topic: wave_motion, status: planned}
   - {id: wave_superposition, kind: law, topic: wave_interference, status: planned}

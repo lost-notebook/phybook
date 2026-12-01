@@ -5,11 +5,11 @@ tags: [sector]
 # Waves and acoustics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 0 of 20 rules done. **Reviewed by a person:** 0 of 0.
+**Core checklist:** 1 of 20 rules done. **Reviewed by a person:** 0 of 1.
 
 ## Topics
 
-- Wave motion: no rules yet
+- [Wave motion](wave_motion/wave_motion.md): 1 rule
 - Vibration: no rules yet
 - Interference: no rules yet
 - Standing waves: no rules yet
@@ -19,7 +19,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `wave_speed` (planned)
 - `wave_equation` (planned)
 - `string_wave_speed` (planned)
 - `wave_superposition` (planned)

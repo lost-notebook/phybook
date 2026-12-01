@@ -9,7 +9,11 @@ tags: [field]
 
 ## Rules
 
-No rules yet.
+### [Waves and acoustics](../physics/waves_and_acoustics/waves_and_acoustics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Wave speed, frequency and wavelength](../physics/waves_and_acoustics/wave_motion/wave_speed/wave_speed.md) | `v = f * lam` | Derived formula | Proved from its stated assumptions |
 
 ## Objects
 
