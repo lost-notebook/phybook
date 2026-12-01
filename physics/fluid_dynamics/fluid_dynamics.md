@@ -5,7 +5,7 @@ tags: [sector]
 # Fluid dynamics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 42 of 44 rules done. **Reviewed by a person:** 0 of 42.
+**Core checklist:** 43 of 44 rules done. **Reviewed by a person:** 0 of 43.
 
 ## Topics
 
@@ -19,12 +19,11 @@ tags: [sector]
 - [Rotor momentum theory](rotor_momentum_theory/rotor_momentum_theory.md): 8 rules
 - [Turbulence](turbulence/turbulence.md): 1 rule
 - [Compressible flow](compressible_flow/compressible_flow.md): 1 rule
-- [Jet and rocket propulsion](jet_and_rocket_propulsion/jet_and_rocket_propulsion.md): 3 rules
+- [Jet and rocket propulsion](jet_and_rocket_propulsion/jet_and_rocket_propulsion.md): 4 rules
 - Explosions and blast waves: no rules yet
 
 ## Not done yet
 
-- `rocket_equation` (planned)
 - `thrust_specific_fuel` (planned)
 
 ## Related rules stored elsewhere

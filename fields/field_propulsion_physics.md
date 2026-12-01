@@ -25,6 +25,7 @@ tags: [field]
 | [Ideal hover air speed](../physics/fluid_dynamics/rotor_momentum_theory/hover_air_speed/hover_air_speed.md) | `v_i = sqrt(T / (2 * rho * A))` | Derived formula | Proved from its stated assumptions |
 | [Ideal hover power](../physics/fluid_dynamics/rotor_momentum_theory/ideal_hover_power/ideal_hover_power.md) | `P = T * sqrt(T / (2 * rho * A))` | Derived formula | Proved from its stated assumptions |
 | [Ideal hover thrust](../physics/fluid_dynamics/rotor_momentum_theory/hover_thrust/hover_thrust.md) | `T = 2 * rho * A * v_i**2` | Derived formula | Proved from its stated assumptions |
+| [Ideal rocket equation](../physics/fluid_dynamics/jet_and_rocket_propulsion/rocket_equation/rocket_equation.md) | `dv = v_eq * log(m_0 / m_1)` | Derived formula | Proved from its stated assumptions |
 | [Ideal rotor power](../physics/fluid_dynamics/rotor_momentum_theory/rotor_disk_power/rotor_disk_power.md) | `P = T * v_i` | Definition | Stated, not proved |
 | [Mass flow rate](../physics/fluid_dynamics/fluid_flow/mass_flow_rate/mass_flow_rate.md) | `m_dot = rho * A * v` | Definition | Stated, not proved |
 | [Propeller advance ratio](../physics/fluid_dynamics/propellers/advance_ratio/advance_ratio.md) | `J_p = v / (n * D)` | Definition | Stated, not proved |

@@ -1,0 +1,29 @@
+id: rocket_equation
+title: Ideal rocket equation
+kind: derived
+sector: fluid_dynamics
+topic: jet_and_rocket_propulsion
+also_in: []
+fields: [propulsion_physics, ballistics]
+
+formula: "dv = v_eq * log(m_0 / m_1)"
+unit_check: automatic
+symbols:
+  dv: {meaning: ideal increase in speed, unit: m/s}
+  v_eq: {meaning: thrust divided by propellant flow rate (effective exhaust speed), unit: m/s}
+  m_0: {meaning: starting mass, unit: kg}
+  m_1: {meaning: 'final mass, with the rocket and remaining propellant', unit: kg}
+constraints: [v_eq > 0, m_0 >= m_1, m_1 > 0]
+assumes: [constant effective exhaust speed, thrust points along the motion, 'no gravity, drag or other outside forces']
+does_not_apply_to: [launch planning, rockets that need gravity or drag included]
+
+derived_from: []
+same_effect_as: []
+related: [general_thrust, specific_impulse]
+
+lean_status: proved
+sources:
+  - {supports: The ideal rocket equation and how it is worked out, url: 'https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/'}
+review:
+  physics: pending
+  lean_meaning: pending

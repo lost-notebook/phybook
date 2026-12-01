@@ -54,7 +54,7 @@ For a jet, the outgoing flow includes the fuel. Use speeds relative to the **eng
 - **Topic:** [Jet and rocket propulsion](../jet_and_rocket_propulsion.md)
 - **Fields:** [Propulsion Physics](../../../../fields/field_propulsion_physics.md)
 - **Used to derive:** [Propulsive efficiency](../propulsive_efficiency/propulsive_efficiency.md)
-- **Related:** [Rotor momentum balance](../../rotor_momentum_theory/rotor_momentum_balance/rotor_momentum_balance.md), [Mass flow rate](../../fluid_flow/mass_flow_rate/mass_flow_rate.md), [Specific impulse](../specific_impulse/specific_impulse.md)
+- **Related:** [Rotor momentum balance](../../rotor_momentum_theory/rotor_momentum_balance/rotor_momentum_balance.md), [Mass flow rate](../../fluid_flow/mass_flow_rate/mass_flow_rate.md), [Ideal rocket equation](../rocket_equation/rocket_equation.md), [Specific impulse](../specific_impulse/specific_impulse.md)
 
 ## Sources
 
