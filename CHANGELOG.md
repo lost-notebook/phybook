@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add relativistic momentum rule
+
+- **Changed:** `relativistic_momentum`
+- **What:** Added this definition, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for the Low-priority areas.
+
 ## 2026-12-01: Add spacetime interval rule
 
 - **Changed:** `spacetime_interval`

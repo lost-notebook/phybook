@@ -48,7 +48,7 @@ Use it at everyday speeds. In two or three dimensions, work out each direction s
 - **Topic:** [Momentum](../momentum.md)
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
 - **Used to derive:** [Elastic collision along a line](../elastic_collision/elastic_collision.md), [Impulse–momentum theorem](../impulse_momentum_theorem/impulse_momentum_theorem.md), [Collision where objects stick together](../inelastic_collision/inelastic_collision.md)
-- **Related:** [Kinetic energy](../../energy/kinetic_energy/kinetic_energy.md), [Angular momentum](../../rotational_motion/angular_momentum/angular_momentum.md)
+- **Related:** [Kinetic energy](../../energy/kinetic_energy/kinetic_energy.md), [Angular momentum](../../rotational_motion/angular_momentum/angular_momentum.md), [Relativistic momentum](../../../relativity/relativistic_energy_and_momentum/relativistic_momentum/relativistic_momentum.md)
 
 ## Sources
 

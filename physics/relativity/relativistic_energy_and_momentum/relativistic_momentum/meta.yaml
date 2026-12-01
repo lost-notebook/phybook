@@ -1,0 +1,29 @@
+id: relativistic_momentum
+title: Relativistic momentum
+kind: definition
+sector: relativity
+topic: relativistic_energy_and_momentum
+also_in: []
+fields: [relativity, particle_physics_and_quantum_fields]
+
+formula: "p = gam * m * v"
+unit_check: automatic
+symbols:
+  p: {meaning: momentum, unit: kg*m/s}
+  gam: {meaning: Lorentz factor, unit: '1'}
+  m: {meaning: rest mass, unit: kg}
+  v: {meaning: velocity, unit: m/s}
+constraints: [gam >= 1, m > 0]
+assumes: [particle has mass and moves slower than light]
+does_not_apply_to: [particles without rest mass]
+
+derived_from: []
+same_effect_as: []
+related: [lorentz_factor, linear_momentum]
+
+lean_status: stated
+sources:
+  - {supports: Relativistic momentum, url: 'https://openstax.org/books/university-physics-volume-3/pages/5-8-relativistic-momentum'}
+review:
+  physics: pending
+  lean_meaning: pending
