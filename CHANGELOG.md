@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add a correct source for von Mises stress
+
+- **Changed:** `von_mises_stress`
+- **What:** Adds a NASA source for the formula, and warns about a misprint in the MIT source. Both reviews stay pending.
+- **Why:** The MIT source doesn't square the shear stresses in its general formula. Phybook's formula was already correct.
+
 ## 2026-12-01: Replace the source for the wind turbine limit
 
 - **Changed:** `wind_turbine_power_limit`

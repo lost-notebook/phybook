@@ -22,7 +22,8 @@ related: [normal_stress, shaft_torsion, bending_stress]
 
 lean_status: stated
 sources:
-  - {supports: The von Mises stress and yielding, url: 'https://web.mit.edu/course/3/3.11/www/modules/yield.pdf'}
+  - {supports: The formula for one normal stress and one shear stress (page 21), url: 'https://lmse.larc.nasa.gov/admin/public_docs/LPR_1710-15K_Final.pdf'}
+  - {supports: 'How von Mises stress is used to predict yielding. Its general formula has a misprint: the shear stresses should be squared', url: 'https://web.mit.edu/course/3/3.11/www/modules/yield.pdf'}
 review:
   physics: pending
   lean_meaning: pending

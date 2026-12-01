@@ -52,5 +52,6 @@ Use it for a bar under tension, compression or bending that's also twisted. Othe
 
 ## Sources
 
-- <https://web.mit.edu/course/3/3.11/www/modules/yield.pdf>: The von Mises stress and yielding
+- <https://lmse.larc.nasa.gov/admin/public_docs/LPR_1710-15K_Final.pdf>: The formula for one normal stress and one shear stress (page 21)
+- <https://web.mit.edu/course/3/3.11/www/modules/yield.pdf>: How von Mises stress is used to predict yielding. Its general formula has a misprint: the shear stresses should be squared
 <!-- END GENERATED: links -->
