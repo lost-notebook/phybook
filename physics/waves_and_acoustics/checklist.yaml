@@ -8,7 +8,7 @@ rules:
   - {id: two_wave_interference, kind: derived, topic: wave_interference, status: done}
   - {id: beat_frequency, kind: derived, topic: wave_interference, status: done}
   - {id: string_standing_wave, kind: derived, topic: standing_waves, status: done}
-  - {id: string_wave_power, kind: derived, topic: wave_motion, status: planned}
+  - {id: string_wave_power, kind: derived, topic: wave_motion, status: done}
   - {id: phase_velocity, kind: definition, topic: wave_motion, status: planned}
   - {id: group_velocity, kind: definition, topic: wave_motion, status: planned}
   - {id: gas_sound_speed, kind: derived, topic: sound, status: planned}

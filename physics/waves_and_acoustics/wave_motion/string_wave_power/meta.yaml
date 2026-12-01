@@ -1,0 +1,30 @@
+id: string_wave_power
+title: Power of a wave on a string
+kind: derived
+sector: waves_and_acoustics
+topic: wave_motion
+also_in: []
+fields: [wave_physics]
+
+formula: "P = mu * omega**2 * A**2 * v / 2"
+unit_check: automatic
+symbols:
+  P: {meaning: average power, unit: W}
+  mu: {meaning: mass of each metre of string, unit: kg/m}
+  omega: {meaning: angular frequency, unit: rad/s}
+  A: {meaning: amplitude, unit: m}
+  v: {meaning: wave speed, unit: m/s}
+constraints: [mu > 0, v > 0, A >= 0]
+assumes: [sine wave travelling on an ideal string, average over whole cycles]
+does_not_apply_to: [standing waves]
+
+derived_from: []
+same_effect_as: []
+related: [string_wave_speed]
+
+lean_status: proved
+sources:
+  - {supports: Average power of a sine wave on a string, url: 'https://openstax.org/books/university-physics-volume-1/pages/16-4-energy-and-power-of-a-wave'}
+review:
+  physics: pending
+  lean_meaning: pending

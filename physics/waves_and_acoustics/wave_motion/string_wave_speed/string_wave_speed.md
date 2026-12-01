@@ -48,6 +48,7 @@ Use it for small waves on a thin string. Thick strings, such as piano bass strin
 - **Topic:** [Wave motion](../wave_motion.md)
 - **Fields:** [Wave Physics](../../../../fields/field_wave_physics.md), [Acoustics](../../../../fields/field_acoustics.md)
 - **Builds on:** [Centripetal force](../../../classical_mechanics/dynamics/centripetal_force/centripetal_force.md)
+- **Related:** [Power of a wave on a string](../string_wave_power/string_wave_power.md)
 
 ## Sources
 
