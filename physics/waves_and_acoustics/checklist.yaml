@@ -7,7 +7,7 @@ rules:
   - {id: wave_superposition, kind: law, topic: wave_interference, status: done}
   - {id: two_wave_interference, kind: derived, topic: wave_interference, status: done}
   - {id: beat_frequency, kind: derived, topic: wave_interference, status: done}
-  - {id: string_standing_wave, kind: derived, topic: standing_waves, status: planned}
+  - {id: string_standing_wave, kind: derived, topic: standing_waves, status: done}
   - {id: string_wave_power, kind: derived, topic: wave_motion, status: planned}
   - {id: phase_velocity, kind: definition, topic: wave_motion, status: planned}
   - {id: group_velocity, kind: definition, topic: wave_motion, status: planned}
