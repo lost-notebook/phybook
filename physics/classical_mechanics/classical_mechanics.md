@@ -5,7 +5,7 @@ tags: [sector]
 # Classical mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 85 of 88 rules done. **Reviewed by a person:** 0 of 85.
+**Core checklist:** 86 of 88 rules done. **Reviewed by a person:** 0 of 86.
 
 ## Topics
 
@@ -21,11 +21,10 @@ tags: [sector]
 - Lagrangian and Hamiltonian mechanics: no rules yet
 - [Statics](statics/statics.md): 8 rules
 - [Vehicle dynamics](vehicle_dynamics/vehicle_dynamics.md): 8 rules
-- Ballistics: no rules yet
+- [Ballistics](ballistics/ballistics.md): 1 rule
 
 ## Not done yet
 
-- `drag_deceleration` (planned)
 - `drag_speed_loss` (planned)
 - `spinning_ball_lift` (planned)
 

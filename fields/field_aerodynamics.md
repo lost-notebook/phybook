@@ -13,6 +13,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Ballistic coefficient and drag](../physics/classical_mechanics/ballistics/drag_deceleration/drag_deceleration.md) | `B = m / (C_d * A_b); a_d = rho * v**2 / (2 * B)` | Derived formula | Proved from its stated assumptions |
 | [Load factor (g-force)](../physics/classical_mechanics/forces/load_factor/load_factor.md) | `n_z = F_up / W` | Definition | Stated, not proved |
 
 ### [Fluid dynamics](../physics/fluid_dynamics/fluid_dynamics.md)

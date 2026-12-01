@@ -86,6 +86,6 @@ rules:
   - {id: forced_amplitude, kind: derived, topic: oscillations, status: done}
   - {id: quality_factor, kind: definition, topic: oscillations, status: done}
   - {id: coupled_oscillators, kind: derived, topic: oscillations, status: done}
-  - {id: drag_deceleration, kind: derived, topic: ballistics, status: planned}
+  - {id: drag_deceleration, kind: derived, topic: ballistics, status: done}
   - {id: drag_speed_loss, kind: derived, topic: ballistics, status: planned}
   - {id: spinning_ball_lift, kind: law, topic: ballistics, status: planned}
