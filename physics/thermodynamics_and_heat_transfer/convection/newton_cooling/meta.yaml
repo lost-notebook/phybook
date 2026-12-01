@@ -1,0 +1,33 @@
+id: newton_cooling
+title: Cooling over time
+kind: derived
+sector: thermodynamics_and_heat_transfer
+topic: convection
+also_in: []
+fields: [heat_transfer]
+
+formula: "T = T_f + (T_0 - T_f) * exp(-t * h * A / (m * c))"
+unit_check: automatic
+symbols:
+  T: {meaning: temperature at time t, unit: K}
+  T_f: {meaning: constant temperature of the surrounding fluid, unit: K}
+  T_0: {meaning: starting temperature, unit: K}
+  t: {meaning: time since the start, unit: s}
+  h: {meaning: convection coefficient, unit: W/(m^2*K)}
+  A: {meaning: surface area, unit: m^2}
+  m: {meaning: mass, unit: kg}
+  c: {meaning: specific heat, unit: J/(kg*K)}
+constraints: [t >= 0, h > 0, A > 0, m > 0, c > 0]
+assumes: [the object's temperature is the same throughout, constant fluid temperature, 'constant h, A, m and c', all the heat loss is included in h, no evaporation or change of state]
+does_not_apply_to: [significant evaporation, large objects with uneven temperatures, changing surroundings]
+
+derived_from: [newton_convection]
+same_effect_as: []
+related: [specific_heat, biot_number]
+
+lean_status: proved
+sources:
+  - {supports: 'An object cooling or warming by convection, with one temperature throughout', url: 'https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node129.html'}
+review:
+  physics: pending
+  lean_meaning: pending

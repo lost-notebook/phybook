@@ -47,7 +47,7 @@ Use the conductivity of the **solid**, not the fluid. Sources may define the len
 
 - **Topic:** [Convection](../convection.md)
 - **Fields:** [Heat Transfer](../../../../fields/field_heat_transfer.md)
-- **Related:** [Convection (Newton's law of cooling)](../newton_convection/newton_convection.md), [Fourier's law for a flat wall](../../conduction/fourier_conduction/fourier_conduction.md)
+- **Related:** [Convection (Newton's law of cooling)](../newton_convection/newton_convection.md), [Fourier's law for a flat wall](../../conduction/fourier_conduction/fourier_conduction.md), [Cooling over time](../newton_cooling/newton_cooling.md)
 
 ## Sources
 

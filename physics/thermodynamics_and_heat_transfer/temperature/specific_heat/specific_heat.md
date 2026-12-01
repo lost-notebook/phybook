@@ -48,7 +48,7 @@ Use it when the material doesn't melt, freeze, boil or condense. Gases need the 
 
 - **Topic:** [Temperature](../temperature.md)
 - **Fields:** [Thermodynamics](../../../../fields/field_thermodynamics.md), [Heat Transfer](../../../../fields/field_heat_transfer.md)
-- **Related:** [Latent heat](../../phase_changes/latent_heat/latent_heat.md)
+- **Related:** [Cooling over time](../../convection/newton_cooling/newton_cooling.md), [Latent heat](../../phase_changes/latent_heat/latent_heat.md)
 
 ## Sources
 

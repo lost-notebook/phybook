@@ -49,6 +49,7 @@ The hard part is choosing `h`. It depends on the fluid, flow speed, shape and so
 
 - **Topic:** [Convection](../convection.md)
 - **Fields:** [Heat Transfer](../../../../fields/field_heat_transfer.md)
+- **Used to derive:** [Cooling over time](../newton_cooling/newton_cooling.md)
 - **Related:** [Biot number](../biot_number/biot_number.md)
 
 ## Sources

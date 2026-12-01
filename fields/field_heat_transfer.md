@@ -16,6 +16,7 @@ tags: [field]
 | [Biot number](../physics/thermodynamics_and_heat_transfer/convection/biot_number/biot_number.md) | `Bi = h * L_c / k_s` | Definition | Stated, not proved |
 | [Celsius to kelvin](../physics/thermodynamics_and_heat_transfer/temperature/celsius_to_kelvin/celsius_to_kelvin.md) | `T_K = T_C + 273.15` | Definition | Stated, not proved |
 | [Convection (Newton's law of cooling)](../physics/thermodynamics_and_heat_transfer/convection/newton_convection/newton_convection.md) | `q = h * A * (T_s - T_f)` | Experimental formula | Stated, not proved |
+| [Cooling over time](../physics/thermodynamics_and_heat_transfer/convection/newton_cooling/newton_cooling.md) | `T = T_f + (T_0 - T_f) * exp(-t * h * A / (m * c))` | Derived formula | Proved from its stated assumptions |
 | [Fourier's law for a flat wall](../physics/thermodynamics_and_heat_transfer/conduction/fourier_conduction/fourier_conduction.md) | `q = k * A * (T_1 - T_2) / L` | Experimental formula | Stated, not proved |
 | [Heat needed to change temperature](../physics/thermodynamics_and_heat_transfer/temperature/specific_heat/specific_heat.md) | `Q = m * c * dT` | Experimental formula | Stated, not proved |
 | [Latent heat](../physics/thermodynamics_and_heat_transfer/phase_changes/latent_heat/latent_heat.md) | `Q = m * L` | Experimental formula | Stated, not proved |
