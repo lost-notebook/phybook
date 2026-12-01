@@ -16,6 +16,29 @@ properties:
     meaning: water density
     unit: kg/m^3
 rules: []
-situations: []
+situations:
+- id: water_tank_and_tap_flowing
+  title: Open, with friction ignored
+  conditions:
+  - wide, open tank
+  - small opening
+  - water leaves into the surrounding air
+  - surface barely moves
+  - friction small enough to ignore
+  effects:
+  - name: pressure from the water
+    direction: outward at the opening
+    calculate_with: hydrostatic_pressure
+    also_described_by:
+    - bernoulli_equation
+  other_rules:
+  - torricelli_law
+  - volume_flow_rate
+  - continuity_equation
+  - reynolds_number
+  - pipe_pressure_loss
+  results: []
+  missing_rules:
+  - pressure loss in taps and other fittings
 results: []
 missing_rules: []

@@ -20,4 +20,16 @@ A wide, open water tank with a small opening near the bottom. This page covers a
 ## Connections
 
 - **Fields:** [Fluid Mechanics](../../fields/field_fluid_mechanics.md)
+
+### Situations
+
+- [Open, with friction ignored](situations/water_tank_and_tap_flowing.md): [Pressure with depth](../../physics/fluid_dynamics/pressure/hydrostatic_pressure/hydrostatic_pressure.md), [Bernoulli's equation](../../physics/fluid_dynamics/fluid_flow/bernoulli_equation/bernoulli_equation.md), [Torricelli's law](../../physics/fluid_dynamics/fluid_flow/torricelli_law/torricelli_law.md), [Volume flow rate](../../physics/fluid_dynamics/fluid_flow/volume_flow_rate/volume_flow_rate.md), [Continuity equation](../../physics/fluid_dynamics/fluid_flow/continuity_equation/continuity_equation.md), [Reynolds number for a pipe](../../physics/fluid_dynamics/turbulence/reynolds_number/reynolds_number.md), [Pressure loss in a pipe (Darcy–Weisbach)](../../physics/fluid_dynamics/fluid_flow/pipe_pressure_loss/pipe_pressure_loss.md)
+
+### Physics by sector
+
+- **[Fluid dynamics](../../physics/fluid_dynamics/fluid_dynamics.md):** [Pressure with depth](../../physics/fluid_dynamics/pressure/hydrostatic_pressure/hydrostatic_pressure.md), [Bernoulli's equation](../../physics/fluid_dynamics/fluid_flow/bernoulli_equation/bernoulli_equation.md), [Torricelli's law](../../physics/fluid_dynamics/fluid_flow/torricelli_law/torricelli_law.md), [Volume flow rate](../../physics/fluid_dynamics/fluid_flow/volume_flow_rate/volume_flow_rate.md), [Continuity equation](../../physics/fluid_dynamics/fluid_flow/continuity_equation/continuity_equation.md), [Reynolds number for a pipe](../../physics/fluid_dynamics/turbulence/reynolds_number/reynolds_number.md), [Pressure loss in a pipe (Darcy–Weisbach)](../../physics/fluid_dynamics/fluid_flow/pipe_pressure_loss/pipe_pressure_loss.md)
+
+### Missing rules
+
+- pressure loss in taps and other fittings
 <!-- END GENERATED: links -->

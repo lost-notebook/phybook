@@ -49,6 +49,8 @@ Use it for steady flow of liquids, or of gases whose density hardly changes. If 
 - **Topic:** [Fluid flow](../fluid_flow.md)
 - **Fields:** [Fluid Mechanics](../../../../fields/field_fluid_mechanics.md)
 - **Builds on:** [Mass flow rate](../mass_flow_rate/mass_flow_rate.md)
+- **Situations:** [Water tank and tap: Open, with friction ignored](../../../../objects/water_tank_and_tap/situations/water_tank_and_tap_flowing.md)
+- **Objects:** [Water tank and tap](../../../../objects/water_tank_and_tap/water_tank_and_tap.md)
 
 ## Sources
 

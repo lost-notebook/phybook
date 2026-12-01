@@ -52,6 +52,8 @@ Use it for straight parts of a full pipe, away from the entrance. Bends, valves 
 - **Topic:** [Fluid flow](../fluid_flow.md)
 - **Fields:** [Fluid Mechanics](../../../../fields/field_fluid_mechanics.md)
 - **Related:** [Reynolds number for a pipe](../../turbulence/reynolds_number/reynolds_number.md), [Poiseuille's law](../../viscosity/poiseuille_flow/poiseuille_flow.md), [Bernoulli's equation](../bernoulli_equation/bernoulli_equation.md)
+- **Situations:** [Water tank and tap: Open, with friction ignored](../../../../objects/water_tank_and_tap/situations/water_tank_and_tap_flowing.md)
+- **Objects:** [Water tank and tap](../../../../objects/water_tank_and_tap/water_tank_and_tap.md)
 
 ## Sources
 
