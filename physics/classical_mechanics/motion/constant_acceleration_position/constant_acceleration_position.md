@@ -49,7 +49,7 @@ Use it only while acceleration stays constant and the motion is along one direct
 - **Topic:** [Motion](../motion.md)
 - **Fields:** [Kinematics](../../../../fields/field_kinematics.md)
 - **Builds on:** [Instantaneous velocity](../instantaneous_velocity/instantaneous_velocity.md), [Velocity with constant acceleration](../constant_acceleration_velocity/constant_acceleration_velocity.md)
-- **Used to derive:** [Velocity and position with constant acceleration](../constant_acceleration_speed/constant_acceleration_speed.md)
+- **Used to derive:** [Velocity and position with constant acceleration](../constant_acceleration_speed/constant_acceleration_speed.md), [Projectile motion without air drag](../projectile_motion/projectile_motion.md)
 
 ## Sources
 
