@@ -1,0 +1,53 @@
+---
+tags: [rule, definition]
+---
+
+# Pressure
+
+<!-- BEGIN GENERATED: facts -->
+**Definition**
+
+```text
+p = F / A
+```
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| `p` | pressure | `Pa` |
+| `F` | force at right angles to the surface | `N` |
+| `A` | area of the surface | `m^2` |
+
+- **Conditions:** `A > 0`
+- **Assumes:** the force is spread evenly over the area
+- **Lean:** Stated, not proved ([Formula.lean](Formula.lean))
+- **Units:** checked automatically
+- **Human review:** physics pending, Lean meaning pending
+<!-- END GENERATED: facts -->
+
+## What it means
+
+Pressure is how much force pushes on each square metre. The same force on a smaller area gives a higher pressure. In a still fluid, pressure pushes equally in all directions.
+
+## Worked example
+
+A force of 100 N pushes evenly on 0.010 m² (made-up values). The pressure is `100 / 0.010 = 10 000 Pa`.
+
+## When it works
+
+Use the part of the force at right angles to the surface. If pressure varies, this gives the average.
+
+## Common mistakes
+
+- Using a force that's parallel to the surface.
+- Mixing up absolute pressure and gauge pressure. Gauge pressure is measured relative to the surrounding air.
+
+<!-- BEGIN GENERATED: links -->
+## Connections
+
+- **Topic:** [Pressure](../pressure.md)
+- **Fields:** [Fluid Mechanics](../../../../fields/field_fluid_mechanics.md)
+
+## Sources
+
+- <https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure>: Pressure as force divided by area
+<!-- END GENERATED: links -->

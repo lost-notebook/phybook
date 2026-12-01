@@ -1,0 +1,28 @@
+id: fluid_pressure
+title: Pressure
+kind: definition
+sector: fluid_dynamics
+topic: pressure
+also_in: []
+fields: [fluid_mechanics]
+
+formula: "p = F / A"
+unit_check: automatic
+symbols:
+  p: {meaning: pressure, unit: Pa}
+  F: {meaning: force at right angles to the surface, unit: N}
+  A: {meaning: area of the surface, unit: m^2}
+constraints: [A > 0]
+assumes: [the force is spread evenly over the area]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Pressure as force divided by area, url: 'https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure'}
+review:
+  physics: pending
+  lean_meaning: pending

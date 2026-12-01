@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add pressure rule
+
+- **Changed:** `fluid_pressure`
+- **What:** Added this definition, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for Fluid Mechanics and Aerodynamics.
+
 ## 2026-12-01: Add density rule
 
 - **Changed:** `mass_density`
