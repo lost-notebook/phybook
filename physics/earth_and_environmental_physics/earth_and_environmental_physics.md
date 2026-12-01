@@ -5,11 +5,11 @@ tags: [sector]
 # Earth and environmental physics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 4 of 13 rules done. **Reviewed by a person:** 0 of 4.
+**Core checklist:** 5 of 13 rules done. **Reviewed by a person:** 0 of 5.
 
 ## Topics
 
-- [Atmosphere](atmosphere/atmosphere.md): 2 rules
+- [Atmosphere](atmosphere/atmosphere.md): 3 rules
 - [Weather](weather/weather.md): 2 rules
 - Climate and energy balance: no rules yet
 - Pollution: no rules yet
@@ -18,7 +18,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `potential_temperature` (planned)
 - `coriolis_parameter` (planned)
 - `geostrophic_wind` (planned)
 - `planet_temperature` (planned)

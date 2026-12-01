@@ -25,6 +25,6 @@ This book holds the laws, definitions and formulas. Each rule is stored once, un
 | [Particle physics and quantum fields](particle_physics_and_quantum_fields/particle_physics_and_quantum_fields.md) | not agreed yet |
 | [Plasma physics](plasma_physics/plasma_physics.md) | 0 of 7 done |
 | [Astrophysics and cosmology](astrophysics_and_cosmology/astrophysics_and_cosmology.md) | not agreed yet |
-| [Earth and environmental physics](earth_and_environmental_physics/earth_and_environmental_physics.md) | 4 of 13 done |
+| [Earth and environmental physics](earth_and_environmental_physics/earth_and_environmental_physics.md) | 5 of 13 done |
 | [Biophysics](biophysics/biophysics.md) | 7 of 7 done |
 <!-- END GENERATED: links -->

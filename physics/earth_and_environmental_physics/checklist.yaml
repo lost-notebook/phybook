@@ -5,7 +5,7 @@ rules:
   - {id: relative_humidity, kind: definition, topic: weather, status: done}
   - {id: clausius_clapeyron, kind: derived, topic: weather, status: done}
   - {id: dry_lapse_rate, kind: derived, topic: atmosphere, status: done}
-  - {id: potential_temperature, kind: definition, topic: atmosphere, status: planned}
+  - {id: potential_temperature, kind: definition, topic: atmosphere, status: done}
   - {id: coriolis_parameter, kind: law, topic: weather, status: planned}
   - {id: geostrophic_wind, kind: derived, topic: weather, status: planned}
   - {id: planet_temperature, kind: derived, topic: climate_and_energy_balance, status: planned}

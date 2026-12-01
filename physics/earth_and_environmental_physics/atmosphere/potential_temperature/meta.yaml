@@ -1,0 +1,30 @@
+id: potential_temperature
+title: Potential temperature
+kind: definition
+sector: earth_and_environmental_physics
+topic: atmosphere
+also_in: []
+fields: [atmospheric_physics]
+
+formula: "theta = T * (p_0 / p)**kap"
+unit_check: automatic
+symbols:
+  theta: {meaning: potential temperature, unit: K}
+  T: {meaning: actual absolute temperature, unit: K}
+  p_0: {meaning: 'reference pressure, usually 100 000 Pa', unit: Pa}
+  p: {meaning: actual pressure, unit: Pa}
+  kap: {meaning: 'specific gas constant divided by c_p, about 0.286 for dry air', unit: '1'}
+constraints: [T > 0, p_0 > 0, p > 0]
+assumes: [dry ideal gas with constant specific heats]
+does_not_apply_to: [air where water is condensing]
+
+derived_from: []
+same_effect_as: []
+related: [dry_lapse_rate, adiabatic_process]
+
+lean_status: stated
+sources:
+  - {supports: Changes in an ideal gas with no heat transfer, url: 'https://openstax.org/books/university-physics-volume-2/pages/3-6-adiabatic-processes-for-an-ideal-gas'}
+review:
+  physics: pending
+  lean_meaning: pending

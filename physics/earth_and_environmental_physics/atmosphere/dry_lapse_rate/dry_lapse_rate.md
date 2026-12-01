@@ -47,7 +47,7 @@ Use it while the air stays unsaturated. In a cloud, condensing water releases he
 
 - **Topic:** [Atmosphere](../atmosphere.md)
 - **Fields:** [Atmospheric Physics](../../../../fields/field_atmospheric_physics.md), [Thermodynamics](../../../../fields/field_thermodynamics.md)
-- **Related:** [Ideal gas with no heat transfer](../../../thermodynamics_and_heat_transfer/gases/adiabatic_process/adiabatic_process.md), [First law of thermodynamics](../../../thermodynamics_and_heat_transfer/laws_of_thermodynamics/first_law_thermodynamics/first_law_thermodynamics.md), [Air pressure with height (constant temperature)](../barometric_formula/barometric_formula.md)
+- **Related:** [Ideal gas with no heat transfer](../../../thermodynamics_and_heat_transfer/gases/adiabatic_process/adiabatic_process.md), [First law of thermodynamics](../../../thermodynamics_and_heat_transfer/laws_of_thermodynamics/first_law_thermodynamics/first_law_thermodynamics.md), [Air pressure with height (constant temperature)](../barometric_formula/barometric_formula.md), [Potential temperature](../potential_temperature/potential_temperature.md)
 
 ## Sources
 
