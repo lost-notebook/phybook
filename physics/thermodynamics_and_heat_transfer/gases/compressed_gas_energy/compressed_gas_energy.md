@@ -51,6 +51,7 @@ Actual burst effects depend on how the gas expands, the energy in the container,
 - **Topic:** [Gases](../gases.md)
 - **Fields:** [Explosion Physics](../../../../fields/field_explosion_physics.md), [Thermodynamics](../../../../fields/field_thermodynamics.md)
 - **Builds on:** [Ideal gas law](../ideal_gas_law/ideal_gas_law.md)
+- **Used in results:** [Balloon: extra internal energy of the air](../../../../objects/bursting_balloon/results/bursting_balloon_gas_energy/bursting_balloon_gas_energy.md)
 - **Related:** [Ideal gas with no heat transfer](../adiabatic_process/adiabatic_process.md)
 - **Situations:** [Bursting balloon: Bursting](../../../../objects/bursting_balloon/situations/bursting_balloon_bursting.md)
 - **Objects:** [Bursting balloon](../../../../objects/bursting_balloon/bursting_balloon.md)

@@ -15,6 +15,8 @@ tags: [situation]
 
 **Other rules:** [Extra internal energy in compressed gas](../../../physics/thermodynamics_and_heat_transfer/gases/compressed_gas_energy/compressed_gas_energy.md), [Speed of sound in a gas](../../../physics/waves_and_acoustics/sound/gas_sound_speed/gas_sound_speed.md), [Blast impulse on each square metre](../../../physics/fluid_dynamics/explosions_and_blast_waves/blast_impulse/blast_impulse.md)
 
+**Results:** [Balloon: extra internal energy of the air](../results/bursting_balloon_gas_energy/bursting_balloon_gas_energy.md)
+
 **Missing rules:** energy stored in stretched rubber; exact burst sound and pressure
 <!-- END GENERATED: links -->
 

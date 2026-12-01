@@ -27,11 +27,13 @@ situations:
   - compressed_gas_energy
   - gas_sound_speed
   - blast_impulse
-  results: []
+  results:
+  - bursting_balloon_gas_energy
   missing_rules:
   - energy stored in stretched rubber
   - exact burst sound and pressure
-results: []
+results:
+- bursting_balloon_gas_energy
 missing_rules:
 - energy stored in stretched rubber
 - exact burst sound and pressure

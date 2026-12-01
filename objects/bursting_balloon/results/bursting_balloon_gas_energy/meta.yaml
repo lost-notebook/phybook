@@ -1,0 +1,27 @@
+id: bursting_balloon_gas_energy
+title: 'Balloon: extra internal energy of the air'
+kind: derived
+object: bursting_balloon
+fields: [explosion_physics]
+
+formula: "E_x = 4 * pi * r**3 * dp / (3 * (gamma - 1))"
+unit_check: automatic
+symbols:
+  E_x: {meaning: extra internal energy compared with air at outside pressure, unit: J}
+  r: {meaning: balloon radius, unit: m}
+  dp: {meaning: inside pressure minus outside pressure, unit: Pa}
+  gamma: {meaning: ratio of specific heats, unit: '1'}
+constraints: [r > 0, dp >= 0, gamma > 1]
+assumes: [round balloon filled with ideal gas, compared with the same volume at outside pressure, energy in the rubber isn't included]
+does_not_apply_to: [sound energy or safety predictions]
+
+derived_from: [compressed_gas_energy]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Specific heats and internal energy of ideal gases, url: 'https://openstax.org/books/university-physics-volume-2/pages/3-5-heat-capacities-of-an-ideal-gas'}
+review:
+  physics: pending
+  lean_meaning: pending

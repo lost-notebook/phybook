@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add balloon: extra internal energy of the air result
+
+- **Changed:** `bursting_balloon_gas_energy`
+- **What:** Added this object result, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for the Medium-priority fields.
+
 ## 2026-12-01: Add situation: Bursting balloon, bursting
 
 - **Changed:** `bursting_balloon_bursting`
