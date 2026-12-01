@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Fix refrigerator performance explanation
+
+- **Changed:** `refrigerator_performance`
+- **What:** Says the energy from the work is also released as heat.
+- **Why:** The old explanation disagreed with the refrigerator energy balance. The formula and conditions are unchanged.
+
 ## 2026-12-01: Add past temperature of the cosmic background rule
 
 - **Changed:** `background_temperature`

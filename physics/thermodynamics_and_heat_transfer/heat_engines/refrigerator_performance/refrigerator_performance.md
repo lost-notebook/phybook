@@ -26,7 +26,7 @@ COP = Q_c / W
 
 ## What it means
 
-This shows how much heat a refrigerator moves for each joule of work. It can be **greater than 1**, because the work moves heat instead of becoming it.
+This shows how much heat a refrigerator moves for each joule of work. It can be **greater than 1**, because the work moves heat that's already there. The energy from the work is also released to the warm side.
 
 ## Worked example
 
