@@ -28,6 +28,10 @@ A thin, round metal wire being bent. This page covers strain during an even bend
 
 - **[Materials and solid mechanics](../../physics/materials_and_solid_mechanics/materials_and_solid_mechanics.md):** [Bending strain](../../physics/materials_and_solid_mechanics/bending/bending_strain/bending_strain.md), [Normal strain](../../physics/materials_and_solid_mechanics/strain/normal_strain/normal_strain.md), [Hooke's law for materials](../../physics/materials_and_solid_mechanics/elasticity/youngs_modulus/youngs_modulus.md), [Hall–Petch relation](../../physics/materials_and_solid_mechanics/material_structure/hall_petch/hall_petch.md), [Paris's law for crack growth](../../physics/materials_and_solid_mechanics/fatigue/paris_crack_growth/paris_crack_growth.md)
 
+### Results
+
+- [Paper clip: strain at the outside of the bend](results/paper_clip_surface_strain/paper_clip_surface_strain.md) (Proved from its stated assumptions)
+
 ### Missing rules
 
 - fatigue life with large permanent strains

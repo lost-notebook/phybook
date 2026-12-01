@@ -28,9 +28,11 @@ situations:
   - youngs_modulus
   - hall_petch
   - paris_crack_growth
-  results: []
+  results:
+  - paper_clip_surface_strain
   missing_rules:
   - fatigue life with large permanent strains
   - how metal gets harder as it bends
-results: []
+results:
+- paper_clip_surface_strain
 missing_rules: []

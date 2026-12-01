@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-01: Add paper clip: strain at the outside of the bend result
+
+- **Changed:** `paper_clip_surface_strain`
+- **What:** Added this object result, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for Mechanics of Materials, Materials Physics and Solid-State Physics.
+
 ## 2026-12-01: Add situation: Paper clip, being bent back and forth
 
 - **Changed:** `paper_clip_bending`
