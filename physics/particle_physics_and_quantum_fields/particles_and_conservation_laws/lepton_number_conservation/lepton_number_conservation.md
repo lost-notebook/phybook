@@ -16,7 +16,7 @@ sum of L_j over starting particles = sum of L_j over final particles
 | `L_j` | lepton number of one family (electron, muon or tau) for particle j | none |
 
 - **Assumes:** isolated reaction; all starting and final particles are included; checked separately for each lepton family
-- **Doesn't apply to:** proving a reaction can happen by itself
+- **Doesn't apply to:** proving a reaction can happen by itself; neutrino oscillations
 - **Lean:** Stated, not proved ([Formula.lean](Formula.lean))
 - **Units:** need checking by a person
 - **Human review:** physics pending, Lean meaning pending
@@ -24,7 +24,7 @@ sum of L_j over starting particles = sum of L_j over final particles
 
 ## What it means
 
-Electrons, muons, taus and their neutrinos are **leptons**. Each family has its own lepton number: +1 for the particle and −1 for its antiparticle. In a reaction, **each family's total stays the same**.
+Electrons, muons, taus and their neutrinos are **leptons**. Each family has its own lepton number: +1 for the particle and −1 for its antiparticle. In a reaction, **each family's total stays the same**. The exception is **neutrino oscillations**, where a neutrino changes family, so family numbers change. The total lepton number of all three families together is, as far as anyone knows, conserved.
 
 ## Worked example
 

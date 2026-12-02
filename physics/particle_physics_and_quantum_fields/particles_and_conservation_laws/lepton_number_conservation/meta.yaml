@@ -12,7 +12,7 @@ symbols:
   L_j: {meaning: 'lepton number of one family (electron, muon or tau) for particle j', unit: '1'}
 constraints: []
 assumes: [isolated reaction, all starting and final particles are included, checked separately for each lepton family]
-does_not_apply_to: [proving a reaction can happen by itself]
+does_not_apply_to: [proving a reaction can happen by itself, neutrino oscillations]
 
 derived_from: []
 same_effect_as: []

@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Limit lepton family conservation to exclude neutrino oscillations
+
+- **Changed:** `lepton_number_conservation`
+- **What:** The rule now says that neutrino oscillations change family lepton numbers, and that the total lepton number is, as far as anyone knows, conserved. The formula is unchanged. The physics review stays pending.
+- **Why:** The rule's own source says family lepton numbers vary in neutrino oscillations. An independent review found the missing limit.
+
 ## 2026-12-02: Fix notes and conditions for five geophysics rules
 
 - **Changed:** `half_space_heat_flow`, `bulk_modulus`, `p_wave_speed`, `s_wave_speed`, `seismic_moment`
