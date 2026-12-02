@@ -1,0 +1,28 @@
+id: brownian_rms_displacement
+title: Spread of a randomly moving particle
+kind: law
+sector: condensed_matter
+topic: soft_matter
+also_in: [statistical_mechanics]
+fields: [soft_matter_physics, statistical_mechanics]
+
+formula: "x_rms = sqrt(2 * D * t)"
+unit_check: automatic
+symbols:
+  x_rms: {meaning: typical (root-mean-square) distance moved along one direction, unit: m}
+  D: {meaning: diffusion coefficient, unit: m^2/s}
+  t: {meaning: time, unit: s}
+constraints: [D > 0, t >= 0]
+assumes: [random thermal motion, D stays the same, distance measured along one direction]
+does_not_apply_to: [particles carried by a flow, very short times]
+
+derived_from: []
+same_effect_as: []
+related: [fick_first_law, stokes_einstein_diffusion]
+
+lean_status: stated
+sources:
+  - {supports: Typical distance a molecule spreads in a time t, url: 'https://openstax.org/books/college-physics-2e/pages/12-7-molecular-transport-phenomena-diffusion-osmosis-and-related-processes'}
+review:
+  physics: pending
+  lean_meaning: pending

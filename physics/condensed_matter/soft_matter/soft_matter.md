@@ -13,5 +13,6 @@ tags: [topic]
 | [Height a liquid climbs in a narrow tube](capillary_rise/capillary_rise.md) | `h = 2 * gamma * cos(theta) / (rho * g * r)` | Law | Stated, not proved |
 | [Osmotic pressure of a dilute solution](osmotic_pressure/osmotic_pressure.md) | `P_os = c * R * T` | Law | Stated, not proved |
 | [Pressure inside a soap bubble](bubble_pressure/bubble_pressure.md) | `P = 4 * gamma / r` | Law | Stated, not proved |
+| [Spread of a randomly moving particle](brownian_rms_displacement/brownian_rms_displacement.md) | `x_rms = sqrt(2 * D * t)` | Law | Stated, not proved |
 | [Surface tension](surface_tension/surface_tension.md) | `gamma = F / L` | Definition | Stated, not proved |
 <!-- END GENERATED: links -->

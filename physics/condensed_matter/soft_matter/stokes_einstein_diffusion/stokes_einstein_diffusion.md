@@ -50,6 +50,7 @@ Use it for spheres much bigger than the liquid's molecules, far from walls and f
 - **Topic:** [Soft matter](../soft_matter.md)
 - **Fields:** [Soft Matter Physics](../../../../fields/field_soft_matter_physics.md), [Statistical Mechanics](../../../../fields/field_statistical_mechanics.md)
 - **Builds on:** [Diffusion and mobility (Einstein relation)](../../../statistical_mechanics/kinetic_theory/einstein_relation/einstein_relation.md), [Drag on a small, slow sphere (Stokes's law)](../../../fluid_dynamics/drag/stokes_law/stokes_law.md)
+- **Related:** [Spread of a randomly moving particle](../brownian_rms_displacement/brownian_rms_displacement.md)
 
 ## Sources
 

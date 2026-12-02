@@ -29,6 +29,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Diffusion of a small sphere in a liquid (Stokes–Einstein)](../physics/condensed_matter/soft_matter/stokes_einstein_diffusion/stokes_einstein_diffusion.md) | `D = k_B * T / (6 * pi * eta * r)` | Derived formula | Proved from its stated assumptions |
+| [Spread of a randomly moving particle](../physics/condensed_matter/soft_matter/brownian_rms_displacement/brownian_rms_displacement.md) | `x_rms = sqrt(2 * D * t)` | Law | Stated, not proved |
 
 ## Objects
 
