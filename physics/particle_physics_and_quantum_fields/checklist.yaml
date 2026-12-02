@@ -10,7 +10,7 @@ rules:
   - {id: exchange_force_range, kind: derived, topic: electroweak_force, status: done}
   - {id: strong_coupling, kind: law, topic: strong_force, status: done}
   - {id: w_boson_mass, kind: law, topic: higgs_mechanism, status: done}
-  - {id: lepton_number_conservation, kind: law, topic: particles_and_conservation_laws, status: planned}
+  - {id: lepton_number_conservation, kind: law, topic: particles_and_conservation_laws, status: done}
   - {id: decay_width, kind: definition, topic: particles_and_conservation_laws, status: planned}
   - {id: branching_fraction, kind: definition, topic: particles_and_conservation_laws, status: planned}
   - {id: center_of_mass_energy, kind: derived, topic: particles_and_conservation_laws, status: planned}

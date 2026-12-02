@@ -46,7 +46,7 @@ Use it to check whether a reaction is allowed. It must also conserve energy, mom
 
 - **Topic:** [Particles and conservation laws](../particles_and_conservation_laws.md)
 - **Fields:** [Particle Physics and Quantum Fields](../../../../fields/field_particle_physics_and_quantum_fields.md)
-- **Related:** [Energy released in a nuclear reaction](../../../nuclear_physics/nuclear_reactions/nuclear_reaction_energy/nuclear_reaction_energy.md), [Baryon number conservation](../baryon_number_conservation/baryon_number_conservation.md)
+- **Related:** [Energy released in a nuclear reaction](../../../nuclear_physics/nuclear_reactions/nuclear_reaction_energy/nuclear_reaction_energy.md), [Baryon number conservation](../baryon_number_conservation/baryon_number_conservation.md), [Lepton number conservation](../lepton_number_conservation/lepton_number_conservation.md)
 
 ## Sources
 

@@ -49,7 +49,7 @@ Use it to check whether a reaction is allowed. It must also conserve energy, mom
 
 - **Topic:** [Particles and conservation laws](../particles_and_conservation_laws.md)
 - **Fields:** [Particle Physics and Quantum Fields](../../../../fields/field_particle_physics_and_quantum_fields.md), [Nuclear Physics](../../../../fields/field_nuclear_physics.md)
-- **Related:** [Conservation of electric charge](../electric_charge_conservation/electric_charge_conservation.md)
+- **Related:** [Conservation of electric charge](../electric_charge_conservation/electric_charge_conservation.md), [Lepton number conservation](../lepton_number_conservation/lepton_number_conservation.md)
 
 ## Sources
 

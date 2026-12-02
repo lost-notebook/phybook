@@ -12,4 +12,5 @@ tags: [topic]
 | [Baryon number conservation](baryon_number_conservation/baryon_number_conservation.md) | `sum of b_j over starting particles = sum of b_j over final particles` | Law | Stated, not proved |
 | [Conservation of electric charge](electric_charge_conservation/electric_charge_conservation.md) | `sum of q_j over starting particles = sum of q_j over final particles` | Law | Stated, not proved |
 | [Invariant mass of several particles](invariant_mass/invariant_mass.md) | `M_inv = sqrt(E_t**2 - (p_t * c_0)**2) / c_0**2` | Definition | Stated, not proved |
+| [Lepton number conservation](lepton_number_conservation/lepton_number_conservation.md) | `sum of L_j over starting particles = sum of L_j over final particles` | Law | Stated, not proved |
 <!-- END GENERATED: links -->
