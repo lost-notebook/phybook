@@ -15,4 +15,4 @@ rules:
   - {id: gravitational_time_dilation, kind: derived, topic: relativistic_gravity, status: done}
   - {id: photon_sphere_radius, kind: law, topic: black_holes, status: done}
   - {id: gravitational_redshift, kind: derived, topic: relativistic_gravity, status: done}
-  - {id: perihelion_precession, kind: law, topic: relativistic_gravity, status: planned}
+  - {id: perihelion_precession, kind: law, topic: relativistic_gravity, status: done}

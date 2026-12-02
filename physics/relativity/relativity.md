@@ -5,7 +5,7 @@ tags: [sector]
 # Relativity
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 14 of 15 rules done. **Reviewed by a person:** 0 of 14.
+**Core checklist:** 15 of 15 rules done. **Reviewed by a person:** 0 of 15.
 
 ## Topics
 
@@ -13,10 +13,6 @@ tags: [sector]
 - [Time dilation and length contraction](time_dilation_and_length_contraction/time_dilation_and_length_contraction.md): 2 rules
 - [Relativistic energy and momentum](relativistic_energy_and_momentum/relativistic_energy_and_momentum.md): 3 rules
 - [Curved spacetime](curved_spacetime/curved_spacetime.md): 1 rule
-- [Gravity](relativistic_gravity/relativistic_gravity.md): 2 rules
+- [Gravity](relativistic_gravity/relativistic_gravity.md): 3 rules
 - [Black holes](black_holes/black_holes.md): 2 rules
-
-## Not done yet
-
-- `perihelion_precession` (planned)
 <!-- END GENERATED: links -->

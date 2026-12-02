@@ -36,6 +36,7 @@ tags: [field]
 | [Gravitational time dilation](../physics/relativity/relativistic_gravity/gravitational_time_dilation/gravitational_time_dilation.md) | `dtau = dt * sqrt(1 - R_s / r)` | Derived formula | Proved from its stated assumptions |
 | [Radius where light can orbit a black hole](../physics/relativity/black_holes/photon_sphere_radius/photon_sphere_radius.md) | `r_ph = 3 * G * M / c_0**2` | Law | Stated, not proved |
 | [Schwarzschild radius](../physics/relativity/black_holes/schwarzschild_radius/schwarzschild_radius.md) | `R_s = 2 * G * M / c_0**2` | Definition | Stated, not proved |
+| [Turning of an orbit from general relativity](../physics/relativity/relativistic_gravity/perihelion_precession/perihelion_precession.md) | `dphi_dt = 6 * pi * G * M / (a * (1 - e**2) * P * c_0**2)` | Law | Stated, not proved |
 
 ### [Nuclear physics](../physics/nuclear_physics/nuclear_physics.md)
 
