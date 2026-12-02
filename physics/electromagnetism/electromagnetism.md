@@ -5,7 +5,7 @@ tags: [sector]
 # Electromagnetism
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 40 of 40 rules done. **Reviewed by a person:** 0 of 40.
+**Core checklist:** 40 of 49 rules done. **Reviewed by a person:** 0 of 40.
 
 ## Topics
 
@@ -18,6 +18,18 @@ tags: [sector]
 - [Electromagnetic waves](electromagnetic_waves/electromagnetic_waves.md): 1 rule
 - [Electronics](electronics/electronics.md): 3 rules
 - [Batteries](batteries/batteries.md): 1 rule
+
+## Not done yet
+
+- `solenoid_magnetic_field` (planned)
+- `toroid_magnetic_field` (planned)
+- `parallel_wire_force` (planned)
+- `magnetic_dipole_moment` (planned)
+- `dipole_torque` (planned)
+- `em_wave_field_ratio` (planned)
+- `em_wave_intensity` (planned)
+- `radiation_pressure` (planned)
+- `motional_emf` (planned)
 
 ## Related rules stored elsewhere
 

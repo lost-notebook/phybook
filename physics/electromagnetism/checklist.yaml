@@ -41,3 +41,12 @@ rules:
   - {id: op_amp_gain, kind: derived, topic: electronics, status: done}
   - {id: motor_voltage_balance, kind: derived, topic: electric_motors, status: done}
   - {id: electromagnetic_wave_speed, kind: derived, topic: electromagnetic_waves, status: done}
+  - {id: solenoid_magnetic_field, kind: derived, topic: magnetism, status: planned}
+  - {id: toroid_magnetic_field, kind: derived, topic: magnetism, status: planned}
+  - {id: parallel_wire_force, kind: derived, topic: magnetism, status: planned}
+  - {id: magnetic_dipole_moment, kind: definition, topic: magnetism, status: planned}
+  - {id: dipole_torque, kind: derived, topic: magnetism, status: planned}
+  - {id: em_wave_field_ratio, kind: derived, topic: electromagnetic_waves, status: planned}
+  - {id: em_wave_intensity, kind: derived, topic: electromagnetic_waves, status: planned}
+  - {id: radiation_pressure, kind: derived, topic: electromagnetic_waves, status: planned}
+  - {id: motional_emf, kind: derived, topic: induction, status: planned}
