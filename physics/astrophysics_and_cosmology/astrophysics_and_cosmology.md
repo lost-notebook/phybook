@@ -5,7 +5,7 @@ tags: [sector]
 # Astrophysics and cosmology
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 10 of 10 rules done. **Reviewed by a person:** 0 of 10.
+**Core checklist:** 10 of 15 rules done. **Reviewed by a person:** 0 of 10.
 
 ## Topics
 
@@ -16,6 +16,14 @@ tags: [sector]
 - [Galaxies](galaxies/galaxies.md): 1 rule
 - [Expansion of the universe](expansion_of_the_universe/expansion_of_the_universe.md): 2 rules
 - [Early universe](early_universe/early_universe.md): 1 rule
+
+## Not done yet
+
+- `critical_density` (planned)
+- `density_parameter` (planned)
+- `friedmann_flat` (planned)
+- `scale_factor_redshift` (planned)
+- `hubble_time` (planned)
 
 ## Related rules stored elsewhere
 

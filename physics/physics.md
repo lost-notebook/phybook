@@ -17,14 +17,14 @@ This book holds the laws, definitions and formulas. Each rule is stored once, un
 | [Waves and acoustics](waves_and_acoustics/waves_and_acoustics.md) | 22 of 22 done |
 | [Electromagnetism](electromagnetism/electromagnetism.md) | 50 of 50 done |
 | [Optics](optics/optics.md) | 19 of 20 done |
-| [Relativity](relativity/relativity.md) | 12 of 12 done |
+| [Relativity](relativity/relativity.md) | 12 of 15 done |
 | [Quantum mechanics](quantum_mechanics/quantum_mechanics.md) | 17 of 17 done |
 | [Atomic and molecular physics](atomic_and_molecular_physics/atomic_and_molecular_physics.md) | 6 of 6 done |
 | [Condensed matter](condensed_matter/condensed_matter.md) | 22 of 22 done |
 | [Nuclear physics](nuclear_physics/nuclear_physics.md) | 14 of 14 done |
-| [Particle physics and quantum fields](particle_physics_and_quantum_fields/particle_physics_and_quantum_fields.md) | 9 of 9 done |
+| [Particle physics and quantum fields](particle_physics_and_quantum_fields/particle_physics_and_quantum_fields.md) | 9 of 16 done |
 | [Plasma physics](plasma_physics/plasma_physics.md) | 10 of 10 done |
-| [Astrophysics and cosmology](astrophysics_and_cosmology/astrophysics_and_cosmology.md) | 10 of 10 done |
+| [Astrophysics and cosmology](astrophysics_and_cosmology/astrophysics_and_cosmology.md) | 10 of 15 done |
 | [Earth and environmental physics](earth_and_environmental_physics/earth_and_environmental_physics.md) | 22 of 22 done |
 | [Biophysics](biophysics/biophysics.md) | 7 of 7 done |
 <!-- END GENERATED: links -->

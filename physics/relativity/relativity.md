@@ -5,7 +5,7 @@ tags: [sector]
 # Relativity
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 12 of 12 rules done. **Reviewed by a person:** 0 of 12.
+**Core checklist:** 12 of 15 rules done. **Reviewed by a person:** 0 of 12.
 
 ## Topics
 
@@ -15,4 +15,10 @@ tags: [sector]
 - [Curved spacetime](curved_spacetime/curved_spacetime.md): 1 rule
 - [Gravity](relativistic_gravity/relativistic_gravity.md): 1 rule
 - [Black holes](black_holes/black_holes.md): 1 rule
+
+## Not done yet
+
+- `photon_sphere_radius` (planned)
+- `gravitational_redshift` (planned)
+- `perihelion_precession` (planned)
 <!-- END GENERATED: links -->
