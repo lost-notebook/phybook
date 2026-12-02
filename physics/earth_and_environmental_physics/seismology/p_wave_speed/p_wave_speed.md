@@ -48,7 +48,7 @@ It comes from the equations of motion for a springy solid, which aren't in the l
 
 - **Topic:** [Seismology](../seismology.md)
 - **Fields:** [Geophysics](../../../../fields/field_geophysics.md), [Wave Physics](../../../../fields/field_wave_physics.md)
-- **Related:** [Bulk modulus](../../../materials_and_solid_mechanics/elasticity/bulk_modulus/bulk_modulus.md), [Hooke's law for shear](../../../materials_and_solid_mechanics/elasticity/shear_modulus/shear_modulus.md), [Wave speed, frequency and wavelength](../../../waves_and_acoustics/wave_motion/wave_speed/wave_speed.md)
+- **Related:** [Bulk modulus](../../../materials_and_solid_mechanics/elasticity/bulk_modulus/bulk_modulus.md), [Hooke's law for shear](../../../materials_and_solid_mechanics/elasticity/shear_modulus/shear_modulus.md), [Wave speed, frequency and wavelength](../../../waves_and_acoustics/wave_motion/wave_speed/wave_speed.md), [Speed of S waves (seismic shear waves)](../s_wave_speed/s_wave_speed.md)
 
 ## Sources
 

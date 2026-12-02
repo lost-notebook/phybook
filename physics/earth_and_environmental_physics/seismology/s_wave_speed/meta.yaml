@@ -1,0 +1,29 @@
+id: s_wave_speed
+title: Speed of S waves (seismic shear waves)
+kind: law
+sector: earth_and_environmental_physics
+topic: seismology
+also_in: []
+fields: [geophysics, wave_physics]
+
+formula: "v_S = sqrt(mu / rho)"
+unit_check: automatic
+symbols:
+  v_S: {meaning: speed of S waves, unit: m/s}
+  mu: {meaning: shear modulus, unit: Pa}
+  rho: {meaning: density, unit: kg/m^3}
+constraints: [mu >= 0, rho > 0]
+assumes: [material behaves the same in every direction, springy (elastic) material, small vibrations]
+does_not_apply_to: [materials that behave differently in different directions]
+
+derived_from: []
+same_effect_as: []
+related: [p_wave_speed, shear_modulus, wave_speed]
+
+lean_status: stated
+sources:
+  - {supports: S-wave speed from the shear modulus and density, url: 'https://ocw.mit.edu/courses/12-510-introduction-to-seismology-spring-2010/d77d74b5471755994a9dae8a19eddba0_lec1.pdf'}
+  - {supports: P and S wave speeds derived from the elastic wave equation, url: 'https://ocw.mit.edu/courses/12-201-essentials-of-geophysics-fall-2004/ch4.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
