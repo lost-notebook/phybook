@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Update the README for the newest areas
+
+- **Changed:** `README.md`
+- **What:** The README no longer lists chaos theory, soft matter, nanoscience, quantum information and geophysics as planned. It now lists the formulas still missing in these areas and in the expanded ones.
+- **Why:** All of the new topics now have rules.
+
 ## 2026-12-02: Fix notes and conditions for ten relativity, cosmology and particle rules
 
 - **Changed:** `gravitational_redshift`, `perihelion_precession`, `critical_density`, `density_parameter`, `scale_factor_redshift`, `hubble_time`, `decay_width`, `center_of_mass_energy`, `qed_running_coupling`, `yukawa_potential`
