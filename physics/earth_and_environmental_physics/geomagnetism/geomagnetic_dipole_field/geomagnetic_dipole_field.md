@@ -51,6 +51,7 @@ It is a good first picture of Earth's field, but the real field differs by about
 
 - **Topic:** [Geomagnetism](../geomagnetism.md)
 - **Fields:** [Geophysics](../../../../fields/field_geophysics.md), [Electromagnetism](../../../../fields/field_electromagnetism.md)
+- **Used to derive:** [Dip angle of Earth's magnetic field](../geomagnetic_inclination/geomagnetic_inclination.md)
 - **Related:** [Magnetic field around a long wire](../../../electromagnetism/magnetism/wire_magnetic_field/wire_magnetic_field.md), [Magnetic dipole moment of a coil](../../../electromagnetism/magnetism/magnetic_dipole_moment/magnetic_dipole_moment.md)
 
 ## Sources

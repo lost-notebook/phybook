@@ -21,5 +21,5 @@ rules:
   - {id: bouguer_slab_gravity, kind: law, topic: gravity_and_isostasy, status: done}
   - {id: airy_isostatic_root, kind: derived, topic: gravity_and_isostasy, status: done}
   - {id: geomagnetic_dipole_field, kind: law, topic: geomagnetism, status: done}
-  - {id: geomagnetic_inclination, kind: derived, topic: geomagnetism, status: planned}
+  - {id: geomagnetic_inclination, kind: derived, topic: geomagnetism, status: done}
   - {id: half_space_heat_flow, kind: law, topic: geothermal_heat, status: planned}

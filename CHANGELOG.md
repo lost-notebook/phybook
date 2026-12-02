@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add dip angle of Earth's magnetic field rule
+
+- **Changed:** `geomagnetic_inclination`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for geophysics.
+
 ## 2026-12-02: Add magnetic field of a dipole, such as Earth's rule
 
 - **Changed:** `geomagnetic_dipole_field`
