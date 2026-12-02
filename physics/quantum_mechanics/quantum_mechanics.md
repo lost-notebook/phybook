@@ -5,7 +5,7 @@ tags: [sector]
 # Quantum mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 15 of 17 rules done. **Reviewed by a person:** 0 of 15.
+**Core checklist:** 16 of 17 rules done. **Reviewed by a person:** 0 of 16.
 
 ## Topics
 
@@ -16,11 +16,10 @@ tags: [sector]
 - [Angular momentum and spin](angular_momentum_and_spin/angular_momentum_and_spin.md): 1 rule
 - [Perturbation theory](perturbation_theory/perturbation_theory.md): 1 rule
 - [Entanglement](entanglement/entanglement.md): 1 rule
-- [Quantum information](quantum_information/quantum_information.md): 4 rules
+- [Quantum information](quantum_information/quantum_information.md): 5 rules
 
 ## Not done yet
 
-- `binary_entropy` (planned)
 - `von_neumann_entropy` (planned)
 
 ## Related rules stored elsewhere

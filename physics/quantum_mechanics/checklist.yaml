@@ -16,5 +16,5 @@ rules:
   - {id: qubit_bloch_probabilities, kind: derived, topic: quantum_information, status: done}
   - {id: qubit_register_states, kind: derived, topic: quantum_information, status: done}
   - {id: shannon_entropy, kind: definition, topic: quantum_information, status: done}
-  - {id: binary_entropy, kind: derived, topic: quantum_information, status: planned}
+  - {id: binary_entropy, kind: derived, topic: quantum_information, status: done}
   - {id: von_neumann_entropy, kind: definition, topic: quantum_information, status: planned}
