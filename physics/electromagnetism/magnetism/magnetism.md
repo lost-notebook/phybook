@@ -12,6 +12,7 @@ tags: [topic]
 | [Lorentz force](lorentz_force/lorentz_force.md) | `F = q * (E + v x B)` | Law | Stated, not proved |
 | [Magnetic field around a long wire](wire_magnetic_field/wire_magnetic_field.md) | `B = mu_0 * I / (2 * pi * r)` | Derived formula | Proved from its stated assumptions |
 | [Magnetic field inside a long solenoid](solenoid_magnetic_field/solenoid_magnetic_field.md) | `B = mu_0 * n * I` | Derived formula | Proved from its stated assumptions |
+| [Magnetic field inside a toroid](toroid_magnetic_field/toroid_magnetic_field.md) | `B = mu_0 * N * I / (2 * pi * r)` | Derived formula | Proved from its stated assumptions |
 | [Magnetic force on a wire](magnetic_force_on_wire/magnetic_force_on_wire.md) | `F = i * L * B * sin(theta)` | Derived formula | Proved from its stated assumptions |
 | [Size of the magnetic force on a charge](magnetic_force_on_charge/magnetic_force_on_charge.md) | `F = q * v * B * sin(theta)` | Law | Stated, not proved |
 <!-- END GENERATED: links -->

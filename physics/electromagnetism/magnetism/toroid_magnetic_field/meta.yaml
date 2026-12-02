@@ -1,0 +1,30 @@
+id: toroid_magnetic_field
+title: Magnetic field inside a toroid
+kind: derived
+sector: electromagnetism
+topic: magnetism
+also_in: []
+fields: [electromagnetism]
+
+formula: "B = mu_0 * N * I / (2 * pi * r)"
+unit_check: automatic
+symbols:
+  B: {meaning: size of the magnetic field inside the toroid, unit: T}
+  mu_0: {meaning: permeability of empty space, unit: T*m/A}
+  N: {meaning: total number of turns, unit: '1'}
+  I: {meaning: current in the wire, unit: A}
+  r: {meaning: distance from the toroid's central axis, unit: m}
+constraints: [mu_0 > 0, N > 0, I >= 0, r > 0]
+assumes: [turns wound tightly and evenly, steady current, the point is inside the windings, field has the same strength all the way around a circle of radius r, nothing magnetic inside]
+does_not_apply_to: [points outside the toroid, loosely wound coils, coils with an iron core]
+
+derived_from: [maxwell_equations]
+same_effect_as: []
+related: [solenoid_magnetic_field, wire_magnetic_field]
+
+lean_status: proved
+sources:
+  - {supports: 'Field inside a toroid from Ampère''s law, and almost no field outside', url: 'https://openstax.org/books/university-physics-volume-2/pages/12-6-solenoids-and-toroids'}
+review:
+  physics: pending
+  lean_meaning: pending

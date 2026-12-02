@@ -50,7 +50,7 @@ Use it near the middle of a long, tightly wound coil with nothing magnetic insid
 - **Topic:** [Magnetism](../magnetism.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md)
 - **Builds on:** [Maxwell's equations (integral form)](../../maxwells_equations/maxwell_equations/maxwell_equations.md)
-- **Related:** [Magnetic field around a long wire](../wire_magnetic_field/wire_magnetic_field.md), [Inductance](../../induction/inductance/inductance.md)
+- **Related:** [Magnetic field around a long wire](../wire_magnetic_field/wire_magnetic_field.md), [Inductance](../../induction/inductance/inductance.md), [Magnetic field inside a toroid](../toroid_magnetic_field/toroid_magnetic_field.md)
 
 ## Sources
 
