@@ -5,7 +5,7 @@ tags: [sector]
 # Condensed matter
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 12 of 14 rules done. **Reviewed by a person:** 0 of 12.
+**Core checklist:** 13 of 14 rules done. **Reviewed by a person:** 0 of 13.
 
 ## Topics
 
@@ -16,11 +16,10 @@ tags: [sector]
 - [Magnetic materials](magnetic_materials/magnetic_materials.md): 1 rule
 - [Superconductivity](superconductivity/superconductivity.md): 1 rule
 - Soft matter: no rules yet
-- Nanoscale physics: no rules yet
+- [Nanoscale physics](nanoscale_physics/nanoscale_physics.md): 1 rule
 
 ## Not done yet
 
-- `conductance_quantum` (planned)
 - `sphere_surface_to_volume` (planned)
 
 ## Related rules stored elsewhere

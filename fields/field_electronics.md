@@ -62,6 +62,7 @@ tags: [field]
 |---|---|---|---|
 | [Built-in voltage of a p–n junction](../physics/condensed_matter/semiconductors/built_in_voltage/built_in_voltage.md) | `V_bi = (k_B * T / q) * log(N_A * N_D / n_i**2)` | Derived formula | Proved from its stated assumptions |
 | [Carriers in an n-type semiconductor](../physics/condensed_matter/semiconductors/doped_carriers/doped_carriers.md) | `n = N_D; p = n_i**2 / N_D` | Derived formula | Proved from its stated assumptions |
+| [Conductance of a perfect nanowire](../physics/condensed_matter/nanoscale_physics/conductance_quantum/conductance_quantum.md) | `G = 2 * e**2 * M / h` | Law | Stated, not proved |
 
 ## Objects
 

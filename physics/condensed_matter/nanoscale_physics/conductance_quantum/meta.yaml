@@ -1,0 +1,30 @@
+id: conductance_quantum
+title: Conductance of a perfect nanowire
+kind: law
+sector: condensed_matter
+topic: nanoscale_physics
+also_in: []
+fields: [nanoscience, electronics]
+
+formula: "G = 2 * e**2 * M / h"
+unit_check: automatic
+symbols:
+  G: {meaning: electrical conductance, unit: S}
+  e: {meaning: elementary charge, unit: C}
+  M: {meaning: number of channels the electrons can travel in, unit: '1'}
+  h: {meaning: Planck constant, unit: J*s}
+constraints: [e > 0, h > 0, M >= 1]
+assumes: [electrons travel through without scattering, perfect contacts that don't reflect electrons, each channel holds two spin states, small voltage]
+does_not_apply_to: [wires where electrons scatter, partly reflecting contacts]
+
+derived_from: []
+same_effect_as: []
+related: [ohms_law]
+
+lean_status: stated
+sources:
+  - {supports: 'Conductance of a wire with no scattering, 2e²/h for each channel', url: 'https://ocw.mit.edu/courses/6-701-introduction-to-nanoelectronics-spring-2010/mit6_701_s10_coursetextbook.pdf'}
+  - {supports: Value of the conductance quantum, url: 'https://physics.nist.gov/cgi-bin/cuu/Value?conqu2e2sh'}
+review:
+  physics: pending
+  lean_meaning: pending
