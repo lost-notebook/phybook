@@ -52,6 +52,7 @@ tags: [field]
 | [Circular orbit speed](../physics/astrophysics_and_cosmology/orbits/circular_orbit_speed/circular_orbit_speed.md) | `v_o = sqrt(G * M / r)` | Derived formula | Proved from its stated assumptions |
 | [Cosmological redshift](../physics/astrophysics_and_cosmology/expansion_of_the_universe/cosmological_redshift/cosmological_redshift.md) | `z = (lam_o - lam_e) / lam_e` | Definition | Stated, not proved |
 | [Critical density of the universe](../physics/astrophysics_and_cosmology/expansion_of_the_universe/critical_density/critical_density.md) | `rho_c = 3 * H**2 / (8 * pi * G)` | Definition | Stated, not proved |
+| [Density parameter of the universe](../physics/astrophysics_and_cosmology/expansion_of_the_universe/density_parameter/density_parameter.md) | `Omega = rho / rho_c` | Definition | Stated, not proved |
 | [Escape speed](../physics/astrophysics_and_cosmology/orbits/escape_speed/escape_speed.md) | `v_e = sqrt(2 * G * M / r)` | Derived formula | Proved from its stated assumptions |
 | [Galaxy mass from rotation speed](../physics/astrophysics_and_cosmology/galaxies/galaxy_enclosed_mass/galaxy_enclosed_mass.md) | `M = v**2 * r / G` | Derived formula | Proved from its stated assumptions |
 | [Hubble–Lemaître law](../physics/astrophysics_and_cosmology/expansion_of_the_universe/hubble_law/hubble_law.md) | `v_h = H_0 * d` | Experimental formula | Stated, not proved |

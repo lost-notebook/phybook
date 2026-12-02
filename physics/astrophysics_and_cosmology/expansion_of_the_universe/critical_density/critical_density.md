@@ -47,7 +47,7 @@ This version is a mass density. Some books use an energy density instead, which 
 
 - **Topic:** [Expansion of the universe](../expansion_of_the_universe.md)
 - **Fields:** [Astrophysics and Cosmology](../../../../fields/field_astrophysics_and_cosmology.md)
-- **Related:** [Hubble–Lemaître law](../hubble_law/hubble_law.md)
+- **Related:** [Hubble–Lemaître law](../hubble_law/hubble_law.md), [Density parameter of the universe](../density_parameter/density_parameter.md)
 
 ## Sources
 
