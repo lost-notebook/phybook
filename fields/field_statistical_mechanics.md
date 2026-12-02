@@ -24,6 +24,12 @@ tags: [field]
 | [Pressure and temperature at a phase change](../physics/statistical_mechanics/phase_transitions/phase_boundary_slope/phase_boundary_slope.md) | `dp_dT = L_m / (T * dV_m)` | Derived formula | Proved from its stated assumptions |
 | [Root-mean-square speed of gas molecules](../physics/statistical_mechanics/kinetic_theory/rms_molecular_speed/rms_molecular_speed.md) | `v_rms = sqrt(3 * k_B * T / m)` | Derived formula | Proved from its stated assumptions |
 
+### [Quantum mechanics](../physics/quantum_mechanics/quantum_mechanics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Information entropy (Shannon)](../physics/quantum_mechanics/quantum_information/shannon_entropy/shannon_entropy.md) | `H = sum_i p_i * log2(1 / p_i)` | Definition | Stated, not proved |
+
 ### [Condensed matter](../physics/condensed_matter/condensed_matter.md)
 
 | Rule | Formula | Kind | Lean |

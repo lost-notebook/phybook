@@ -1,0 +1,27 @@
+id: shannon_entropy
+title: Information entropy (Shannon)
+kind: definition
+sector: quantum_mechanics
+topic: quantum_information
+also_in: []
+fields: [quantum_information, statistical_mechanics]
+
+formula: "H = sum_i p_i * log2(1 / p_i)"
+unit_check: manual
+symbols:
+  H: {meaning: 'average information from one outcome, in bits', unit: '1'}
+  p_i: {meaning: chance of outcome i, unit: '1'}
+constraints: [p_i >= 0, sum of p_i = 1]
+assumes: [a fixed list of possible outcomes, the chances add up to 1, outcomes with zero chance add nothing]
+does_not_apply_to: [continuous values]
+
+derived_from: []
+same_effect_as: []
+related: [boltzmann_entropy]
+
+lean_status: stated
+sources:
+  - {supports: 'Entropy of a source in bits, between 0 and log2 of the number of outcomes', url: 'https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/9921b96adbff86032bdf478cabe5d187_MIT6_050JS08_chapter5.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
