@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add seismic moment of an earthquake rule
+
+- **Changed:** `seismic_moment`
+- **What:** Added this definition, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for geophysics.
+
 ## 2026-12-02: Add speed of S waves (seismic shear waves) rule
 
 - **Changed:** `s_wave_speed`

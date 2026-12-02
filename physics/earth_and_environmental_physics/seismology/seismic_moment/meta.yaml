@@ -1,0 +1,30 @@
+id: seismic_moment
+title: Seismic moment of an earthquake
+kind: definition
+sector: earth_and_environmental_physics
+topic: seismology
+also_in: []
+fields: [geophysics]
+
+formula: "M_0 = mu * A * D"
+unit_check: automatic
+symbols:
+  M_0: {meaning: seismic moment, unit: N*m}
+  mu: {meaning: shear modulus of the rock at the fault, unit: Pa}
+  A: {meaning: area of the fault that slipped, unit: m^2}
+  D: {meaning: average slip across that area, unit: m}
+constraints: [mu > 0, A > 0, D >= 0]
+assumes: [the two sides of a flat fault slide past each other, D is averaged over the whole slipped area]
+does_not_apply_to: [explosions, sources that change volume]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: 'Scalar seismic moment from shear modulus, average slip and fault area', url: 'https://ocw.mit.edu/courses/12-510-introduction-to-seismology-spring-2010/4aeee2b71cad08895e223d5b894464d6_lec19.pdf'}
+  - {supports: 'The unit of seismic moment, N·m', url: 'https://ocw.mit.edu/courses/12-510-introduction-to-seismology-spring-2010/4257bb07282512242970dfa6e98be218_lec18.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
