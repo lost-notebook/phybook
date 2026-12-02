@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add redshift from the expansion of space rule
+
+- **Changed:** `scale_factor_redshift`
+- **What:** Added this law, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for general relativity, cosmology and particle physics.
+
 ## 2026-12-02: Add expansion rate of a flat universe (Friedmann equation) rule
 
 - **Changed:** `friedmann_flat`

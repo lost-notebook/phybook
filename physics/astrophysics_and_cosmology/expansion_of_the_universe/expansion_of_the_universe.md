@@ -14,4 +14,5 @@ tags: [topic]
 | [Density parameter of the universe](density_parameter/density_parameter.md) | `Omega = rho / rho_c` | Definition | Stated, not proved |
 | [Expansion rate of a flat universe (Friedmann equation)](friedmann_flat/friedmann_flat.md) | `H**2 = 8 * pi * G * rho / 3` | Law | Stated, not proved |
 | [Hubble–Lemaître law](hubble_law/hubble_law.md) | `v_h = H_0 * d` | Experimental formula | Stated, not proved |
+| [Redshift from the expansion of space](scale_factor_redshift/scale_factor_redshift.md) | `1 + z = a_o / a_e` | Law | Stated, not proved |
 <!-- END GENERATED: links -->

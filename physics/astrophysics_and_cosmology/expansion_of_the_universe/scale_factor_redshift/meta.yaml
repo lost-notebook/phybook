@@ -1,0 +1,28 @@
+id: scale_factor_redshift
+title: Redshift from the expansion of space
+kind: law
+sector: astrophysics_and_cosmology
+topic: expansion_of_the_universe
+also_in: []
+fields: [astrophysics_and_cosmology]
+
+formula: "1 + z = a_o / a_e"
+unit_check: automatic
+symbols:
+  z: {meaning: cosmological redshift, unit: '1'}
+  a_o: {meaning: scale factor when the light is seen, unit: '1'}
+  a_e: {meaning: scale factor when the light was sent out, unit: '1'}
+constraints: [a_e > 0, a_o > 0]
+assumes: [expanding universe that is the same everywhere, sender and receiver move only with the expansion]
+does_not_apply_to: [Doppler shift from a galaxy's own motion, gravitational redshift]
+
+derived_from: []
+same_effect_as: []
+related: [cosmological_redshift, hubble_law]
+
+lean_status: stated
+sources:
+  - {supports: Cosmological redshift from the ratio of scale factors, url: 'https://ocw.mit.edu/courses/8-286-the-early-universe-fall-2013/b5efb8ea692fa31dec3e3263f97b2296_MIT8_286F13_q3review.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

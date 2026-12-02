@@ -60,6 +60,7 @@ tags: [field]
 | [Kepler's third law for a circular orbit](../physics/astrophysics_and_cosmology/orbits/kepler_third_law/kepler_third_law.md) | `T**2 = 4 * pi**2 * r**3 / (G * M)` | Derived formula | Proved from its stated assumptions |
 | [Past temperature of the cosmic background](../physics/astrophysics_and_cosmology/early_universe/background_temperature/background_temperature.md) | `T = T_0 * (1 + z)` | Derived formula | Proved from its stated assumptions |
 | [Red giant luminosity and core growth](../physics/astrophysics_and_cosmology/stellar_evolution/red_giant_core_growth/red_giant_core_growth.md) | `Lum = eps * mdot * c_0**2` | Law | Stated, not proved |
+| [Redshift from the expansion of space](../physics/astrophysics_and_cosmology/expansion_of_the_universe/scale_factor_redshift/scale_factor_redshift.md) | `1 + z = a_o / a_e` | Law | Stated, not proved |
 | [Simple star luminosity](../physics/astrophysics_and_cosmology/stars/star_luminosity/star_luminosity.md) | `Lum = 4 * pi * sigma * R**2 * T**4` | Derived formula | Proved from its stated assumptions |
 
 ## Objects
