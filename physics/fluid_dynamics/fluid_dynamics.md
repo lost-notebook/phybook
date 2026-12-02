@@ -30,5 +30,6 @@ tags: [sector]
 
 - [Darcy's law for groundwater](../earth_and_environmental_physics/groundwater/darcy_groundwater/darcy_groundwater.md)
 - [Load factor (g-force)](../classical_mechanics/forces/load_factor/load_factor.md)
+- [Pressure inside a soap bubble](../condensed_matter/soft_matter/bubble_pressure/bubble_pressure.md)
 - [Surface tension](../condensed_matter/soft_matter/surface_tension/surface_tension.md)
 <!-- END GENERATED: links -->

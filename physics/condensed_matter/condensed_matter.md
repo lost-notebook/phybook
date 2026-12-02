@@ -5,7 +5,7 @@ tags: [sector]
 # Condensed matter
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 16 of 22 rules done. **Reviewed by a person:** 0 of 16.
+**Core checklist:** 17 of 22 rules done. **Reviewed by a person:** 0 of 17.
 
 ## Topics
 
@@ -15,12 +15,11 @@ tags: [sector]
 - [Semiconductors](semiconductors/semiconductors.md): 5 rules
 - [Magnetic materials](magnetic_materials/magnetic_materials.md): 1 rule
 - [Superconductivity](superconductivity/superconductivity.md): 1 rule
-- [Soft matter](soft_matter/soft_matter.md): 2 rules
+- [Soft matter](soft_matter/soft_matter.md): 3 rules
 - [Nanoscale physics](nanoscale_physics/nanoscale_physics.md): 2 rules
 
 ## Not done yet
 
-- `bubble_pressure` (planned)
 - `capillary_rise` (planned)
 - `osmotic_pressure` (planned)
 - `brownian_rms_displacement` (planned)

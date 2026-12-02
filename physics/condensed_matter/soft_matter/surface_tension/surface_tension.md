@@ -48,6 +48,7 @@ It depends on the liquid and its temperature, and soap or other substances on th
 - **Topic:** [Soft matter](../soft_matter.md)
 - **Also in:** [Fluid dynamics](../../../fluid_dynamics/fluid_dynamics.md)
 - **Fields:** [Soft Matter Physics](../../../../fields/field_soft_matter_physics.md), [Fluid Mechanics](../../../../fields/field_fluid_mechanics.md)
+- **Related:** [Pressure inside a soap bubble](../bubble_pressure/bubble_pressure.md)
 
 ## Sources
 

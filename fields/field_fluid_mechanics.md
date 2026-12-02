@@ -34,6 +34,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Pressure inside a soap bubble](../physics/condensed_matter/soft_matter/bubble_pressure/bubble_pressure.md) | `P = 4 * gamma / r` | Law | Stated, not proved |
 | [Surface tension](../physics/condensed_matter/soft_matter/surface_tension/surface_tension.md) | `gamma = F / L` | Definition | Stated, not proved |
 
 ### [Earth and environmental physics](../physics/earth_and_environmental_physics/earth_and_environmental_physics.md)
