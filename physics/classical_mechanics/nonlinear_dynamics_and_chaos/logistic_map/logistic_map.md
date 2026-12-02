@@ -48,6 +48,7 @@ It's a model, not a law of nature. Keep `mu` between 0 and 1 and `x` between 0 a
 - **Topic:** [Nonlinear dynamics and chaos](../nonlinear_dynamics_and_chaos.md)
 - **Fields:** [Chaos Theory](../../../../fields/field_chaos_theory.md)
 - **Used to derive:** [Steady value of the logistic map](../logistic_fixed_point/logistic_fixed_point.md)
+- **Related:** [Feigenbaum ratio of period doublings](../feigenbaum_ratio/feigenbaum_ratio.md)
 
 ## Sources
 

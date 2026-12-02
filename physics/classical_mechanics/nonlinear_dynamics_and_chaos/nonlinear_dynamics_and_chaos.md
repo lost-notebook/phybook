@@ -9,6 +9,7 @@ tags: [topic]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Feigenbaum ratio of period doublings](feigenbaum_ratio/feigenbaum_ratio.md) | `delta_n = (mu_n1 - mu_n) / (mu_n2 - mu_n1)` | Definition | Stated, not proved |
 | [Growth of a small difference in a chaotic system](lyapunov_separation_growth/lyapunov_separation_growth.md) | `eps_t = eps_0 * exp(lam * t)` | Definition | Stated, not proved |
 | [Logistic map](logistic_map/logistic_map.md) | `x_next = 4 * mu * x * (1 - x)` | Definition | Stated, not proved |
 | [Steady value of the logistic map](logistic_fixed_point/logistic_fixed_point.md) | `x_s = 1 - 1 / (4 * mu)` | Derived formula | Proved from its stated assumptions |

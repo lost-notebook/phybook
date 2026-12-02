@@ -1,0 +1,29 @@
+id: feigenbaum_ratio
+title: Feigenbaum ratio of period doublings
+kind: definition
+sector: classical_mechanics
+topic: nonlinear_dynamics_and_chaos
+also_in: []
+fields: [chaos_theory]
+
+formula: "delta_n = (mu_n1 - mu_n) / (mu_n2 - mu_n1)"
+unit_check: automatic
+symbols:
+  delta_n: {meaning: ratio of the gaps between period doublings, unit: '1'}
+  mu_n: {meaning: control parameter at one period doubling, unit: '1'}
+  mu_n1: {meaning: control parameter at the next period doubling, unit: '1'}
+  mu_n2: {meaning: control parameter at the one after that, unit: '1'}
+constraints: [mu_n < mu_n1, mu_n1 < mu_n2]
+assumes: ['a map with a single smooth hump, such as the logistic map', the hump is rounded like a parabola at its top]
+does_not_apply_to: [maps whose hump isn't shaped like a parabola]
+
+derived_from: []
+same_effect_as: []
+related: [logistic_map]
+
+lean_status: stated
+sources:
+  - {supports: 'Ratio of the gaps between period doublings, which tends to the same number for every such map', url: 'https://ocw.mit.edu/courses/12-006j-nonlinear-dynamics-chaos-fall-2022/mit12_006jf22_lec25-27.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
