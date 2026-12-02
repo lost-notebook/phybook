@@ -49,7 +49,7 @@ Use it for sine-shaped plane waves in empty space, averaged over time. The half 
 
 - **Topic:** [Electromagnetic waves](../electromagnetic_waves.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md), [Optics](../../../../fields/field_optics.md), [Photonics](../../../../fields/field_photonics.md)
-- **Related:** [Electric and magnetic fields in a light wave](../em_wave_field_ratio/em_wave_field_ratio.md)
+- **Related:** [Electric and magnetic fields in a light wave](../em_wave_field_ratio/em_wave_field_ratio.md), [Pressure of light on an absorbing surface](../radiation_pressure/radiation_pressure.md)
 
 ## Sources
 

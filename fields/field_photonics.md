@@ -20,6 +20,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Intensity of a light wave](../physics/electromagnetism/electromagnetic_waves/em_wave_intensity/em_wave_intensity.md) | `I = c * eps_0 * E_0**2 / 2` | Derived formula | Proved from its stated assumptions |
+| [Pressure of light on an absorbing surface](../physics/electromagnetism/electromagnetic_waves/radiation_pressure/radiation_pressure.md) | `p = I / c` | Derived formula | Proved from its stated assumptions |
 
 ### [Optics](../physics/optics/optics.md)
 

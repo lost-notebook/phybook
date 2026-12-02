@@ -1,0 +1,28 @@
+id: radiation_pressure
+title: Pressure of light on an absorbing surface
+kind: derived
+sector: electromagnetism
+topic: electromagnetic_waves
+also_in: []
+fields: [electromagnetism, optics, photonics]
+
+formula: "p = I / c"
+unit_check: automatic
+symbols:
+  p: {meaning: average pressure of the light, unit: Pa}
+  I: {meaning: intensity of the light, unit: W/m^2}
+  c: {meaning: speed of light, unit: m/s}
+constraints: [c > 0, I >= 0]
+assumes: [light hits the surface straight on, the surface absorbs all the light, averaged over many cycles]
+does_not_apply_to: [perfect mirrors (use 2 * I / c), light at an angle, surfaces that partly reflect]
+
+derived_from: []
+same_effect_as: []
+related: [em_wave_intensity, photon_energy]
+
+lean_status: proved
+sources:
+  - {supports: Radiation pressure on an absorbing and on a reflecting surface, url: 'https://openstax.org/books/university-physics-volume-2/pages/16-4-momentum-and-radiation-pressure'}
+review:
+  physics: pending
+  lean_meaning: pending
