@@ -5,13 +5,13 @@ tags: [sector]
 # Materials and solid mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 28 of 29 rules done. **Reviewed by a person:** 0 of 28.
+**Core checklist:** 29 of 29 rules done. **Reviewed by a person:** 0 of 29.
 
 ## Topics
 
 - [Stress](stress/stress.md): 2 rules
 - [Strain](strain/strain.md): 1 rule
-- [Elasticity](elasticity/elasticity.md): 4 rules
+- [Elasticity](elasticity/elasticity.md): 5 rules
 - [Bending](bending/bending.md): 5 rules
 - [Torsion](torsion/torsion.md): 1 rule
 - [Buckling](buckling/buckling.md): 1 rule
@@ -23,10 +23,6 @@ tags: [sector]
 - [Diffusion](diffusion/diffusion.md): 3 rules
 - [Thermal expansion](thermal_expansion/thermal_expansion.md): 2 rules
 - [Creep](creep/creep.md): 1 rule
-
-## Not done yet
-
-- `bulk_modulus` (planned)
 
 ## Related rules stored elsewhere
 

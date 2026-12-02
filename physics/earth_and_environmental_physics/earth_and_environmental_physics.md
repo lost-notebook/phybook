@@ -30,4 +30,8 @@ tags: [sector]
 - `geomagnetic_dipole_field` (planned)
 - `geomagnetic_inclination` (planned)
 - `half_space_heat_flow` (planned)
+
+## Related rules stored elsewhere
+
+- [Bulk modulus](../materials_and_solid_mechanics/elasticity/bulk_modulus/bulk_modulus.md)
 <!-- END GENERATED: links -->

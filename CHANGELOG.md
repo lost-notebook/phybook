@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add bulk modulus rule
+
+- **Changed:** `bulk_modulus`
+- **What:** Added this experimental formula, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for geophysics.
+
 ## 2026-12-02: Add geophysics rules to the checklists
 
 - **Changed:** `physics/*/checklist.yaml`

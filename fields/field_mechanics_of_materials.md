@@ -21,6 +21,7 @@ tags: [field]
 |---|---|---|---|
 | [Bending strain](../physics/materials_and_solid_mechanics/bending/bending_strain/bending_strain.md) | `eps = y / R_b` | Derived formula | Proved from its stated assumptions |
 | [Bending stress](../physics/materials_and_solid_mechanics/bending/bending_stress/bending_stress.md) | `sigma = M * y / I` | Derived formula | Proved from its stated assumptions |
+| [Bulk modulus](../physics/materials_and_solid_mechanics/elasticity/bulk_modulus/bulk_modulus.md) | `dp = -K * dV / V_0` | Experimental formula | Stated, not proved |
 | [Euler buckling](../physics/materials_and_solid_mechanics/buckling/euler_buckling/euler_buckling.md) | `P_cr = pi**2 * E * I / L**2` | Derived formula | Proved from its stated assumptions |
 | [Fatigue life (Basquin)](../physics/materials_and_solid_mechanics/fatigue/basquin_fatigue/basquin_fatigue.md) | `sigma_a * N_f**b = C_1` | Experimental formula | Stated, not proved |
 | [Griffith's fracture stress](../physics/materials_and_solid_mechanics/fracture/griffith_fracture/griffith_fracture.md) | `sigma_f = sqrt(2 * E * gam_s / (pi * a))` | Derived formula | Proved from its stated assumptions |

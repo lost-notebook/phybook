@@ -1,0 +1,29 @@
+id: bulk_modulus
+title: Bulk modulus
+kind: experimental
+sector: materials_and_solid_mechanics
+topic: elasticity
+also_in: [earth_and_environmental_physics]
+fields: [mechanics_of_materials, geophysics, acoustics]
+
+formula: "dp = -K * dV / V_0"
+unit_check: automatic
+symbols:
+  dp: {meaning: change in pressure on all sides, unit: Pa}
+  K: {meaning: bulk modulus of the material, unit: Pa}
+  dV: {meaning: change in volume, unit: m^3}
+  V_0: {meaning: starting volume, unit: m^3}
+constraints: [K > 0, V_0 > 0]
+assumes: [equal pressure on all sides, small change in volume, the material springs back when the pressure is removed]
+does_not_apply_to: [large changes in volume, pressure that isn't equal on all sides]
+
+derived_from: []
+same_effect_as: []
+related: [youngs_modulus, shear_modulus]
+
+lean_status: stated
+sources:
+  - {supports: Bulk modulus as pressure change divided by the fractional change in volume, url: 'https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus'}
+review:
+  physics: pending
+  lean_meaning: pending
