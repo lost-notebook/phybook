@@ -1,0 +1,29 @@
+id: einstein_relation
+title: Diffusion and mobility (Einstein relation)
+kind: law
+sector: statistical_mechanics
+topic: kinetic_theory
+also_in: [condensed_matter]
+fields: [statistical_mechanics, soft_matter_physics]
+
+formula: "D = mu_m * k_B * T"
+unit_check: automatic
+symbols:
+  D: {meaning: diffusion coefficient, unit: m^2/s}
+  mu_m: {meaning: 'mobility, the drift speed for each newton of steady force', unit: m/(N*s)}
+  k_B: {meaning: Boltzmann constant, unit: J/K}
+  T: {meaning: absolute temperature, unit: K}
+constraints: [mu_m > 0, k_B > 0, T > 0]
+assumes: [particles in a fluid at a steady temperature, thermal equilibrium, drift speed is proportional to the force]
+does_not_apply_to: [particles far from equilibrium, strong forces where drift speed isn't proportional to force]
+
+derived_from: []
+same_effect_as: []
+related: [fick_first_law]
+
+lean_status: stated
+sources:
+  - {supports: 'Diffusion coefficient equals mobility times kT, with mobility defined as drift speed per force', url: 'https://www.feynmanlectures.caltech.edu/I_43.html'}
+review:
+  physics: pending
+  lean_meaning: pending

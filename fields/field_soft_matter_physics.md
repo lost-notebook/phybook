@@ -15,6 +15,12 @@ tags: [field]
 |---|---|---|---|
 | [Drag on a small, slow sphere (Stokes's law)](../physics/fluid_dynamics/drag/stokes_law/stokes_law.md) | `F_s = 6 * pi * r * eta * v` | Law | Stated, not proved |
 
+### [Statistical mechanics](../physics/statistical_mechanics/statistical_mechanics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Diffusion and mobility (Einstein relation)](../physics/statistical_mechanics/kinetic_theory/einstein_relation/einstein_relation.md) | `D = mu_m * k_B * T` | Law | Stated, not proved |
+
 ### [Condensed matter](../physics/condensed_matter/condensed_matter.md)
 
 | Rule | Formula | Kind | Lean |

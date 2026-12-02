@@ -17,6 +17,7 @@ tags: [field]
 | [Boltzmann probability ratio](../physics/statistical_mechanics/ensembles/boltzmann_ratio/boltzmann_ratio.md) | `P_2 / P_1 = exp(-(E_2 - E_1) / (k_B * T))` | Law | Stated, not proved |
 | [Boltzmann's entropy formula](../physics/statistical_mechanics/microstates/boltzmann_entropy/boltzmann_entropy.md) | `S = k_B * log(W_m)` | Law | Stated, not proved |
 | [Bose–Einstein distribution](../physics/statistical_mechanics/quantum_statistics/bose_einstein_distribution/bose_einstein_distribution.md) | `f_n = 1 / (exp((E - mu_c) / (k_B * T)) - 1)` | Law | Stated, not proved |
+| [Diffusion and mobility (Einstein relation)](../physics/statistical_mechanics/kinetic_theory/einstein_relation/einstein_relation.md) | `D = mu_m * k_B * T` | Law | Stated, not proved |
 | [Fermi–Dirac distribution](../physics/statistical_mechanics/quantum_statistics/fermi_dirac_distribution/fermi_dirac_distribution.md) | `f_n = 1 / (exp((E - mu_c) / (k_B * T)) + 1)` | Law | Stated, not proved |
 | [Gas pressure from moving molecules](../physics/statistical_mechanics/kinetic_theory/kinetic_gas_pressure/kinetic_gas_pressure.md) | `p * V = N * m * v2 / 3` | Derived formula | Proved from its stated assumptions |
 | [Molecular kinetic energy and temperature](../physics/statistical_mechanics/kinetic_theory/molecular_energy/molecular_energy.md) | `K_av = 3 * k_B * T / 2` | Derived formula | Proved from its stated assumptions |
