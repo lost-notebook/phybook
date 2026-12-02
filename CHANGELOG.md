@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add geophysics rules to the checklists
+
+- **Changed:** `physics/*/checklist.yaml`
+- **What:** Listed the core rules for geophysics as planned, under their main sectors.
+- **Why:** So the list is clear before the rules are added.
+
 ## 2026-12-02: Fix notes for six chaos and nanoscale rules
 
 - **Changed:** `feigenbaum_ratio`, `logistic_map`, `lyapunov_separation_growth`, `lorenz_equations`, `fractal_dimension`, `barrier_tunnelling`

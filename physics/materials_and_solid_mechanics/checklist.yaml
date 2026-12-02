@@ -29,3 +29,4 @@ rules:
   - {id: paris_crack_growth, kind: experimental, topic: fatigue, status: done}
   - {id: power_law_creep, kind: experimental, topic: creep, status: done}
   - {id: hall_petch, kind: experimental, topic: material_structure, status: done}
+  - {id: bulk_modulus, kind: experimental, topic: elasticity, status: planned}

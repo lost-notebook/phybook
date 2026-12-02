@@ -5,7 +5,7 @@ tags: [sector]
 # Materials and solid mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 28 of 28 rules done. **Reviewed by a person:** 0 of 28.
+**Core checklist:** 28 of 29 rules done. **Reviewed by a person:** 0 of 28.
 
 ## Topics
 
@@ -23,6 +23,10 @@ tags: [sector]
 - [Diffusion](diffusion/diffusion.md): 3 rules
 - [Thermal expansion](thermal_expansion/thermal_expansion.md): 2 rules
 - [Creep](creep/creep.md): 1 rule
+
+## Not done yet
+
+- `bulk_modulus` (planned)
 
 ## Related rules stored elsewhere
 
