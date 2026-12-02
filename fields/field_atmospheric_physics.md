@@ -9,6 +9,12 @@ tags: [field]
 
 ## Rules
 
+### [Classical mechanics](../physics/classical_mechanics/classical_mechanics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Lorenz equations](../physics/classical_mechanics/nonlinear_dynamics_and_chaos/lorenz_equations/lorenz_equations.md) | `dX_dt = -P * X + P * Y; dY_dt = -Y + r * X - X * Z; dZ_dt = -b * Z + X * Y` | Law | Stated, not proved |
+
 ### [Waves and acoustics](../physics/waves_and_acoustics/waves_and_acoustics.md)
 
 | Rule | Formula | Kind | Lean |

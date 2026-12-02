@@ -1,0 +1,34 @@
+id: lorenz_equations
+title: Lorenz equations
+kind: law
+sector: classical_mechanics
+topic: nonlinear_dynamics_and_chaos
+also_in: []
+fields: [chaos_theory, atmospheric_physics]
+
+formula: "dX_dt = -P * X + P * Y; dY_dt = -Y + r * X - X * Z; dZ_dt = -b * Z + X * Y"
+unit_check: manual
+symbols:
+  dX_dt: {meaning: rate of change of X, unit: '1'}
+  dY_dt: {meaning: rate of change of Y, unit: '1'}
+  dZ_dt: {meaning: rate of change of Z, unit: '1'}
+  X: {meaning: strength of the convection rolls, unit: '1'}
+  Y: {meaning: temperature difference between rising and falling fluid, unit: '1'}
+  Z: {meaning: change in the temperature profile from top to bottom, unit: '1'}
+  P: {meaning: Prandtl number, unit: '1'}
+  r: {meaning: 'heating strength, compared with the strength needed to start convection', unit: '1'}
+  b: {meaning: number set by the shape of the convection cells, unit: '1'}
+constraints: [P > 0, b > 0, r >= 0]
+assumes: [a layer of fluid heated from below, only three patterns of motion and temperature are kept, time is scaled so it has no unit]
+does_not_apply_to: [real weather forecasts, fluids not heated from below]
+
+derived_from: []
+same_effect_as: []
+related: [logistic_map]
+
+lean_status: stated
+sources:
+  - {supports: 'The Lorenz model of convection, its three equations and the factor b', url: 'https://ocw.mit.edu/courses/12-006j-nonlinear-dynamics-chaos-fall-2022/mit12_006jf22_lec20-21.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
