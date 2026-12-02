@@ -1,0 +1,29 @@
+id: freely_jointed_chain_size
+title: Size of a flexible polymer chain
+kind: law
+sector: condensed_matter
+topic: soft_matter
+also_in: []
+fields: [soft_matter_physics]
+
+formula: "R_rms = b * sqrt(N)"
+unit_check: automatic
+symbols:
+  R_rms: {meaning: typical (root-mean-square) distance between the chain's two ends, unit: m}
+  b: {meaning: length of each straight segment, unit: m}
+  N: {meaning: number of segments, unit: '1'}
+constraints: [b > 0, N >= 1]
+assumes: [segments of fixed length, 'each segment points in a random direction, independent of the others', the chain can cross itself]
+does_not_apply_to: [stretched chains, stiff chains shorter than their effective segment length]
+
+derived_from: []
+same_effect_as: []
+related: [brownian_rms_displacement]
+
+lean_status: stated
+sources:
+  - {supports: A random walk of N steps of length L ends a typical distance √N·L away, url: 'https://www.feynmanlectures.caltech.edu/I_41.html'}
+  - {supports: A freely jointed chain has the same spread as a random walk, url: 'https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/afed9fbb5156284a97009a780f56a8a2_MIT8_592JS11_lec10.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

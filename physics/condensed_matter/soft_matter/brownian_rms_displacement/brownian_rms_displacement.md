@@ -48,7 +48,7 @@ Use it for random motion with no steady push or flow. Along one direction the fa
 - **Topic:** [Soft matter](../soft_matter.md)
 - **Also in:** [Statistical mechanics](../../../statistical_mechanics/statistical_mechanics.md)
 - **Fields:** [Soft Matter Physics](../../../../fields/field_soft_matter_physics.md), [Statistical Mechanics](../../../../fields/field_statistical_mechanics.md)
-- **Related:** [Fick's first law](../../../materials_and_solid_mechanics/diffusion/fick_first_law/fick_first_law.md), [Diffusion of a small sphere in a liquid (Stokes–Einstein)](../stokes_einstein_diffusion/stokes_einstein_diffusion.md)
+- **Related:** [Fick's first law](../../../materials_and_solid_mechanics/diffusion/fick_first_law/fick_first_law.md), [Diffusion of a small sphere in a liquid (Stokes–Einstein)](../stokes_einstein_diffusion/stokes_einstein_diffusion.md), [Size of a flexible polymer chain](../freely_jointed_chain_size/freely_jointed_chain_size.md)
 
 ## Sources
 
