@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add number of basis states of several qubits rule
+
+- **Changed:** `qubit_register_states`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for soft matter and quantum information.
+
 ## 2026-12-02: Add measurement chances from the Bloch sphere angle rule
 
 - **Changed:** `qubit_bloch_probabilities`

@@ -1,0 +1,28 @@
+id: qubit_register_states
+title: Number of basis states of several qubits
+kind: derived
+sector: quantum_mechanics
+topic: quantum_information
+also_in: []
+fields: [quantum_information]
+
+formula: "N_s = 2**n"
+unit_check: automatic
+symbols:
+  N_s: {meaning: 'number of basis states, the size of the state space', unit: '1'}
+  n: {meaning: number of qubits, unit: '1'}
+constraints: [n >= 1]
+assumes: [each qubit has two basis states, the qubits are combined with the tensor product]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: n qubits have a 2^n-dimensional state space, url: 'https://ocw.mit.edu/courses/18-435j-quantum-computation-fall-2003/d43f1dff422e9519bfab3d63a339a1a4_qc_lec05.pdf'}
+  - {supports: The tensor product of spaces of size k and l has size kl, url: 'https://ocw.mit.edu/courses/18-435j-quantum-computation-fall-2003/c1095b496b364b56aaa0cbb2d725234a_qc_lec02.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
