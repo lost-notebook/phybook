@@ -57,6 +57,7 @@ tags: [field]
 | [RLC resonance](../physics/electromagnetism/circuits/rlc_resonance/rlc_resonance.md) | `omega_0 = 1 / sqrt(L * C)` | Derived formula | Proved from its stated assumptions |
 | [Size of the magnetic force on a charge](../physics/electromagnetism/magnetism/magnetic_force_on_charge/magnetic_force_on_charge.md) | `F = q * v * B * sin(theta)` | Law | Stated, not proved |
 | [Speed of electromagnetic waves](../physics/electromagnetism/electromagnetic_waves/electromagnetic_wave_speed/electromagnetic_wave_speed.md) | `c_0 = 1 / sqrt(eps_0 * mu_0)` | Derived formula | Proved from its stated assumptions |
+| [Torque on a current loop in a magnetic field](../physics/electromagnetism/magnetism/dipole_torque/dipole_torque.md) | `tau = m_d * B * sin(theta)` | Derived formula | Proved from its stated assumptions |
 | [Voltage](../physics/electromagnetism/electrostatics/voltage/voltage.md) | `V_ab = W_ab / q` | Definition | Stated, not proved |
 | [Voltage divider](../physics/electromagnetism/circuits/voltage_divider/voltage_divider.md) | `V_out = V_in * R_2 / (R_1 + R_2)` | Derived formula | Proved from its stated assumptions |
 | [Voltage in a uniform electric field](../physics/electromagnetism/electrostatics/uniform_field_voltage/uniform_field_voltage.md) | `V_ab = E * d` | Derived formula | Proved from its stated assumptions |

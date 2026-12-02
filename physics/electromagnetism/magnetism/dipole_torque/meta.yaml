@@ -1,0 +1,29 @@
+id: dipole_torque
+title: Torque on a current loop in a magnetic field
+kind: derived
+sector: electromagnetism
+topic: magnetism
+also_in: []
+fields: [electromagnetism, rotational_dynamics]
+
+formula: "tau = m_d * B * sin(theta)"
+unit_check: automatic
+symbols:
+  tau: {meaning: size of the torque on the loop, unit: N*m}
+  m_d: {meaning: size of the loop's magnetic dipole moment, unit: A*m^2}
+  B: {meaning: size of the magnetic field, unit: T}
+  theta: {meaning: angle between the dipole moment and the field, unit: rad}
+constraints: [m_d >= 0, B >= 0]
+assumes: [uniform magnetic field, flat rectangular loop or coil, the axis it turns about is at right angles to the field, steady current]
+does_not_apply_to: [fields that change from place to place]
+
+derived_from: [magnetic_dipole_moment, magnetic_force_on_wire]
+same_effect_as: []
+related: [torque, dc_motor_torque]
+
+lean_status: proved
+sources:
+  - {supports: 'Torque on a rectangular current loop, and the same result for any flat loop', url: 'https://openstax.org/books/university-physics-volume-2/pages/11-5-force-and-torque-on-a-current-loop'}
+review:
+  physics: pending
+  lean_meaning: pending

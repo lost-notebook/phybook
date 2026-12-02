@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add torque on a current loop in a magnetic field rule
+
+- **Changed:** `dipole_torque`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for magnetostatics and electrodynamics.
+
 ## 2026-12-02: Add magnetic dipole moment of a coil rule
 
 - **Changed:** `magnetic_dipole_moment`

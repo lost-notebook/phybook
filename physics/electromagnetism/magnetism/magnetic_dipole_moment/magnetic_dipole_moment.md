@@ -48,6 +48,7 @@ Use it for flat loops and flat coils. It gives only the size; the direction come
 
 - **Topic:** [Magnetism](../magnetism.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md)
+- **Used to derive:** [Torque on a current loop in a magnetic field](../dipole_torque/dipole_torque.md)
 - **Related:** [Electron spin component](../../../quantum_mechanics/angular_momentum_and_spin/electron_spin/electron_spin.md)
 
 ## Sources
