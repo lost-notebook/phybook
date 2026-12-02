@@ -1,0 +1,33 @@
+id: center_of_mass_energy
+title: Collision energy of two particles meeting head-on
+kind: derived
+sector: particle_physics_and_quantum_fields
+topic: particles_and_conservation_laws
+also_in: []
+fields: [particle_physics_and_quantum_fields, relativity]
+
+formula: "W**2 = 2 * (E_1 * E_2 + (p_1 * c_0) * (p_2 * c_0)) + (m_1 * c_0**2)**2 + (m_2 * c_0**2)**2"
+unit_check: automatic
+symbols:
+  W: {meaning: total energy in the centre-of-mass frame, unit: J}
+  E_1: {meaning: total energy of the first particle, unit: J}
+  E_2: {meaning: total energy of the second particle, unit: J}
+  p_1: {meaning: size of the first particle's momentum, unit: kg*m/s}
+  p_2: {meaning: size of the second particle's momentum, unit: kg*m/s}
+  m_1: {meaning: rest mass of the first particle, unit: kg}
+  m_2: {meaning: rest mass of the second particle, unit: kg}
+  c_0: {meaning: speed of light in empty space, unit: m/s}
+constraints: [c_0 > 0, p_1 >= 0, p_2 >= 0]
+assumes: ['the particles meet head-on, moving in opposite directions']
+does_not_apply_to: [a beam hitting a still target, collisions at an angle]
+
+derived_from: [invariant_mass, energy_momentum_relation]
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: Centre-of-mass energy of two colliding particles, url: 'https://openstax.org/books/university-physics-volume-3/pages/11-4-particle-accelerators-and-detectors'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add collision energy of two particles meeting head-on rule
+
+- **Changed:** `center_of_mass_energy`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for general relativity, cosmology and particle physics.
+
 ## 2026-12-02: Add branching fraction of a particle decay rule
 
 - **Changed:** `branching_fraction`

@@ -47,6 +47,7 @@ Add momenta as vectors. Their directions matter. Missing particles change the re
 
 - **Topic:** [Particles and conservation laws](../particles_and_conservation_laws.md)
 - **Fields:** [Particle Physics and Quantum Fields](../../../../fields/field_particle_physics_and_quantum_fields.md), [Relativity](../../../../fields/field_relativity.md)
+- **Used to derive:** [Collision energy of two particles meeting head-on](../center_of_mass_energy/center_of_mass_energy.md)
 - **Related:** [Energy–momentum relation](../../../relativity/relativistic_energy_and_momentum/energy_momentum_relation/energy_momentum_relation.md)
 
 ## Sources

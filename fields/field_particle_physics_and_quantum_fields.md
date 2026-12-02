@@ -29,6 +29,7 @@ tags: [field]
 |---|---|---|---|
 | [Baryon number conservation](../physics/particle_physics_and_quantum_fields/particles_and_conservation_laws/baryon_number_conservation/baryon_number_conservation.md) | `sum of b_j over starting particles = sum of b_j over final particles` | Law | Stated, not proved |
 | [Branching fraction of a particle decay](../physics/particle_physics_and_quantum_fields/particles_and_conservation_laws/branching_fraction/branching_fraction.md) | `B_i = Gamma_i / Gamma` | Definition | Stated, not proved |
+| [Collision energy of two particles meeting head-on](../physics/particle_physics_and_quantum_fields/particles_and_conservation_laws/center_of_mass_energy/center_of_mass_energy.md) | `W**2 = 2 * (E_1 * E_2 + (p_1 * c_0) * (p_2 * c_0)) + (m_1 * c_0**2)**2 + (m_2 * c_0**2)**2` | Derived formula | Proved from its stated assumptions |
 | [Conservation of electric charge](../physics/particle_physics_and_quantum_fields/particles_and_conservation_laws/electric_charge_conservation/electric_charge_conservation.md) | `sum of q_j over starting particles = sum of q_j over final particles` | Law | Stated, not proved |
 | [Decay width of an unstable particle](../physics/particle_physics_and_quantum_fields/particles_and_conservation_laws/decay_width/decay_width.md) | `Gamma = hbar / tau` | Definition | Stated, not proved |
 | [Estimated range of a force](../physics/particle_physics_and_quantum_fields/electroweak_force/exchange_force_range/exchange_force_range.md) | `d = hbar / (m * c_0)` | Derived formula | Proved from its stated assumptions |

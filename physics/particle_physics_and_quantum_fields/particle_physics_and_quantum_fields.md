@@ -5,11 +5,11 @@ tags: [sector]
 # Particle physics and quantum fields
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 12 of 16 rules done. **Reviewed by a person:** 0 of 12.
+**Core checklist:** 13 of 16 rules done. **Reviewed by a person:** 0 of 13.
 
 ## Topics
 
-- [Particles and conservation laws](particles_and_conservation_laws/particles_and_conservation_laws.md): 6 rules
+- [Particles and conservation laws](particles_and_conservation_laws/particles_and_conservation_laws.md): 7 rules
 - [Symmetries](symmetries/symmetries.md): 1 rule
 - [Quantum fields](quantum_fields/quantum_fields.md): 1 rule
 - [Quantum electrodynamics](quantum_electrodynamics/quantum_electrodynamics.md): 1 rule
@@ -19,7 +19,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `center_of_mass_energy` (planned)
 - `electroweak_mixing` (planned)
 - `qed_running_coupling` (planned)
 - `yukawa_potential` (planned)

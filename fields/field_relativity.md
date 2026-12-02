@@ -33,6 +33,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Collision energy of two particles meeting head-on](../physics/particle_physics_and_quantum_fields/particles_and_conservation_laws/center_of_mass_energy/center_of_mass_energy.md) | `W**2 = 2 * (E_1 * E_2 + (p_1 * c_0) * (p_2 * c_0)) + (m_1 * c_0**2)**2 + (m_2 * c_0**2)**2` | Derived formula | Proved from its stated assumptions |
 | [Invariant mass of several particles](../physics/particle_physics_and_quantum_fields/particles_and_conservation_laws/invariant_mass/invariant_mass.md) | `M_inv = sqrt(E_t**2 - (p_t * c_0)**2) / c_0**2` | Definition | Stated, not proved |
 | [Klein–Gordon frequency of a free field](../physics/particle_physics_and_quantum_fields/quantum_fields/klein_gordon_dispersion/klein_gordon_dispersion.md) | `omega**2 = (c_0 * k)**2 + (m * c_0**2 / hbar)**2` | Derived formula | Proved from its stated assumptions |
 
