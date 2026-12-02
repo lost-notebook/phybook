@@ -49,6 +49,7 @@ It holds for particles in thermal equilibrium when the drift speed is proportion
 - **Topic:** [Kinetic theory](../kinetic_theory.md)
 - **Also in:** [Condensed matter](../../../condensed_matter/condensed_matter.md)
 - **Fields:** [Statistical Mechanics](../../../../fields/field_statistical_mechanics.md), [Soft Matter Physics](../../../../fields/field_soft_matter_physics.md)
+- **Used to derive:** [Diffusion of a small sphere in a liquid (Stokes–Einstein)](../../../condensed_matter/soft_matter/stokes_einstein_diffusion/stokes_einstein_diffusion.md)
 - **Related:** [Fick's first law](../../../materials_and_solid_mechanics/diffusion/fick_first_law/fick_first_law.md)
 
 ## Sources

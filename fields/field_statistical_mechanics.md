@@ -24,6 +24,12 @@ tags: [field]
 | [Pressure and temperature at a phase change](../physics/statistical_mechanics/phase_transitions/phase_boundary_slope/phase_boundary_slope.md) | `dp_dT = L_m / (T * dV_m)` | Derived formula | Proved from its stated assumptions |
 | [Root-mean-square speed of gas molecules](../physics/statistical_mechanics/kinetic_theory/rms_molecular_speed/rms_molecular_speed.md) | `v_rms = sqrt(3 * k_B * T / m)` | Derived formula | Proved from its stated assumptions |
 
+### [Condensed matter](../physics/condensed_matter/condensed_matter.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Diffusion of a small sphere in a liquid (Stokes–Einstein)](../physics/condensed_matter/soft_matter/stokes_einstein_diffusion/stokes_einstein_diffusion.md) | `D = k_B * T / (6 * pi * eta * r)` | Derived formula | Proved from its stated assumptions |
+
 ## Objects
 
 No objects yet.

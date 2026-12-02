@@ -49,6 +49,7 @@ Use it only when the Reynolds number is much less than 1, so the flow is slow an
 - **Topic:** [Drag](../drag.md)
 - **Also in:** [Condensed matter](../../../condensed_matter/condensed_matter.md)
 - **Fields:** [Fluid Mechanics](../../../../fields/field_fluid_mechanics.md), [Soft Matter Physics](../../../../fields/field_soft_matter_physics.md)
+- **Used to derive:** [Diffusion of a small sphere in a liquid (Stokes–Einstein)](../../../condensed_matter/soft_matter/stokes_einstein_diffusion/stokes_einstein_diffusion.md)
 - **Related:** [Air drag](../air_drag/air_drag.md), [Newton's law of viscosity](../../viscosity/newton_viscosity/newton_viscosity.md), [Reynolds number for a pipe](../../turbulence/reynolds_number/reynolds_number.md)
 
 ## Sources

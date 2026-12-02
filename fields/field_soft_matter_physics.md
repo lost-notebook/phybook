@@ -25,6 +25,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Diffusion of a small sphere in a liquid (Stokes–Einstein)](../physics/condensed_matter/soft_matter/stokes_einstein_diffusion/stokes_einstein_diffusion.md) | `D = k_B * T / (6 * pi * eta * r)` | Derived formula | Proved from its stated assumptions |
 | [Surface-to-volume ratio of a sphere](../physics/condensed_matter/nanoscale_physics/sphere_surface_to_volume/sphere_surface_to_volume.md) | `a_v = 3 / r` | Derived formula | Proved from its stated assumptions |
 
 ## Objects
