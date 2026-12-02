@@ -1,0 +1,29 @@
+id: em_wave_intensity
+title: Intensity of a light wave
+kind: derived
+sector: electromagnetism
+topic: electromagnetic_waves
+also_in: []
+fields: [electromagnetism, optics, photonics]
+
+formula: "I = c * eps_0 * E_0**2 / 2"
+unit_check: automatic
+symbols:
+  I: {meaning: 'intensity, the average power per area', unit: W/m^2}
+  c: {meaning: speed of the wave, unit: m/s}
+  eps_0: {meaning: permittivity of empty space, unit: F/m}
+  E_0: {meaning: largest electric field in the wave, unit: V/m}
+constraints: [c > 0, eps_0 > 0]
+assumes: [plane wave in empty space, sine-shaped wave, averaged over many cycles]
+does_not_apply_to: [power at one instant, waves inside materials]
+
+derived_from: []
+same_effect_as: []
+related: [em_wave_field_ratio]
+
+lean_status: proved
+sources:
+  - {supports: Average energy carried by a plane wave and its intensity, url: 'https://openstax.org/books/university-physics-volume-2/pages/16-3-energy-carried-by-electromagnetic-waves'}
+review:
+  physics: pending
+  lean_meaning: pending

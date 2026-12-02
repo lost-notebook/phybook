@@ -15,6 +15,12 @@ tags: [field]
 |---|---|---|---|
 | [Bose–Einstein distribution](../physics/statistical_mechanics/quantum_statistics/bose_einstein_distribution/bose_einstein_distribution.md) | `f_n = 1 / (exp((E - mu_c) / (k_B * T)) - 1)` | Law | Stated, not proved |
 
+### [Electromagnetism](../physics/electromagnetism/electromagnetism.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Intensity of a light wave](../physics/electromagnetism/electromagnetic_waves/em_wave_intensity/em_wave_intensity.md) | `I = c * eps_0 * E_0**2 / 2` | Derived formula | Proved from its stated assumptions |
+
 ### [Optics](../physics/optics/optics.md)
 
 | Rule | Formula | Kind | Lean |

@@ -36,6 +36,7 @@ tags: [field]
 | [Force between two parallel wires](../physics/electromagnetism/magnetism/parallel_wire_force/parallel_wire_force.md) | `F / l = mu_0 * I_1 * I_2 / (2 * pi * r)` | Derived formula | Proved from its stated assumptions |
 | [Ideal transformer](../physics/electromagnetism/induction/transformer/transformer.md) | `V_s / V_p = N_s / N_p` | Derived formula | Proved from its stated assumptions |
 | [Inductance](../physics/electromagnetism/induction/inductance/inductance.md) | `V = L * di_dt` | Definition | Stated, not proved |
+| [Intensity of a light wave](../physics/electromagnetism/electromagnetic_waves/em_wave_intensity/em_wave_intensity.md) | `I = c * eps_0 * E_0**2 / 2` | Derived formula | Proved from its stated assumptions |
 | [Kirchhoff's current law](../physics/electromagnetism/circuits/kirchhoff_current_law/kirchhoff_current_law.md) | `sum of all currents into a junction = 0` | Law | Stated, not proved |
 | [Kirchhoff's voltage law](../physics/electromagnetism/circuits/kirchhoff_voltage_law/kirchhoff_voltage_law.md) | `sum of all voltage rises around a loop = 0` | Law | Stated, not proved |
 | [Lorentz force](../physics/electromagnetism/magnetism/lorentz_force/lorentz_force.md) | `F = q * (E + v x B)` | Law | Stated, not proved |

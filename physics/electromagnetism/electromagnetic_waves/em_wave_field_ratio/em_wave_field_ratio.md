@@ -47,7 +47,7 @@ Use it for plane waves in empty space, far from the source. Inside materials, th
 
 - **Topic:** [Electromagnetic waves](../electromagnetic_waves.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md), [Optics](../../../../fields/field_optics.md)
-- **Related:** [Speed of electromagnetic waves](../electromagnetic_wave_speed/electromagnetic_wave_speed.md), [Maxwell's equations (integral form)](../../maxwells_equations/maxwell_equations/maxwell_equations.md)
+- **Related:** [Speed of electromagnetic waves](../electromagnetic_wave_speed/electromagnetic_wave_speed.md), [Maxwell's equations (integral form)](../../maxwells_equations/maxwell_equations/maxwell_equations.md), [Intensity of a light wave](../em_wave_intensity/em_wave_intensity.md)
 
 ## Sources
 
