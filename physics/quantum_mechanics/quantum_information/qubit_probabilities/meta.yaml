@@ -1,0 +1,29 @@
+id: qubit_probabilities
+title: Measurement chances for a qubit
+kind: definition
+sector: quantum_mechanics
+topic: quantum_information
+also_in: []
+fields: [quantum_information, quantum_mechanics]
+
+formula: "P_0 = a**2; P_1 = b**2"
+unit_check: manual
+symbols:
+  P_0: {meaning: chance of measuring 0, unit: '1'}
+  P_1: {meaning: chance of measuring 1, unit: '1'}
+  a: {meaning: size of the amplitude for 0, unit: '1'}
+  b: {meaning: size of the amplitude for 1, unit: '1'}
+constraints: [a >= 0, b >= 0, a**2 + b**2 = 1]
+assumes: [pure state of one qubit, measured in the 0 and 1 basis, a**2 + b**2 = 1]
+does_not_apply_to: [mixed states, measurements in other bases]
+
+derived_from: []
+same_effect_as: []
+related: [position_probability]
+
+lean_status: stated
+sources:
+  - {supports: 'A qubit state, its normalisation and its measurement chances', url: 'https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/502ff1e787fde800e79934be5b5dc508_MIT6_050JS08_chapter13.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

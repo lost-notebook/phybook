@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add measurement chances for a qubit rule
+
+- **Changed:** `qubit_probabilities`
+- **What:** Added this definition, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for soft matter and quantum information.
+
 ## 2026-12-02: Add spring constant of a flexible polymer chain rule
 
 - **Changed:** `entropic_spring_constant`
