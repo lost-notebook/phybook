@@ -1,0 +1,31 @@
+id: capillary_rise
+title: Height a liquid climbs in a narrow tube
+kind: law
+sector: condensed_matter
+topic: soft_matter
+also_in: [fluid_dynamics]
+fields: [soft_matter_physics, fluid_mechanics]
+
+formula: "h = 2 * gamma * cos(theta) / (rho * g * r)"
+unit_check: automatic
+symbols:
+  h: {meaning: height the liquid rises above the level outside, unit: m}
+  gamma: {meaning: surface tension, unit: N/m}
+  theta: {meaning: contact angle between the liquid and the tube wall, unit: rad}
+  rho: {meaning: density of the liquid, unit: kg/m^3}
+  g: {meaning: gravitational acceleration, unit: m/s^2}
+  r: {meaning: inside radius of the tube, unit: m}
+constraints: [rho > 0, g > 0, r > 0, theta >= 0, theta <= pi]
+assumes: [narrow round tube, liquid not moving, uniform gravity]
+does_not_apply_to: [wide tubes, moving liquids]
+
+derived_from: []
+same_effect_as: []
+related: [surface_tension, hydrostatic_pressure]
+
+lean_status: stated
+sources:
+  - {supports: Rise of a liquid in a narrow tube, url: 'https://openstax.org/books/college-physics-2e/pages/11-8-cohesion-and-adhesion-in-liquids-surface-tension-and-capillary-action'}
+review:
+  physics: pending
+  lean_meaning: pending

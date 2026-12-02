@@ -34,6 +34,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Height a liquid climbs in a narrow tube](../physics/condensed_matter/soft_matter/capillary_rise/capillary_rise.md) | `h = 2 * gamma * cos(theta) / (rho * g * r)` | Law | Stated, not proved |
 | [Pressure inside a soap bubble](../physics/condensed_matter/soft_matter/bubble_pressure/bubble_pressure.md) | `P = 4 * gamma / r` | Law | Stated, not proved |
 | [Surface tension](../physics/condensed_matter/soft_matter/surface_tension/surface_tension.md) | `gamma = F / L` | Definition | Stated, not proved |
 

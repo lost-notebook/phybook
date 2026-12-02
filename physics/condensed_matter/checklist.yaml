@@ -18,7 +18,7 @@ rules:
   - {id: stokes_einstein_diffusion, kind: derived, topic: soft_matter, status: done}
   - {id: surface_tension, kind: definition, topic: soft_matter, status: done}
   - {id: bubble_pressure, kind: law, topic: soft_matter, status: done}
-  - {id: capillary_rise, kind: law, topic: soft_matter, status: planned}
+  - {id: capillary_rise, kind: law, topic: soft_matter, status: done}
   - {id: osmotic_pressure, kind: law, topic: soft_matter, status: planned}
   - {id: brownian_rms_displacement, kind: law, topic: soft_matter, status: planned}
   - {id: freely_jointed_chain_size, kind: law, topic: soft_matter, status: planned}
