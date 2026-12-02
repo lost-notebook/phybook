@@ -9,6 +9,12 @@ tags: [field]
 
 ## Rules
 
+### [Electromagnetism](../physics/electromagnetism/electromagnetism.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Capacitance of an isolated sphere](../physics/electromagnetism/electrostatics/isolated_sphere_capacitance/isolated_sphere_capacitance.md) | `C = 4 * pi * eps * R` | Derived formula | Proved from its stated assumptions |
+
 ### [Quantum mechanics](../physics/quantum_mechanics/quantum_mechanics.md)
 
 | Rule | Formula | Kind | Lean |

@@ -50,4 +50,4 @@ rules:
   - {id: em_wave_intensity, kind: derived, topic: electromagnetic_waves, status: done}
   - {id: radiation_pressure, kind: derived, topic: electromagnetic_waves, status: done}
   - {id: motional_emf, kind: derived, topic: induction, status: done}
-  - {id: isolated_sphere_capacitance, kind: derived, topic: electrostatics, status: planned}
+  - {id: isolated_sphere_capacitance, kind: derived, topic: electrostatics, status: done}

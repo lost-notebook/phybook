@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add capacitance of an isolated sphere rule
+
+- **Changed:** `isolated_sphere_capacitance`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for chaos theory and nanoscience.
+
 ## 2026-12-02: Add tunnelling through a wide, high barrier rule
 
 - **Changed:** `barrier_tunnelling`

@@ -46,7 +46,7 @@ Use it when charge is proportional to voltage. The capacitance of some real capa
 
 - **Topic:** [Electrostatics](../electrostatics.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md), [Electronics](../../../../fields/field_electronics.md)
-- **Used to derive:** [Energy stored in a capacitor](../capacitor_energy/capacitor_energy.md), [Parallel-plate capacitor](../parallel_plate_capacitor/parallel_plate_capacitor.md)
+- **Used to derive:** [Energy stored in a capacitor](../capacitor_energy/capacitor_energy.md), [Capacitance of an isolated sphere](../isolated_sphere_capacitance/isolated_sphere_capacitance.md), [Parallel-plate capacitor](../parallel_plate_capacitor/parallel_plate_capacitor.md)
 - **Related:** [RC circuit charging](../../circuits/rc_charging/rc_charging.md), [AC impedance of a series RLC circuit](../../circuits/rlc_impedance/rlc_impedance.md)
 
 ## Sources

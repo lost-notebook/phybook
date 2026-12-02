@@ -48,6 +48,7 @@ Use it for one point charge at rest. For several charges, add their fields, taki
 - **Topic:** [Electrostatics](../electrostatics.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md)
 - **Builds on:** [Coulomb's law](../coulombs_law/coulombs_law.md), [Electric field](../electric_field/electric_field.md)
+- **Related:** [Capacitance of an isolated sphere](../isolated_sphere_capacitance/isolated_sphere_capacitance.md)
 
 ## Sources
 
