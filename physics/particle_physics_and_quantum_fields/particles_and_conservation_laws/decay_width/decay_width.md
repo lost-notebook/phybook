@@ -46,7 +46,7 @@ It holds when the particle decays at random with a fixed chance per second.
 
 - **Topic:** [Particles and conservation laws](../particles_and_conservation_laws.md)
 - **Fields:** [Particle Physics and Quantum Fields](../../../../fields/field_particle_physics_and_quantum_fields.md)
-- **Related:** [Heisenberg uncertainty principle](../../../quantum_mechanics/operators_and_measurement/uncertainty_principle/uncertainty_principle.md)
+- **Related:** [Heisenberg uncertainty principle](../../../quantum_mechanics/operators_and_measurement/uncertainty_principle/uncertainty_principle.md), [Branching fraction of a particle decay](../branching_fraction/branching_fraction.md)
 
 ## Sources
 

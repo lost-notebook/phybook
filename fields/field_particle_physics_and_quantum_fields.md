@@ -28,6 +28,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Baryon number conservation](../physics/particle_physics_and_quantum_fields/particles_and_conservation_laws/baryon_number_conservation/baryon_number_conservation.md) | `sum of b_j over starting particles = sum of b_j over final particles` | Law | Stated, not proved |
+| [Branching fraction of a particle decay](../physics/particle_physics_and_quantum_fields/particles_and_conservation_laws/branching_fraction/branching_fraction.md) | `B_i = Gamma_i / Gamma` | Definition | Stated, not proved |
 | [Conservation of electric charge](../physics/particle_physics_and_quantum_fields/particles_and_conservation_laws/electric_charge_conservation/electric_charge_conservation.md) | `sum of q_j over starting particles = sum of q_j over final particles` | Law | Stated, not proved |
 | [Decay width of an unstable particle](../physics/particle_physics_and_quantum_fields/particles_and_conservation_laws/decay_width/decay_width.md) | `Gamma = hbar / tau` | Definition | Stated, not proved |
 | [Estimated range of a force](../physics/particle_physics_and_quantum_fields/electroweak_force/exchange_force_range/exchange_force_range.md) | `d = hbar / (m * c_0)` | Derived formula | Proved from its stated assumptions |

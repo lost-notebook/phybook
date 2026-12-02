@@ -1,0 +1,28 @@
+id: branching_fraction
+title: Branching fraction of a particle decay
+kind: definition
+sector: particle_physics_and_quantum_fields
+topic: particles_and_conservation_laws
+also_in: []
+fields: [particle_physics_and_quantum_fields]
+
+formula: "B_i = Gamma_i / Gamma"
+unit_check: automatic
+symbols:
+  B_i: {meaning: share of decays that go one way, unit: '1'}
+  Gamma_i: {meaning: partial width for that way, unit: J}
+  Gamma: {meaning: total decay width, unit: J}
+constraints: [Gamma > 0, Gamma_i >= 0]
+assumes: [the total width is the sum of the partial widths]
+does_not_apply_to: []
+
+derived_from: []
+same_effect_as: []
+related: [decay_width]
+
+lean_status: stated
+sources:
+  - {supports: Branching fraction as partial width over total width, url: 'https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/dc51baa30abc155cf6194ccbcde6a0de_MIT8_701f20_lec1.4.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
