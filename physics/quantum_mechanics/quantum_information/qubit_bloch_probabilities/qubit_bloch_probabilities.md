@@ -41,7 +41,7 @@ Use it for pure states measured in the 0 and 1 basis. The other angle on the sph
 ## Common mistakes
 
 - Forgetting to halve the angle.
-- Using it for mixed states, which sit inside the sphere.
+- Using it for mixed states.
 
 <!-- BEGIN GENERATED: links -->
 ## Connections

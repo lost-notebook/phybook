@@ -26,7 +26,7 @@ S = -sum_i w_i * log(w_i)
 
 ## What it means
 
-This is the quantum version of information entropy. It is **0 for a pure state** and largest when the state is completely mixed. For one part of an entangled pair, it measures **how entangled** the pair is.
+This is the quantum version of information entropy. It is **0 for a pure state** and largest when the state is completely mixed. For one part of an entangled pair, when the pair as a whole is in a pure state, it measures **how entangled** the pair is.
 
 ## Worked example
 
@@ -46,7 +46,7 @@ It needs the eigenvalues of the density matrix, not just any list of chances. It
 
 - **Topic:** [Quantum information](../quantum_information.md)
 - **Fields:** [Quantum Information](../../../../fields/field_quantum_information.md), [Quantum Mechanics](../../../../fields/field_quantum_mechanics.md)
-- **Related:** [Information entropy (Shannon)](../shannon_entropy/shannon_entropy.md), [Boltzmann's entropy formula](../../../statistical_mechanics/microstates/boltzmann_entropy/boltzmann_entropy.md), [CHSH limit for local hidden variables](../../entanglement/chsh_limit/chsh_limit.md)
+- **Related:** [Information entropy (Shannon)](../shannon_entropy/shannon_entropy.md), [Boltzmann's entropy formula](../../../statistical_mechanics/microstates/boltzmann_entropy/boltzmann_entropy.md)
 
 ## Sources
 

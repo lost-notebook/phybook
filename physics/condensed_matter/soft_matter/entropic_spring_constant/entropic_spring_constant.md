@@ -28,7 +28,7 @@ J = 3 * k_B * T / R2
 
 ## What it means
 
-Pulling a crumpled chain straight reduces the number of shapes it can take, so its **entropy** drops. This makes it pull back like a spring. Unlike a metal spring, it gets **stiffer when warmer**. Rubber bands behave like this.
+Pulling a crumpled chain straight reduces the number of shapes it can take, so its **entropy** drops. This makes it pull back like a spring. Unlike a metal spring, it gets **stiffer when warmer**.
 
 ## Worked example
 
@@ -36,7 +36,7 @@ A made-up chain at 300 K has `R2 = 1.0 × 10⁻¹⁴ m²`. Its spring constant i
 
 ## When it works
 
-Use it for small stretches. Near full stretch, the chain becomes much stiffer than this.
+Use it only for small stretches, not near full stretch.
 
 ## Common mistakes
 

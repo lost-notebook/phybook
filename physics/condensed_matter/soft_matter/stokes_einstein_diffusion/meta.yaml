@@ -15,7 +15,7 @@ symbols:
   eta: {meaning: viscosity of the liquid, unit: Pa*s}
   r: {meaning: radius of the sphere, unit: m}
 constraints: [T > 0, eta > 0, r > 0]
-assumes: [sphere much bigger than the liquid's molecules, 'slow, smooth flow around it', 'few spheres, far apart', thermal equilibrium]
+assumes: [sphere much bigger than the liquid's molecules, 'slow, smooth flow around it', 'few spheres, far apart', thermal equilibrium, 'steady drift, so the pushing force equals the drag']
 does_not_apply_to: [molecules about as small as the liquid's molecules, crowded suspensions, spheres near walls]
 
 derived_from: [einstein_relation, stokes_law]

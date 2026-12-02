@@ -15,7 +15,7 @@ symbols:
   rho: {meaning: density of the liquid, unit: kg/m^3}
   g: {meaning: gravitational acceleration, unit: m/s^2}
   r: {meaning: inside radius of the tube, unit: m}
-constraints: [rho > 0, g > 0, r > 0, theta >= 0, theta <= pi]
+constraints: [gamma > 0, rho > 0, g > 0, r > 0, theta >= 0, theta <= pi]
 assumes: [narrow round tube, liquid not moving, uniform gravity]
 does_not_apply_to: [wide tubes, moving liquids]
 

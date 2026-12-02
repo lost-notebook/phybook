@@ -17,7 +17,7 @@ does_not_apply_to: [lists of chances that aren't eigenvalues of the density matr
 
 derived_from: []
 same_effect_as: []
-related: [shannon_entropy, boltzmann_entropy, chsh_limit]
+related: [shannon_entropy, boltzmann_entropy]
 
 lean_status: stated
 sources:

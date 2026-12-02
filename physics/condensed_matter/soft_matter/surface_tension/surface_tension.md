@@ -18,7 +18,7 @@ gamma = F / L
 | `L` | length of the edge the force acts along | `m` |
 
 - **Conditions:** `L > 0`; `F >= 0`
-- **Assumes:** clean liquid surface; steady temperature
+- **Assumes:** steady temperature
 - **Doesn't apply to:** surfaces whose make-up keeps changing
 - **Lean:** Stated, not proved ([Formula.lean](Formula.lean))
 - **Units:** checked automatically

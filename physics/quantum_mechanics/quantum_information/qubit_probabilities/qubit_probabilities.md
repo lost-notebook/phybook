@@ -1,11 +1,11 @@
 ---
-tags: [rule, definition]
+tags: [rule, law]
 ---
 
 # Measurement chances for a qubit
 
 <!-- BEGIN GENERATED: facts -->
-**Definition**
+**Law**
 
 ```text
 P_0 = a**2

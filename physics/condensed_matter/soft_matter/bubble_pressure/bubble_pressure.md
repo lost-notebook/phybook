@@ -35,7 +35,7 @@ A made-up soap bubble with a surface tension of `0.037 N/m` has a radius of `0.0
 
 ## When it works
 
-It is for a bubble whose thin film has two surfaces, such as a soap bubble in air. A drop of liquid or a gas bubble inside a liquid has only one surface, so it has half this pressure; that version isn't in the library yet.
+It is for a bubble whose thin film has two surfaces, such as a soap bubble in air. A drop of liquid or a gas bubble inside a liquid has only one surface, so this formula doesn't apply to it. A rule for that case is missing from the library.
 
 ## Common mistakes
 

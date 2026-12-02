@@ -1,6 +1,6 @@
 id: qubit_probabilities
 title: Measurement chances for a qubit
-kind: definition
+kind: law
 sector: quantum_mechanics
 topic: quantum_information
 also_in: []

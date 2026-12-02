@@ -13,7 +13,7 @@ symbols:
   F: {meaning: force from the stretched liquid surface, unit: N}
   L: {meaning: length of the edge the force acts along, unit: m}
 constraints: [L > 0, F >= 0]
-assumes: [clean liquid surface, steady temperature]
+assumes: [steady temperature]
 does_not_apply_to: [surfaces whose make-up keeps changing]
 
 derived_from: []

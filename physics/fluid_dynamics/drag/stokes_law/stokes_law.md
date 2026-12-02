@@ -28,7 +28,7 @@ F_s = 6 * pi * r * eta * v
 
 ## What it means
 
-For very small or very slow objects, such as dust, cells or tiny beads in water, the drag is set by the fluid's **viscosity** and is **proportional to speed**. This is quite different from the drag on a ball or a car, which grows with the square of speed.
+For very small or very slow objects, such as dust, cells or tiny beads in water, the drag is set by the fluid's **viscosity** and is **proportional to speed**. This is quite different from the drag on a ball or a car, which grows with the square of speed. Both describe the same drag force in different conditions, so never add them together. Stokes's law can be worked out from the theory of slow viscous flow, which isn't in the library yet.
 
 ## Worked example
 
@@ -50,9 +50,11 @@ Use it only when the Reynolds number is much less than 1, so the flow is slow an
 - **Also in:** [Condensed matter](../../../condensed_matter/condensed_matter.md)
 - **Fields:** [Fluid Mechanics](../../../../fields/field_fluid_mechanics.md), [Soft Matter Physics](../../../../fields/field_soft_matter_physics.md)
 - **Used to derive:** [Diffusion of a small sphere in a liquid (Stokes–Einstein)](../../../condensed_matter/soft_matter/stokes_einstein_diffusion/stokes_einstein_diffusion.md)
+- **Describes the same effect as:** [Air drag](../air_drag/air_drag.md)
 - **Related:** [Air drag](../air_drag/air_drag.md), [Newton's law of viscosity](../../viscosity/newton_viscosity/newton_viscosity.md), [Reynolds number for a pipe](../../turbulence/reynolds_number/reynolds_number.md)
 
 ## Sources
 
 - <https://openstax.org/books/university-physics-volume-1/pages/6-4-drag-force-and-terminal-speed>: Drag on a sphere at very low speed is proportional to speed, radius and viscosity
+- <https://openstax.org/books/college-physics-2e/pages/12-6-motion-of-an-object-in-a-viscous-fluid>: Stokes's law for a small, slow sphere, and smooth flow around an object when its Reynolds number is below about 1
 <!-- END GENERATED: links -->

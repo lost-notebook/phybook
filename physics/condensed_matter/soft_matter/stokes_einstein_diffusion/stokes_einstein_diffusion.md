@@ -20,7 +20,7 @@ D = k_B * T / (6 * pi * eta * r)
 | `r` | radius of the sphere | `m` |
 
 - **Conditions:** `T > 0`; `eta > 0`; `r > 0`
-- **Assumes:** sphere much bigger than the liquid's molecules; slow, smooth flow around it; few spheres, far apart; thermal equilibrium
+- **Assumes:** sphere much bigger than the liquid's molecules; slow, smooth flow around it; few spheres, far apart; thermal equilibrium; steady drift, so the pushing force equals the drag
 - **Doesn't apply to:** molecules about as small as the liquid's molecules; crowded suspensions; spheres near walls
 - **Lean:** Proved from its stated assumptions ([Formula.lean](Formula.lean), [Proof.lean](Proof.lean))
 - **Units:** checked automatically
@@ -29,7 +29,7 @@ D = k_B * T / (6 * pi * eta * r)
 
 ## What it means
 
-Combining the Einstein relation with Stokes's law gives how fast a small sphere spreads out in a liquid. **Bigger spheres and thicker liquids spread more slowly**, and warmer liquids spread faster. It's used to work out the size of particles and large molecules from how they move.
+Combining the Einstein relation with Stokes's law gives how fast a small sphere spreads out in a liquid. **Bigger spheres and thicker liquids spread more slowly**, and warmer liquids spread faster.
 
 ## Worked example
 

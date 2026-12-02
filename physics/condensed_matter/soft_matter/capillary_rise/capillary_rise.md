@@ -20,7 +20,7 @@ h = 2 * gamma * cos(theta) / (rho * g * r)
 | `g` | gravitational acceleration | `m/s^2` |
 | `r` | inside radius of the tube | `m` |
 
-- **Conditions:** `rho > 0`; `g > 0`; `r > 0`; `theta >= 0`; `theta <= pi`
+- **Conditions:** `gamma > 0`; `rho > 0`; `g > 0`; `r > 0`; `theta >= 0`; `theta <= pi`
 - **Assumes:** narrow round tube; liquid not moving; uniform gravity
 - **Doesn't apply to:** wide tubes; moving liquids
 - **Lean:** Stated, not proved ([Formula.lean](Formula.lean))
@@ -30,7 +30,7 @@ h = 2 * gamma * cos(theta) / (rho * g * r)
 
 ## What it means
 
-Liquids that wet a surface, like water on clean glass, **climb up narrow tubes**. The narrower the tube, the higher they climb. This helps water move through paper and soil. If the liquid doesn't wet the tube, like mercury on glass, the angle is more than 90° and the level is pushed down instead.
+Liquids that wet a surface, like water on clean glass, **climb up narrow tubes**. The narrower the tube, the higher they climb. If the liquid doesn't wet the tube, like mercury on glass, the angle is more than 90° and the level is pushed down instead.
 
 ## Worked example
 
@@ -38,7 +38,7 @@ Made-up water with `gamma = 0.073 N/m` and a contact angle of 0° rises in a tub
 
 ## When it works
 
-Use it for narrow round tubes and liquids that aren't moving. It doesn't work for wide tubes. A dirty tube changes the contact angle and the height.
+Use it for narrow round tubes and liquids that aren't moving. It doesn't work for wide tubes.
 
 ## Common mistakes
 

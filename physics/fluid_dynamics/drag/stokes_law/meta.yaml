@@ -18,12 +18,13 @@ assumes: [smooth sphere, 'slow, smooth flow with a very small Reynolds number', 
 does_not_apply_to: [large or fast objects, flow that isn't smooth]
 
 derived_from: []
-same_effect_as: []
+same_effect_as: [air_drag]
 related: [air_drag, newton_viscosity, reynolds_number]
 
 lean_status: stated
 sources:
   - {supports: 'Drag on a sphere at very low speed is proportional to speed, radius and viscosity', url: 'https://openstax.org/books/university-physics-volume-1/pages/6-4-drag-force-and-terminal-speed'}
+  - {supports: 'Stokes''s law for a small, slow sphere, and smooth flow around an object when its Reynolds number is below about 1', url: 'https://openstax.org/books/college-physics-2e/pages/12-6-motion-of-an-object-in-a-viscous-fluid'}
 review:
   physics: pending
   lean_meaning: pending

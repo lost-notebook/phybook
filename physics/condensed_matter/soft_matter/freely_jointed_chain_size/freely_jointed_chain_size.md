@@ -27,7 +27,7 @@ R_rms = b * sqrt(N)
 
 ## What it means
 
-A long, floppy polymer, like a strand of plastic or DNA, is crumpled up. Its ends are typically only **`b` times the square root of `N`** apart, much less than its full length `N * b`. This is the same maths as a random walk.
+A long, floppy polymer, like a strand of plastic or DNA, is crumpled up. Its ends are typically only **`b` times the square root of `N`** apart, much less than its full length `N * b`. This is the same maths as a random walk, which Feynman works out step by step.
 
 ## Worked example
 
@@ -35,7 +35,7 @@ A made-up chain has 10 000 segments, each `1.0 × 10⁻⁹ m` long. Its ends are
 
 ## When it works
 
-It's an ideal model. Real chains can't pass through themselves, which makes them a bit larger in a good solvent. Stiff chains need `b` to be their effective segment length. Stretched chains don't follow it.
+It's an ideal model. Real chains can't pass through themselves, so in a good solvent they are larger, and increasingly so for longer chains. Stiff chains need `b` to be their effective segment length. Stretched chains don't follow it.
 
 ## Common mistakes
 

@@ -28,7 +28,7 @@ D = mu_m * k_B * T
 
 ## What it means
 
-Particles in a fluid wander randomly because molecules keep hitting them. The same collisions also slow them down when they're pushed. So **how fast they spread** and **how easily they drift** are linked, and the link is the temperature.
+Particles in a fluid wander randomly because molecules keep hitting them. The same collisions also slow them down when they're pushed. So **how fast they spread** and **how easily they drift** are linked, and the link is the temperature. Feynman derives it from the balance between drifting and spreading in thermal equilibrium.
 
 ## Worked example
 

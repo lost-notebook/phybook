@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Fix notes and conditions for soft matter and quantum information rules
+
+- **Changed:** 15 entries in `condensed_matter/soft_matter`, `quantum_mechanics/quantum_information`, `stokes_law` and `einstein_relation`
+- **What:** Added sources for Stokes's law (smooth flow below a Reynolds number of about 1) and for spreading in three dimensions. Stokes's law and air drag are now marked as the same effect, so they can't be added together. Stokes–Einstein diffusion now states that the drift is steady. Measurement chances for a qubit is now a law, not a definition, because it is a postulate. Notes no longer make claims their sources don't support. Formulas are unchanged, and both reviews stay pending.
+- **Why:** An independent review found conditions and claims that went beyond the cited sources.
+
 ## 2026-12-02: Add potential from a force carried by a massive particle rule
 
 - **Changed:** `yukawa_potential`

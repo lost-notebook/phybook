@@ -25,7 +25,7 @@ N_s = 2**n
 
 ## What it means
 
-Each extra qubit **doubles** the number of basis states. So 10 qubits have 1024, and 300 qubits have more basis states than there are atoms in the observable universe. This is why big quantum systems are so hard to simulate on ordinary computers.
+Each extra qubit **doubles** the number of basis states. So 10 qubits have 1024, and the number grows very quickly as qubits are added.
 
 ## Worked example
 
@@ -33,11 +33,10 @@ A made-up register of 10 qubits has `N_s = 2¹⁰ = 1024` basis states.
 
 ## When it works
 
-It counts basis states, not the number of qubits or bits of output. Measuring the register still gives only `n` bits.
+It counts basis states, not the number of qubits.
 
 ## Common mistakes
 
-- Thinking that `n` qubits can give out `2**n` bits of information when measured.
 - Adding the sizes of the spaces instead of multiplying them.
 
 <!-- BEGIN GENERATED: links -->

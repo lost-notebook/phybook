@@ -19,7 +19,7 @@ x_rms = sqrt(2 * D * t)
 
 - **Conditions:** `D > 0`; `t >= 0`
 - **Assumes:** random thermal motion; D stays the same; distance measured along one direction
-- **Doesn't apply to:** particles carried by a flow; very short times
+- **Doesn't apply to:** particles carried by a flow
 - **Lean:** Stated, not proved ([Formula.lean](Formula.lean))
 - **Units:** checked automatically
 - **Human review:** physics pending, Lean meaning pending
@@ -53,4 +53,5 @@ Use it for random motion with no steady push or flow. Along one direction the fa
 ## Sources
 
 - <https://openstax.org/books/college-physics-2e/pages/12-7-molecular-transport-phenomena-diffusion-osmosis-and-related-processes>: Typical distance a molecule spreads in a time t
+- <https://www.feynmanlectures.caltech.edu/I_41.html>: Mean square distance of a particle in three dimensions grows in proportion to time
 <!-- END GENERATED: links -->

@@ -14,7 +14,7 @@ symbols:
   t: {meaning: time, unit: s}
 constraints: [D > 0, t >= 0]
 assumes: [random thermal motion, D stays the same, distance measured along one direction]
-does_not_apply_to: [particles carried by a flow, very short times]
+does_not_apply_to: [particles carried by a flow]
 
 derived_from: []
 same_effect_as: []
@@ -23,6 +23,7 @@ related: [fick_first_law, stokes_einstein_diffusion]
 lean_status: stated
 sources:
   - {supports: Typical distance a molecule spreads in a time t, url: 'https://openstax.org/books/college-physics-2e/pages/12-7-molecular-transport-phenomena-diffusion-osmosis-and-related-processes'}
+  - {supports: 'Mean square distance of a particle in three dimensions grows in proportion to time', url: 'https://www.feynmanlectures.caltech.edu/I_41.html'}
 review:
   physics: pending
   lean_meaning: pending

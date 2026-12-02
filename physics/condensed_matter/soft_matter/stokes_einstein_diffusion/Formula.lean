@@ -11,7 +11,8 @@ namespace Phybook.stokes_einstein_diffusion
 /-- Stokes–Einstein diffusion: `D = k_B * T / (6 * pi * eta * r)`. `D`: diffusion coefficient
 (m^2/s); `k_B`: Boltzmann constant (J/K); `T`: absolute temperature (K); `eta`: viscosity
 (Pa*s); `r`: sphere radius (m). In the assumptions, a steady force `F_s` (N) moves the sphere at
-drift speed `v` (m/s), so its mobility `μ_m` is `v / F_s`. -/
+drift speed `v` (m/s), so its mobility `μ_m` is `v / F_s`. The drift is steady, so the pushing force
+equals the Stokes drag `F_s`. -/
 def formula (D k_B T η r : ℝ) : Prop :=
   D = k_B * T / (6 * Real.pi * η * r)
 

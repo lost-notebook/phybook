@@ -19,7 +19,7 @@ P_os = c * R * T
 | `T` | absolute temperature | `K` |
 
 - **Conditions:** `c >= 0`; `R > 0`; `T > 0`
-- **Assumes:** dilute solution; the membrane lets the solvent through but not the dissolved particles; c counts every separate dissolved particle
+- **Assumes:** dilute solution that behaves ideally; the membrane lets the solvent through but not the dissolved particles; c counts every separate dissolved particle
 - **Doesn't apply to:** concentrated solutions
 - **Lean:** Stated, not proved ([Formula.lean](Formula.lean))
 - **Units:** checked automatically
