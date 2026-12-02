@@ -1,0 +1,28 @@
+id: em_wave_field_ratio
+title: Electric and magnetic fields in a light wave
+kind: derived
+sector: electromagnetism
+topic: electromagnetic_waves
+also_in: []
+fields: [electromagnetism, optics]
+
+formula: "E_0 = c * B_0"
+unit_check: automatic
+symbols:
+  E_0: {meaning: largest electric field in the wave, unit: V/m}
+  B_0: {meaning: largest magnetic field in the wave, unit: T}
+  c: {meaning: speed of the wave, unit: m/s}
+constraints: [c > 0, B_0 >= 0]
+assumes: [plane wave in empty space, sine-shaped wave, far from the source]
+does_not_apply_to: [waves inside materials, points close to the source]
+
+derived_from: []
+same_effect_as: []
+related: [electromagnetic_wave_speed, maxwell_equations]
+
+lean_status: proved
+sources:
+  - {supports: 'The magnetic field of a plane wave, and the ratio E0/B0 = c', url: 'https://openstax.org/books/university-physics-volume-2/pages/16-2-plane-electromagnetic-waves'}
+review:
+  physics: pending
+  lean_meaning: pending

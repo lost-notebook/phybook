@@ -5,7 +5,7 @@ tags: [sector]
 # Electromagnetism
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 45 of 49 rules done. **Reviewed by a person:** 0 of 45.
+**Core checklist:** 46 of 49 rules done. **Reviewed by a person:** 0 of 46.
 
 ## Topics
 
@@ -15,13 +15,12 @@ tags: [sector]
 - [Induction](induction/induction.md): 5 rules
 - [Electric motors](electric_motors/electric_motors.md): 4 rules
 - [Maxwell's equations](maxwells_equations/maxwells_equations.md): 1 rule
-- [Electromagnetic waves](electromagnetic_waves/electromagnetic_waves.md): 1 rule
+- [Electromagnetic waves](electromagnetic_waves/electromagnetic_waves.md): 2 rules
 - [Electronics](electronics/electronics.md): 3 rules
 - [Batteries](batteries/batteries.md): 1 rule
 
 ## Not done yet
 
-- `em_wave_field_ratio` (planned)
 - `em_wave_intensity` (planned)
 - `radiation_pressure` (planned)
 - `motional_emf` (planned)

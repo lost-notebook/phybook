@@ -48,7 +48,7 @@ It works in empty space. In materials, the phase speed depends on frequency and 
 - **Topic:** [Electromagnetic waves](../electromagnetic_waves.md)
 - **Also in:** [Optics](../../../optics/optics.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md), [Optics](../../../../fields/field_optics.md)
-- **Related:** [Maxwell's equations (integral form)](../../maxwells_equations/maxwell_equations/maxwell_equations.md), [Wave equation](../../../waves_and_acoustics/wave_motion/wave_equation/wave_equation.md), [Refractive index](../../../optics/refraction/refractive_index/refractive_index.md)
+- **Related:** [Maxwell's equations (integral form)](../../maxwells_equations/maxwell_equations/maxwell_equations.md), [Wave equation](../../../waves_and_acoustics/wave_motion/wave_equation/wave_equation.md), [Refractive index](../../../optics/refraction/refractive_index/refractive_index.md), [Electric and magnetic fields in a light wave](../em_wave_field_ratio/em_wave_field_ratio.md)
 
 ## Sources
 
