@@ -10,6 +10,7 @@ tags: [topic]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Feigenbaum ratio of period doublings](feigenbaum_ratio/feigenbaum_ratio.md) | `delta_n = (mu_n1 - mu_n) / (mu_n2 - mu_n1)` | Definition | Stated, not proved |
+| [Fractal dimension from box counting](fractal_dimension/fractal_dimension.md) | `N = C_0 * eps**(-D)` | Definition | Stated, not proved |
 | [Growth of a small difference in a chaotic system](lyapunov_separation_growth/lyapunov_separation_growth.md) | `eps_t = eps_0 * exp(lam * t)` | Definition | Stated, not proved |
 | [Logistic map](logistic_map/logistic_map.md) | `x_next = 4 * mu * x * (1 - x)` | Definition | Stated, not proved |
 | [Lorenz equations](lorenz_equations/lorenz_equations.md) | `dX_dt = -P * X + P * Y; dY_dt = -Y + r * X - X * Z; dZ_dt = -b * Z + X * Y` | Law | Stated, not proved |

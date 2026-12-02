@@ -1,0 +1,29 @@
+id: fractal_dimension
+title: Fractal dimension from box counting
+kind: definition
+sector: classical_mechanics
+topic: nonlinear_dynamics_and_chaos
+also_in: []
+fields: [chaos_theory]
+
+formula: "N = C_0 * eps**(-D)"
+unit_check: automatic
+symbols:
+  N: {meaning: number of boxes needed to cover the shape, unit: '1'}
+  C_0: {meaning: number that doesn't depend on the box size, unit: '1'}
+  eps: {meaning: 'box size, as a fraction of the shape''s whole size', unit: '1'}
+  D: {meaning: fractal dimension, unit: '1'}
+constraints: [N > 0, C_0 > 0, eps > 0, eps < 1]
+assumes: [very small boxes, the shape looks similar at every scale]
+does_not_apply_to: [box sizes close to the size of the whole shape]
+
+derived_from: []
+same_effect_as: []
+related: [lorenz_equations]
+
+lean_status: stated
+sources:
+  - {supports: 'Fractal dimension from how the number of covering boxes grows as they shrink, with the Cantor set as an example', url: 'https://ocw.mit.edu/courses/12-006j-nonlinear-dynamics-chaos-fall-2022/mit12_006jf22_lec23.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

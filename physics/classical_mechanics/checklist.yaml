@@ -98,4 +98,4 @@ rules:
   - {id: lyapunov_separation_growth, kind: definition, topic: nonlinear_dynamics_and_chaos, status: done}
   - {id: feigenbaum_ratio, kind: definition, topic: nonlinear_dynamics_and_chaos, status: done}
   - {id: lorenz_equations, kind: law, topic: nonlinear_dynamics_and_chaos, status: done}
-  - {id: fractal_dimension, kind: definition, topic: nonlinear_dynamics_and_chaos, status: planned}
+  - {id: fractal_dimension, kind: definition, topic: nonlinear_dynamics_and_chaos, status: done}

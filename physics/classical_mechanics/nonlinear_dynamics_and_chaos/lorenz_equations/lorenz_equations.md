@@ -55,7 +55,7 @@ It's a very rough model of convection. It keeps only three patterns of motion, s
 
 - **Topic:** [Nonlinear dynamics and chaos](../nonlinear_dynamics_and_chaos.md)
 - **Fields:** [Chaos Theory](../../../../fields/field_chaos_theory.md), [Atmospheric Physics](../../../../fields/field_atmospheric_physics.md)
-- **Related:** [Logistic map](../logistic_map/logistic_map.md)
+- **Related:** [Logistic map](../logistic_map/logistic_map.md), [Fractal dimension from box counting](../fractal_dimension/fractal_dimension.md)
 
 ## Sources
 
