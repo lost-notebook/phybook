@@ -13,6 +13,6 @@ rules:
   - {id: schwarzschild_radius, kind: definition, topic: black_holes, status: done}
   - {id: einstein_field_equations, kind: law, topic: curved_spacetime, status: done}
   - {id: gravitational_time_dilation, kind: derived, topic: relativistic_gravity, status: done}
-  - {id: photon_sphere_radius, kind: law, topic: black_holes, status: planned}
+  - {id: photon_sphere_radius, kind: law, topic: black_holes, status: done}
   - {id: gravitational_redshift, kind: derived, topic: relativistic_gravity, status: planned}
   - {id: perihelion_precession, kind: law, topic: relativistic_gravity, status: planned}

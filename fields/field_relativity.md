@@ -19,6 +19,7 @@ tags: [field]
 | [Length contraction](../physics/relativity/time_dilation_and_length_contraction/length_contraction/length_contraction.md) | `L = L_0 / gam` | Derived formula | Proved from its stated assumptions |
 | [Lorentz factor](../physics/relativity/spacetime/lorentz_factor/lorentz_factor.md) | `gam = 1 / sqrt(1 - v**2 / c_0**2)` | Definition | Stated, not proved |
 | [Lorentz transformation](../physics/relativity/spacetime/lorentz_transformation/lorentz_transformation.md) | `x = gam * (x_p + v * t_p); t = gam * (t_p + v * x_p / c_0**2)` | Law | Stated, not proved |
+| [Radius where light can orbit a black hole](../physics/relativity/black_holes/photon_sphere_radius/photon_sphere_radius.md) | `r_ph = 3 * G * M / c_0**2` | Law | Stated, not proved |
 | [Relativistic energy](../physics/relativity/relativistic_energy_and_momentum/relativistic_energy/relativistic_energy.md) | `E = gam * m * c_0**2` | Definition | Stated, not proved |
 | [Relativistic momentum](../physics/relativity/relativistic_energy_and_momentum/relativistic_momentum/relativistic_momentum.md) | `p = gam * m * v` | Definition | Stated, not proved |
 | [Relativistic velocity addition](../physics/relativity/spacetime/relativistic_velocity_addition/relativistic_velocity_addition.md) | `u = (u_p + v) / (1 + u_p * v / c_0**2)` | Derived formula | Proved from its stated assumptions |

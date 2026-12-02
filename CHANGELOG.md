@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add radius where light can orbit a black hole rule
+
+- **Changed:** `photon_sphere_radius`
+- **What:** Added this law, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for general relativity, cosmology and particle physics.
+
 ## 2026-12-02: Add general relativity, cosmology and particle physics rules to the checklists
 
 - **Changed:** `physics/*/checklist.yaml`
