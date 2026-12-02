@@ -47,7 +47,7 @@ Use it when every allowed arrangement is equally likely. If their chances differ
 
 - **Topic:** [Microstates](../microstates.md)
 - **Fields:** [Statistical Mechanics](../../../../fields/field_statistical_mechanics.md), [Thermodynamics](../../../../fields/field_thermodynamics.md)
-- **Related:** [Entropy change at constant temperature](../../../thermodynamics_and_heat_transfer/entropy/entropy_change/entropy_change.md), [Information entropy (Shannon)](../../../quantum_mechanics/quantum_information/shannon_entropy/shannon_entropy.md)
+- **Related:** [Entropy change at constant temperature](../../../thermodynamics_and_heat_transfer/entropy/entropy_change/entropy_change.md), [Information entropy (Shannon)](../../../quantum_mechanics/quantum_information/shannon_entropy/shannon_entropy.md), [Entropy of a quantum state (von Neumann)](../../../quantum_mechanics/quantum_information/von_neumann_entropy/von_neumann_entropy.md)
 
 ## Sources
 

@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add entropy of a quantum state (von Neumann) rule
+
+- **Changed:** `von_neumann_entropy`
+- **What:** Added this definition, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for soft matter and quantum information.
+
 ## 2026-12-02: Add information entropy of a yes-or-no outcome rule
 
 - **Changed:** `binary_entropy`

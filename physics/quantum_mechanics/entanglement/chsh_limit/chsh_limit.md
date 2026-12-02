@@ -46,6 +46,7 @@ Breaking this limit shows that at least one of these assumptions is wrong. **It 
 
 - **Topic:** [Entanglement](../entanglement.md)
 - **Fields:** [Quantum Mechanics](../../../../fields/field_quantum_mechanics.md)
+- **Related:** [Entropy of a quantum state (von Neumann)](../../quantum_information/von_neumann_entropy/von_neumann_entropy.md)
 
 ## Sources
 

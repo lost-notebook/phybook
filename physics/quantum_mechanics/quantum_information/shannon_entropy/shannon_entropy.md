@@ -47,7 +47,7 @@ Use base-2 logs to get bits. With natural logs, the unit is the nat. It applies 
 - **Topic:** [Quantum information](../quantum_information.md)
 - **Fields:** [Quantum Information](../../../../fields/field_quantum_information.md), [Statistical Mechanics](../../../../fields/field_statistical_mechanics.md)
 - **Used to derive:** [Information entropy of a yes-or-no outcome](../binary_entropy/binary_entropy.md)
-- **Related:** [Boltzmann's entropy formula](../../../statistical_mechanics/microstates/boltzmann_entropy/boltzmann_entropy.md)
+- **Related:** [Boltzmann's entropy formula](../../../statistical_mechanics/microstates/boltzmann_entropy/boltzmann_entropy.md), [Entropy of a quantum state (von Neumann)](../von_neumann_entropy/von_neumann_entropy.md)
 
 ## Sources
 

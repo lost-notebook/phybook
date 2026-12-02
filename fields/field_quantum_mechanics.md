@@ -16,6 +16,7 @@ tags: [field]
 | [CHSH limit for local hidden variables](../physics/quantum_mechanics/entanglement/chsh_limit/chsh_limit.md) | `abs(S) <= 2` | Derived formula | Proved from its stated assumptions |
 | [De Broglie wavelength](../physics/quantum_mechanics/quantum_states/de_broglie_wavelength/de_broglie_wavelength.md) | `lam = h / p` | Law | Stated, not proved |
 | [Electron spin component](../physics/quantum_mechanics/angular_momentum_and_spin/electron_spin/electron_spin.md) | `S_z = m_s * hbar` | Law | Stated, not proved |
+| [Entropy of a quantum state (von Neumann)](../physics/quantum_mechanics/quantum_information/von_neumann_entropy/von_neumann_entropy.md) | `S = -sum_i w_i * log(w_i)` | Definition | Stated, not proved |
 | [First-order quantum energy change](../physics/quantum_mechanics/perturbation_theory/first_order_energy_shift/first_order_energy_shift.md) | `E_1 = sum of conj(psi_i) * V_ij * psi_j over i and j` | Law | Stated, not proved |
 | [Heisenberg uncertainty principle](../physics/quantum_mechanics/operators_and_measurement/uncertainty_principle/uncertainty_principle.md) | `dx * dp >= hbar / 2` | Law | Stated, not proved |
 | [Measurement chances for a qubit](../physics/quantum_mechanics/quantum_information/qubit_probabilities/qubit_probabilities.md) | `P_0 = a**2; P_1 = b**2` | Definition | Stated, not proved |

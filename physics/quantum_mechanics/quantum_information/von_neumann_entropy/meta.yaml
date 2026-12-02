@@ -1,0 +1,27 @@
+id: von_neumann_entropy
+title: Entropy of a quantum state (von Neumann)
+kind: definition
+sector: quantum_mechanics
+topic: quantum_information
+also_in: []
+fields: [quantum_information, quantum_mechanics]
+
+formula: "S = -sum_i w_i * log(w_i)"
+unit_check: manual
+symbols:
+  S: {meaning: 'entropy of the quantum state, in nats', unit: '1'}
+  w_i: {meaning: eigenvalue i of the density matrix, unit: '1'}
+constraints: [w_i >= 0, sum of w_i = 1]
+assumes: [the eigenvalues of the density matrix are known, they add up to 1, eigenvalues of zero add nothing]
+does_not_apply_to: [lists of chances that aren't eigenvalues of the density matrix]
+
+derived_from: []
+same_effect_as: []
+related: [shannon_entropy, boltzmann_entropy, chsh_limit]
+
+lean_status: stated
+sources:
+  - {supports: 'Von Neumann entropy of a density matrix, and its largest value log N', url: 'https://ocw.mit.edu/courses/22-51-quantum-theory-of-radiation-interactions-fall-2012/00e219fe9b8a81b64613f1428e87cb00_MIT22_51F12_Ch7.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
