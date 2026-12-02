@@ -50,7 +50,7 @@ Use it for free fields. Interactions can change it. Electrons have spin, so thei
 - **Topic:** [Quantum fields](../quantum_fields.md)
 - **Fields:** [Particle Physics and Quantum Fields](../../../../fields/field_particle_physics_and_quantum_fields.md), [Quantum Mechanics](../../../../fields/field_quantum_mechanics.md), [Relativity](../../../../fields/field_relativity.md)
 - **Builds on:** [Energy–momentum relation](../../../relativity/relativistic_energy_and_momentum/energy_momentum_relation/energy_momentum_relation.md)
-- **Related:** [Wave equation](../../../waves_and_acoustics/wave_motion/wave_equation/wave_equation.md), [De Broglie wavelength](../../../quantum_mechanics/quantum_states/de_broglie_wavelength/de_broglie_wavelength.md)
+- **Related:** [Wave equation](../../../waves_and_acoustics/wave_motion/wave_equation/wave_equation.md), [De Broglie wavelength](../../../quantum_mechanics/quantum_states/de_broglie_wavelength/de_broglie_wavelength.md), [Potential from a force carried by a massive particle](../yukawa_potential/yukawa_potential.md)
 
 ## Sources
 

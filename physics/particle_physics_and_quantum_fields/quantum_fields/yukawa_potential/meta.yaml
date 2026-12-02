@@ -1,0 +1,32 @@
+id: yukawa_potential
+title: Potential from a force carried by a massive particle
+kind: law
+sector: particle_physics_and_quantum_fields
+topic: quantum_fields
+also_in: []
+fields: [particle_physics_and_quantum_fields, nuclear_physics]
+
+formula: "phi = Q / (4 * pi * eps_0 * r) * exp(-m * c_0 * r / hbar)"
+unit_check: automatic
+symbols:
+  phi: {meaning: potential at distance r, unit: V}
+  Q: {meaning: source charge, unit: C}
+  eps_0: {meaning: permittivity of empty space, unit: F/m}
+  r: {meaning: distance from the source, unit: m}
+  m: {meaning: mass of the particle that carries the force, unit: kg}
+  c_0: {meaning: speed of light in empty space, unit: m/s}
+  hbar: {meaning: reduced Planck constant, unit: J*s}
+constraints: [eps_0 > 0, r > 0, m >= 0, hbar > 0]
+assumes: [source that doesn't move and is very small, free field of a particle with mass]
+does_not_apply_to: [moving sources]
+
+derived_from: []
+same_effect_as: []
+related: [exchange_force_range, klein_gordon_dispersion, coulombs_law]
+
+lean_status: stated
+sources:
+  - {supports: Potential of a static source when the field has a mass term, url: 'https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/f9d46566c4cb8fd1c232af2f9ceaf511_MIT8_701f20_lec1.3.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -30,6 +30,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Baryon number conservation](../physics/particle_physics_and_quantum_fields/particles_and_conservation_laws/baryon_number_conservation/baryon_number_conservation.md) | `sum of b_j over starting particles = sum of b_j over final particles` | Law | Stated, not proved |
+| [Potential from a force carried by a massive particle](../physics/particle_physics_and_quantum_fields/quantum_fields/yukawa_potential/yukawa_potential.md) | `phi = Q / (4 * pi * eps_0 * r) * exp(-m * c_0 * r / hbar)` | Law | Stated, not proved |
 
 ### [Astrophysics and cosmology](../physics/astrophysics_and_cosmology/astrophysics_and_cosmology.md)
 

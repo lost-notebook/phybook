@@ -16,4 +16,4 @@ rules:
   - {id: center_of_mass_energy, kind: derived, topic: particles_and_conservation_laws, status: done}
   - {id: electroweak_mixing, kind: law, topic: electroweak_force, status: done}
   - {id: qed_running_coupling, kind: law, topic: quantum_electrodynamics, status: done}
-  - {id: yukawa_potential, kind: law, topic: quantum_fields, status: planned}
+  - {id: yukawa_potential, kind: law, topic: quantum_fields, status: done}

@@ -49,7 +49,7 @@ This is only an estimate, **not a sharp limit**. Don't use it for the strong for
 - **Topic:** [Electroweak force](../electroweak_force.md)
 - **Fields:** [Particle Physics and Quantum Fields](../../../../fields/field_particle_physics_and_quantum_fields.md)
 - **Builds on:** [Relativistic energy](../../../relativity/relativistic_energy_and_momentum/relativistic_energy/relativistic_energy.md)
-- **Related:** [Heisenberg uncertainty principle](../../../quantum_mechanics/operators_and_measurement/uncertainty_principle/uncertainty_principle.md), [W boson mass from the Higgs field](../../higgs_mechanism/w_boson_mass/w_boson_mass.md)
+- **Related:** [Heisenberg uncertainty principle](../../../quantum_mechanics/operators_and_measurement/uncertainty_principle/uncertainty_principle.md), [W boson mass from the Higgs field](../../higgs_mechanism/w_boson_mass/w_boson_mass.md), [Potential from a force carried by a massive particle](../../quantum_fields/yukawa_potential/yukawa_potential.md)
 
 ## Sources
 
