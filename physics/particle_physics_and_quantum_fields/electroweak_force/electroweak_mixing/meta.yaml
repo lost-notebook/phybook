@@ -1,0 +1,29 @@
+id: electroweak_mixing
+title: Couplings of the electroweak force
+kind: law
+sector: particle_physics_and_quantum_fields
+topic: electroweak_force
+also_in: []
+fields: [particle_physics_and_quantum_fields]
+
+formula: "g_w * sin(theta_w) = g_e; g_z * cos(theta_w) = g_e"
+unit_check: manual
+symbols:
+  g_w: {meaning: coupling of the W part of the weak force, unit: '1'}
+  g_z: {meaning: coupling of the other (hypercharge) part, unit: '1'}
+  g_e: {meaning: electromagnetic coupling, unit: '1'}
+  theta_w: {meaning: weak mixing angle, unit: rad}
+constraints: [theta_w > 0, theta_w < pi/2]
+assumes: [Standard Model, 'lowest order, ignoring how couplings change with energy']
+does_not_apply_to: [higher-order calculations without corrections]
+
+derived_from: []
+same_effect_as: []
+related: [w_boson_mass, fine_structure_constant]
+
+lean_status: stated
+sources:
+  - {supports: Electroweak mixing links the weak couplings and the electric charge, url: 'https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/c89f9c5c4fe7a4edb396329a6b80088d_MIT8_701f20_lec6.2.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

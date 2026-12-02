@@ -48,7 +48,7 @@ Some sources define the vacuum value without the square root of 2, so check befo
 
 - **Topic:** [Higgs mechanism](../higgs_mechanism.md)
 - **Fields:** [Particle Physics and Quantum Fields](../../../../fields/field_particle_physics_and_quantum_fields.md)
-- **Related:** [Estimated range of a force](../../electroweak_force/exchange_force_range/exchange_force_range.md), [Relativistic energy](../../../relativity/relativistic_energy_and_momentum/relativistic_energy/relativistic_energy.md)
+- **Related:** [Estimated range of a force](../../electroweak_force/exchange_force_range/exchange_force_range.md), [Relativistic energy](../../../relativity/relativistic_energy_and_momentum/relativistic_energy/relativistic_energy.md), [Couplings of the electroweak force](../../electroweak_force/electroweak_mixing/electroweak_mixing.md)
 
 ## Sources
 
