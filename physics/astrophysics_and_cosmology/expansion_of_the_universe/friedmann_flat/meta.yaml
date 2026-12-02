@@ -1,0 +1,28 @@
+id: friedmann_flat
+title: Expansion rate of a flat universe (Friedmann equation)
+kind: law
+sector: astrophysics_and_cosmology
+topic: expansion_of_the_universe
+also_in: []
+fields: [astrophysics_and_cosmology, relativity]
+
+formula: "H**2 = 8 * pi * G * rho / 3"
+unit_check: automatic
+symbols:
+  H: {meaning: 'Hubble parameter, the expansion rate', unit: 1/s}
+  G: {meaning: gravitational constant, unit: m^3/(kg*s^2)}
+  rho: {meaning: 'total mass density, including the mass equivalent of radiation and dark energy', unit: kg/m^3}
+constraints: [G > 0, rho >= 0]
+assumes: [universe that is the same everywhere and in every direction, general relativity, space is flat]
+does_not_apply_to: [curved universes, small regions that aren't typical]
+
+derived_from: []
+same_effect_as: []
+related: [critical_density, hubble_law]
+
+lean_status: stated
+sources:
+  - {supports: Friedmann equation for the expansion of the universe, url: 'https://ocw.mit.edu/courses/8-286-the-early-universe-fall-2013/b5efb8ea692fa31dec3e3263f97b2296_MIT8_286F13_q3review.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

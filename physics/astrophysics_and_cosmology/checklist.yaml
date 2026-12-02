@@ -13,6 +13,6 @@ rules:
   - {id: background_temperature, kind: derived, topic: early_universe, status: done}
   - {id: critical_density, kind: definition, topic: expansion_of_the_universe, status: done}
   - {id: density_parameter, kind: definition, topic: expansion_of_the_universe, status: done}
-  - {id: friedmann_flat, kind: law, topic: expansion_of_the_universe, status: planned}
+  - {id: friedmann_flat, kind: law, topic: expansion_of_the_universe, status: done}
   - {id: scale_factor_redshift, kind: law, topic: expansion_of_the_universe, status: planned}
   - {id: hubble_time, kind: definition, topic: expansion_of_the_universe, status: planned}
