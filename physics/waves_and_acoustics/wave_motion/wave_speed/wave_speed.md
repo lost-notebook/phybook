@@ -49,7 +49,7 @@ Use it for a wave with one frequency. When the wave enters a still material, its
 - **Builds on:** [Average velocity](../../../classical_mechanics/motion/average_velocity/average_velocity.md)
 - **Used to derive:** [Hydrogen spectral lines](../../../atomic_and_molecular_physics/spectra/hydrogen_spectrum/hydrogen_spectrum.md), [Approximate LED wavelength](../../../optics/light_sources_and_detectors/led_wavelength/led_wavelength.md), [Photodiode response](../../../optics/light_sources_and_detectors/photodiode_response/photodiode_response.md), [Doppler effect for sound](../../doppler_effect/doppler_shift/doppler_shift.md), [Air column closed at one end](../../standing_waves/closed_pipe_frequency/closed_pipe_frequency.md), [Air column open at both ends](../../standing_waves/open_pipe_frequency/open_pipe_frequency.md), [Standing waves on a string](../../standing_waves/string_standing_wave/string_standing_wave.md)
 - **Used in results:** [Solar cell: longest useful wavelength](../../../../objects/solar_cell/results/solar_cell_longest_wavelength/solar_cell_longest_wavelength.md)
-- **Related:** [Phase velocity](../phase_velocity/phase_velocity.md)
+- **Related:** [Speed of P waves (seismic pressure waves)](../../../earth_and_environmental_physics/seismology/p_wave_speed/p_wave_speed.md), [Phase velocity](../phase_velocity/phase_velocity.md)
 - **Situations:** [Guitar string: After being plucked](../../../../objects/guitar_string/situations/guitar_string_plucked.md), [Silicon solar cell: In sunlight](../../../../objects/solar_cell/situations/solar_cell_in_sunlight.md)
 - **Objects:** [Guitar string](../../../../objects/guitar_string/guitar_string.md), [Silicon solar cell](../../../../objects/solar_cell/solar_cell.md)
 

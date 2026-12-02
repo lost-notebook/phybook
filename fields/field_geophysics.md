@@ -15,6 +15,12 @@ tags: [field]
 |---|---|---|---|
 | [Bulk modulus](../physics/materials_and_solid_mechanics/elasticity/bulk_modulus/bulk_modulus.md) | `dp = -K * dV / V_0` | Experimental formula | Stated, not proved |
 
+### [Earth and environmental physics](../physics/earth_and_environmental_physics/earth_and_environmental_physics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Speed of P waves (seismic pressure waves)](../physics/earth_and_environmental_physics/seismology/p_wave_speed/p_wave_speed.md) | `v_P = sqrt((K + 4/3 * mu) / rho)` | Law | Stated, not proved |
+
 ## Objects
 
 No objects yet.

@@ -49,7 +49,7 @@ Use it for small, springy changes in volume under equal pressure on all sides. `
 - **Topic:** [Elasticity](../elasticity.md)
 - **Also in:** [Earth and environmental physics](../../../earth_and_environmental_physics/earth_and_environmental_physics.md)
 - **Fields:** [Mechanics of Materials](../../../../fields/field_mechanics_of_materials.md), [Geophysics](../../../../fields/field_geophysics.md), [Acoustics](../../../../fields/field_acoustics.md)
-- **Related:** [Hooke's law for materials](../youngs_modulus/youngs_modulus.md), [Hooke's law for shear](../shear_modulus/shear_modulus.md)
+- **Related:** [Hooke's law for materials](../youngs_modulus/youngs_modulus.md), [Hooke's law for shear](../shear_modulus/shear_modulus.md), [Speed of P waves (seismic pressure waves)](../../../earth_and_environmental_physics/seismology/p_wave_speed/p_wave_speed.md)
 
 ## Sources
 

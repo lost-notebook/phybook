@@ -1,0 +1,30 @@
+id: p_wave_speed
+title: Speed of P waves (seismic pressure waves)
+kind: law
+sector: earth_and_environmental_physics
+topic: seismology
+also_in: []
+fields: [geophysics, wave_physics]
+
+formula: "v_P = sqrt((K + 4/3 * mu) / rho)"
+unit_check: automatic
+symbols:
+  v_P: {meaning: speed of P waves, unit: m/s}
+  K: {meaning: bulk modulus, unit: Pa}
+  mu: {meaning: shear modulus, unit: Pa}
+  rho: {meaning: density, unit: kg/m^3}
+constraints: [K > 0, mu >= 0, rho > 0]
+assumes: [material behaves the same in every direction, springy (elastic) material, small vibrations, material roughly the same across one wavelength]
+does_not_apply_to: [materials that behave differently in different directions, large deformations]
+
+derived_from: []
+same_effect_as: []
+related: [bulk_modulus, shear_modulus, wave_speed]
+
+lean_status: stated
+sources:
+  - {supports: P-wave speed from the bulk and shear moduli and density, url: 'https://ocw.mit.edu/courses/12-510-introduction-to-seismology-spring-2010/d77d74b5471755994a9dae8a19eddba0_lec1.pdf'}
+  - {supports: P and S wave speeds derived from the elastic wave equation, url: 'https://ocw.mit.edu/courses/12-201-essentials-of-geophysics-fall-2004/ch4.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

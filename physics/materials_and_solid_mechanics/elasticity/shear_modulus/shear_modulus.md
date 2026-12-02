@@ -47,7 +47,7 @@ Use it before the material yields. In a material with the same properties in eve
 - **Topic:** [Elasticity](../elasticity.md)
 - **Fields:** [Mechanics of Materials](../../../../fields/field_mechanics_of_materials.md)
 - **Used to derive:** [Twisting a round shaft](../../torsion/shaft_torsion/shaft_torsion.md)
-- **Related:** [Hooke's law for materials](../youngs_modulus/youngs_modulus.md), [Bulk modulus](../bulk_modulus/bulk_modulus.md)
+- **Related:** [Hooke's law for materials](../youngs_modulus/youngs_modulus.md), [Speed of P waves (seismic pressure waves)](../../../earth_and_environmental_physics/seismology/p_wave_speed/p_wave_speed.md), [Bulk modulus](../bulk_modulus/bulk_modulus.md)
 
 ## Sources
 

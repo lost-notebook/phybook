@@ -32,6 +32,12 @@ tags: [field]
 | [Wave speed on a string](../physics/waves_and_acoustics/wave_motion/string_wave_speed/string_wave_speed.md) | `v = sqrt(F_T / mu)` | Derived formula | Proved from its stated assumptions |
 | [Wave speed, frequency and wavelength](../physics/waves_and_acoustics/wave_motion/wave_speed/wave_speed.md) | `v = f * lam` | Derived formula | Proved from its stated assumptions |
 
+### [Earth and environmental physics](../physics/earth_and_environmental_physics/earth_and_environmental_physics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Speed of P waves (seismic pressure waves)](../physics/earth_and_environmental_physics/seismology/p_wave_speed/p_wave_speed.md) | `v_P = sqrt((K + 4/3 * mu) / rho)` | Law | Stated, not proved |
+
 ## Objects
 
 - [Guitar string](../objects/guitar_string/guitar_string.md)
