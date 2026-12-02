@@ -237,6 +237,11 @@ fields:
   nuclear_physics: {name: Nuclear Physics, priority: low, order: 35}
   particle_physics_and_quantum_fields: {name: Particle Physics and Quantum Fields, priority: low, order: 36}
   astrophysics_and_cosmology: {name: Astrophysics and Cosmology, priority: low, order: 37}
+  chaos_theory: {name: Chaos Theory, priority: low, order: 38}
+  soft_matter_physics: {name: Soft Matter Physics, priority: low, order: 39}
+  nanoscience: {name: Nanoscience, priority: low, order: 40}
+  quantum_information: {name: Quantum Information, priority: low, order: 41}
+  geophysics: {name: Geophysics, priority: low, order: 42}
 
 kinds: [law, definition, derived, experimental]
 lean_statuses: [stated, proved, not_proved_yet]

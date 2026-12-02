@@ -64,4 +64,9 @@ Nothing here is a simulator. Each formula says when it works and when it doesn't
 5. [Nuclear Physics](fields/field_nuclear_physics.md)
 6. [Particle Physics and Quantum Fields](fields/field_particle_physics_and_quantum_fields.md)
 7. [Astrophysics and Cosmology](fields/field_astrophysics_and_cosmology.md)
+8. [Chaos Theory](fields/field_chaos_theory.md)
+9. [Soft Matter Physics](fields/field_soft_matter_physics.md)
+10. [Nanoscience](fields/field_nanoscience.md)
+11. [Quantum Information](fields/field_quantum_information.md)
+12. [Geophysics](fields/field_geophysics.md)
 <!-- END GENERATED: links -->

@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add pages for five more fields
+
+- **Changed:** `taxonomy.yaml`, `fields/`, `home.md`, `README.md`
+- **What:** Added field pages for Chaos Theory, Soft Matter Physics, Nanoscience, Quantum Information and Geophysics. They have no rules yet. The README lists them as planned, along with the areas that have only a few rules: magnetostatics, electrodynamics, general relativity, cosmology, particle physics and quantum field theory.
+- **Why:** The owner asked for these areas. Each needs a page before its rules are added.
+
 ## 2026-12-01: Remove five unused web.mit.edu pages
 
 - **Changed:** `sources.yaml`

@@ -16,7 +16,7 @@ For example, the [**motor with propeller**](objects/motor_with_propeller/motor_w
 ## How it's organised
 
 - **Sectors and topics** are where rules are stored, such as Fluid dynamics → Drag. Each rule is stored once.
-- **Fields** are pages for browsing: 30 cover everyday physics, such as Aerodynamics, and 7 cover other physics, such as Relativity. One rule can appear on several field pages without being copied.
+- **Fields** are pages for browsing: 30 cover everyday physics, such as Aerodynamics, and 12 cover other physics, such as Relativity. One rule can appear on several field pages without being copied.
 - **Objects** link each situation to the rules that apply.
 
 ## What each part contains
@@ -28,6 +28,21 @@ For example, the [**motor with propeller**](objects/motor_with_propeller/motor_w
 - **Obsidian links** from objects to their formulas and sectors, and back again. The notes are also readable without Obsidian.
 
 Phybook is a library, not a simulator. It doesn't contain every physics formula, but its checklists show what's done and what's missing.
+
+### Planned
+
+These areas have no rules yet, or only a few. Their field pages exist, but they will be filled in later.
+
+| Area | Where its rules will go |
+|---|---|
+| **Chaos Theory** | A new Classical mechanics topic for nonlinear dynamics and chaos |
+| **Soft Matter Physics** | A new Condensed matter topic for soft matter |
+| **Nanoscience** | A new Condensed matter topic for nanoscale physics |
+| **Quantum Information** | A new Quantum mechanics topic for quantum information |
+| **Geophysics** | New Earth and environmental physics topics for the solid Earth, such as seismology and geomagnetism |
+| **Magnetostatics and electrodynamics** | More rules in Electromagnetism |
+| **General relativity and cosmology** | More rules in Relativity and in Astrophysics and cosmology |
+| **Particle physics and quantum field theory** | More rules in Particle physics and quantum fields |
 
 ## Getting started
 
@@ -53,7 +68,7 @@ Connections between notes are written in YAML files. After changing one, run `py
 | [`home.md`](home.md) | Start here |
 | [`physics/`](physics/physics.md) | Book 1: rules by sector and topic |
 | [`objects/`](objects/objects.md) | Book 2: objects and their situations |
-| `fields/` | Pages for 30 everyday fields and 7 other fields |
+| `fields/` | Pages for 30 everyday fields and 12 other fields |
 | [`taxonomy.yaml`](taxonomy.yaml) | Allowed sectors, topics, fields, kinds and statuses |
 | [`sources.yaml`](sources.yaml) | Websites and exact pages that entries may cite |
 | `templates/` | Starting files for new entries |
