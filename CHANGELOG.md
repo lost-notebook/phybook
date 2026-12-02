@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Fix angle and sign conventions for Earth's dipole field
+
+- **Changed:** `geomagnetic_dipole_field`, `geomagnetic_inclination`
+- **What:** The dipole field's angle is now measured from the end of the axis the moment points to, near Earth's geographic South Pole, as in the source. The dip-angle rule now uses a downward-positive dip angle and a north-positive latitude in its Lean assumptions, and limits the dip angle to between -90° and 90°. The formulas are unchanged. Both reviews stay pending.
+- **Why:** An independent review found that the stated meanings of the angles didn't match the signs used, and that a dip angle of 90° could pass at the equator.
+
 ## 2026-12-02: Fix notes and conditions for soft matter and quantum information rules
 
 - **Changed:** 15 entries in `condensed_matter/soft_matter`, `quantum_mechanics/quantum_information`, `stokes_law` and `einstein_relation`

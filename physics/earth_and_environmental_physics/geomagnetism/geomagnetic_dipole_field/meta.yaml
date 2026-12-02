@@ -10,10 +10,10 @@ formula: "B_r = mu_0 * m * 2 * cos(theta) / (4 * pi * r**3); B_theta = mu_0 * m 
 unit_check: automatic
 symbols:
   B_r: {meaning: part of the field pointing straight out from the centre, unit: T}
-  B_theta: {meaning: 'part of the field along the surface, towards the equator from the north end of the dipole', unit: T}
+  B_theta: {meaning: part of the field along the surface in the direction of increasing theta, unit: T}
   mu_0: {meaning: permeability of empty space, unit: T*m/A}
   m: {meaning: size of the dipole moment, unit: A*m^2}
-  theta: {meaning: angle from the dipole's axis (magnetic colatitude), unit: rad}
+  theta: {meaning: 'angle from the end of the dipole axis that the moment points to (for Earth, near the geographic South Pole)', unit: rad}
   r: {meaning: distance from the centre, unit: m}
 constraints: [mu_0 > 0, m >= 0, r > 0, theta >= 0, theta <= pi]
 assumes: [the field comes from one dipole at the centre, outside the region where the field is made]

@@ -13,10 +13,10 @@ tan(I) = 2 * tan(lam_m)
 
 | Symbol | Meaning | Unit |
 |---|---|---|
-| `I` | dip angle of the field below the horizontal | `rad` |
-| `lam_m` | magnetic latitude | `rad` |
+| `I` | dip angle of the field below the horizontal, positive when it points down | `rad` |
+| `lam_m` | magnetic latitude, positive towards the geomagnetic north pole | `rad` |
 
-- **Conditions:** `lam_m > -pi/2`; `lam_m < pi/2`
+- **Conditions:** `lam_m > -pi/2`; `lam_m < pi/2`; `I > -pi/2`; `I < pi/2`
 - **Assumes:** the field is a single central dipole; measured at the same distance from the centre; not at a magnetic pole
 - **Doesn't apply to:** the magnetic poles; places with strong local magnetic anomalies
 - **Lean:** Proved from its stated assumptions ([Formula.lean](Formula.lean), [Proof.lean](Proof.lean))
@@ -26,7 +26,7 @@ tan(I) = 2 * tan(lam_m)
 
 ## What it means
 
-A compass needle free to tilt dips downward in the north and upward in the south. The **dip angle** depends on magnetic latitude: it's flat at the magnetic equator and points straight down at the magnetic pole. Rocks record this angle when they form, so it tells geologists **where on Earth they formed**.
+A compass needle free to tilt dips downward in the north and upward in the south. The **dip angle** depends on magnetic latitude: it's flat at the magnetic equator and points straight down at the magnetic pole. Rocks record this angle when they form, so it tells geologists the **magnetic latitude where they formed**.
 
 ## Worked example
 

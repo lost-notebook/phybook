@@ -9,9 +9,9 @@ fields: [geophysics]
 formula: "tan(I) = 2 * tan(lam_m)"
 unit_check: manual
 symbols:
-  I: {meaning: dip angle of the field below the horizontal, unit: rad}
-  lam_m: {meaning: magnetic latitude, unit: rad}
-constraints: [lam_m > -pi/2, lam_m < pi/2]
+  I: {meaning: 'dip angle of the field below the horizontal, positive when it points down', unit: rad}
+  lam_m: {meaning: 'magnetic latitude, positive towards the geomagnetic north pole', unit: rad}
+constraints: [lam_m > -pi/2, lam_m < pi/2, I > -pi/2, I < pi/2]
 assumes: [the field is a single central dipole, measured at the same distance from the centre, not at a magnetic pole]
 does_not_apply_to: [the magnetic poles, places with strong local magnetic anomalies]
 
