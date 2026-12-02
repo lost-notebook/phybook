@@ -14,4 +14,5 @@ tags: [topic]
 | [Ideal transformer](transformer/transformer.md) | `V_s / V_p = N_s / N_p` | Derived formula | Proved from its stated assumptions |
 | [Inductance](inductance/inductance.md) | `V = L * di_dt` | Definition | Stated, not proved |
 | [Magnetic flux](magnetic_flux/magnetic_flux.md) | `Phi = B * A * cos(theta)` | Definition | Stated, not proved |
+| [Voltage across a moving rod](motional_emf/motional_emf.md) | `emf = B * l * v` | Derived formula | Proved from its stated assumptions |
 <!-- END GENERATED: links -->

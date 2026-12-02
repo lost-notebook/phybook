@@ -52,7 +52,7 @@ Use SI units for a simple DC motor. Motor speed is often listed as KV, in RPM pe
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md), [Electronics](../../../../fields/field_electronics.md), [Rotational Dynamics](../../../../fields/field_rotational_dynamics.md)
 - **Builds on:** [DC motor torque](../dc_motor_torque/dc_motor_torque.md), [Electrical power](../../circuits/electrical_power/electrical_power.md), [Rotational power](../../../classical_mechanics/rotational_motion/rotational_power/rotational_power.md)
 - **Used in results:** [Motor: steady current](../../../../objects/motor/results/motor_steady_current/motor_steady_current.md), [Motor with propeller: full-power thrust](../../../../objects/motor_with_propeller/results/motor_with_propeller_full_power_thrust/motor_with_propeller_full_power_thrust.md)
-- **Related:** [Angular speed from turns per second](../../../classical_mechanics/rotational_motion/spin_rate/spin_rate.md), [DC motor voltage at steady current](../motor_voltage_balance/motor_voltage_balance.md)
+- **Related:** [Angular speed from turns per second](../../../classical_mechanics/rotational_motion/spin_rate/spin_rate.md), [DC motor voltage at steady current](../motor_voltage_balance/motor_voltage_balance.md), [Voltage across a moving rod](../../induction/motional_emf/motional_emf.md)
 - **Situations:** [Motor: Running at a steady speed](../../../../objects/motor/situations/motor_running_steadily.md)
 - **Objects:** [Motor](../../../../objects/motor/motor.md), [Motor with propeller](../../../../objects/motor_with_propeller/motor_with_propeller.md)
 

@@ -50,7 +50,7 @@ Use the flux through **one** turn. If some of the flux misses some turns, add up
 - **Topic:** [Induction](../induction.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md)
 - **Builds on:** [Maxwell's equations (integral form)](../../maxwells_equations/maxwell_equations/maxwell_equations.md)
-- **Used to derive:** [Ideal transformer](../transformer/transformer.md)
+- **Used to derive:** [Voltage across a moving rod](../motional_emf/motional_emf.md), [Ideal transformer](../transformer/transformer.md)
 - **Related:** [Magnetic flux](../magnetic_flux/magnetic_flux.md), [Inductance](../inductance/inductance.md)
 
 ## Sources

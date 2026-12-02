@@ -49,4 +49,4 @@ rules:
   - {id: em_wave_field_ratio, kind: derived, topic: electromagnetic_waves, status: done}
   - {id: em_wave_intensity, kind: derived, topic: electromagnetic_waves, status: done}
   - {id: radiation_pressure, kind: derived, topic: electromagnetic_waves, status: done}
-  - {id: motional_emf, kind: derived, topic: induction, status: planned}
+  - {id: motional_emf, kind: derived, topic: induction, status: done}

@@ -1,0 +1,29 @@
+id: motional_emf
+title: Voltage across a moving rod
+kind: derived
+sector: electromagnetism
+topic: induction
+also_in: []
+fields: [electromagnetism]
+
+formula: "emf = B * l * v"
+unit_check: automatic
+symbols:
+  emf: {meaning: size of the voltage made, unit: V}
+  B: {meaning: size of the magnetic field, unit: T}
+  l: {meaning: length of the rod, unit: m}
+  v: {meaning: speed of the rod, unit: m/s}
+constraints: [B >= 0, l > 0, v >= 0]
+assumes: [uniform magnetic field, 'the field, the rod and its velocity are all at right angles to each other', the rod slides along rails that close the circuit]
+does_not_apply_to: [rods moving at an angle to the field, fields that change from place to place]
+
+derived_from: [faraday_coil]
+same_effect_as: []
+related: [magnetic_flux, motor_back_emf]
+
+lean_status: proved
+sources:
+  - {supports: 'Voltage made by a rod moving through a magnetic field, from Faraday''s law', url: 'https://openstax.org/books/university-physics-volume-2/pages/13-3-motional-emf'}
+review:
+  physics: pending
+  lean_meaning: pending
