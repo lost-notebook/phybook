@@ -1,0 +1,29 @@
+id: lyapunov_separation_growth
+title: Growth of a small difference in a chaotic system
+kind: definition
+sector: classical_mechanics
+topic: nonlinear_dynamics_and_chaos
+also_in: []
+fields: [chaos_theory]
+
+formula: "eps_t = eps_0 * exp(lam * t)"
+unit_check: automatic
+symbols:
+  eps_t: {meaning: 'difference between two nearby states after time t, in the state''s own scaled unit', unit: '1'}
+  eps_0: {meaning: 'starting difference, in the same unit', unit: '1'}
+  lam: {meaning: largest Lyapunov exponent, unit: 1/s}
+  t: {meaning: time, unit: s}
+constraints: [eps_0 > 0, t >= 0]
+assumes: [the difference stays small, lam is averaged over a long time]
+does_not_apply_to: [differences as large as the system's whole range]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: 'Separation of nearby states grows or shrinks exponentially, set by the largest Lyapunov exponent', url: 'https://ocw.mit.edu/courses/12-006j-nonlinear-dynamics-chaos-fall-2022/mit12_006jf22_lec24.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add growth of a small difference in a chaotic system rule
+
+- **Changed:** `lyapunov_separation_growth`
+- **What:** Added this definition, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for chaos theory and nanoscience.
+
 ## 2026-12-02: Add steady value of the logistic map rule
 
 - **Changed:** `logistic_fixed_point`
