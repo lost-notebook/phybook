@@ -51,6 +51,7 @@ Use it for light sent from outside a non-spinning body to a receiver far away. L
 - **Topic:** [Gravity](../relativistic_gravity.md)
 - **Fields:** [Relativity](../../../../fields/field_relativity.md), [Astrophysics and Cosmology](../../../../fields/field_astrophysics_and_cosmology.md)
 - **Builds on:** [Gravitational time dilation](../gravitational_time_dilation/gravitational_time_dilation.md), [Schwarzschild radius](../../black_holes/schwarzschild_radius/schwarzschild_radius.md)
+- **Describes the same effect as:** [Gravitational time dilation](../gravitational_time_dilation/gravitational_time_dilation.md)
 
 ## Sources
 

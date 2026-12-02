@@ -26,7 +26,7 @@ Gamma = hbar / tau
 
 ## What it means
 
-An unstable particle doesn't have one exact mass. Its measured mass-energy is **spread out**, and the width of that spread is the decay width. **Short-lived particles have wide spreads**, which is how physicists find the lifetimes of particles that decay too fast to time.
+An unstable particle doesn't have one exact mass. Its measured mass-energy is **spread out**, and the width of that spread is the decay width. **Short-lived particles have wide spreads**.
 
 ## Worked example
 

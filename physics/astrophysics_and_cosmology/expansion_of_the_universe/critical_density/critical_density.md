@@ -27,7 +27,7 @@ rho_c = 3 * H**2 / (8 * pi * G)
 
 ## What it means
 
-The **critical density** is the density that makes space **flat** at a given expansion rate. More than this and space curves like a sphere; less and it curves the other way. It is tiny: a few hydrogen atoms per cubic metre.
+The **critical density** is the density that makes space **flat** at a given expansion rate. More than this and space curves like a sphere; less and it curves the other way.
 
 ## Worked example
 
@@ -47,7 +47,7 @@ This version is a mass density. Some books use an energy density instead, which 
 
 - **Topic:** [Expansion of the universe](../expansion_of_the_universe.md)
 - **Fields:** [Astrophysics and Cosmology](../../../../fields/field_astrophysics_and_cosmology.md)
-- **Related:** [Hubble–Lemaître law](../hubble_law/hubble_law.md), [Density parameter of the universe](../density_parameter/density_parameter.md), [Expansion rate of a flat universe (Friedmann equation)](../friedmann_flat/friedmann_flat.md)
+- **Related:** [Hubble–Lemaître law](../hubble_law/hubble_law.md), [Expansion rate of a flat universe (Friedmann equation)](../friedmann_flat/friedmann_flat.md), [Density parameter of the universe](../density_parameter/density_parameter.md)
 
 ## Sources
 

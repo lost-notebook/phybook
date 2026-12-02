@@ -11,12 +11,12 @@ unit_check: manual
 symbols:
   alpha_q: {meaning: effective fine-structure constant at momentum transfer Q, unit: '1'}
   alpha_0: {meaning: fine-structure constant at low energy, unit: '1'}
-  Q: {meaning: size of the momentum transferred, unit: kg*m/s}
+  Q: {meaning: 'size of the four-momentum transferred in scattering, so Q**2 = |q**2|', unit: kg*m/s}
   m: {meaning: mass of the electron, unit: kg}
   c_0: {meaning: speed of light in empty space, unit: m/s}
 constraints: [alpha_0 > 0, m > 0, c_0 > 0, Q > m * c_0]
 assumes: [momentum transfer much larger than m * c_0, only the first correction from electron–positron pairs]
-does_not_apply_to: [low momentum transfer, energies where other charged particles matter]
+does_not_apply_to: [particles made from collision energy (timelike momentum transfer), low momentum transfer, energies where other charged particles matter]
 
 derived_from: []
 same_effect_as: []

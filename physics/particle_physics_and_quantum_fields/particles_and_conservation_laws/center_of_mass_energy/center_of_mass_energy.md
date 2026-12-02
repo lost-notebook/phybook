@@ -32,7 +32,7 @@ W**2 = 2 * (E_1 * E_2 + (p_1 * c_0) * (p_2 * c_0)) + (m_1 * c_0**2)**2 + (m_2 * 
 
 ## What it means
 
-When two particles collide, only the energy in the **centre-of-mass frame** can make new particles. This is why colliders smash two beams head-on: **all of their energy can be used**, while firing a beam at a still target wastes most of it.
+When two particles collide, only the energy in the **centre-of-mass frame** can make new particles. This is why colliders smash two beams head-on: when the two beams have equal and opposite momentum, **all of their energy can be used**.
 
 ## Worked example
 

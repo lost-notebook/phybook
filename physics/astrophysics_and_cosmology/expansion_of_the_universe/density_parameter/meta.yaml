@@ -10,7 +10,7 @@ formula: "Omega = rho / rho_c"
 unit_check: automatic
 symbols:
   Omega: {meaning: density parameter, unit: '1'}
-  rho: {meaning: mass density of the universe, unit: kg/m^3}
+  rho: {meaning: 'total mass density of the universe, including the mass equivalent of radiation and dark energy', unit: kg/m^3}
   rho_c: {meaning: critical mass density, unit: kg/m^3}
 constraints: [rho_c > 0, rho >= 0]
 assumes: [universe that is the same everywhere and in every direction]

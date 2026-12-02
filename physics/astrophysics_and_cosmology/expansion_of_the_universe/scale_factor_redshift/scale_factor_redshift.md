@@ -35,7 +35,7 @@ Light sent when the universe was a third of its present size has `1 + z = 1 / 0.
 
 ## When it works
 
-It describes stretching by expansion. Galaxies' own motion adds a separate Doppler shift, and gravity can add another.
+It describes stretching by expansion. Galaxies' own motion gives a separate Doppler shift, and gravity can give another. These combine by multiplying `1 + z` values, not by adding redshifts.
 
 ## Common mistakes
 

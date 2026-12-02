@@ -15,13 +15,13 @@ alpha_q = alpha_0 * (1 + alpha_0 / (3 * pi) * log(Q**2 / (m * c_0)**2))
 |---|---|---|
 | `alpha_q` | effective fine-structure constant at momentum transfer Q | none |
 | `alpha_0` | fine-structure constant at low energy | none |
-| `Q` | size of the momentum transferred | `kg*m/s` |
+| `Q` | size of the four-momentum transferred in scattering, so Q**2 = \|q**2\| | `kg*m/s` |
 | `m` | mass of the electron | `kg` |
 | `c_0` | speed of light in empty space | `m/s` |
 
 - **Conditions:** `alpha_0 > 0`; `m > 0`; `c_0 > 0`; `Q > m * c_0`
 - **Assumes:** momentum transfer much larger than m * c_0; only the first correction from electron–positron pairs
-- **Doesn't apply to:** low momentum transfer; energies where other charged particles matter
+- **Doesn't apply to:** particles made from collision energy (timelike momentum transfer); low momentum transfer; energies where other charged particles matter
 - **Lean:** Stated, not proved ([Formula.lean](Formula.lean))
 - **Units:** need checking by a person
 - **Human review:** physics pending, Lean meaning pending

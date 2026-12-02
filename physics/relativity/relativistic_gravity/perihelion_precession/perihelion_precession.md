@@ -31,7 +31,7 @@ dphi_dt = 6 * pi * G * M / (a * (1 - e**2) * P * c_0**2)
 
 ## What it means
 
-In Newton's gravity, a planet traces the same ellipse forever. General relativity adds a tiny extra pull, so the ellipse **slowly turns**. For Mercury, this accounts for about 43 seconds of arc per century that Newton's gravity couldn't explain.
+In Newton's gravity, a planet traces the same ellipse forever. General relativity adds a tiny extra pull, so the ellipse **slowly turns**. It is worked out in general relativity. For Mercury, this accounts for about 43 seconds of arc per century that Newton's gravity couldn't explain.
 
 ## Worked example
 

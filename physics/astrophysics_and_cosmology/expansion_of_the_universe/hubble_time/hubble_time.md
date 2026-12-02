@@ -17,7 +17,7 @@ t_H = 1 / H_0
 | `H_0` | Hubble constant | `1/s` |
 
 - **Conditions:** `H_0 > 0`
-- **Assumes:** the expansion rate is known now
+- **Assumes:** the expansion rate is known now; as an age estimate, the expansion rate is assumed never to have changed
 - **Doesn't apply to:** exact ages
 - **Lean:** Stated, not proved ([Formula.lean](Formula.lean))
 - **Units:** checked automatically

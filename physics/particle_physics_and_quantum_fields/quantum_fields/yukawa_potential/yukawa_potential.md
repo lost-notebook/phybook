@@ -21,7 +21,7 @@ phi = Q / (4 * pi * eps_0 * r) * exp(-m * c_0 * r / hbar)
 | `c_0` | speed of light in empty space | `m/s` |
 | `hbar` | reduced Planck constant | `J*s` |
 
-- **Conditions:** `eps_0 > 0`; `r > 0`; `m >= 0`; `hbar > 0`
+- **Conditions:** `eps_0 > 0`; `c_0 > 0`; `r > 0`; `m >= 0`; `hbar > 0`
 - **Assumes:** source that doesn't move and is very small; free field of a particle with mass
 - **Doesn't apply to:** moving sources
 - **Lean:** Stated, not proved ([Formula.lean](Formula.lean))
@@ -39,7 +39,7 @@ For a made-up carrier with a range `hbar / (m * c_0) = 1.4 × 10⁻¹⁵ m`, at 
 
 ## When it works
 
-It is the static solution of the field equation with a mass term. The source writes it with an electric-style charge; for other forces, `Q / eps_0` is replaced by that force's own coupling.
+It is the static solution of the field equation with a mass term. The source writes it with an electric-style charge, so other forces need their own couplings and signs.
 
 ## Common mistakes
 

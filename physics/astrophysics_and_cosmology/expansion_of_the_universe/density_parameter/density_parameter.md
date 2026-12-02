@@ -14,7 +14,7 @@ Omega = rho / rho_c
 | Symbol | Meaning | Unit |
 |---|---|---|
 | `Omega` | density parameter | none |
-| `rho` | mass density of the universe | `kg/m^3` |
+| `rho` | total mass density of the universe, including the mass equivalent of radiation and dark energy | `kg/m^3` |
 | `rho_c` | critical mass density | `kg/m^3` |
 
 - **Conditions:** `rho_c > 0`; `rho >= 0`
@@ -26,7 +26,7 @@ Omega = rho / rho_c
 
 ## What it means
 
-The density parameter compares the real density with the critical density. **`Omega = 1` means flat space**, more than 1 means space closes back on itself, and less than 1 means it is open.
+The density parameter compares the real total density with the critical density. **`Omega = 1` means flat space**, more than 1 means space closes back on itself, and less than 1 means it is open.
 
 ## Worked example
 

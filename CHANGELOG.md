@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Fix notes and conditions for ten relativity, cosmology and particle rules
+
+- **Changed:** `gravitational_redshift`, `perihelion_precession`, `critical_density`, `density_parameter`, `scale_factor_redshift`, `hubble_time`, `decay_width`, `center_of_mass_energy`, `qed_running_coupling`, `yukawa_potential`
+- **What:** Gravitational redshift is now marked as the same effect as gravitational time dilation, so the two can't be counted together. The density parameter now uses the total density. The QED coupling now says Q is the four-momentum transfer in scattering. Other notes now state their assumptions and no longer make claims their sources don't support. Formulas are unchanged, and both reviews stay pending.
+- **Why:** An independent review found missing conditions and claims that went beyond the sources.
+
 ## 2026-12-02: Rename the hypercharge coupling in electroweak mixing
 
 - **Changed:** `electroweak_mixing`

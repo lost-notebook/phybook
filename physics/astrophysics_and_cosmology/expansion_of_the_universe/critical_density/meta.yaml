@@ -18,7 +18,7 @@ does_not_apply_to: [regions that aren't typical of the whole universe]
 
 derived_from: []
 same_effect_as: []
-related: [hubble_law]
+related: [hubble_law, friedmann_flat]
 
 lean_status: stated
 sources:

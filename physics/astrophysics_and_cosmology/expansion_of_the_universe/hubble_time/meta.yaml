@@ -12,7 +12,7 @@ symbols:
   t_H: {meaning: Hubble time, unit: s}
   H_0: {meaning: Hubble constant, unit: 1/s}
 constraints: [H_0 > 0]
-assumes: [the expansion rate is known now]
+assumes: [the expansion rate is known now, 'as an age estimate, the expansion rate is assumed never to have changed']
 does_not_apply_to: [exact ages]
 
 derived_from: []
