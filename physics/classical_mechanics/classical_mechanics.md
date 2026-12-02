@@ -5,7 +5,7 @@ tags: [sector]
 # Classical mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 90 of 92 rules done. **Reviewed by a person:** 0 of 90.
+**Core checklist:** 90 of 98 rules done. **Reviewed by a person:** 0 of 90.
 
 ## Topics
 
@@ -28,6 +28,12 @@ tags: [sector]
 
 - `wind_drift` (planned)
 - `drag_coefficient_mach` (planned)
+- `logistic_map` (planned)
+- `logistic_fixed_point` (planned)
+- `lyapunov_separation_growth` (planned)
+- `feigenbaum_ratio` (planned)
+- `lorenz_equations` (planned)
+- `fractal_dimension` (planned)
 
 ## Related rules stored elsewhere
 

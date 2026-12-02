@@ -5,7 +5,7 @@ tags: [sector]
 # Electromagnetism
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 49 of 49 rules done. **Reviewed by a person:** 0 of 49.
+**Core checklist:** 49 of 50 rules done. **Reviewed by a person:** 0 of 49.
 
 ## Topics
 
@@ -18,6 +18,10 @@ tags: [sector]
 - [Electromagnetic waves](electromagnetic_waves/electromagnetic_waves.md): 4 rules
 - [Electronics](electronics/electronics.md): 3 rules
 - [Batteries](batteries/batteries.md): 1 rule
+
+## Not done yet
+
+- `isolated_sphere_capacitance` (planned)
 
 ## Related rules stored elsewhere
 

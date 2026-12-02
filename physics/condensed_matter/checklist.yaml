@@ -13,3 +13,5 @@ rules:
   - {id: lattice_wave_frequency, kind: derived, topic: lattice_vibrations, status: done}
   - {id: magnetic_susceptibility, kind: experimental, topic: magnetic_materials, status: done}
   - {id: superconductor_critical_field, kind: experimental, topic: superconductivity, status: done}
+  - {id: conductance_quantum, kind: law, topic: nanoscale_physics, status: planned}
+  - {id: sphere_surface_to_volume, kind: derived, topic: nanoscale_physics, status: planned}

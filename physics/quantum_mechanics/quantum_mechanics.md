@@ -5,7 +5,7 @@ tags: [sector]
 # Quantum mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 10 of 10 rules done. **Reviewed by a person:** 0 of 10.
+**Core checklist:** 10 of 11 rules done. **Reviewed by a person:** 0 of 10.
 
 ## Topics
 
@@ -17,6 +17,10 @@ tags: [sector]
 - [Perturbation theory](perturbation_theory/perturbation_theory.md): 1 rule
 - [Entanglement](entanglement/entanglement.md): 1 rule
 - Quantum information: no rules yet
+
+## Not done yet
+
+- `barrier_tunnelling` (planned)
 
 ## Related rules stored elsewhere
 

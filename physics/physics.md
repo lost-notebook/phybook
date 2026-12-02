@@ -9,18 +9,18 @@ This book holds the laws, definitions and formulas. Each rule is stored once, un
 <!-- BEGIN GENERATED: links -->
 | Sector | Core checklist |
 |---|---|
-| [Classical mechanics](classical_mechanics/classical_mechanics.md) | 90 of 92 done |
+| [Classical mechanics](classical_mechanics/classical_mechanics.md) | 90 of 98 done |
 | [Materials and solid mechanics](materials_and_solid_mechanics/materials_and_solid_mechanics.md) | 28 of 28 done |
 | [Fluid dynamics](fluid_dynamics/fluid_dynamics.md) | 48 of 49 done |
 | [Thermodynamics and heat transfer](thermodynamics_and_heat_transfer/thermodynamics_and_heat_transfer.md) | 37 of 39 done |
 | [Statistical mechanics](statistical_mechanics/statistical_mechanics.md) | 9 of 9 done |
 | [Waves and acoustics](waves_and_acoustics/waves_and_acoustics.md) | 22 of 22 done |
-| [Electromagnetism](electromagnetism/electromagnetism.md) | 49 of 49 done |
+| [Electromagnetism](electromagnetism/electromagnetism.md) | 49 of 50 done |
 | [Optics](optics/optics.md) | 19 of 20 done |
 | [Relativity](relativity/relativity.md) | 12 of 12 done |
-| [Quantum mechanics](quantum_mechanics/quantum_mechanics.md) | 10 of 10 done |
+| [Quantum mechanics](quantum_mechanics/quantum_mechanics.md) | 10 of 11 done |
 | [Atomic and molecular physics](atomic_and_molecular_physics/atomic_and_molecular_physics.md) | 6 of 6 done |
-| [Condensed matter](condensed_matter/condensed_matter.md) | 12 of 12 done |
+| [Condensed matter](condensed_matter/condensed_matter.md) | 12 of 14 done |
 | [Nuclear physics](nuclear_physics/nuclear_physics.md) | 14 of 14 done |
 | [Particle physics and quantum fields](particle_physics_and_quantum_fields/particle_physics_and_quantum_fields.md) | 9 of 9 done |
 | [Plasma physics](plasma_physics/plasma_physics.md) | 10 of 10 done |

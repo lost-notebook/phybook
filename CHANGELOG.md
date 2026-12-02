@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add chaos theory and nanoscience rules to the checklists
+
+- **Changed:** `physics/*/checklist.yaml`
+- **What:** Listed the core rules for chaos theory and nanoscience as planned, under their main sectors.
+- **Why:** So the list is clear before the rules are added.
+
 ## 2026-12-02: Add topics for the planned physics areas
 
 - **Changed:** `taxonomy.yaml`, sector notes, `README.md`
