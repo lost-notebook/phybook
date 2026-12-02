@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add magnetic dipole moment of a coil rule
+
+- **Changed:** `magnetic_dipole_moment`
+- **What:** Added this definition, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for magnetostatics and electrodynamics.
+
 ## 2026-12-02: Add force between two parallel wires rule
 
 - **Changed:** `parallel_wire_force`

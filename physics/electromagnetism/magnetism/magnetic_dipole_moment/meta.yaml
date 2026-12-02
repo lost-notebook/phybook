@@ -1,0 +1,29 @@
+id: magnetic_dipole_moment
+title: Magnetic dipole moment of a coil
+kind: definition
+sector: electromagnetism
+topic: magnetism
+also_in: []
+fields: [electromagnetism]
+
+formula: "m_d = N * I * A"
+unit_check: automatic
+symbols:
+  m_d: {meaning: size of the magnetic dipole moment, unit: A*m^2}
+  N: {meaning: number of turns, unit: '1'}
+  I: {meaning: current in the wire, unit: A}
+  A: {meaning: area of one turn, unit: m^2}
+constraints: [N > 0, A > 0, I >= 0]
+assumes: [flat loop or flat coil, every turn has the same area and current]
+does_not_apply_to: [loops that aren't flat, magnetism from electron spin]
+
+derived_from: []
+same_effect_as: []
+related: [electron_spin]
+
+lean_status: stated
+sources:
+  - {supports: Magnetic dipole moment of a loop and of a coil with N turns, url: 'https://openstax.org/books/university-physics-volume-2/pages/11-5-force-and-torque-on-a-current-loop'}
+review:
+  physics: pending
+  lean_meaning: pending

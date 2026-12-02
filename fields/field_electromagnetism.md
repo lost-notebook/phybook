@@ -38,6 +38,7 @@ tags: [field]
 | [Kirchhoff's current law](../physics/electromagnetism/circuits/kirchhoff_current_law/kirchhoff_current_law.md) | `sum of all currents into a junction = 0` | Law | Stated, not proved |
 | [Kirchhoff's voltage law](../physics/electromagnetism/circuits/kirchhoff_voltage_law/kirchhoff_voltage_law.md) | `sum of all voltage rises around a loop = 0` | Law | Stated, not proved |
 | [Lorentz force](../physics/electromagnetism/magnetism/lorentz_force/lorentz_force.md) | `F = q * (E + v x B)` | Law | Stated, not proved |
+| [Magnetic dipole moment of a coil](../physics/electromagnetism/magnetism/magnetic_dipole_moment/magnetic_dipole_moment.md) | `m_d = N * I * A` | Definition | Stated, not proved |
 | [Magnetic field around a long wire](../physics/electromagnetism/magnetism/wire_magnetic_field/wire_magnetic_field.md) | `B = mu_0 * I / (2 * pi * r)` | Derived formula | Proved from its stated assumptions |
 | [Magnetic field inside a long solenoid](../physics/electromagnetism/magnetism/solenoid_magnetic_field/solenoid_magnetic_field.md) | `B = mu_0 * n * I` | Derived formula | Proved from its stated assumptions |
 | [Magnetic field inside a toroid](../physics/electromagnetism/magnetism/toroid_magnetic_field/toroid_magnetic_field.md) | `B = mu_0 * N * I / (2 * pi * r)` | Derived formula | Proved from its stated assumptions |

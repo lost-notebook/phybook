@@ -5,13 +5,13 @@ tags: [sector]
 # Electromagnetism
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 43 of 49 rules done. **Reviewed by a person:** 0 of 43.
+**Core checklist:** 44 of 49 rules done. **Reviewed by a person:** 0 of 44.
 
 ## Topics
 
 - [Electrostatics](electrostatics/electrostatics.md): 8 rules
 - [Circuits](circuits/circuits.md): 13 rules
-- [Magnetism](magnetism/magnetism.md): 7 rules
+- [Magnetism](magnetism/magnetism.md): 8 rules
 - [Induction](induction/induction.md): 5 rules
 - [Electric motors](electric_motors/electric_motors.md): 4 rules
 - [Maxwell's equations](maxwells_equations/maxwells_equations.md): 1 rule
@@ -21,7 +21,6 @@ tags: [sector]
 
 ## Not done yet
 
-- `magnetic_dipole_moment` (planned)
 - `dipole_torque` (planned)
 - `em_wave_field_ratio` (planned)
 - `em_wave_intensity` (planned)

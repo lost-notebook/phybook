@@ -44,7 +44,7 @@ rules:
   - {id: solenoid_magnetic_field, kind: derived, topic: magnetism, status: done}
   - {id: toroid_magnetic_field, kind: derived, topic: magnetism, status: done}
   - {id: parallel_wire_force, kind: derived, topic: magnetism, status: done}
-  - {id: magnetic_dipole_moment, kind: definition, topic: magnetism, status: planned}
+  - {id: magnetic_dipole_moment, kind: definition, topic: magnetism, status: done}
   - {id: dipole_torque, kind: derived, topic: magnetism, status: planned}
   - {id: em_wave_field_ratio, kind: derived, topic: electromagnetic_waves, status: planned}
   - {id: em_wave_intensity, kind: derived, topic: electromagnetic_waves, status: planned}
