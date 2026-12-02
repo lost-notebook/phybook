@@ -56,6 +56,7 @@ tags: [field]
 | [Escape speed](../physics/astrophysics_and_cosmology/orbits/escape_speed/escape_speed.md) | `v_e = sqrt(2 * G * M / r)` | Derived formula | Proved from its stated assumptions |
 | [Expansion rate of a flat universe (Friedmann equation)](../physics/astrophysics_and_cosmology/expansion_of_the_universe/friedmann_flat/friedmann_flat.md) | `H**2 = 8 * pi * G * rho / 3` | Law | Stated, not proved |
 | [Galaxy mass from rotation speed](../physics/astrophysics_and_cosmology/galaxies/galaxy_enclosed_mass/galaxy_enclosed_mass.md) | `M = v**2 * r / G` | Derived formula | Proved from its stated assumptions |
+| [Hubble time](../physics/astrophysics_and_cosmology/expansion_of_the_universe/hubble_time/hubble_time.md) | `t_H = 1 / H_0` | Definition | Stated, not proved |
 | [Hubble–Lemaître law](../physics/astrophysics_and_cosmology/expansion_of_the_universe/hubble_law/hubble_law.md) | `v_h = H_0 * d` | Experimental formula | Stated, not proved |
 | [Kepler's third law for a circular orbit](../physics/astrophysics_and_cosmology/orbits/kepler_third_law/kepler_third_law.md) | `T**2 = 4 * pi**2 * r**3 / (G * M)` | Derived formula | Proved from its stated assumptions |
 | [Past temperature of the cosmic background](../physics/astrophysics_and_cosmology/early_universe/background_temperature/background_temperature.md) | `T = T_0 * (1 + z)` | Derived formula | Proved from its stated assumptions |

@@ -1,0 +1,27 @@
+id: hubble_time
+title: Hubble time
+kind: definition
+sector: astrophysics_and_cosmology
+topic: expansion_of_the_universe
+also_in: []
+fields: [astrophysics_and_cosmology]
+
+formula: "t_H = 1 / H_0"
+unit_check: automatic
+symbols:
+  t_H: {meaning: Hubble time, unit: s}
+  H_0: {meaning: Hubble constant, unit: 1/s}
+constraints: [H_0 > 0]
+assumes: [the expansion rate is known now]
+does_not_apply_to: [exact ages]
+
+derived_from: []
+same_effect_as: []
+related: [hubble_law]
+
+lean_status: stated
+sources:
+  - {supports: 'Age of the universe estimated as 1/H, called the Hubble time', url: 'https://openstax.org/books/astronomy-2e/pages/29-1-the-age-of-the-universe'}
+review:
+  physics: pending
+  lean_meaning: pending

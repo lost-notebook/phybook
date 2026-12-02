@@ -48,7 +48,7 @@ The expansion rate must be measured and changes over time. Using redshift as spe
 
 - **Topic:** [Expansion of the universe](../expansion_of_the_universe.md)
 - **Fields:** [Astrophysics and Cosmology](../../../../fields/field_astrophysics_and_cosmology.md)
-- **Related:** [Cosmological redshift](../cosmological_redshift/cosmological_redshift.md), [Critical density of the universe](../critical_density/critical_density.md), [Expansion rate of a flat universe (Friedmann equation)](../friedmann_flat/friedmann_flat.md), [Redshift from the expansion of space](../scale_factor_redshift/scale_factor_redshift.md)
+- **Related:** [Cosmological redshift](../cosmological_redshift/cosmological_redshift.md), [Critical density of the universe](../critical_density/critical_density.md), [Expansion rate of a flat universe (Friedmann equation)](../friedmann_flat/friedmann_flat.md), [Hubble time](../hubble_time/hubble_time.md), [Redshift from the expansion of space](../scale_factor_redshift/scale_factor_redshift.md)
 
 ## Sources
 
