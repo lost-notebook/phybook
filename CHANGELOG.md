@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add surface tension rule
+
+- **Changed:** `surface_tension`
+- **What:** Added this definition, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for soft matter and quantum information.
+
 ## 2026-12-02: Add diffusion of a small sphere in a liquid (Stokes–Einstein) rule
 
 - **Changed:** `stokes_einstein_diffusion`

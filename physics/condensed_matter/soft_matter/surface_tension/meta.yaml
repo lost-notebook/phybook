@@ -1,0 +1,28 @@
+id: surface_tension
+title: Surface tension
+kind: definition
+sector: condensed_matter
+topic: soft_matter
+also_in: [fluid_dynamics]
+fields: [soft_matter_physics, fluid_mechanics]
+
+formula: "gamma = F / L"
+unit_check: automatic
+symbols:
+  gamma: {meaning: surface tension, unit: N/m}
+  F: {meaning: force from the stretched liquid surface, unit: N}
+  L: {meaning: length of the edge the force acts along, unit: m}
+constraints: [L > 0, F >= 0]
+assumes: [clean liquid surface, steady temperature]
+does_not_apply_to: [surfaces whose make-up keeps changing]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: stated
+sources:
+  - {supports: Surface tension as the force per length of a stretched liquid surface, url: 'https://openstax.org/books/college-physics-2e/pages/11-8-cohesion-and-adhesion-in-liquids-surface-tension-and-capillary-action'}
+review:
+  physics: pending
+  lean_meaning: pending

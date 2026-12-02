@@ -30,6 +30,12 @@ tags: [field]
 | [Torricelli's law](../physics/fluid_dynamics/fluid_flow/torricelli_law/torricelli_law.md) | `v = sqrt(2 * g * h)` | Derived formula | Proved from its stated assumptions |
 | [Volume flow rate](../physics/fluid_dynamics/fluid_flow/volume_flow_rate/volume_flow_rate.md) | `Q = A * v` | Definition | Stated, not proved |
 
+### [Condensed matter](../physics/condensed_matter/condensed_matter.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Surface tension](../physics/condensed_matter/soft_matter/surface_tension/surface_tension.md) | `gamma = F / L` | Definition | Stated, not proved |
+
 ### [Earth and environmental physics](../physics/earth_and_environmental_physics/earth_and_environmental_physics.md)
 
 | Rule | Formula | Kind | Lean |

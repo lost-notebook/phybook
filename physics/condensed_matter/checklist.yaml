@@ -16,7 +16,7 @@ rules:
   - {id: conductance_quantum, kind: law, topic: nanoscale_physics, status: done}
   - {id: sphere_surface_to_volume, kind: derived, topic: nanoscale_physics, status: done}
   - {id: stokes_einstein_diffusion, kind: derived, topic: soft_matter, status: done}
-  - {id: surface_tension, kind: definition, topic: soft_matter, status: planned}
+  - {id: surface_tension, kind: definition, topic: soft_matter, status: done}
   - {id: bubble_pressure, kind: law, topic: soft_matter, status: planned}
   - {id: capillary_rise, kind: law, topic: soft_matter, status: planned}
   - {id: osmotic_pressure, kind: law, topic: soft_matter, status: planned}
