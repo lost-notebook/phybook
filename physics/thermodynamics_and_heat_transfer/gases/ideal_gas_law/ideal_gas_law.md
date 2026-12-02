@@ -51,7 +51,7 @@ It works well for air and many other gases at everyday pressures. It's less accu
 - **Topic:** [Gases](../gases.md)
 - **Fields:** [Thermodynamics](../../../../fields/field_thermodynamics.md)
 - **Used to derive:** [Molecular kinetic energy and temperature](../../../statistical_mechanics/kinetic_theory/molecular_energy/molecular_energy.md), [Ideal gas with no heat transfer](../adiabatic_process/adiabatic_process.md), [Extra internal energy in compressed gas](../compressed_gas_energy/compressed_gas_energy.md), [Work by a gas at constant temperature](../isothermal_work/isothermal_work.md), [Speed of sound in a gas](../../../waves_and_acoustics/sound/gas_sound_speed/gas_sound_speed.md)
-- **Related:** [Celsius to kelvin](../../temperature/celsius_to_kelvin/celsius_to_kelvin.md), [Air pressure with height (constant temperature)](../../../earth_and_environmental_physics/atmosphere/barometric_formula/barometric_formula.md)
+- **Related:** [Celsius to kelvin](../../temperature/celsius_to_kelvin/celsius_to_kelvin.md), [Osmotic pressure of a dilute solution](../../../condensed_matter/soft_matter/osmotic_pressure/osmotic_pressure.md), [Air pressure with height (constant temperature)](../../../earth_and_environmental_physics/atmosphere/barometric_formula/barometric_formula.md)
 
 ## Sources
 

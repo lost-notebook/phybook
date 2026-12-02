@@ -1,0 +1,29 @@
+id: osmotic_pressure
+title: Osmotic pressure of a dilute solution
+kind: law
+sector: condensed_matter
+topic: soft_matter
+also_in: [thermodynamics_and_heat_transfer, biophysics]
+fields: [soft_matter_physics, thermodynamics, biomechanics]
+
+formula: "P_os = c * R * T"
+unit_check: automatic
+symbols:
+  P_os: {meaning: osmotic pressure, unit: Pa}
+  c: {meaning: concentration of dissolved particles, unit: mol/m^3}
+  R: {meaning: molar gas constant, unit: J/(mol*K)}
+  T: {meaning: absolute temperature, unit: K}
+constraints: [c >= 0, R > 0, T > 0]
+assumes: [dilute solution, the membrane lets the solvent through but not the dissolved particles, c counts every separate dissolved particle]
+does_not_apply_to: [concentrated solutions]
+
+derived_from: []
+same_effect_as: []
+related: [ideal_gas_law]
+
+lean_status: stated
+sources:
+  - {supports: 'Osmotic pressure of a solution, Π = MRT', url: 'https://openstax.org/books/chemistry-2e/pages/11-4-colligative-properties'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -27,6 +27,7 @@ tags: [sector]
 
 ## Related rules stored elsewhere
 
+- [Osmotic pressure of a dilute solution](../condensed_matter/soft_matter/osmotic_pressure/osmotic_pressure.md)
 - [Pressure and temperature at a phase change](../statistical_mechanics/phase_transitions/phase_boundary_slope/phase_boundary_slope.md)
 - [Resistive heating](../electromagnetism/circuits/resistive_heating/resistive_heating.md)
 - [Speed of sound in a gas](../waves_and_acoustics/sound/gas_sound_speed/gas_sound_speed.md)

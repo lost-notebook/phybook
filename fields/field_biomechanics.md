@@ -21,6 +21,12 @@ tags: [field]
 |---|---|---|---|
 | [Poiseuille's law](../physics/fluid_dynamics/viscosity/poiseuille_flow/poiseuille_flow.md) | `Q = pi * dp * R**4 / (8 * mu * L)` | Derived formula | Proved from its stated assumptions |
 
+### [Condensed matter](../physics/condensed_matter/condensed_matter.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Osmotic pressure of a dilute solution](../physics/condensed_matter/soft_matter/osmotic_pressure/osmotic_pressure.md) | `P_os = c * R * T` | Law | Stated, not proved |
+
 ### [Biophysics](../physics/biophysics/biophysics.md)
 
 | Rule | Formula | Kind | Lean |

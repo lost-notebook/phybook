@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add osmotic pressure of a dilute solution rule
+
+- **Changed:** `osmotic_pressure`
+- **What:** Added this law, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for soft matter and quantum information.
+
 ## 2026-12-02: Add height a liquid climbs in a narrow tube rule
 
 - **Changed:** `capillary_rise`
