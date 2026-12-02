@@ -1,0 +1,27 @@
+id: sphere_surface_to_volume
+title: Surface-to-volume ratio of a sphere
+kind: derived
+sector: condensed_matter
+topic: nanoscale_physics
+also_in: []
+fields: [nanoscience, soft_matter_physics]
+
+formula: "a_v = 3 / r"
+unit_check: automatic
+symbols:
+  a_v: {meaning: surface area divided by volume, unit: 1/m}
+  r: {meaning: radius of the sphere, unit: m}
+constraints: [r > 0]
+assumes: [a perfect sphere]
+does_not_apply_to: [shapes that aren't close to spheres]
+
+derived_from: []
+same_effect_as: []
+related: []
+
+lean_status: proved
+sources:
+  - {supports: 'Surface area and volume of a sphere, and why the ratio falls as the sphere grows', url: 'https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells'}
+review:
+  physics: pending
+  lean_meaning: pending

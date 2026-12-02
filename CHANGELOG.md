@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add surface-to-volume ratio of a sphere rule
+
+- **Changed:** `sphere_surface_to_volume`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for chaos theory and nanoscience.
+
 ## 2026-12-02: Add conductance of a perfect nanowire rule
 
 - **Changed:** `conductance_quantum`
