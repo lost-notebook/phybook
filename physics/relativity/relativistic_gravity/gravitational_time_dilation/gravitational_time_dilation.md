@@ -49,6 +49,7 @@ It works only for **still clocks outside the horizon**. Moving clocks also have 
 - **Topic:** [Gravity](../relativistic_gravity.md)
 - **Fields:** [Relativity](../../../../fields/field_relativity.md), [Astrophysics and Cosmology](../../../../fields/field_astrophysics_and_cosmology.md)
 - **Builds on:** [Schwarzschild radius](../../black_holes/schwarzschild_radius/schwarzschild_radius.md)
+- **Used to derive:** [Energy of light climbing out of gravity](../gravitational_redshift/gravitational_redshift.md)
 - **Related:** [Time dilation](../../time_dilation_and_length_contraction/time_dilation/time_dilation.md)
 
 ## Sources

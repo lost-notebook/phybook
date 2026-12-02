@@ -32,6 +32,7 @@ tags: [field]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Einstein field equations](../physics/relativity/curved_spacetime/einstein_field_equations/einstein_field_equations.md) | `G_ab = (8 * pi * G / c_0**4) * T_ab for every pair of spacetime directions a, b` | Law | Stated, not proved |
+| [Energy of light climbing out of gravity](../physics/relativity/relativistic_gravity/gravitational_redshift/gravitational_redshift.md) | `E_inf = E_R * sqrt(1 - 2 * G * M / (R * c_0**2))` | Derived formula | Proved from its stated assumptions |
 | [Gravitational time dilation](../physics/relativity/relativistic_gravity/gravitational_time_dilation/gravitational_time_dilation.md) | `dtau = dt * sqrt(1 - R_s / r)` | Derived formula | Proved from its stated assumptions |
 | [Radius where light can orbit a black hole](../physics/relativity/black_holes/photon_sphere_radius/photon_sphere_radius.md) | `r_ph = 3 * G * M / c_0**2` | Law | Stated, not proved |
 | [Schwarzschild radius](../physics/relativity/black_holes/schwarzschild_radius/schwarzschild_radius.md) | `R_s = 2 * G * M / c_0**2` | Definition | Stated, not proved |

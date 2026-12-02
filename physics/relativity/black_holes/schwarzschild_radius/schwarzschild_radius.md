@@ -49,7 +49,7 @@ The Newtonian escape-speed formula gives the same size, but that isn't a full ex
 - **Topic:** [Black holes](../black_holes.md)
 - **Also in:** [Astrophysics and cosmology](../../../astrophysics_and_cosmology/astrophysics_and_cosmology.md)
 - **Fields:** [Relativity](../../../../fields/field_relativity.md), [Astrophysics and Cosmology](../../../../fields/field_astrophysics_and_cosmology.md)
-- **Used to derive:** [Gravitational time dilation](../../relativistic_gravity/gravitational_time_dilation/gravitational_time_dilation.md)
+- **Used to derive:** [Energy of light climbing out of gravity](../../relativistic_gravity/gravitational_redshift/gravitational_redshift.md), [Gravitational time dilation](../../relativistic_gravity/gravitational_time_dilation/gravitational_time_dilation.md)
 - **Related:** [Radius where light can orbit a black hole](../photon_sphere_radius/photon_sphere_radius.md), [Einstein field equations](../../curved_spacetime/einstein_field_equations/einstein_field_equations.md)
 
 ## Sources
