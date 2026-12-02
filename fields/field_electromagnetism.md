@@ -32,6 +32,7 @@ tags: [field]
 | [Energy stored in a capacitor](../physics/electromagnetism/electrostatics/capacitor_energy/capacitor_energy.md) | `U = C * V**2 / 2` | Derived formula | Proved from its stated assumptions |
 | [Energy stored in an inductor](../physics/electromagnetism/induction/inductor_energy/inductor_energy.md) | `U = L * i**2 / 2` | Derived formula | Proved from its stated assumptions |
 | [Faraday's law for a coil](../physics/electromagnetism/induction/faraday_coil/faraday_coil.md) | `emf = -N * dPhi` | Derived formula | Proved from its stated assumptions |
+| [Force between two parallel wires](../physics/electromagnetism/magnetism/parallel_wire_force/parallel_wire_force.md) | `F / l = mu_0 * I_1 * I_2 / (2 * pi * r)` | Derived formula | Proved from its stated assumptions |
 | [Ideal transformer](../physics/electromagnetism/induction/transformer/transformer.md) | `V_s / V_p = N_s / N_p` | Derived formula | Proved from its stated assumptions |
 | [Inductance](../physics/electromagnetism/induction/inductance/inductance.md) | `V = L * di_dt` | Definition | Stated, not proved |
 | [Kirchhoff's current law](../physics/electromagnetism/circuits/kirchhoff_current_law/kirchhoff_current_law.md) | `sum of all currents into a junction = 0` | Law | Stated, not proved |

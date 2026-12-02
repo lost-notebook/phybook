@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add force between two parallel wires rule
+
+- **Changed:** `parallel_wire_force`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for magnetostatics and electrodynamics.
+
 ## 2026-12-02: Add magnetic field inside a toroid rule
 
 - **Changed:** `toroid_magnetic_field`
