@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add logistic map rule
+
+- **Changed:** `logistic_map`
+- **What:** Added this definition, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for chaos theory and nanoscience.
+
 ## 2026-12-02: Add chaos theory and nanoscience rules to the checklists
 
 - **Changed:** `physics/*/checklist.yaml`
