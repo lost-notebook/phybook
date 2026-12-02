@@ -5,7 +5,7 @@ tags: [sector]
 # Astrophysics and cosmology
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 10 of 15 rules done. **Reviewed by a person:** 0 of 10.
+**Core checklist:** 11 of 15 rules done. **Reviewed by a person:** 0 of 11.
 
 ## Topics
 
@@ -14,12 +14,11 @@ tags: [sector]
 - [Stellar evolution](stellar_evolution/stellar_evolution.md): 1 rule
 - [Compact objects](compact_objects/compact_objects.md): 1 rule
 - [Galaxies](galaxies/galaxies.md): 1 rule
-- [Expansion of the universe](expansion_of_the_universe/expansion_of_the_universe.md): 2 rules
+- [Expansion of the universe](expansion_of_the_universe/expansion_of_the_universe.md): 3 rules
 - [Early universe](early_universe/early_universe.md): 1 rule
 
 ## Not done yet
 
-- `critical_density` (planned)
 - `density_parameter` (planned)
 - `friedmann_flat` (planned)
 - `scale_factor_redshift` (planned)

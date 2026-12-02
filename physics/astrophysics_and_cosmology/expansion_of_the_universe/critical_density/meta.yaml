@@ -1,0 +1,29 @@
+id: critical_density
+title: Critical density of the universe
+kind: definition
+sector: astrophysics_and_cosmology
+topic: expansion_of_the_universe
+also_in: []
+fields: [astrophysics_and_cosmology]
+
+formula: "rho_c = 3 * H**2 / (8 * pi * G)"
+unit_check: automatic
+symbols:
+  rho_c: {meaning: critical mass density, unit: kg/m^3}
+  H: {meaning: Hubble parameter, unit: 1/s}
+  G: {meaning: gravitational constant, unit: m^3/(kg*s^2)}
+constraints: [G > 0]
+assumes: [universe that is the same everywhere and in every direction, density counted as mass per volume]
+does_not_apply_to: [regions that aren't typical of the whole universe]
+
+derived_from: []
+same_effect_as: []
+related: [hubble_law]
+
+lean_status: stated
+sources:
+  - {supports: Critical density and the density parameter, url: 'https://ocw.mit.edu/courses/8-286-the-early-universe-fall-2013/b5efb8ea692fa31dec3e3263f97b2296_MIT8_286F13_q3review.pdf'}
+  - {supports: Critical mass density for a flat universe, url: 'https://ocw.mit.edu/courses/8-286-the-early-universe-fall-2013/16163bd7e7d317ede49c779b99ca9f23_MIT8_286F13_q1review.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

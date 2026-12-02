@@ -10,5 +10,6 @@ tags: [topic]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Cosmological redshift](cosmological_redshift/cosmological_redshift.md) | `z = (lam_o - lam_e) / lam_e` | Definition | Stated, not proved |
+| [Critical density of the universe](critical_density/critical_density.md) | `rho_c = 3 * H**2 / (8 * pi * G)` | Definition | Stated, not proved |
 | [Hubble–Lemaître law](hubble_law/hubble_law.md) | `v_h = H_0 * d` | Experimental formula | Stated, not proved |
 <!-- END GENERATED: links -->
