@@ -32,6 +32,7 @@ tags: [sector]
 ## Related rules stored elsewhere
 
 - [Approximate LED wavelength](../optics/light_sources_and_detectors/led_wavelength/led_wavelength.md)
+- [Drag on a small, slow sphere (Stokes's law)](../fluid_dynamics/drag/stokes_law/stokes_law.md)
 - [Ideal diode equation](../electromagnetism/electronics/diode_equation/diode_equation.md)
 - [Photon energy](../quantum_mechanics/quantum_states/photon_energy/photon_energy.md)
 <!-- END GENERATED: links -->

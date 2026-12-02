@@ -9,6 +9,12 @@ tags: [field]
 
 ## Rules
 
+### [Fluid dynamics](../physics/fluid_dynamics/fluid_dynamics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Drag on a small, slow sphere (Stokes's law)](../physics/fluid_dynamics/drag/stokes_law/stokes_law.md) | `F_s = 6 * pi * r * eta * v` | Law | Stated, not proved |
+
 ### [Condensed matter](../physics/condensed_matter/condensed_matter.md)
 
 | Rule | Formula | Kind | Lean |

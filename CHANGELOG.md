@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add drag on a small, slow sphere (Stokes's law) rule
+
+- **Changed:** `stokes_law`
+- **What:** Added this law, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for soft matter and quantum information.
+
 ## 2026-12-02: Add soft matter and quantum information rules to the checklists
 
 - **Changed:** `physics/*/checklist.yaml`

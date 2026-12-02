@@ -1,0 +1,29 @@
+id: stokes_law
+title: Drag on a small, slow sphere (Stokes's law)
+kind: law
+sector: fluid_dynamics
+topic: drag
+also_in: [condensed_matter]
+fields: [fluid_mechanics, soft_matter_physics]
+
+formula: "F_s = 6 * pi * r * eta * v"
+unit_check: automatic
+symbols:
+  F_s: {meaning: drag force, unit: N}
+  r: {meaning: radius of the sphere, unit: m}
+  eta: {meaning: viscosity of the fluid, unit: Pa*s}
+  v: {meaning: speed of the sphere through the fluid, unit: m/s}
+constraints: [r > 0, eta > 0, v >= 0]
+assumes: [smooth sphere, 'slow, smooth flow with a very small Reynolds number', fluid fills a large space around the sphere]
+does_not_apply_to: [large or fast objects, flow that isn't smooth]
+
+derived_from: []
+same_effect_as: []
+related: [air_drag, newton_viscosity, reynolds_number]
+
+lean_status: stated
+sources:
+  - {supports: 'Drag on a sphere at very low speed is proportional to speed, radius and viscosity', url: 'https://openstax.org/books/university-physics-volume-1/pages/6-4-drag-force-and-terminal-speed'}
+review:
+  physics: pending
+  lean_meaning: pending

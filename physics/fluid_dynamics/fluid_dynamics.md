@@ -5,7 +5,7 @@ tags: [sector]
 # Fluid dynamics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 48 of 50 rules done. **Reviewed by a person:** 0 of 48.
+**Core checklist:** 49 of 50 rules done. **Reviewed by a person:** 0 of 49.
 
 ## Topics
 
@@ -13,7 +13,7 @@ tags: [sector]
 - [Buoyancy](buoyancy/buoyancy.md): 1 rule
 - [Fluid flow](fluid_flow/fluid_flow.md): 6 rules
 - [Viscosity](viscosity/viscosity.md): 2 rules
-- [Drag](drag/drag.md): 4 rules
+- [Drag](drag/drag.md): 5 rules
 - [Lift](lift/lift.md): 5 rules
 - [Propellers](propellers/propellers.md): 6 rules
 - [Rotor momentum theory](rotor_momentum_theory/rotor_momentum_theory.md): 8 rules
@@ -25,7 +25,6 @@ tags: [sector]
 ## Not done yet
 
 - `blast_peak_overpressure` (planned)
-- `stokes_law` (planned)
 
 ## Related rules stored elsewhere
 

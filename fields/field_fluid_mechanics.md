@@ -17,6 +17,7 @@ tags: [field]
 | [Bernoulli's equation](../physics/fluid_dynamics/fluid_flow/bernoulli_equation/bernoulli_equation.md) | `p_1 + rho * v_1**2 / 2 + rho * g * y_1 = p_2 + rho * v_2**2 / 2 + rho * g * y_2` | Derived formula | Proved from its stated assumptions |
 | [Continuity equation](../physics/fluid_dynamics/fluid_flow/continuity_equation/continuity_equation.md) | `A_1 * v_1 = A_2 * v_2` | Derived formula | Proved from its stated assumptions |
 | [Density](../physics/fluid_dynamics/pressure/mass_density/mass_density.md) | `rho = m / V` | Definition | Stated, not proved |
+| [Drag on a small, slow sphere (Stokes's law)](../physics/fluid_dynamics/drag/stokes_law/stokes_law.md) | `F_s = 6 * pi * r * eta * v` | Law | Stated, not proved |
 | [Hydraulic press](../physics/fluid_dynamics/pressure/hydraulic_press/hydraulic_press.md) | `F_2 = F_1 * A_2 / A_1` | Derived formula | Proved from its stated assumptions |
 | [Mass flow rate](../physics/fluid_dynamics/fluid_flow/mass_flow_rate/mass_flow_rate.md) | `m_dot = rho * A * v` | Definition | Stated, not proved |
 | [Newton's law of viscosity](../physics/fluid_dynamics/viscosity/newton_viscosity/newton_viscosity.md) | `tau = mu * v / L` | Experimental formula | Stated, not proved |
