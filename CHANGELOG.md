@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add spring constant of a flexible polymer chain rule
+
+- **Changed:** `entropic_spring_constant`
+- **What:** Added this law, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for soft matter and quantum information.
+
 ## 2026-12-02: Add size of a flexible polymer chain rule
 
 - **Changed:** `freely_jointed_chain_size`

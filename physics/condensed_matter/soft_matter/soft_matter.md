@@ -15,5 +15,6 @@ tags: [topic]
 | [Pressure inside a soap bubble](bubble_pressure/bubble_pressure.md) | `P = 4 * gamma / r` | Law | Stated, not proved |
 | [Size of a flexible polymer chain](freely_jointed_chain_size/freely_jointed_chain_size.md) | `R_rms = b * sqrt(N)` | Law | Stated, not proved |
 | [Spread of a randomly moving particle](brownian_rms_displacement/brownian_rms_displacement.md) | `x_rms = sqrt(2 * D * t)` | Law | Stated, not proved |
+| [Spring constant of a flexible polymer chain](entropic_spring_constant/entropic_spring_constant.md) | `J = 3 * k_B * T / R2` | Law | Stated, not proved |
 | [Surface tension](surface_tension/surface_tension.md) | `gamma = F / L` | Definition | Stated, not proved |
 <!-- END GENERATED: links -->

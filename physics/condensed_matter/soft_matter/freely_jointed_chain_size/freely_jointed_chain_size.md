@@ -47,7 +47,7 @@ It's an ideal model. Real chains can't pass through themselves, which makes them
 
 - **Topic:** [Soft matter](../soft_matter.md)
 - **Fields:** [Soft Matter Physics](../../../../fields/field_soft_matter_physics.md)
-- **Related:** [Spread of a randomly moving particle](../brownian_rms_displacement/brownian_rms_displacement.md)
+- **Related:** [Spread of a randomly moving particle](../brownian_rms_displacement/brownian_rms_displacement.md), [Spring constant of a flexible polymer chain](../entropic_spring_constant/entropic_spring_constant.md)
 
 ## Sources
 

@@ -22,4 +22,4 @@ rules:
   - {id: osmotic_pressure, kind: law, topic: soft_matter, status: done}
   - {id: brownian_rms_displacement, kind: law, topic: soft_matter, status: done}
   - {id: freely_jointed_chain_size, kind: law, topic: soft_matter, status: done}
-  - {id: entropic_spring_constant, kind: law, topic: soft_matter, status: planned}
+  - {id: entropic_spring_constant, kind: law, topic: soft_matter, status: done}

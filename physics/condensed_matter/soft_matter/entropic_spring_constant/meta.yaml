@@ -1,0 +1,29 @@
+id: entropic_spring_constant
+title: Spring constant of a flexible polymer chain
+kind: law
+sector: condensed_matter
+topic: soft_matter
+also_in: [statistical_mechanics]
+fields: [soft_matter_physics, statistical_mechanics]
+
+formula: "J = 3 * k_B * T / R2"
+unit_check: automatic
+symbols:
+  J: {meaning: spring constant for pulling the chain's ends apart, unit: N/m}
+  k_B: {meaning: Boltzmann constant, unit: J/K}
+  T: {meaning: absolute temperature, unit: K}
+  R2: {meaning: mean-square distance between the chain's ends when not pulled, unit: m^2}
+constraints: [k_B > 0, T > 0, R2 > 0]
+assumes: ['long, flexible chain with many segments', small stretch compared with its full length]
+does_not_apply_to: [stretches close to the chain's full length]
+
+derived_from: []
+same_effect_as: []
+related: [freely_jointed_chain_size, spring_force]
+
+lean_status: stated
+sources:
+  - {supports: A flexible chain acts as a spring with constant 3kT/⟨R²⟩, url: 'https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/afed9fbb5156284a97009a780f56a8a2_MIT8_592JS11_lec10.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending

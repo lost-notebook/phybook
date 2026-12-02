@@ -22,4 +22,5 @@ tags: [sector]
 - [Fermi energy of free electrons](../condensed_matter/electron_bands/fermi_energy/fermi_energy.md)
 - [Saha equation](../plasma_physics/plasma_properties/saha_equation/saha_equation.md)
 - [Spread of a randomly moving particle](../condensed_matter/soft_matter/brownian_rms_displacement/brownian_rms_displacement.md)
+- [Spring constant of a flexible polymer chain](../condensed_matter/soft_matter/entropic_spring_constant/entropic_spring_constant.md)
 <!-- END GENERATED: links -->
