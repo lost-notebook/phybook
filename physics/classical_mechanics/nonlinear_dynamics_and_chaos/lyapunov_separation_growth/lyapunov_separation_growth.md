@@ -28,7 +28,7 @@ eps_t = eps_0 * exp(lam * t)
 
 ## What it means
 
-In a chaotic system, two states that start very close drift apart **exponentially fast**. The **Lyapunov exponent** `lam` sets how fast. If it's positive, tiny errors grow quickly, which is why long-range weather forecasts are hard. If it's negative, nearby states come together.
+In a chaotic system, two states that start very close drift apart **exponentially fast**. The **Lyapunov exponent** `lam` sets how fast. If it's positive, tiny errors grow quickly, which is why long-range weather forecasts are hard. If it's negative, nearby states come together. The source gives this growth as an approximation that holds on average over a long time, not exactly at every moment.
 
 ## Worked example
 
@@ -36,7 +36,7 @@ With `lam = 0.90 /s`, a starting difference of `1.0 × 10⁻⁶` and `t = 10 s` 
 
 ## When it works
 
-It works only while the difference is small. Once it is as large as the region the system moves around in, it stops growing. `lam` is an average over a long time, so short stretches can grow faster or slower.
+It works only while the difference is small. Once it is as large as the region the system moves around in, it stops growing. `lam` is an average over a long time, so short stretches can grow faster or slower. This version counts time in seconds; for a map that works in steps, `lam` is per step instead.
 
 ## Common mistakes
 

@@ -14,7 +14,7 @@ symbols:
   eps: {meaning: 'box size, as a fraction of the shape''s whole size', unit: '1'}
   D: {meaning: fractal dimension, unit: '1'}
 constraints: [N > 0, C_0 > 0, eps > 0, eps < 1]
-assumes: [very small boxes, the shape looks similar at every scale]
+assumes: [very small boxes]
 does_not_apply_to: [box sizes close to the size of the whole shape]
 
 derived_from: []

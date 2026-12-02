@@ -32,11 +32,11 @@ beta = sqrt(2 * m * (U_0 - E)) / hbar
 
 ## What it means
 
-In quantum mechanics, a particle can sometimes pass through a barrier it doesn't have enough energy to climb. The chance falls **exponentially with the barrier's width**, so a slightly wider barrier lets far fewer through. This makes scanning tunnelling microscopes so sensitive, and it limits how thin transistor parts can be.
+In quantum mechanics, a particle can sometimes pass through a barrier it doesn't have enough energy to climb. The chance falls **exponentially with the barrier's width**, so a slightly wider barrier lets far fewer through. This makes scanning tunnelling microscopes so sensitive, and it limits how thin transistor parts can be. The source works out an exact result from the Schrödinger equation; this formula is its approximation for wide, high barriers.
 
 ## Worked example
 
-An electron with half the energy of a 1.0 eV barrier meets a barrier `1.0 × 10⁻⁹ m` wide (made-up values). Then `beta = √(2 × 9.11 × 10⁻³¹ × 0.80 × 10⁻¹⁹) / (1.055 × 10⁻³⁴) = 3.6 × 10⁹ m⁻¹` and `T = 16 × 0.50 × 0.50 × e^(−2 × 3.6 × 10⁹ × 1.0 × 10⁻⁹) = 3.0 × 10⁻³`.
+An electron with half the energy of a 1.0 eV barrier meets a barrier `2.0 × 10⁻⁹ m` wide (made-up values). Then `beta = √(2 × 9.11 × 10⁻³¹ × 0.80 × 10⁻¹⁹) / (1.055 × 10⁻³⁴) = 3.62 × 10⁹ m⁻¹` and `T = 16 × 0.50 × 0.50 × e^(−2 × 3.62 × 10⁹ × 2.0 × 10⁻⁹) = 2.1 × 10⁻⁶`.
 
 ## When it works
 

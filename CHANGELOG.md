@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Fix notes for six chaos and nanoscale rules
+
+- **Changed:** `feigenbaum_ratio`, `logistic_map`, `lyapunov_separation_growth`, `lorenz_equations`, `fractal_dimension`, `barrier_tunnelling`
+- **What:** Feigenbaum ratio's example now uses clearly made-up values, because the old ones were rounded real values that hid the true first ratio. The tunnelling example uses a wider barrier so the approximation fits, and its note says it approximates an exact result. Other notes now say where each formula comes from and drop claims their sources don't make. Fractal dimension no longer assumes the shape looks the same at every scale. Formulas and Lean files are unchanged, and both reviews stay pending.
+- **Why:** An independent review found a misleading example and claims that went beyond the sources.
+
 ## 2026-12-02: Add entropy of a quantum state (von Neumann) rule
 
 - **Changed:** `von_neumann_entropy`

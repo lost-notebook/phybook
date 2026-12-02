@@ -28,11 +28,11 @@ delta_n = (mu_n1 - mu_n) / (mu_n2 - mu_n1)
 
 ## What it means
 
-As the control parameter grows, the logistic map's cycle doubles from 1 value to 2, then 4, then 8. Each doubling comes sooner than the last. The ratio of one gap to the next tends to **about 4.669**, the same for every map with a single rounded hump. This number is called **Feigenbaum's constant**. It was found by calculation, not proved from a formula.
+As the control parameter grows, the logistic map's cycle doubles from 1 value to 2, then 4, then 8. Each doubling comes sooner than the last. The ratio of one gap to the next tends to **about 4.669**, the same for every map with a single rounded hump. This number is called **Feigenbaum's constant**. It was first found from numerical calculations.
 
 ## Worked example
 
-With doublings at `mu = 0.750`, `0.862` and `0.886` (made-up values), the ratio is `delta_n = (0.862 − 0.750) / (0.886 − 0.862) = 4.67`.
+With doublings at made-up values of `mu = 0.500`, `0.700` and `0.743`, not taken from any real map, the ratio is `delta_n = (0.700 − 0.500) / (0.743 − 0.700) = 4.65`.
 
 ## When it works
 

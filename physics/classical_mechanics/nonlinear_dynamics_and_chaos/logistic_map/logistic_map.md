@@ -27,7 +27,7 @@ x_next = 4 * mu * x * (1 - x)
 
 ## What it means
 
-The logistic map is the simplest well-known example of **chaos**. Each step, the population grows in proportion to its size but is held back as it nears its limit. For small `mu`, it settles to one value. As `mu` grows, it starts to swing between 2 values, then 4, then 8, and finally behaves chaotically. Many books write `r` for `4 * mu`.
+The logistic map is the simplest well-known example of **chaos**. Each step, the population grows in proportion to its size but is held back as it nears its limit. For small `mu`, it settles to one value. As `mu` grows, it starts to swing between 2 values, then 4, then 8, and finally behaves chaotically. Other books write the map in other ways, and the cited source uses `r` for a different number, so check which parameter a book means.
 
 ## Worked example
 

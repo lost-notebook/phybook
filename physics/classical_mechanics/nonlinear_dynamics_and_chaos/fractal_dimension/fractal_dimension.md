@@ -19,7 +19,7 @@ N = C_0 * eps**(-D)
 | `D` | fractal dimension | none |
 
 - **Conditions:** `N > 0`; `C_0 > 0`; `eps > 0`; `eps < 1`
-- **Assumes:** very small boxes; the shape looks similar at every scale
+- **Assumes:** very small boxes
 - **Doesn't apply to:** box sizes close to the size of the whole shape
 - **Lean:** Stated, not proved ([Formula.lean](Formula.lean))
 - **Units:** checked automatically

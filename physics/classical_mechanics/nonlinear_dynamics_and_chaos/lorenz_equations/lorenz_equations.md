@@ -35,7 +35,7 @@ dZ_dt = -b * Z + X * Y
 
 ## What it means
 
-Lorenz built these three equations as a very simple model of a fluid heated from below, like air over warm ground. Even so, for strong heating they behave **chaotically**: the motion never repeats and is very sensitive to where it starts. They became the classic example of chaos in a continuous system.
+Lorenz built these three equations as a very simple model of a fluid heated from below, like air over warm ground. Even so, for strong heating they behave **chaotically**: the motion never repeats and is very sensitive to where it starts. They became the classic example of chaos in a continuous system. The source builds them from the full equations for a fluid heated from below, keeping only three patterns.
 
 ## Worked example
 
