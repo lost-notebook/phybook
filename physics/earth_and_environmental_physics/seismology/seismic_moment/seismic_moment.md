@@ -48,6 +48,7 @@ Use it for earthquakes where rock slides along a fault. It doesn't describe expl
 
 - **Topic:** [Seismology](../seismology.md)
 - **Fields:** [Geophysics](../../../../fields/field_geophysics.md)
+- **Related:** [Hooke's law for shear](../../../materials_and_solid_mechanics/elasticity/shear_modulus/shear_modulus.md)
 
 ## Sources
 

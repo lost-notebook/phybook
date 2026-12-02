@@ -19,7 +19,7 @@ does_not_apply_to: [explosions, sources that change volume]
 
 derived_from: []
 same_effect_as: []
-related: []
+related: [shear_modulus]
 
 lean_status: stated
 sources:

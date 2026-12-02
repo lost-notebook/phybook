@@ -22,7 +22,7 @@ q = k * (T_m - T_s) / sqrt(pi * kappa * t)
 
 - **Conditions:** `k > 0`; `kappa > 0`; `t > 0`; `T_m >= T_s`
 - **Assumes:** the plate cools only by conduction, straight up; rock properties are the same everywhere; no heat made inside the rock; the rock starts at the mantle temperature at the ridge
-- **Doesn't apply to:** continents; very old ocean floor
+- **Doesn't apply to:** continents; very old ocean floor; very young floor near the ridge crest
 - **Lean:** Stated, not proved ([Formula.lean](Formula.lean))
 - **Units:** checked automatically
 - **Human review:** physics pending, Lean meaning pending
@@ -38,7 +38,7 @@ Made-up ocean floor 10 million years old (`3.16 × 10¹⁴ s`) has `k = 3.0 W/(m
 
 ## When it works
 
-It comes from solving the heat equation for a cooling half-space, which isn't in the library yet, together with Fourier's law. It fits young ocean floor. On very old floor, the heat flow levels off, and it doesn't apply to continents.
+It comes from solving the heat equation for a cooling half-space, which isn't in the library yet, together with Fourier's law. The source says measured heat flow near the ridge crest is much lower than this model predicts. On very old floor, the heat flow levels off, and it doesn't apply to continents.
 
 ## Common mistakes
 

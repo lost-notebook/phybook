@@ -20,7 +20,7 @@ v_P = sqrt((K + 4/3 * mu) / rho)
 
 - **Conditions:** `K > 0`; `mu >= 0`; `rho > 0`
 - **Assumes:** material behaves the same in every direction; springy (elastic) material; small vibrations; material roughly the same across one wavelength
-- **Doesn't apply to:** materials that behave differently in different directions; large deformations
+- **Doesn't apply to:** materials that behave differently in different directions; large deformations; materials that soak up a lot of the wave's energy
 - **Lean:** Stated, not proved ([Formula.lean](Formula.lean))
 - **Units:** checked automatically
 - **Human review:** physics pending, Lean meaning pending

@@ -19,7 +19,7 @@ v_S = sqrt(mu / rho)
 
 - **Conditions:** `mu >= 0`; `rho > 0`
 - **Assumes:** material behaves the same in every direction; springy (elastic) material; small vibrations
-- **Doesn't apply to:** materials that behave differently in different directions
+- **Doesn't apply to:** materials that behave differently in different directions; large deformations
 - **Lean:** Stated, not proved ([Formula.lean](Formula.lean))
 - **Units:** checked automatically
 - **Human review:** physics pending, Lean meaning pending

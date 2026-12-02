@@ -28,7 +28,7 @@ dp = -K * dV / V_0
 
 ## What it means
 
-The **bulk modulus** says how hard it is to squeeze a material into a smaller volume. Pressing equally on all sides shrinks it a little; the minus sign means more pressure gives less volume. Water and rock have large bulk moduli, so they barely shrink. Gases have small ones.
+The **bulk modulus** says how hard it is to squeeze a material into a smaller volume. Pressing equally on all sides shrinks it a little; the minus sign means more pressure gives less volume. Water and rock have large bulk moduli, so they barely shrink.
 
 ## Worked example
 

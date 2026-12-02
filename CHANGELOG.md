@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Fix notes and conditions for five geophysics rules
+
+- **Changed:** `half_space_heat_flow`, `bulk_modulus`, `p_wave_speed`, `s_wave_speed`, `seismic_moment`
+- **What:** Heat flow from cooling ocean floor no longer claims to fit young floor: its source says measured heat flow near the ridge crest is much lower. The P-wave and S-wave rules now list the same limits as their notes. Unsupported claims were removed. Formulas and Lean files are unchanged, and both reviews stay pending.
+- **Why:** An independent review found a note that contradicted its source and conditions missing from the YAML.
+
 ## 2026-12-02: Fix angle and sign conventions for Earth's dipole field
 
 - **Changed:** `geomagnetic_dipole_field`, `geomagnetic_inclination`
