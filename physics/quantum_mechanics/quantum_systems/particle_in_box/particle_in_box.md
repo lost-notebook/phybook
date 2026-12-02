@@ -50,7 +50,7 @@ Real walls aren't infinitely high, so the particle's wave can extend beyond them
 - **Topic:** [Quantum systems](../quantum_systems.md)
 - **Fields:** [Quantum Mechanics](../../../../fields/field_quantum_mechanics.md)
 - **Builds on:** [Time-independent Schrödinger equation](../../schrodinger_equation/schrodinger_time_independent/schrodinger_time_independent.md)
-- **Related:** [Standing waves on a string](../../../waves_and_acoustics/standing_waves/string_standing_wave/string_standing_wave.md), [Probability of finding a particle](../../quantum_states/position_probability/position_probability.md)
+- **Related:** [Standing waves on a string](../../../waves_and_acoustics/standing_waves/string_standing_wave/string_standing_wave.md), [Probability of finding a particle](../../quantum_states/position_probability/position_probability.md), [Tunnelling through a wide, high barrier](../barrier_tunnelling/barrier_tunnelling.md)
 
 ## Sources
 

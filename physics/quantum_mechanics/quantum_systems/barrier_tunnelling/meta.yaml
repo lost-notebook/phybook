@@ -1,0 +1,32 @@
+id: barrier_tunnelling
+title: Tunnelling through a wide, high barrier
+kind: law
+sector: quantum_mechanics
+topic: quantum_systems
+also_in: []
+fields: [quantum_mechanics, nanoscience]
+
+formula: "T = 16 * (E / U_0) * (1 - E / U_0) * exp(-2 * beta * L); beta = sqrt(2 * m * (U_0 - E)) / hbar"
+unit_check: automatic
+symbols:
+  T: {meaning: chance that the particle gets through, unit: '1'}
+  E: {meaning: energy of the particle, unit: J}
+  U_0: {meaning: height of the barrier, unit: J}
+  beta: {meaning: how fast the wave dies away inside the barrier, unit: 1/m}
+  L: {meaning: width of the barrier, unit: m}
+  m: {meaning: mass of the particle, unit: kg}
+  hbar: {meaning: reduced Planck constant, unit: J*s}
+constraints: [E > 0, E < U_0, L > 0, m > 0, hbar > 0]
+assumes: [rectangular barrier, particle energy below the barrier height, 'barrier wide and high, so very few particles get through', steady stream of particles]
+does_not_apply_to: [thin or low barriers, particles with more energy than the barrier]
+
+derived_from: []
+same_effect_as: []
+related: [particle_in_box, schrodinger_time_independent]
+
+lean_status: stated
+sources:
+  - {supports: 'Approximate chance of tunnelling through a wide, high barrier', url: 'https://openstax.org/books/university-physics-volume-3/pages/7-6-the-quantum-tunneling-of-particles-through-potential-barriers'}
+review:
+  physics: pending
+  lean_meaning: pending

@@ -5,22 +5,18 @@ tags: [sector]
 # Quantum mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 10 of 11 rules done. **Reviewed by a person:** 0 of 10.
+**Core checklist:** 11 of 11 rules done. **Reviewed by a person:** 0 of 11.
 
 ## Topics
 
 - [Quantum states](quantum_states/quantum_states.md): 3 rules
 - [Schrödinger equation](schrodinger_equation/schrodinger_equation.md): 1 rule
 - [Operators and measurement](operators_and_measurement/operators_and_measurement.md): 1 rule
-- [Quantum systems](quantum_systems/quantum_systems.md): 2 rules
+- [Quantum systems](quantum_systems/quantum_systems.md): 3 rules
 - [Angular momentum and spin](angular_momentum_and_spin/angular_momentum_and_spin.md): 1 rule
 - [Perturbation theory](perturbation_theory/perturbation_theory.md): 1 rule
 - [Entanglement](entanglement/entanglement.md): 1 rule
 - Quantum information: no rules yet
-
-## Not done yet
-
-- `barrier_tunnelling` (planned)
 
 ## Related rules stored elsewhere
 

@@ -22,6 +22,7 @@ tags: [field]
 | [Probability of finding a particle](../physics/quantum_mechanics/quantum_states/position_probability/position_probability.md) | `P = integral of abs(psi)**2 from x_1 to x_2` | Definition | Stated, not proved |
 | [Quantum harmonic oscillator](../physics/quantum_mechanics/quantum_systems/quantum_oscillator/quantum_oscillator.md) | `E_n = (n + 1/2) * hbar * omega` | Law | Stated, not proved |
 | [Time-independent Schrödinger equation](../physics/quantum_mechanics/schrodinger_equation/schrodinger_time_independent/schrodinger_time_independent.md) | `-hbar**2 * psi_xx(x) / (2 * m) + U(x) * psi(x) = E * psi(x)` | Law | Stated, not proved |
+| [Tunnelling through a wide, high barrier](../physics/quantum_mechanics/quantum_systems/barrier_tunnelling/barrier_tunnelling.md) | `T = 16 * (E / U_0) * (1 - E / U_0) * exp(-2 * beta * L); beta = sqrt(2 * m * (U_0 - E)) / hbar` | Law | Stated, not proved |
 
 ### [Atomic and molecular physics](../physics/atomic_and_molecular_physics/atomic_and_molecular_physics.md)
 

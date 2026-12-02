@@ -11,4 +11,4 @@ rules:
   - {id: electron_spin, kind: law, topic: angular_momentum_and_spin, status: done}
   - {id: first_order_energy_shift, kind: law, topic: perturbation_theory, status: done}
   - {id: chsh_limit, kind: derived, topic: entanglement, status: done}
-  - {id: barrier_tunnelling, kind: law, topic: quantum_systems, status: planned}
+  - {id: barrier_tunnelling, kind: law, topic: quantum_systems, status: done}

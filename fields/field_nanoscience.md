@@ -9,6 +9,12 @@ tags: [field]
 
 ## Rules
 
+### [Quantum mechanics](../physics/quantum_mechanics/quantum_mechanics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Tunnelling through a wide, high barrier](../physics/quantum_mechanics/quantum_systems/barrier_tunnelling/barrier_tunnelling.md) | `T = 16 * (E / U_0) * (1 - E / U_0) * exp(-2 * beta * L); beta = sqrt(2 * m * (U_0 - E)) / hbar` | Law | Stated, not proved |
+
 ### [Condensed matter](../physics/condensed_matter/condensed_matter.md)
 
 | Rule | Formula | Kind | Lean |
