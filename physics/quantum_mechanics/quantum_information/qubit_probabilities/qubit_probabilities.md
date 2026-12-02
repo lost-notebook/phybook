@@ -49,6 +49,7 @@ It uses only the sizes of the amplitudes. Their phases don't change these chance
 
 - **Topic:** [Quantum information](../quantum_information.md)
 - **Fields:** [Quantum Information](../../../../fields/field_quantum_information.md), [Quantum Mechanics](../../../../fields/field_quantum_mechanics.md)
+- **Used to derive:** [Measurement chances from the Bloch sphere angle](../qubit_bloch_probabilities/qubit_bloch_probabilities.md)
 - **Related:** [Probability of finding a particle](../../quantum_states/position_probability/position_probability.md)
 
 ## Sources

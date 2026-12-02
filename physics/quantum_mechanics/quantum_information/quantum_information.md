@@ -10,4 +10,5 @@ tags: [topic]
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
 | [Measurement chances for a qubit](qubit_probabilities/qubit_probabilities.md) | `P_0 = a**2; P_1 = b**2` | Definition | Stated, not proved |
+| [Measurement chances from the Bloch sphere angle](qubit_bloch_probabilities/qubit_bloch_probabilities.md) | `P_0 = cos(theta/2)**2; P_1 = sin(theta/2)**2` | Derived formula | Proved from its stated assumptions |
 <!-- END GENERATED: links -->
