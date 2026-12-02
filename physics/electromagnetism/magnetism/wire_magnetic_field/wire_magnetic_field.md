@@ -49,7 +49,7 @@ Use it when the wire is much longer than the distance `r`, and you're outside th
 - **Topic:** [Magnetism](../magnetism.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md)
 - **Builds on:** [Maxwell's equations (integral form)](../../maxwells_equations/maxwell_equations/maxwell_equations.md)
-- **Related:** [Magnetic field in a simple material](../../../condensed_matter/magnetic_materials/magnetic_susceptibility/magnetic_susceptibility.md)
+- **Related:** [Magnetic field in a simple material](../../../condensed_matter/magnetic_materials/magnetic_susceptibility/magnetic_susceptibility.md), [Magnetic field inside a long solenoid](../solenoid_magnetic_field/solenoid_magnetic_field.md)
 
 ## Sources
 

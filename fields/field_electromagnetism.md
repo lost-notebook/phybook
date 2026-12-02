@@ -38,6 +38,7 @@ tags: [field]
 | [Kirchhoff's voltage law](../physics/electromagnetism/circuits/kirchhoff_voltage_law/kirchhoff_voltage_law.md) | `sum of all voltage rises around a loop = 0` | Law | Stated, not proved |
 | [Lorentz force](../physics/electromagnetism/magnetism/lorentz_force/lorentz_force.md) | `F = q * (E + v x B)` | Law | Stated, not proved |
 | [Magnetic field around a long wire](../physics/electromagnetism/magnetism/wire_magnetic_field/wire_magnetic_field.md) | `B = mu_0 * I / (2 * pi * r)` | Derived formula | Proved from its stated assumptions |
+| [Magnetic field inside a long solenoid](../physics/electromagnetism/magnetism/solenoid_magnetic_field/solenoid_magnetic_field.md) | `B = mu_0 * n * I` | Derived formula | Proved from its stated assumptions |
 | [Magnetic flux](../physics/electromagnetism/induction/magnetic_flux/magnetic_flux.md) | `Phi = B * A * cos(theta)` | Definition | Stated, not proved |
 | [Magnetic force on a wire](../physics/electromagnetism/magnetism/magnetic_force_on_wire/magnetic_force_on_wire.md) | `F = i * L * B * sin(theta)` | Derived formula | Proved from its stated assumptions |
 | [Maxwell's equations (integral form)](../physics/electromagnetism/maxwells_equations/maxwell_equations/maxwell_equations.md) | `Phi_Es = Q / eps_0; Phi_Bs = 0; circ_E = -dPhi_B; circ_B = mu_0 * (I + eps_0 * dPhi_E)` | Law | Stated, not proved |

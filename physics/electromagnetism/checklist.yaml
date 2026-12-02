@@ -41,7 +41,7 @@ rules:
   - {id: op_amp_gain, kind: derived, topic: electronics, status: done}
   - {id: motor_voltage_balance, kind: derived, topic: electric_motors, status: done}
   - {id: electromagnetic_wave_speed, kind: derived, topic: electromagnetic_waves, status: done}
-  - {id: solenoid_magnetic_field, kind: derived, topic: magnetism, status: planned}
+  - {id: solenoid_magnetic_field, kind: derived, topic: magnetism, status: done}
   - {id: toroid_magnetic_field, kind: derived, topic: magnetism, status: planned}
   - {id: parallel_wire_force, kind: derived, topic: magnetism, status: planned}
   - {id: magnetic_dipole_moment, kind: definition, topic: magnetism, status: planned}

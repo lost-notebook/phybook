@@ -1,0 +1,29 @@
+id: solenoid_magnetic_field
+title: Magnetic field inside a long solenoid
+kind: derived
+sector: electromagnetism
+topic: magnetism
+also_in: []
+fields: [electromagnetism]
+
+formula: "B = mu_0 * n * I"
+unit_check: automatic
+symbols:
+  B: {meaning: size of the magnetic field inside the solenoid, unit: T}
+  mu_0: {meaning: permeability of empty space, unit: T*m/A}
+  n: {meaning: number of turns per metre of length, unit: 1/m}
+  I: {meaning: current in the wire, unit: A}
+constraints: [mu_0 > 0, n > 0, I >= 0]
+assumes: [solenoid much longer than its radius, turns wound tightly, steady current, field inside is uniform and along the axis, field outside is small enough to ignore, 'nothing magnetic inside, such as iron']
+does_not_apply_to: [points near the ends, short coils, coils with an iron core, the field outside the coil]
+
+derived_from: [maxwell_equations]
+same_effect_as: []
+related: [wire_magnetic_field, inductance]
+
+lean_status: proved
+sources:
+  - {supports: 'Field inside a long solenoid, from the field on its axis and from Ampère''s law', url: 'https://openstax.org/books/university-physics-volume-2/pages/12-6-solenoids-and-toroids'}
+review:
+  physics: pending
+  lean_meaning: pending
