@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add steady value of the logistic map rule
+
+- **Changed:** `logistic_fixed_point`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for chaos theory and nanoscience.
+
 ## 2026-12-02: Add logistic map rule
 
 - **Changed:** `logistic_map`

@@ -5,7 +5,7 @@ tags: [sector]
 # Classical mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 91 of 98 rules done. **Reviewed by a person:** 0 of 91.
+**Core checklist:** 92 of 98 rules done. **Reviewed by a person:** 0 of 92.
 
 ## Topics
 
@@ -22,13 +22,12 @@ tags: [sector]
 - [Statics](statics/statics.md): 8 rules
 - [Vehicle dynamics](vehicle_dynamics/vehicle_dynamics.md): 8 rules
 - [Ballistics](ballistics/ballistics.md): 3 rules
-- [Nonlinear dynamics and chaos](nonlinear_dynamics_and_chaos/nonlinear_dynamics_and_chaos.md): 1 rule
+- [Nonlinear dynamics and chaos](nonlinear_dynamics_and_chaos/nonlinear_dynamics_and_chaos.md): 2 rules
 
 ## Not done yet
 
 - `wind_drift` (planned)
 - `drag_coefficient_mach` (planned)
-- `logistic_fixed_point` (planned)
 - `lyapunov_separation_growth` (planned)
 - `feigenbaum_ratio` (planned)
 - `lorenz_equations` (planned)

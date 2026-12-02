@@ -94,7 +94,7 @@ rules:
   - {id: wind_drift, kind: law, topic: ballistics, status: planned}
   - {id: drag_coefficient_mach, kind: experimental, topic: ballistics, status: planned}
   - {id: logistic_map, kind: definition, topic: nonlinear_dynamics_and_chaos, status: done}
-  - {id: logistic_fixed_point, kind: derived, topic: nonlinear_dynamics_and_chaos, status: planned}
+  - {id: logistic_fixed_point, kind: derived, topic: nonlinear_dynamics_and_chaos, status: done}
   - {id: lyapunov_separation_growth, kind: definition, topic: nonlinear_dynamics_and_chaos, status: planned}
   - {id: feigenbaum_ratio, kind: definition, topic: nonlinear_dynamics_and_chaos, status: planned}
   - {id: lorenz_equations, kind: law, topic: nonlinear_dynamics_and_chaos, status: planned}
