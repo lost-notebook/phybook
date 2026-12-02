@@ -48,7 +48,7 @@ The effective strength changes with energy, so use the definition that matches y
 
 - **Topic:** [Quantum electrodynamics](../quantum_electrodynamics.md)
 - **Fields:** [Particle Physics and Quantum Fields](../../../../fields/field_particle_physics_and_quantum_fields.md), [Atomic and Molecular Physics](../../../../fields/field_atomic_and_molecular_physics.md)
-- **Related:** [Coulomb's law](../../../electromagnetism/electrostatics/coulombs_law/coulombs_law.md), [Couplings of the electroweak force](../../electroweak_force/electroweak_mixing/electroweak_mixing.md), [Strength of the strong force](../../strong_force/strong_coupling/strong_coupling.md)
+- **Related:** [Coulomb's law](../../../electromagnetism/electrostatics/coulombs_law/coulombs_law.md), [Couplings of the electroweak force](../../electroweak_force/electroweak_mixing/electroweak_mixing.md), [Strength of electromagnetism at high energy](../qed_running_coupling/qed_running_coupling.md), [Strength of the strong force](../../strong_force/strong_coupling/strong_coupling.md)
 
 ## Sources
 

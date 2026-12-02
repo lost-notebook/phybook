@@ -50,7 +50,7 @@ Use it only when `Q_e` is far above `Lam`. Accurate work needs more terms. `Lam`
 
 - **Topic:** [Strong force](../strong_force.md)
 - **Fields:** [Particle Physics and Quantum Fields](../../../../fields/field_particle_physics_and_quantum_fields.md)
-- **Related:** [Fine-structure constant](../../quantum_electrodynamics/fine_structure_constant/fine_structure_constant.md)
+- **Related:** [Fine-structure constant](../../quantum_electrodynamics/fine_structure_constant/fine_structure_constant.md), [Strength of electromagnetism at high energy](../../quantum_electrodynamics/qed_running_coupling/qed_running_coupling.md)
 
 ## Sources
 

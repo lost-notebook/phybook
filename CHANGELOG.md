@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add strength of electromagnetism at high energy rule
+
+- **Changed:** `qed_running_coupling`
+- **What:** Added this law, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for general relativity, cosmology and particle physics.
+
 ## 2026-12-02: Add couplings of the electroweak force rule
 
 - **Changed:** `electroweak_mixing`
