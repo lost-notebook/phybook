@@ -50,7 +50,7 @@ Use it for a still liquid. For air, density changes with height, so use it only 
 - **Topic:** [Pressure](../pressure.md)
 - **Fields:** [Fluid Mechanics](../../../../fields/field_fluid_mechanics.md)
 - **Builds on:** [Density](../mass_density/mass_density.md), [Weight](../../../classical_mechanics/forces/weight/weight.md), [Pressure](../fluid_pressure/fluid_pressure.md), [Newton's second law](../../../classical_mechanics/dynamics/newton_second_law/newton_second_law.md)
-- **Used to derive:** [Archimedes' principle](../../buoyancy/buoyant_force/buoyant_force.md)
+- **Used to derive:** [Depth of a mountain's root (Airy isostasy)](../../../earth_and_environmental_physics/gravity_and_isostasy/airy_isostatic_root/airy_isostatic_root.md), [Archimedes' principle](../../buoyancy/buoyant_force/buoyant_force.md)
 - **Related:** [Height a liquid climbs in a narrow tube](../../../condensed_matter/soft_matter/capillary_rise/capillary_rise.md), [Air pressure with height (constant temperature)](../../../earth_and_environmental_physics/atmosphere/barometric_formula/barometric_formula.md), [Pascal's principle](../pascals_principle/pascals_principle.md)
 - **Situations:** [Water tank and tap: Open, with friction ignored](../../../../objects/water_tank_and_tap/situations/water_tank_and_tap_flowing.md)
 - **Objects:** [Water tank and tap](../../../../objects/water_tank_and_tap/water_tank_and_tap.md)

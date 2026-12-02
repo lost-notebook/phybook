@@ -19,7 +19,7 @@ rules:
   - {id: s_wave_speed, kind: law, topic: seismology, status: done}
   - {id: seismic_moment, kind: definition, topic: seismology, status: done}
   - {id: bouguer_slab_gravity, kind: law, topic: gravity_and_isostasy, status: done}
-  - {id: airy_isostatic_root, kind: derived, topic: gravity_and_isostasy, status: planned}
+  - {id: airy_isostatic_root, kind: derived, topic: gravity_and_isostasy, status: done}
   - {id: geomagnetic_dipole_field, kind: law, topic: geomagnetism, status: planned}
   - {id: geomagnetic_inclination, kind: derived, topic: geomagnetism, status: planned}
   - {id: half_space_heat_flow, kind: law, topic: geothermal_heat, status: planned}

@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add depth of a mountain's root (Airy isostasy) rule
+
+- **Changed:** `airy_isostatic_root`
+- **What:** Added this derived formula, with an explanation, example, conditions, sources and a Lean proof. Both human reviews are pending.
+- **Why:** Needed for geophysics.
+
 ## 2026-12-02: Add extra gravity from a flat slab of rock (Bouguer correction) rule
 
 - **Changed:** `bouguer_slab_gravity`
