@@ -15,4 +15,8 @@ tags: [sector]
 - [Pollution](pollution/pollution.md): 1 rule
 - [Groundwater](groundwater/groundwater.md): 1 rule
 - [Renewable energy](renewable_energy/renewable_energy.md): 2 rules
+- Seismology: no rules yet
+- Geomagnetism: no rules yet
+- Gravity and isostasy: no rules yet
+- Geothermal heat: no rules yet
 <!-- END GENERATED: links -->

@@ -9,7 +9,7 @@ A physics library made of **two connected rule books**:
 
 For example, the [**motor with propeller**](objects/motor_with_propeller/motor_with_propeller.md) page shows what acts on it on the ground, while hovering, while climbing and while descending. It links to the formulas that apply, estimates its full-power thrust from the battery, motor and propeller, works out how much extra mass it can hover with, and lists any missing rules.
 
-> **Status:** Phybook is being built one rule at a time. Open [`home.md`](home.md) for the latest totals, or a sector page to see its progress. Every topic has at least one rule, but some planned rules are still missing.
+> **Status:** Phybook is being built one rule at a time. Open [`home.md`](home.md) for the latest totals, or a sector page to see its progress. Every topic has at least one rule, except some new topics for the planned areas below. Some planned rules are still missing.
 >
 > **An entry hasn't been fully reviewed by a person unless its page says both reviews are approved.** Its Lean status is shown separately.
 
@@ -39,7 +39,7 @@ These areas have no rules yet, or only a few. Their field pages exist, but they 
 | **Soft Matter Physics** | A new Condensed matter topic for soft matter |
 | **Nanoscience** | A new Condensed matter topic for nanoscale physics |
 | **Quantum Information** | A new Quantum mechanics topic for quantum information |
-| **Geophysics** | New Earth and environmental physics topics for the solid Earth, such as seismology and geomagnetism |
+| **Geophysics** | New Earth and environmental physics topics: seismology, geomagnetism, gravity and isostasy, and geothermal heat |
 | **Magnetostatics and electrodynamics** | More rules in Electromagnetism |
 | **General relativity and cosmology** | More rules in Relativity and in Astrophysics and cosmology |
 | **Particle physics and quantum field theory** | More rules in Particle physics and quantum fields |

@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add topics for the planned physics areas
+
+- **Changed:** `taxonomy.yaml`, sector notes, `README.md`
+- **What:** Added 8 topics: nonlinear dynamics and chaos (Classical mechanics), soft matter and nanoscale physics (Condensed matter), quantum information (Quantum mechanics), and seismology, geomagnetism, gravity and isostasy, and geothermal heat (Earth and environmental physics). They have no rules yet.
+- **Why:** The owner asked for chaos theory, soft matter, nanoscience, quantum information and geophysics. Storing them as topics keeps one main sector for each rule.
+
 ## 2026-12-02: Add voltage across a moving rod rule
 
 - **Changed:** `motional_emf`

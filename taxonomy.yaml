@@ -19,6 +19,7 @@ sectors:
       statics: Statics
       vehicle_dynamics: Vehicle dynamics
       ballistics: Ballistics
+      nonlinear_dynamics_and_chaos: Nonlinear dynamics and chaos
   materials_and_solid_mechanics:
     name: Materials and solid mechanics
     topics:
@@ -126,6 +127,7 @@ sectors:
       angular_momentum_and_spin: Angular momentum and spin
       perturbation_theory: Perturbation theory
       entanglement: Entanglement
+      quantum_information: Quantum information
   atomic_and_molecular_physics:
     name: Atomic and molecular physics
     topics:
@@ -144,6 +146,8 @@ sectors:
       semiconductors: Semiconductors
       magnetic_materials: Magnetic materials
       superconductivity: Superconductivity
+      soft_matter: Soft matter
+      nanoscale_physics: Nanoscale physics
   nuclear_physics:
     name: Nuclear physics
     topics:
@@ -192,6 +196,10 @@ sectors:
       pollution: Pollution
       groundwater: Groundwater
       renewable_energy: Renewable energy
+      seismology: Seismology
+      geomagnetism: Geomagnetism
+      gravity_and_isostasy: Gravity and isostasy
+      geothermal_heat: Geothermal heat
   biophysics:
     name: Biophysics
     topics:

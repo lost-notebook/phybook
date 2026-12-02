@@ -16,6 +16,7 @@ tags: [sector]
 - [Angular momentum and spin](angular_momentum_and_spin/angular_momentum_and_spin.md): 1 rule
 - [Perturbation theory](perturbation_theory/perturbation_theory.md): 1 rule
 - [Entanglement](entanglement/entanglement.md): 1 rule
+- Quantum information: no rules yet
 
 ## Related rules stored elsewhere
 

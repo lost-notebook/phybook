@@ -15,6 +15,8 @@ tags: [sector]
 - [Semiconductors](semiconductors/semiconductors.md): 5 rules
 - [Magnetic materials](magnetic_materials/magnetic_materials.md): 1 rule
 - [Superconductivity](superconductivity/superconductivity.md): 1 rule
+- Soft matter: no rules yet
+- Nanoscale physics: no rules yet
 
 ## Related rules stored elsewhere
 

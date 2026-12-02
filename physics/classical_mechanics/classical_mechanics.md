@@ -22,6 +22,7 @@ tags: [sector]
 - [Statics](statics/statics.md): 8 rules
 - [Vehicle dynamics](vehicle_dynamics/vehicle_dynamics.md): 8 rules
 - [Ballistics](ballistics/ballistics.md): 3 rules
+- Nonlinear dynamics and chaos: no rules yet
 
 ## Not done yet
 
