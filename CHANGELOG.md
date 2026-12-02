@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Rename the hypercharge coupling in electroweak mixing
+
+- **Changed:** `electroweak_mixing`
+- **What:** The hypercharge coupling is now written g_y instead of g_z. The meaning is unchanged, and both reviews stay pending.
+- **Why:** In the cited source, g_z is the coupling of the Z boson, a different quantity.
+
 ## 2026-12-02: Limit lepton family conservation to exclude neutrino oscillations
 
 - **Changed:** `lepton_number_conservation`

@@ -6,11 +6,11 @@ topic: electroweak_force
 also_in: []
 fields: [particle_physics_and_quantum_fields]
 
-formula: "g_w * sin(theta_w) = g_e; g_z * cos(theta_w) = g_e"
+formula: "g_w * sin(theta_w) = g_e; g_y * cos(theta_w) = g_e"
 unit_check: manual
 symbols:
   g_w: {meaning: coupling of the W part of the weak force, unit: '1'}
-  g_z: {meaning: coupling of the other (hypercharge) part, unit: '1'}
+  g_y: {meaning: coupling of the other (hypercharge) part, unit: '1'}
   g_e: {meaning: electromagnetic coupling, unit: '1'}
   theta_w: {meaning: weak mixing angle, unit: rad}
 constraints: [theta_w > 0, theta_w < pi/2]

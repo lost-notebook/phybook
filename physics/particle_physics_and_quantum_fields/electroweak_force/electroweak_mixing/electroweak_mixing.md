@@ -9,13 +9,13 @@ tags: [rule, law]
 
 ```text
 g_w * sin(theta_w) = g_e
-g_z * cos(theta_w) = g_e
+g_y * cos(theta_w) = g_e
 ```
 
 | Symbol | Meaning | Unit |
 |---|---|---|
 | `g_w` | coupling of the W part of the weak force | none |
-| `g_z` | coupling of the other (hypercharge) part | none |
+| `g_y` | coupling of the other (hypercharge) part | none |
 | `g_e` | electromagnetic coupling | none |
 | `theta_w` | weak mixing angle | `rad` |
 
