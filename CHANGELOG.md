@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add heat flow from cooling ocean floor rule
+
+- **Changed:** `half_space_heat_flow`
+- **What:** Added this law, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for geophysics.
+
 ## 2026-12-02: Add dip angle of Earth's magnetic field rule
 
 - **Changed:** `geomagnetic_inclination`

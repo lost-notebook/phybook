@@ -45,6 +45,7 @@ tags: [field]
 
 | Rule | Formula | Kind | Lean |
 |---|---|---|---|
+| [Heat flow from cooling ocean floor](../physics/earth_and_environmental_physics/geothermal_heat/half_space_heat_flow/half_space_heat_flow.md) | `q = k * (T_m - T_s) / sqrt(pi * kappa * t)` | Law | Stated, not proved |
 | [Simple planet temperature](../physics/earth_and_environmental_physics/climate_and_energy_balance/planet_temperature/planet_temperature.md) | `T_e = (S_0 * (1 - a) / (4 * sigma))**(1/4)` | Derived formula | Proved from its stated assumptions |
 
 ## Objects

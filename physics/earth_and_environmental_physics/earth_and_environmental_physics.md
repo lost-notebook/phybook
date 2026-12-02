@@ -5,7 +5,7 @@ tags: [sector]
 # Earth and environmental physics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 21 of 22 rules done. **Reviewed by a person:** 0 of 21.
+**Core checklist:** 22 of 22 rules done. **Reviewed by a person:** 0 of 22.
 
 ## Topics
 
@@ -18,11 +18,7 @@ tags: [sector]
 - [Seismology](seismology/seismology.md): 3 rules
 - [Geomagnetism](geomagnetism/geomagnetism.md): 2 rules
 - [Gravity and isostasy](gravity_and_isostasy/gravity_and_isostasy.md): 2 rules
-- Geothermal heat: no rules yet
-
-## Not done yet
-
-- `half_space_heat_flow` (planned)
+- [Geothermal heat](geothermal_heat/geothermal_heat.md): 1 rule
 
 ## Related rules stored elsewhere
 
