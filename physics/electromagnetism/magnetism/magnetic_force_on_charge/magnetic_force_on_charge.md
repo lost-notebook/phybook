@@ -48,7 +48,7 @@ Use the right-hand rule to find the direction. If there's also an electric field
 
 - **Topic:** [Magnetism](../magnetism.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md)
-- **Used to derive:** [Hall voltage](../../../condensed_matter/semiconductors/hall_voltage/hall_voltage.md), [Magnetic force on a wire](../magnetic_force_on_wire/magnetic_force_on_wire.md), [Circular motion in a magnetic field](../../../plasma_physics/charged_particle_motion/cyclotron_motion/cyclotron_motion.md), [Drift across electric and magnetic fields](../../../plasma_physics/charged_particle_motion/exb_drift_speed/exb_drift_speed.md)
+- **Used to derive:** [Hall voltage](../../../condensed_matter/semiconductors/hall_voltage/hall_voltage.md), [Voltage across a moving rod](../../induction/motional_emf/motional_emf.md), [Magnetic force on a wire](../magnetic_force_on_wire/magnetic_force_on_wire.md), [Circular motion in a magnetic field](../../../plasma_physics/charged_particle_motion/cyclotron_motion/cyclotron_motion.md), [Drift across electric and magnetic fields](../../../plasma_physics/charged_particle_motion/exb_drift_speed/exb_drift_speed.md)
 - **Describes the same effect as:** [Lorentz force](../lorentz_force/lorentz_force.md)
 
 ## Sources

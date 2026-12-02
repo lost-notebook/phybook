@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Derive motional EMF from the magnetic force on charges
+
+- **Changed:** `motional_emf`
+- **What:** The rule is now proved from the magnetic force on the rod's moving charges, not from Faraday's law for a coil. The formula is unchanged. The rails condition was replaced by a steady-speed condition, and the note says the voltage exists without a closed circuit. Both reviews stay pending.
+- **Why:** Faraday's law for a coil assumes the coil doesn't move or change shape, so it didn't apply to a sliding rod. An independent review found this.
+
 ## 2026-12-02: Add capacitance of an isolated sphere rule
 
 - **Changed:** `isolated_sphere_capacitance`

@@ -14,16 +14,16 @@ symbols:
   l: {meaning: length of the rod, unit: m}
   v: {meaning: speed of the rod, unit: m/s}
 constraints: [B >= 0, l > 0, v >= 0]
-assumes: [uniform magnetic field, 'the field, the rod and its velocity are all at right angles to each other', the rod slides along rails that close the circuit]
+assumes: [uniform magnetic field, 'the field, the rod and its velocity are all at right angles to each other', the rod moves at a steady speed]
 does_not_apply_to: [rods moving at an angle to the field, fields that change from place to place]
 
-derived_from: [faraday_coil]
+derived_from: [magnetic_force_on_charge]
 same_effect_as: []
-related: [magnetic_flux, motor_back_emf]
+related: [faraday_coil, magnetic_flux, motor_back_emf]
 
 lean_status: proved
 sources:
-  - {supports: 'Voltage made by a rod moving through a magnetic field, from Faraday''s law', url: 'https://openstax.org/books/university-physics-volume-2/pages/13-3-motional-emf'}
+  - {supports: 'Voltage made by a rod moving through a magnetic field, and that it can be worked out from the magnetic force on its charges', url: 'https://openstax.org/books/university-physics-volume-2/pages/13-3-motional-emf'}
 review:
   physics: pending
   lean_meaning: pending

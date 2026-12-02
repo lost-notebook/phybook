@@ -19,7 +19,7 @@ emf = B * l * v
 | `v` | speed of the rod | `m/s` |
 
 - **Conditions:** `B >= 0`; `l > 0`; `v >= 0`
-- **Assumes:** uniform magnetic field; the field, the rod and its velocity are all at right angles to each other; the rod slides along rails that close the circuit
+- **Assumes:** uniform magnetic field; the field, the rod and its velocity are all at right angles to each other; the rod moves at a steady speed
 - **Doesn't apply to:** rods moving at an angle to the field; fields that change from place to place
 - **Lean:** Proved from its stated assumptions ([Formula.lean](Formula.lean), [Proof.lean](Proof.lean))
 - **Units:** checked automatically
@@ -28,7 +28,7 @@ emf = B * l * v
 
 ## What it means
 
-When a rod slides through a magnetic field on rails, the loop it makes grows, so the magnetic flux through it changes. Faraday's law says this makes a voltage. **Faster rods, longer rods and stronger fields** give more voltage. Generators use this idea.
+When a metal rod moves through a magnetic field, the field pushes on the charges inside it, along the rod. This piles up charge at one end, which makes a **voltage** between the ends. **Faster rods, longer rods and stronger fields** give more voltage. If the rod slides along rails that close a circuit, Faraday's law gives the same answer from the growing flux, so don't add the two together. Generators use this idea.
 
 ## Worked example
 
@@ -36,22 +36,22 @@ A made-up rod 0.20 m long moves at 3.0 m/s across a 0.50 T field. The voltage is
 
 ## When it works
 
-Use it when the field, rod and velocity are all at right angles. If the rod moves at an angle, only the part of the velocity across the field counts. It gives only the size; Lenz's law gives the direction.
+Use it when the field, the rod and its velocity are all at right angles, and the field is the same everywhere. For other directions, this simple formula doesn't apply. It gives only the size; Lenz's law gives the direction. The voltage is there even without a closed circuit, but current flows only if the circuit is closed.
 
 ## Common mistakes
 
-- Using the full speed when the rod moves at an angle to the field.
-- Forgetting that the circuit must be closed for current to flow.
+- Using it when the rod, field and velocity aren't all at right angles.
+- Adding this voltage to the one from Faraday's law for the same rod: they describe the same effect.
 
 <!-- BEGIN GENERATED: links -->
 ## Connections
 
 - **Topic:** [Induction](../induction.md)
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md)
-- **Builds on:** [Faraday's law for a coil](../faraday_coil/faraday_coil.md)
-- **Related:** [Magnetic flux](../magnetic_flux/magnetic_flux.md), [Motor back-EMF](../../electric_motors/motor_back_emf/motor_back_emf.md)
+- **Builds on:** [Size of the magnetic force on a charge](../../magnetism/magnetic_force_on_charge/magnetic_force_on_charge.md)
+- **Related:** [Faraday's law for a coil](../faraday_coil/faraday_coil.md), [Magnetic flux](../magnetic_flux/magnetic_flux.md), [Motor back-EMF](../../electric_motors/motor_back_emf/motor_back_emf.md)
 
 ## Sources
 
-- <https://openstax.org/books/university-physics-volume-2/pages/13-3-motional-emf>: Voltage made by a rod moving through a magnetic field, from Faraday's law
+- <https://openstax.org/books/university-physics-volume-2/pages/13-3-motional-emf>: Voltage made by a rod moving through a magnetic field, and that it can be worked out from the magnetic force on its charges
 <!-- END GENERATED: links -->
