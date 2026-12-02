@@ -10,3 +10,4 @@ rules:
   - {id: fermi_dirac_distribution, kind: law, topic: quantum_statistics, status: done}
   - {id: bose_einstein_distribution, kind: law, topic: quantum_statistics, status: done}
   - {id: phase_boundary_slope, kind: derived, topic: phase_transitions, status: done}
+  - {id: einstein_relation, kind: law, topic: kinetic_theory, status: planned}

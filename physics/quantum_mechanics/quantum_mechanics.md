@@ -5,7 +5,7 @@ tags: [sector]
 # Quantum mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 11 of 11 rules done. **Reviewed by a person:** 0 of 11.
+**Core checklist:** 11 of 17 rules done. **Reviewed by a person:** 0 of 11.
 
 ## Topics
 
@@ -17,6 +17,15 @@ tags: [sector]
 - [Perturbation theory](perturbation_theory/perturbation_theory.md): 1 rule
 - [Entanglement](entanglement/entanglement.md): 1 rule
 - Quantum information: no rules yet
+
+## Not done yet
+
+- `qubit_probabilities` (planned)
+- `qubit_bloch_probabilities` (planned)
+- `qubit_register_states` (planned)
+- `shannon_entropy` (planned)
+- `binary_entropy` (planned)
+- `von_neumann_entropy` (planned)
 
 ## Related rules stored elsewhere
 

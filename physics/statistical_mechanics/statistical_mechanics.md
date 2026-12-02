@@ -5,7 +5,7 @@ tags: [sector]
 # Statistical mechanics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 9 of 9 rules done. **Reviewed by a person:** 0 of 9.
+**Core checklist:** 9 of 10 rules done. **Reviewed by a person:** 0 of 9.
 
 ## Topics
 
@@ -15,6 +15,10 @@ tags: [sector]
 - [Kinetic theory](kinetic_theory/kinetic_theory.md): 3 rules
 - [Quantum statistics](quantum_statistics/quantum_statistics.md): 2 rules
 - [Phase transitions](phase_transitions/phase_transitions.md): 1 rule
+
+## Not done yet
+
+- `einstein_relation` (planned)
 
 ## Related rules stored elsewhere
 

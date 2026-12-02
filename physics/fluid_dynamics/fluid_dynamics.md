@@ -5,7 +5,7 @@ tags: [sector]
 # Fluid dynamics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 48 of 49 rules done. **Reviewed by a person:** 0 of 48.
+**Core checklist:** 48 of 50 rules done. **Reviewed by a person:** 0 of 48.
 
 ## Topics
 
@@ -25,6 +25,7 @@ tags: [sector]
 ## Not done yet
 
 - `blast_peak_overpressure` (planned)
+- `stokes_law` (planned)
 
 ## Related rules stored elsewhere
 

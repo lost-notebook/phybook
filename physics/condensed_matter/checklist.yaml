@@ -15,3 +15,11 @@ rules:
   - {id: superconductor_critical_field, kind: experimental, topic: superconductivity, status: done}
   - {id: conductance_quantum, kind: law, topic: nanoscale_physics, status: done}
   - {id: sphere_surface_to_volume, kind: derived, topic: nanoscale_physics, status: done}
+  - {id: stokes_einstein_diffusion, kind: derived, topic: soft_matter, status: planned}
+  - {id: surface_tension, kind: definition, topic: soft_matter, status: planned}
+  - {id: bubble_pressure, kind: law, topic: soft_matter, status: planned}
+  - {id: capillary_rise, kind: law, topic: soft_matter, status: planned}
+  - {id: osmotic_pressure, kind: law, topic: soft_matter, status: planned}
+  - {id: brownian_rms_displacement, kind: law, topic: soft_matter, status: planned}
+  - {id: freely_jointed_chain_size, kind: law, topic: soft_matter, status: planned}
+  - {id: entropic_spring_constant, kind: law, topic: soft_matter, status: planned}

@@ -50,3 +50,4 @@ rules:
   - {id: blast_impulse, kind: definition, topic: explosions_and_blast_waves, status: done}
   - {id: strong_blast_radius, kind: law, topic: explosions_and_blast_waves, status: done}
   - {id: blast_peak_overpressure, kind: experimental, topic: explosions_and_blast_waves, status: planned}
+  - {id: stokes_law, kind: law, topic: drag, status: planned}

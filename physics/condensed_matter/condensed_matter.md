@@ -5,7 +5,7 @@ tags: [sector]
 # Condensed matter
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 14 of 14 rules done. **Reviewed by a person:** 0 of 14.
+**Core checklist:** 14 of 22 rules done. **Reviewed by a person:** 0 of 14.
 
 ## Topics
 
@@ -17,6 +17,17 @@ tags: [sector]
 - [Superconductivity](superconductivity/superconductivity.md): 1 rule
 - Soft matter: no rules yet
 - [Nanoscale physics](nanoscale_physics/nanoscale_physics.md): 2 rules
+
+## Not done yet
+
+- `stokes_einstein_diffusion` (planned)
+- `surface_tension` (planned)
+- `bubble_pressure` (planned)
+- `capillary_rise` (planned)
+- `osmotic_pressure` (planned)
+- `brownian_rms_displacement` (planned)
+- `freely_jointed_chain_size` (planned)
+- `entropic_spring_constant` (planned)
 
 ## Related rules stored elsewhere
 

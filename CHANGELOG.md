@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add soft matter and quantum information rules to the checklists
+
+- **Changed:** `physics/*/checklist.yaml`
+- **What:** Listed the core rules for soft matter and quantum information as planned, under their main sectors.
+- **Why:** So the list is clear before the rules are added.
+
 ## 2026-12-02: Clarify six new electromagnetism notes
 
 - **Changed:** `radiation_pressure`, `em_wave_field_ratio`, `em_wave_intensity`, `dipole_torque`, `toroid_magnetic_field`, `parallel_wire_force`

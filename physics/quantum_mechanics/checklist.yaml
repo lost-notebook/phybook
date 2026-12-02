@@ -12,3 +12,9 @@ rules:
   - {id: first_order_energy_shift, kind: law, topic: perturbation_theory, status: done}
   - {id: chsh_limit, kind: derived, topic: entanglement, status: done}
   - {id: barrier_tunnelling, kind: law, topic: quantum_systems, status: done}
+  - {id: qubit_probabilities, kind: definition, topic: quantum_information, status: planned}
+  - {id: qubit_bloch_probabilities, kind: derived, topic: quantum_information, status: planned}
+  - {id: qubit_register_states, kind: derived, topic: quantum_information, status: planned}
+  - {id: shannon_entropy, kind: definition, topic: quantum_information, status: planned}
+  - {id: binary_entropy, kind: derived, topic: quantum_information, status: planned}
+  - {id: von_neumann_entropy, kind: definition, topic: quantum_information, status: planned}
