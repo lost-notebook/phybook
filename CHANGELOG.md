@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Add magnetic field of a dipole, such as Earth's rule
+
+- **Changed:** `geomagnetic_dipole_field`
+- **What:** Added this law, with an explanation, example, conditions, sources and a Lean formula. Both human reviews are pending.
+- **Why:** Needed for geophysics.
+
 ## 2026-12-02: Add depth of a mountain's root (Airy isostasy) rule
 
 - **Changed:** `airy_isostatic_root`

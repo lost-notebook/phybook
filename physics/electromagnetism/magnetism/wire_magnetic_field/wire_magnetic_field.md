@@ -50,7 +50,7 @@ Use it when the wire is much longer than the distance `r`, and you're outside th
 - **Fields:** [Electromagnetism](../../../../fields/field_electromagnetism.md)
 - **Builds on:** [Maxwell's equations (integral form)](../../maxwells_equations/maxwell_equations/maxwell_equations.md)
 - **Used to derive:** [Force between two parallel wires](../parallel_wire_force/parallel_wire_force.md)
-- **Related:** [Magnetic field in a simple material](../../../condensed_matter/magnetic_materials/magnetic_susceptibility/magnetic_susceptibility.md), [Magnetic field inside a long solenoid](../solenoid_magnetic_field/solenoid_magnetic_field.md), [Magnetic field inside a toroid](../toroid_magnetic_field/toroid_magnetic_field.md)
+- **Related:** [Magnetic field in a simple material](../../../condensed_matter/magnetic_materials/magnetic_susceptibility/magnetic_susceptibility.md), [Magnetic field of a dipole, such as Earth's](../../../earth_and_environmental_physics/geomagnetism/geomagnetic_dipole_field/geomagnetic_dipole_field.md), [Magnetic field inside a long solenoid](../solenoid_magnetic_field/solenoid_magnetic_field.md), [Magnetic field inside a toroid](../toroid_magnetic_field/toroid_magnetic_field.md)
 
 ## Sources
 

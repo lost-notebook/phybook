@@ -90,6 +90,12 @@ tags: [field]
 | [Magnetic pressure](../physics/plasma_physics/magnetohydrodynamics/magnetic_pressure/magnetic_pressure.md) | `p_B = B**2 / (2 * mu_0)` | Law | Stated, not proved |
 | [Paschen voltage for a gas gap](../physics/plasma_physics/plasma_properties/paschen_law/paschen_law.md) | `V_b = B_g * p * d / log(A_g * p * d / log(1 / g_s))` | Experimental formula | Stated, not proved |
 
+### [Earth and environmental physics](../physics/earth_and_environmental_physics/earth_and_environmental_physics.md)
+
+| Rule | Formula | Kind | Lean |
+|---|---|---|---|
+| [Magnetic field of a dipole, such as Earth's](../physics/earth_and_environmental_physics/geomagnetism/geomagnetic_dipole_field/geomagnetic_dipole_field.md) | `B_r = mu_0 * m * 2 * cos(theta) / (4 * pi * r**3); B_theta = mu_0 * m * sin(theta) / (4 * pi * r**3)` | Law | Stated, not proved |
+
 ## Objects
 
 - [Battery-powered LED light](../objects/led_light/led_light.md)
