@@ -13,7 +13,7 @@ symbols:
   B_0: {meaning: largest magnetic field in the wave, unit: T}
   c: {meaning: speed of the wave, unit: m/s}
 constraints: [c > 0, B_0 >= 0]
-assumes: [plane wave in empty space, sine-shaped wave, far from the source]
+assumes: [plane wave in empty space, sine-shaped wave]
 does_not_apply_to: [waves inside materials, points close to the source]
 
 derived_from: []

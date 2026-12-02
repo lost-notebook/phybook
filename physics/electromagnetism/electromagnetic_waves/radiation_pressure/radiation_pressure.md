@@ -27,7 +27,7 @@ p = I / c
 
 ## What it means
 
-Light carries momentum, so it pushes on whatever absorbs it. The push is tiny for everyday light, but it can steer spacecraft with large sails over long times. A **perfect mirror feels twice this pressure**, because the light bounces back.
+Light carries momentum, so it pushes on whatever absorbs it. The push is tiny for everyday light, but it can steer spacecraft with large sails over long times. A **perfect mirror feels twice this pressure**, because the light bounces back. For an absorber, the source shows that the average pressure equals the light's average energy per cubic metre, and the intensity is that energy moving at the speed of light.
 
 ## Worked example
 
@@ -35,7 +35,7 @@ Made-up light with an intensity of 1360 W/m², close to sunlight above the air, 
 
 ## When it works
 
-Use it for light hitting a fully absorbing surface straight on. For a perfect mirror, double it. For light at an angle or a surface that partly reflects, the pressure is in between and needs more detail.
+Use it for light hitting a fully absorbing surface straight on. For a perfect mirror, double it. Surfaces that only partly reflect, and light hitting at an angle, aren't covered by this rule or its source.
 
 ## Common mistakes
 

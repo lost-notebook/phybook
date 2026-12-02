@@ -21,7 +21,7 @@ F / l = mu_0 * I_1 * I_2 / (2 * pi * r)
 | `r` | distance between the wires | `m` |
 
 - **Conditions:** `l > 0`; `r > 0`; `mu_0 > 0`; `I_1 >= 0`; `I_2 >= 0`
-- **Assumes:** long, straight, parallel wires; thin wires, far apart compared with their thickness; steady currents; no magnetic material nearby
+- **Assumes:** long, straight, parallel wires; thin wires, far apart compared with their thickness; steady currents; no magnetic material nearby; wires carry no overall electric charge
 - **Doesn't apply to:** short wires; wires that aren't parallel; wires about as thick as the gap between them
 - **Lean:** Proved from its stated assumptions ([Formula.lean](Formula.lean), [Proof.lean](Proof.lean))
 - **Units:** checked automatically

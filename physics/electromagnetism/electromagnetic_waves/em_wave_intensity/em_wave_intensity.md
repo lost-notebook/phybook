@@ -28,7 +28,7 @@ I = c * eps_0 * E_0**2 / 2
 
 ## What it means
 
-A light wave carries energy. Its **intensity** is how much power passes through each square metre, on average. It grows with the **square** of the electric field, so doubling the field gives four times the intensity.
+A light wave carries energy. Its **intensity** is how much power passes through each square metre, on average. It grows with the **square** of the electric field, so doubling the field gives four times the intensity. The proof starts from the average energy per cubic metre, `eps_0 * E_0**2 / 2`. That value already includes two steps from the source: the electric and magnetic fields carry equal energy because `E = c * B`, and averaging a squared sine wave gives a half.
 
 ## Worked example
 

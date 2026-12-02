@@ -37,7 +37,7 @@ A made-up toroid has 500 turns carrying 1.5 A. At 0.10 m from its central axis, 
 
 ## When it works
 
-Use it for points inside the windings of a tightly wound toroid with nothing magnetic inside. Outside the toroid, the field is almost zero. A real winding also makes a small field like that of one loop, which this formula ignores.
+Use it for points inside the windings of a tightly wound toroid with nothing magnetic inside. Outside the toroid, the field is almost zero. The source notes that a real winding also makes a small field outside the coil, which this formula ignores.
 
 ## Common mistakes
 

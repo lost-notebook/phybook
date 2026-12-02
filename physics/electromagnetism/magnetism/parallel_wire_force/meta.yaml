@@ -16,7 +16,7 @@ symbols:
   I_2: {meaning: current in the second wire, unit: A}
   r: {meaning: distance between the wires, unit: m}
 constraints: [l > 0, r > 0, mu_0 > 0, I_1 >= 0, I_2 >= 0]
-assumes: ['long, straight, parallel wires', 'thin wires, far apart compared with their thickness', steady currents, no magnetic material nearby]
+assumes: ['long, straight, parallel wires', 'thin wires, far apart compared with their thickness', steady currents, no magnetic material nearby, wires carry no overall electric charge]
 does_not_apply_to: [short wires, wires that aren't parallel, wires about as thick as the gap between them]
 
 derived_from: [wire_magnetic_field, magnetic_force_on_wire]

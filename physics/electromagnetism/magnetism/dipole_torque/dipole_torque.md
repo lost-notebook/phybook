@@ -36,7 +36,7 @@ A made-up coil with `m_d = 0.020 A·m²` sits in a 0.50 T field at 30° to it. T
 
 ## When it works
 
-Use it in a uniform field. Proved here for a rectangular loop; the source says the same result holds for any flat loop. In a field that changes from place to place, the loop also feels an overall push.
+Use it in a uniform field. Phybook proves it only for a rectangular loop, which is why the conditions say rectangular. The source states that the same result holds for any flat loop. In a field that changes from place to place, the loop also feels an overall push.
 
 ## Common mistakes
 

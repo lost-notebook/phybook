@@ -2,6 +2,12 @@
 
 Every change to Phybook, newest first. Each entry says what changed and why.
 
+## 2026-12-02: Clarify six new electromagnetism notes
+
+- **Changed:** `radiation_pressure`, `em_wave_field_ratio`, `em_wave_intensity`, `dipole_torque`, `toroid_magnetic_field`, `parallel_wire_force`
+- **What:** Notes now explain the steps their proofs assume, and drop claims their sources don't make. Force between two parallel wires now assumes the wires carry no overall charge, and the field ratio in a light wave no longer lists a separate far-from-the-source condition. Formulas and Lean files are unchanged, and both reviews stay pending.
+- **Why:** An independent review found notes that went beyond their sources or didn't explain an assumed step.
+
 ## 2026-12-02: Derive motional EMF from the magnetic force on charges
 
 - **Changed:** `motional_emf`
