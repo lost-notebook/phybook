@@ -49,6 +49,7 @@ Use it at or above the surface of a round planet. The Earth's spin, shape and lo
 - **Topic:** [Gravity](../gravity.md)
 - **Fields:** [Classical Mechanics](../../../../fields/field_classical_mechanics.md)
 - **Builds on:** [Weight](../../forces/weight/weight.md), [Newton's law of gravitation](../universal_gravitation/universal_gravitation.md)
+- **Related:** [Extra gravity from a flat slab of rock (Bouguer correction)](../../../earth_and_environmental_physics/gravity_and_isostasy/bouguer_slab_gravity/bouguer_slab_gravity.md)
 
 ## Sources
 

@@ -5,7 +5,7 @@ tags: [sector]
 # Earth and environmental physics
 
 <!-- BEGIN GENERATED: links -->
-**Core checklist:** 17 of 22 rules done. **Reviewed by a person:** 0 of 17.
+**Core checklist:** 18 of 22 rules done. **Reviewed by a person:** 0 of 18.
 
 ## Topics
 
@@ -17,12 +17,11 @@ tags: [sector]
 - [Renewable energy](renewable_energy/renewable_energy.md): 2 rules
 - [Seismology](seismology/seismology.md): 3 rules
 - Geomagnetism: no rules yet
-- Gravity and isostasy: no rules yet
+- [Gravity and isostasy](gravity_and_isostasy/gravity_and_isostasy.md): 1 rule
 - Geothermal heat: no rules yet
 
 ## Not done yet
 
-- `bouguer_slab_gravity` (planned)
 - `airy_isostatic_root` (planned)
 - `geomagnetic_dipole_field` (planned)
 - `geomagnetic_inclination` (planned)

@@ -1,0 +1,29 @@
+id: bouguer_slab_gravity
+title: Extra gravity from a flat slab of rock (Bouguer correction)
+kind: law
+sector: earth_and_environmental_physics
+topic: gravity_and_isostasy
+also_in: []
+fields: [geophysics]
+
+formula: "dg_B = 2 * pi * G * rho * h"
+unit_check: automatic
+symbols:
+  dg_B: {meaning: extra gravitational acceleration from the slab, unit: m/s^2}
+  G: {meaning: gravitational constant, unit: m^3/(kg*s^2)}
+  rho: {meaning: average density of the rock, unit: kg/m^3}
+  h: {meaning: 'thickness of the slab, such as height above sea level', unit: m}
+constraints: [G > 0, rho > 0, h >= 0]
+assumes: [flat slab of rock that is the same everywhere, slab extends far in every direction, flat ground]
+does_not_apply_to: [rugged ground without a terrain correction]
+
+derived_from: []
+same_effect_as: []
+related: [universal_gravitation, surface_gravity]
+
+lean_status: stated
+sources:
+  - {supports: 'Gravity of an infinite horizontal slab, used for the Bouguer correction', url: 'https://ocw.mit.edu/courses/12-201-essentials-of-geophysics-fall-2004/ch2.pdf'}
+review:
+  physics: pending
+  lean_meaning: pending
